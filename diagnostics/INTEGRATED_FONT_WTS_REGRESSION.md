@@ -1,0 +1,15 @@
+# Integrated font/WTS build and renewed lifecycle verification
+
+2026-12-01. Fresh cycle test active; do not treat partial cycles as final acceptance.
+
+Desktop batch pwsh-9f2b192473324340 explicitly stopped and output collected before Gradle build. Existing123+results retained (latest exact totals should be read fromfiles). Interruptedpartial map directory can rerun underresumption.
+
+Fullbuild :android:assembleDebug :desktop:exportRuntimeClasspath :desktop:testAudioOwnership successful v4-font-wts-integrated-build.log. IncludesFontGeneratorHolderatlasrelease,missingWTSreferencepreservation/EOFguard andnulloptionaltooltip. NoAPKinstalltophone; remaining537batchstillusesearlierrecordedAPKhash.
+
+Freshdesktop10cyclejob pwsh-31f608d0b1924e2a outputdiagnostics/lifecycle-desktop-font-fixed,timeout900. First2returnedmenuused200488528/200870416bytes. Needcollectall10+cleanexit+trend. Cannotdeclarepreviousgrowthfixedwithtwoearlypoints.
+
+New source-only Androiddebugintent lifecycleCycles1..10 withrequiredmap delegates sharedLifecycleProbe. Rejectoldcycles.jsonl toavoidcombiningseparateprocesses; doesnotdeleteprior evidence. Notcompiled/installed/testedondevice. Newactivitywithoutfreshprocess notanacceptancepath. NeedexportoldprobeevidenceandusefreshprocessforAndroid10cycles.
+
+Desktopbatchresultbuildidentityimproved:probe_build_identity.py computesSHAofcompiledclasspathfiles/classes,JNIlibandengine-resources,storesartifactmanifestandbuild_id pernewrun. Paths includedsoidentityworkspace-specific,gameMPQhashesseparate. Doesnotinferolderresultsversionsoroverwriteexistingresult.json. Testprovesdeterminismandchangedclass/script/nativeidentity. PASS.
+
+Next: collectfreshdesktopcycles,thenresumeallmapdesktopbatchwithbuildfingerprint; phoneAndroidremainingcontinues. LatercoordinatephonepausefreshAPKandAndroidcycles,fullstandardversionretest95%,realpeak/GPU/audio/visual/storage/version2pending.

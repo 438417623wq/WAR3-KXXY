@@ -1,0 +1,13 @@
+{
+  "source_matrix": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\map-matrix.csv",
+  "source_results": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-remaining\\results.jsonl",
+  "selected_statuses": [
+    "HARNESS_ERROR"
+  ],
+  "maps": 2,
+  "map_hashes": {
+    "Maps/Download/AMAI3.5/(12)Honey Agaricus.w3x": "14b159e3b233c7cb90af84661e6b5bd44956c0c089b309894cd711056cf7f2ca",
+    "Maps/Download/AMAI3.5/(12)Icecrown Glacier BETA V0.3.w3x": "c9c4c11de24391772fcb630e2bf31d8d20f72694aceb52641a44133d72f72da2"
+  },
+  "note": "Selection only, not a rerun. Use a fresh runtime output directory; preserve previous failures. Timeouts are not automatically infrastructure failures."
+}

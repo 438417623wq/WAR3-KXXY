@@ -1,0 +1,35 @@
+{
+  "map": "Maps/(4)LostTemple.w3m",
+  "sha256": "e305ac0b9360b36a052a27f9ba4538eddf0c3f7ec5bb3c20d4b01416733bffa4",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20901,
+    109202,
+    182942,
+    193897,
+    200752,
+    216377,
+    216051,
+    260224,
+    234284,
+    233956,
+    233847,
+    233638
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 25158,
+  "progress": {
+    "map": "Maps/Compat/2d39d85817d45dbdc8de.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090181796,
+      "MAIN_INITIALIZED": 1796090208122,
+      "RUN_300_TICKS": 1796090223116
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 260224,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

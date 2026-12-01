@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/(6)WizardsRetreat.w3x",
+  "sha256": "41d2021fa16ef7aef8eccaf54cbe8fe60f04dc218770c97bba82328c8535c567",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)WizardsRetreat.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105752680,
+      "MPQ_OPEN": 1796105752689,
+      "W3I_PARSED": 1796105752690,
+      "CONFIG_ENTRY_RETURNED": 1796105752976,
+      "W3E_PARSED": 1796105753933,
+      "WPM_PARSED": 1796105753988,
+      "OBJECT_DATA_PARSED": 1796105755248,
+      "DOO_PARSED": 1796105755559,
+      "MAIN_INITIALIZED": 1796105768962,
+      "RUN_300_TICKS": 1796105783979
+    }
+  }
+}

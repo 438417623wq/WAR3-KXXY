@@ -1,0 +1,19 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/a/勇者闯魔城 1.0 白银版（单人地图）.w3x",
+  "sha256": "24ef9fde7c0d46ad49bee1468702e48e4d013871e92048a6d2c1c7519cc9c408",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/a/勇者闯魔城 1.0 白银版（单人地图）.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796101149561,
+      "MAIN_INITIALIZED": 1796101160815,
+      "RUN_300_TICKS": 1796101175838
+    }
+  }
+}

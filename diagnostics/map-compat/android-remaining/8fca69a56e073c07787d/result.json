@@ -1,0 +1,11 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/AMAI3.5/(24)MarketSquares v1.5.w3x",
+  "sha256": "1a221b74dd8150ecefd9d06747d399f73c420d5e6f7659d48a5bbcd553c007c0",
+  "mode": "isolated_process",
+  "status": "HARNESS_ERROR",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "error": "adb failed: ['shell', 'am', 'force-stop', 'com.war3.mobile'] see diagnostics\\map-compat\\android-remaining\\8fca69a56e073c07787d\\stop.log"
+}

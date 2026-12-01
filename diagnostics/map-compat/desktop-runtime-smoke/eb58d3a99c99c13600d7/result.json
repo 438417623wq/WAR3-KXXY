@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(8)GardenOfWar.w3m",
+  "sha256": "c3ed227cbc3bc9571b5d54c88e91f54b5b2464f301de4d7eaf46b35b51dbae50",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(8)GardenOfWar.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092752951,
+      "MAIN_INITIALIZED": 1796092767708,
+      "RUN_300_TICKS": 1796092782708
+    }
+  }
+}

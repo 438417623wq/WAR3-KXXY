@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(4)BridgeTooNear.w3x",
+  "sha256": "ee93afcfc32795dd6cbdc839b12c52e94ed8fb853b46722f83486cb3bbd62a37",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20925,
+    83052,
+    157331,
+    166411,
+    180420,
+    181591,
+    183288,
+    228445,
+    202094,
+    201555,
+    201297
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 19513,
+  "progress": {
+    "map": "Maps/Compat/8532d953fa6b5dc5a0ab.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092677152,
+      "MAIN_INITIALIZED": 1796092701381,
+      "RUN_300_TICKS": 1796092716402
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 228445,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

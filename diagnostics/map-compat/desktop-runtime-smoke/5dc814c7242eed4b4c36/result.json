@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/Scenario/(10)Skibi'sCastleTD.w3x",
+  "sha256": "7f684f2562494de76ab801361854af83f0ebd37084f83a5a8633860112180b1d",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Scenario/(10)Skibi'sCastleTD.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796107893607,
+      "MPQ_OPEN": 1796107893616,
+      "W3I_PARSED": 1796107893616,
+      "CONFIG_ENTRY_RETURNED": 1796107894052,
+      "W3E_PARSED": 1796107895048,
+      "WPM_PARSED": 1796107895112,
+      "OBJECT_DATA_PARSED": 1796107896928,
+      "DOO_PARSED": 1796107897321,
+      "MAIN_INITIALIZED": 1796107906170,
+      "RUN_300_TICKS": 1796107921202
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)CentaurGrove.w3x",
+  "sha256": "2e5348e1c5bd665597f545ad0773c5fc2b6cf4215862d0960527a27c1637735c",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)CentaurGrove.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093764495,
+      "MAIN_INITIALIZED": 1796093780279,
+      "RUN_300_TICKS": 1796093795326
+    }
+  }
+}

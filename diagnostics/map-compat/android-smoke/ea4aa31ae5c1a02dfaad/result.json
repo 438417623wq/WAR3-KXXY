@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(4)Predators.w3x",
+  "sha256": "b7f7f65eac0e1ee02b8db1241f7bc5bf9264e067953840d497e8c0a484f1c6e1",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20996,
+    55308,
+    180341,
+    188022,
+    196690,
+    211321,
+    205561,
+    248059,
+    222893,
+    222067,
+    221826,
+    221986
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 14635,
+  "progress": {
+    "map": "Maps/Compat/ea4aa31ae5c1a02dfaad.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093785307,
+      "MAIN_INITIALIZED": 1796093811796,
+      "RUN_300_TICKS": 1796093826809
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 248059,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

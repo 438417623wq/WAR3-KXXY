@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)Islands.w3x",
+  "sha256": "b4bd7385cb3a8f0080d93eb62798665ebccaa2bb9765a377bd95940d68a3ce3c",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)Islands.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094231292,
+      "MAIN_INITIALIZED": 1796094243263,
+      "RUN_300_TICKS": 1796094258310
+    }
+  }
+}

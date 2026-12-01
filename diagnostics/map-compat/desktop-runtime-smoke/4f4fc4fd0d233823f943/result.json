@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(3)Nighthaven.w3m",
+  "sha256": "eee600acbb988d253b3803baacb2f115c201870c1386e975407d90ff1ea56045",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(3)Nighthaven.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091875982,
+      "MAIN_INITIALIZED": 1796091886169,
+      "RUN_300_TICKS": 1796091901209
+    }
+  }
+}

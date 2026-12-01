@@ -1,0 +1,35 @@
+{
+  "map": "Maps/(8)Battleground.w3m",
+  "sha256": "3158f1ae507b514556b2a21c0199e6b0c8797dd04969d46c0ab6ff291998484d",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21049,
+    101670,
+    183677,
+    192026,
+    202243,
+    215258,
+    214571,
+    257263,
+    239474,
+    233221,
+    233850,
+    233420
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 12876,
+  "progress": {
+    "map": "Maps/Compat/42d691a4bf9cf7a4a34e.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090914030,
+      "MAIN_INITIALIZED": 1796090941173,
+      "RUN_300_TICKS": 1796090956180
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 257263,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

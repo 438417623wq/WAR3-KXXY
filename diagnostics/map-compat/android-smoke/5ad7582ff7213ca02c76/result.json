@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(4)Adrenaline.w3x",
+  "sha256": "3186d445f861d146a3215cd6f8ae9c36b4acf3a7e2f2f63f5def7fa487eb95c6",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20996,
+    107450,
+    127971,
+    137250,
+    148975,
+    168518,
+    147640,
+    147544,
+    147401,
+    147434
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 17193,
+  "progress": {
+    "map": "Maps/Compat/5ad7582ff7213ca02c76.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092578567,
+      "MAIN_INITIALIZED": 1796092596536,
+      "RUN_300_TICKS": 1796092611870
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 168518,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

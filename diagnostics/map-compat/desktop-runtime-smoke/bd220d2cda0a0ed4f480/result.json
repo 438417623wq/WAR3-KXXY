@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(2)Northern War.w3x",
+  "sha256": "f0f1184c65bc1f46ffa6f2613a7188fcb67ad775b923a980566cbe304f663ac9",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(2)Northern War.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101755851
+    }
+  }
+}

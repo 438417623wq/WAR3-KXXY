@@ -1,0 +1,16 @@
+# Standard failure regression snapshot
+
+Updated2026-12-01 12:54. Partial5/12completed,notfinal170acceptance.
+
+APK5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48:
+- HearthglenHills RUN_300_TICKS
+- PhantomGrove RUN_300_TICKS
+- ExtremeCandyWar2004 RUN_300_TICKS (nulltooltipfixcompiled)
+- WormWar PROCESS_EXITED
+- Monolith PROCESS_EXITED
+
+Monolith has advanced beyond previousnullraceafterrandombitfix. CurrentfatalisJASS GetItemLoc / Trig_Place_One_Shard_Actions: CItem.getX onnull. Evidence android-standard-failure-regression/10e11590a47c93a8f2b0/runtime.log lines23301ff. Thus oldracebugfixeddoesnotmeanmapcomplete. Needtraceitemcreation/randomitemselection,notreturnfakecoordinates.
+
+WormWarJava-nullJassValuevisit identifiedaspossibleuninitializednullablearray; typednullconstructorfixin-sourceonlyandindependenttestpasses,notyetinthisAPK. Nativeunitnullsemanticsremainpending.
+
+Source/compiledbuildandmapstagesmustremainseparate;activebatchwillappendremaining7cases.

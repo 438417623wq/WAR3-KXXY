@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(6)EnakrosWay.w3x",
+  "sha256": "92ae3ccfe11429670f0a6ef53971440973d40fe5d16c3a0be62c07762a82963c",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20993,
+    76935,
+    168914,
+    176056,
+    184078,
+    193433,
+    206414,
+    217056,
+    253135,
+    225716,
+    223258,
+    222989
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 7164,
+  "progress": {
+    "map": "Maps/Compat/2866e6305f20035f656f.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094815006,
+      "MAIN_INITIALIZED": 1796094844968,
+      "RUN_300_TICKS": 1796094859969
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 253135,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

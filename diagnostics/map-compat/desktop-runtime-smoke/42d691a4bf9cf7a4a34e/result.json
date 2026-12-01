@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(8)Battleground.w3m",
+  "sha256": "3158f1ae507b514556b2a21c0199e6b0c8797dd04969d46c0ab6ff291998484d",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(8)Battleground.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092652518,
+      "MAIN_INITIALIZED": 1796092668007,
+      "RUN_300_TICKS": 1796092683011
+    }
+  }
+}

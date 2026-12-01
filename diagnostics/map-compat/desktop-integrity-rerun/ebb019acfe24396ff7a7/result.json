@@ -1,0 +1,19 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/Download/AMAI3.5/(8)Tarancor.w3x",
+  "sha256": "ecb61079a40fff64a8ad6e0d1b0ed077a232ac6f87cef41dfba93b7830006b7d",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(8)Tarancor.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796111275257,
+      "MPQ_OPEN": 1796111275556,
+      "W3I_PARSED": 1796111275556
+    }
+  }
+}

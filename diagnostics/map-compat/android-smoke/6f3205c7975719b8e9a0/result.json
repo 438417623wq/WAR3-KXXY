@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(4)DevilsCauldron.w3x",
+  "sha256": "77ad7a63c2ff06464750f941112e606c9b820b144fd7200d681d55504f4f9ab1",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20925,
+    99787,
+    165035,
+    171753,
+    177650,
+    196831,
+    224138,
+    196094,
+    196591,
+    196626
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 26434,
+  "progress": {
+    "map": "Maps/Compat/6f3205c7975719b8e9a0.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093016743,
+      "MAIN_INITIALIZED": 1796093038087,
+      "RUN_300_TICKS": 1796093053110
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 224138,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/a/讨伐大魔王.w3x",
+  "sha256": "6308612699e663610fa9d2b65d11fa894d63df52031b2affaba842d1704d6110",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/a/讨伐大魔王.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101233237
+    }
+  }
+}

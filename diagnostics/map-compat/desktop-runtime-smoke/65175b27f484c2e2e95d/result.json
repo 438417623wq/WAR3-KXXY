@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)Ruins.w3x",
+  "sha256": "3667e4c2560e6461b5d48252564bee4d944fc999bcc1557ad1fc1fb1ccb59876",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)Ruins.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094408418,
+      "MAIN_INITIALIZED": 1796094421984,
+      "RUN_300_TICKS": 1796094437058
+    }
+  }
+}

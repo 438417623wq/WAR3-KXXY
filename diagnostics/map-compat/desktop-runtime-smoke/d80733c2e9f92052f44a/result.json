@@ -1,0 +1,19 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(8)Misty Mystery.w3x",
+  "sha256": "94ac2a37c7d59cc402104e8f2b9f9740985d541dc50cab5da07d74a2daa56426",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(8)Misty Mystery.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103935208,
+      "MPQ_OPEN": 1796103935239,
+      "W3I_PARSED": 1796103935240
+    }
+  }
+}

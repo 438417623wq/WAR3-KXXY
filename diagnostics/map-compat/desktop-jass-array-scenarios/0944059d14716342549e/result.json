@@ -1,0 +1,26 @@
+{
+  "build_id": "287be6c12b7ef930e5a9fbc948b6dd0a6d01bd30afa5f9577b3609e83abb30c7",
+  "map": "Maps/FrozenThrone/Scenario/(10)ExtremeCandyWar2004.w3x",
+  "sha256": "16f2269c2df5d260b28274da059de0e03fe201cebffbc813c7bb0fc72980cc66",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Scenario/(10)ExtremeCandyWar2004.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796102587522,
+      "MPQ_OPEN": 1796102588511,
+      "W3I_PARSED": 1796102588511,
+      "CONFIG_ENTRY_RETURNED": 1796102588816,
+      "W3E_PARSED": 1796102590532,
+      "WPM_PARSED": 1796102590594,
+      "OBJECT_DATA_PARSED": 1796102591600,
+      "DOO_PARSED": 1796102591838,
+      "MAIN_INITIALIZED": 1796102605629,
+      "RUN_300_TICKS": 1796102620642
+    }
+  }
+}

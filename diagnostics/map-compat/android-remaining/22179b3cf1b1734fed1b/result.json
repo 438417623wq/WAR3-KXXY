@@ -1,0 +1,11 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/AMAI3.5/(6)ThunderLake.w3x",
+  "sha256": "fe7554591a679ca067ab3b3a1cab46c515eb64eb2d400a8dbe27474bd7f9964b",
+  "mode": "isolated_process",
+  "status": "HARNESS_ERROR",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "error": "adb failed: ['shell', 'am', 'force-stop', 'com.war3.mobile'] see diagnostics\\map-compat\\android-remaining\\22179b3cf1b1734fed1b\\stop.log"
+}

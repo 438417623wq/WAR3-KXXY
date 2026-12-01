@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(6)SilverpineForest.w3x",
+  "sha256": "3190aa884268c5dae233ac17f6f42313385a048036ec4d24a25d9b18a302cd19",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20993,
+    56443,
+    181960,
+    189690,
+    197749,
+    207984,
+    224799,
+    236840,
+    269582,
+    246445,
+    238353,
+    237940
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 26986,
+  "progress": {
+    "map": "Maps/Compat/4324569fe0a361f49b6d.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095720929,
+      "MAIN_INITIALIZED": 1796095751219,
+      "RUN_300_TICKS": 1796095766228
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 269582,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

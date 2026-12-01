@@ -1,0 +1,355 @@
+{
+  "pairs": 58,
+  "passed": 56,
+  "failed": 2,
+  "results": [
+    {
+      "target": "gles300",
+      "program": "menu-mdx",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-menu-mdx.log"
+    },
+    {
+      "target": "gles300",
+      "program": "menu-mdx-extended",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-menu-mdx-extended.log"
+    },
+    {
+      "target": "gles300",
+      "program": "menu-mdx-shadow",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-menu-mdx-shadow.log"
+    },
+    {
+      "target": "gles300",
+      "program": "menu-mdx-extended-shadow",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-menu-mdx-extended-shadow.log"
+    },
+    {
+      "target": "gles300",
+      "program": "menu-particles-ribbon-splats",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-menu-particles-ribbon-splats.log"
+    },
+    {
+      "target": "gles300",
+      "program": "menu-mdx-hd",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-menu-mdx-hd.log"
+    },
+    {
+      "target": "gles300",
+      "program": "game-mdx",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-game-mdx.log"
+    },
+    {
+      "target": "gles300",
+      "program": "game-mdx-extended",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-game-mdx-extended.log"
+    },
+    {
+      "target": "gles300",
+      "program": "game-mdx-shadow",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-game-mdx-shadow.log"
+    },
+    {
+      "target": "gles300",
+      "program": "game-mdx-extended-shadow",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-game-mdx-extended-shadow.log"
+    },
+    {
+      "target": "gles300",
+      "program": "game-particles-ribbon-splats",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-game-particles-ribbon-splats.log"
+    },
+    {
+      "target": "gles300",
+      "program": "game-mdx-hd",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-game-mdx-hd.log"
+    },
+    {
+      "target": "gles300",
+      "program": "simple-instanced",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-simple-instanced.log"
+    },
+    {
+      "target": "gles300",
+      "program": "lightning",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-lightning.log"
+    },
+    {
+      "target": "gles300",
+      "program": "terrain",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-terrain.log"
+    },
+    {
+      "target": "gles300",
+      "program": "cliffs",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-cliffs.log"
+    },
+    {
+      "target": "gles300",
+      "program": "water",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-water.log"
+    },
+    {
+      "target": "gles300",
+      "program": "ubersplat",
+      "exit_code": 2,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-ubersplat.log"
+    },
+    {
+      "target": "gles300",
+      "program": "dynamic-shadow",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-dynamic-shadow.log"
+    },
+    {
+      "target": "gles300",
+      "program": "hd-debug-only_diffuse",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-hd-debug-only_diffuse.log"
+    },
+    {
+      "target": "gles300",
+      "program": "hd-debug-only_normal_map",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-hd-debug-only_normal_map.log"
+    },
+    {
+      "target": "gles300",
+      "program": "hd-debug-only_occlusion",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-hd-debug-only_occlusion.log"
+    },
+    {
+      "target": "gles300",
+      "program": "hd-debug-only_roughness",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-hd-debug-only_roughness.log"
+    },
+    {
+      "target": "gles300",
+      "program": "hd-debug-only_metallic",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-hd-debug-only_metallic.log"
+    },
+    {
+      "target": "gles300",
+      "program": "hd-debug-only_tc_factor",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-hd-debug-only_tc_factor.log"
+    },
+    {
+      "target": "gles300",
+      "program": "hd-debug-only_emissive",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-hd-debug-only_emissive.log"
+    },
+    {
+      "target": "gles300",
+      "program": "hd-debug-only_texcoords",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-hd-debug-only_texcoords.log"
+    },
+    {
+      "target": "gles300",
+      "program": "hd-debug-only_normals",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-hd-debug-only_normals.log"
+    },
+    {
+      "target": "gles300",
+      "program": "hd-debug-only_tangents",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gles300-hd-debug-only_tangents.log"
+    },
+    {
+      "target": "gl330",
+      "program": "menu-mdx",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-menu-mdx.log"
+    },
+    {
+      "target": "gl330",
+      "program": "menu-mdx-extended",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-menu-mdx-extended.log"
+    },
+    {
+      "target": "gl330",
+      "program": "menu-mdx-shadow",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-menu-mdx-shadow.log"
+    },
+    {
+      "target": "gl330",
+      "program": "menu-mdx-extended-shadow",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-menu-mdx-extended-shadow.log"
+    },
+    {
+      "target": "gl330",
+      "program": "menu-particles-ribbon-splats",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-menu-particles-ribbon-splats.log"
+    },
+    {
+      "target": "gl330",
+      "program": "menu-mdx-hd",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-menu-mdx-hd.log"
+    },
+    {
+      "target": "gl330",
+      "program": "game-mdx",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-game-mdx.log"
+    },
+    {
+      "target": "gl330",
+      "program": "game-mdx-extended",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-game-mdx-extended.log"
+    },
+    {
+      "target": "gl330",
+      "program": "game-mdx-shadow",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-game-mdx-shadow.log"
+    },
+    {
+      "target": "gl330",
+      "program": "game-mdx-extended-shadow",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-game-mdx-extended-shadow.log"
+    },
+    {
+      "target": "gl330",
+      "program": "game-particles-ribbon-splats",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-game-particles-ribbon-splats.log"
+    },
+    {
+      "target": "gl330",
+      "program": "game-mdx-hd",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-game-mdx-hd.log"
+    },
+    {
+      "target": "gl330",
+      "program": "simple-instanced",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-simple-instanced.log"
+    },
+    {
+      "target": "gl330",
+      "program": "lightning",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-lightning.log"
+    },
+    {
+      "target": "gl330",
+      "program": "terrain",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-terrain.log"
+    },
+    {
+      "target": "gl330",
+      "program": "cliffs",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-cliffs.log"
+    },
+    {
+      "target": "gl330",
+      "program": "water",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-water.log"
+    },
+    {
+      "target": "gl330",
+      "program": "ubersplat",
+      "exit_code": 2,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-ubersplat.log"
+    },
+    {
+      "target": "gl330",
+      "program": "dynamic-shadow",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-dynamic-shadow.log"
+    },
+    {
+      "target": "gl330",
+      "program": "hd-debug-only_diffuse",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-hd-debug-only_diffuse.log"
+    },
+    {
+      "target": "gl330",
+      "program": "hd-debug-only_normal_map",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-hd-debug-only_normal_map.log"
+    },
+    {
+      "target": "gl330",
+      "program": "hd-debug-only_occlusion",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-hd-debug-only_occlusion.log"
+    },
+    {
+      "target": "gl330",
+      "program": "hd-debug-only_roughness",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-hd-debug-only_roughness.log"
+    },
+    {
+      "target": "gl330",
+      "program": "hd-debug-only_metallic",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-hd-debug-only_metallic.log"
+    },
+    {
+      "target": "gl330",
+      "program": "hd-debug-only_tc_factor",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-hd-debug-only_tc_factor.log"
+    },
+    {
+      "target": "gl330",
+      "program": "hd-debug-only_emissive",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-hd-debug-only_emissive.log"
+    },
+    {
+      "target": "gl330",
+      "program": "hd-debug-only_texcoords",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-hd-debug-only_texcoords.log"
+    },
+    {
+      "target": "gl330",
+      "program": "hd-debug-only_normals",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-hd-debug-only_normals.log"
+    },
+    {
+      "target": "gl330",
+      "program": "hd-debug-only_tangents",
+      "exit_code": 0,
+      "log": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\shader-inventory\\logs\\gl330-hd-debug-only_tangents.log"
+    }
+  ]
+}

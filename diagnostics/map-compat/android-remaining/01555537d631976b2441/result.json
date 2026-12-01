@@ -1,0 +1,12 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/AMAI3.5/(2)Last Refuge 1.3.w3x",
+  "sha256": "ce66286e5f5acd7c367e584e669b021f6b4a17cc85c40561d788a3239b5f66c7",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "observed_java_alloc_peak_kib": null,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

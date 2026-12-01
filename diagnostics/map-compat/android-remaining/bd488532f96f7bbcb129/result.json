@@ -1,0 +1,11 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/FrozenThrone/Campaign/HumanX03.w3x",
+  "sha256": "6634ff9b1081a8f18779b52f2b5afabf3b26bbcace8de764310167304413380b",
+  "mode": "isolated_process",
+  "status": "HARNESS_ERROR",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "error": "adb failed: ['shell', 'am', 'force-stop', 'com.war3.mobile'] see diagnostics\\map-compat\\android-remaining\\bd488532f96f7bbcb129\\stop.log"
+}

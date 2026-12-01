@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)ParadiseIslands.w3x",
+  "sha256": "5fd3e00487e044e853c8c778c102ce5d9981e6be710f5a177923cd56f1068666",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)ParadiseIslands.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094297395,
+      "MAIN_INITIALIZED": 1796094309680,
+      "RUN_300_TICKS": 1796094324728
+    }
+  }
+}

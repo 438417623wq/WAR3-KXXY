@@ -1,0 +1,12 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/a/赛尔金.w3x",
+  "sha256": "133ad503bf9b4348a1210da0c75052ff7f50d57fe63850069f9fa93b7b2cc9a8",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "observed_java_alloc_peak_kib": null,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

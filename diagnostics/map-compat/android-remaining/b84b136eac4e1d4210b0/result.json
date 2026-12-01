@@ -1,0 +1,12 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/AMAI3.5/(2)Snowy Hills.w3x",
+  "sha256": "72842b1338c6bd705d39b93908651d1715749742a2212188a3fb9720a584a776",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "observed_java_alloc_peak_kib": null,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

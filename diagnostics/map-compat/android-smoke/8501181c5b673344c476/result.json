@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(2)CrystalKingdom1.3.w3x",
+  "sha256": "2760ae02d62e91dacfa910dd3f335f3cb2643db406636921d3fec91e76fbbfbd",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20987,
+    87805,
+    148695,
+    157427,
+    164853,
+    171408,
+    187450,
+    210467,
+    184012,
+    184342,
+    184020
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 31332,
+  "progress": {
+    "map": "Maps/Compat/8501181c5b673344c476.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091853808,
+      "MAIN_INITIALIZED": 1796091879073,
+      "RUN_300_TICKS": 1796091894086
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 210467,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

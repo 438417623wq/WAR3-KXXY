@@ -1,0 +1,34 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/3c/澄海_3c_5.49--Match.w3x",
+  "sha256": "2a137425faec91e070b949a06678602c717f40c5ee4686b40dcce52afd497bf2",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21032,
+    88018,
+    157982,
+    161191,
+    158694,
+    211461,
+    242138,
+    243437,
+    241084,
+    236239
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 26542,
+  "progress": {
+    "map": "Maps/Compat/f66e66a9a5d9c34dbe1f.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796103052394,
+      "MAIN_INITIALIZED": 1796103071682,
+      "RUN_300_TICKS": 1796103087127
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 243437,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

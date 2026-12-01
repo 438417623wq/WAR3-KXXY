@@ -1,0 +1,11 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/FrozenThrone/Campaign/NightElfX05.w3x",
+  "sha256": "90ee3175a8bed3bf4bc98681a50f26f60e9e29ff1dee16f84d0c46f822581ef7",
+  "mode": "isolated_process",
+  "status": "HARNESS_ERROR",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "error": "adb failed: ['shell', 'am', 'force-stop', 'com.war3.mobile'] see diagnostics\\map-compat\\android-remaining\\fdc6f6e64518889c3411\\stop.log"
+}

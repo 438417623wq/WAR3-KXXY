@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(2)Bridge Too FarG.w3x",
+  "sha256": "29a53ce3594b7bfd5b2a2a6252dec7341ccff9d04d6dbdc129838b11eed6d115",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(2)Bridge Too FarG.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101557022
+    }
+  }
+}

@@ -1,0 +1,24 @@
+apply plugin: 'com.android.application'
+android {
+ namespace 'com.war3.mobile'
+ buildFeatures { buildConfig true }
+ compileSdk 35
+ ndkVersion '27.2.12479018'
+ externalNativeBuild { cmake { path file('../native/CMakeLists.txt'); version '3.31.6' } }
+ defaultConfig { applicationId 'com.war3.mobile'; minSdk 26; targetSdk 33; versionCode 9; versionName '0.3.0-dev'; ndk {abiFilters 'arm64-v8a'} }
+ compileOptions {sourceCompatibility JavaVersion.VERSION_17;targetCompatibility JavaVersion.VERSION_17}
+ sourceSets.main { assets.srcDirs=['../core/assets','../resources']; jniLibs.srcDirs=['build/native-libs'] }
+ packaging { resources { excludes += ['META-INF/DEPENDENCIES','META-INF/INDEX.LIST']; pickFirsts += ['META-INF/LICENSE*','META-INF/NOTICE*'] } }
+}
+configurations { natives }
+dependencies {
+ implementation project(':mobile-core')
+ implementation 'com.badlogicgames.gdx:gdx-backend-android:1.12.1'
+ natives 'com.badlogicgames.gdx:gdx-platform:1.12.1:natives-arm64-v8a'
+ natives 'com.badlogicgames.gdx:gdx-freetype-platform:1.12.1:natives-arm64-v8a'
+ natives 'com.badlogicgames.gdx:gdx-box2d-platform:1.12.1:natives-arm64-v8a'
+}
+tasks.register('copyNatives') {
+ doLast {configurations.natives.files.each {jar -> copy {from zipTree(jar);include '*.so';into 'build/native-libs/arm64-v8a'} }}
+}
+tasks.named('preBuild').configure {dependsOn 'copyNatives', ':desktop:validateShaders'}

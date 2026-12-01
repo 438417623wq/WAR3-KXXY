@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(6)Andorhal.w3x",
+  "sha256": "f3896f7421d35bf46e6e4ff01c765aaefa7c11d75331960eb5bbda70410d53f4",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20875,
+    56580,
+    182057,
+    191481,
+    192947,
+    212535,
+    219878,
+    262290,
+    234773,
+    231113,
+    232123
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 28103,
+  "progress": {
+    "map": "Maps/Compat/ebbaeb1cfb1db1420e91.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094422405,
+      "MAIN_INITIALIZED": 1796094448420,
+      "RUN_300_TICKS": 1796094463466
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 262290,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

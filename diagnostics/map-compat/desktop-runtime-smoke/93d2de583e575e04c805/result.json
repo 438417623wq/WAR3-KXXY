@@ -1,0 +1,19 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(4)White Shore v1.61.w3x",
+  "sha256": "2d2252975ccbd1fddf8a4facf66bd643fa1dda05275ee7472cd18ece8c556395",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(4)White Shore v1.61.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103557871,
+      "MPQ_OPEN": 1796103558274,
+      "W3I_PARSED": 1796103558276
+    }
+  }
+}

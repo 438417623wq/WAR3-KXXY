@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(8)Deathknell.w3x",
+  "sha256": "d0438f0efa68d25b6f45187f073da9a62fb686080f14c60271ba89708d6d5656",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)Deathknell.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796112628063,
+      "MPQ_OPEN": 1796112628070,
+      "W3I_PARSED": 1796112628070,
+      "CONFIG_ENTRY_RETURNED": 1796112628308,
+      "W3E_PARSED": 1796112629197,
+      "WPM_PARSED": 1796112629256,
+      "OBJECT_DATA_PARSED": 1796112630431,
+      "DOO_PARSED": 1796112630719,
+      "MAIN_INITIALIZED": 1796112646211,
+      "RUN_300_TICKS": 1796112661218
+    }
+  }
+}

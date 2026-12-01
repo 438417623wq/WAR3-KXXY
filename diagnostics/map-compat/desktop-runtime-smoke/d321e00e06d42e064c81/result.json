@@ -1,0 +1,10 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(8)ekrezemsmaze_s2_v1.1.w3x",
+  "sha256": "47de0d18c235d919d9a928511e955f2d02fa7018458a64a2606cea2faccae74b",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 1
+}

@@ -1,0 +1,25 @@
+{
+  "build_id": "287be6c12b7ef930e5a9fbc948b6dd0a6d01bd30afa5f9577b3609e83abb30c7",
+  "map": "Maps/FrozenThrone/Scenario/(6)BlizzardTD.w3x",
+  "sha256": "42dab2fe98b0f9e147b61e5fc5d12117d5bc27c1f31303cf26cd0462a9a8e9ee",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Scenario/(6)BlizzardTD.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796102688945,
+      "MPQ_OPEN": 1796102688953,
+      "W3I_PARSED": 1796102688953,
+      "CONFIG_ENTRY_RETURNED": 1796102689260,
+      "W3E_PARSED": 1796102690819,
+      "WPM_PARSED": 1796102690865,
+      "OBJECT_DATA_PARSED": 1796102692122,
+      "DOO_PARSED": 1796102692379,
+      "MAIN_INITIALIZED": 1796102703575
+    }
+  }
+}

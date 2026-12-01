@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)ColdHeart.w3x",
+  "sha256": "7d89c4d27c9be2ab5fb94508fb4f8e3e96a6d8ea2084b92fbe94c9be9c20a7b5",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)ColdHeart.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093799700,
+      "MAIN_INITIALIZED": 1796093811598,
+      "RUN_300_TICKS": 1796093826608
+    }
+  }
+}

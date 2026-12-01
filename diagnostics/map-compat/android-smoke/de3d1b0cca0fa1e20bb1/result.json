@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(12)EmeraldGardens.w3x",
+  "sha256": "5bd086e99ac8628a8c92b0244989e7dccdb731048a4b1b77613b32dc9a2ceb79",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20996,
+    53190,
+    207436,
+    221177,
+    227103,
+    234527,
+    253221,
+    250304,
+    319893,
+    279308,
+    273323,
+    273482,
+    273840
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 26311,
+  "progress": {
+    "map": "Maps/Compat/de3d1b0cca0fa1e20bb1.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091582654,
+      "MAIN_INITIALIZED": 1796091614295,
+      "RUN_300_TICKS": 1796091629321
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 319893,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

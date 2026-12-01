@@ -1,0 +1,26 @@
+{
+  "build_id": "287be6c12b7ef930e5a9fbc948b6dd0a6d01bd30afa5f9577b3609e83abb30c7",
+  "map": "Maps/Scenario/(8)AzureTowerDefense.w3x",
+  "sha256": "0e0e6bff2d2c655e7fcf923e8c8c00448562b8664a7e56c6833536c0b8fd2d7a",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Scenario/(8)AzureTowerDefense.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796102885335,
+      "MPQ_OPEN": 1796102885496,
+      "W3I_PARSED": 1796102885497,
+      "CONFIG_ENTRY_RETURNED": 1796102885743,
+      "W3E_PARSED": 1796102886641,
+      "WPM_PARSED": 1796102886725,
+      "OBJECT_DATA_PARSED": 1796102887912,
+      "DOO_PARSED": 1796102888164,
+      "MAIN_INITIALIZED": 1796102900206,
+      "RUN_300_TICKS": 1796102915235
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "map": "Maps/FrozenThrone/Scenario/(6)BomberCommand.w3x",
+  "sha256": "f9e77c0a531ecff638ea18ca8b9b159da69ce2828223b61c6daf9cb35513eaf0",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21093,
+    76403,
+    163302,
+    162052
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 16376,
+  "progress": {
+    "map": "Maps/Compat/077c1c43ddc52f246a0c.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796097970211
+    }
+  },
+  "observed_java_alloc_peak_kib": 163302,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

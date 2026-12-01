@@ -1,0 +1,25 @@
+{
+  "map": "Maps/FrozenThrone/Scenario/(12)WormWar.w3x",
+  "sha256": "78bdb766d05abba47ed40a3ea34bc9cf0f8d2243d256194d94d7d60519bbf63f",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21010,
+    94062,
+    141190,
+    138073
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 15564,
+  "progress": {
+    "map": "Maps/Compat/a3b547c27aa8c78b3af7.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796097903013,
+      "MAIN_INITIALIZED": 1796097917579
+    }
+  },
+  "observed_java_alloc_peak_kib": 141190,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

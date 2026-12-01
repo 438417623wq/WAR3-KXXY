@@ -1,0 +1,2753 @@
+{
+  "completed": 294,
+  "statuses": {
+    "RUN_300_TICKS": 134,
+    "EXIT_WITHOUT_300_TICKS": 160
+  },
+  "failures": [
+    {
+      "map": "Maps/Campaign/BonusCredits.w3m",
+      "sha256": "0ab5fe11a76f605b9db696cf4f33382a249abd1d89dea467ce814e7dda64c2e4",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\5c3567a7c7ddd92f385d",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.setPaused(boolean)\" because \"unit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Human02Interlude.w3m",
+      "sha256": "0373c391a020d3ec1a740ce19bb964a8e2ec41c6afe9d6d6ebc7313fb75b95ad",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\790bfabb30165da5b2e3",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.getHeroData()\" because \"whichUnit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Human04.w3m",
+      "sha256": "afc77e6afa632ea23f3f74dc85c7ced1b57aea11017aa09c613b4d106a9ddd1c",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\14b7ef1740a11f4fedbb",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Units/Undead/Ghoul/GhoulWarcry1.wav",
+        "Caused by: java.io.IOException: StormLib entry read error=1392",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.setAcquisitionRange(float)\" because \"unit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Human05.w3m",
+      "sha256": "ca4421cb7bbcbd4ce642374c550a3d6369c68d169870aad2211d8f8314a49277",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\89a4524d32c1bd422253",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Units/Undead/Ghoul/GhoulWarcry1.wav",
+        "Caused by: java.io.IOException: StormLib entry read error=1392",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.interpreter.ast.scope.trigger.Trigger.execute(com.etheller.interpreter.ast.scope.GlobalScope, com.etheller.interpreter.ast.scope.TriggerExecutionScope)\" because \"whichTrigger\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Human05Interlude.w3m",
+      "sha256": "e49e000e9c330699602ec07e994e6440dacd8955e7ef8fd6dd51462b84e91248",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\e9fd2b9fbcbce48b2378",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"java.util.List.contains(Object)\" because \"force\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Human06Interlude.w3m",
+      "sha256": "9d7889db7d11db1a3087c55760517b78c7f9a927126dc1807e6df5cfa6d0859c",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\bbfe97abdbe377c74448",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"java.util.List.contains(Object)\" because \"force\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/NightElf02.w3m",
+      "sha256": "a5a366b605747a62dc13de3da0b5e9e366bdb0f2b69aeba173e5e65993130686",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\d62614d22b218de21373",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Units/Undead/Ghoul/GhoulWarcry1.wav",
+        "Caused by: java.io.IOException: StormLib entry read error=1392",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"String.toLowerCase()\" because the return value of \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.data.CUnitData.getLegacyName(com.etheller.warsmash.units.GameObject)\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/NightElf04.w3m",
+      "sha256": "e3e1ac3eea3ed37fbdf473abd33e9aad0883789283f59c1db351d1ec726feaf5",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\828d457b1a22f7db7de1",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Units/Undead/Ghoul/GhoulWarcry1.wav",
+        "Caused by: java.io.IOException: StormLib entry read error=1392",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.setSpeed(int)\" because \"whichUnit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/NightElf05.w3m",
+      "sha256": "919586ad31ef73d0426c9aa21033abf10fde3b60b01ccd821035ce224266d4e4",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\da48a48ee540f9945f61",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayer.setHandicapXP(float)\" because \"player\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/NightElf06Interlude.w3m",
+      "sha256": "546d70e1204557e3ee5399a75519892386e8069be4e7cdedeb819b8f38c3da8e",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\ca1116d951224c69dc87",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.rendersim.RenderUnit.setPlayerColor(int)\" because \"renderPeer\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/NightElf07.w3m",
+      "sha256": "97143c5e8f417db033b566ed54a2359d6a2ba609f343a3de79abadf50a3d1c92",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\33a4c89af8c1bd87a65f",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"java.util.List.contains(Object)\" because \"force\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Orc02.w3m",
+      "sha256": "cba780112732b01ae1aa2367c00604c848ff91c2049b4bbd81fcfbf8e34cf6e9",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\ec439b7739aa34931bb0",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.getHeroData()\" because \"whichUnit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Orc02Interlude.w3m",
+      "sha256": "f252a6f4517865897d01a3b134e6f1fed8075f850b3e13fea04a3c1df72c7819",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\774463d9a47426466b71",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.rendersim.RenderUnit.setPlayerColor(int)\" because \"renderPeer\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Orc04Interlude.w3m",
+      "sha256": "9b59d47e16e30961e24361d3e5d304247aa61a31a4622abdb176f2984e3eb3eb",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\6782d402b98688e990c0",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.rendersim.RenderUnit.setVertexColoring(com.etheller.warsmash.viewer5.handlers.w3x.War3MapViewer, float, float, float, float)\" because \"renderPeer\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Orc06.w3m",
+      "sha256": "4e820b1dead73f4125d6805a66bddf5014fca2afb71cd1261ac84a9999ac3798",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\02ad8a4c226eee75d9d8",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.setPaused(boolean)\" because \"unit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Orc08.w3m",
+      "sha256": "de602748f1f24ce5137790a50bdb2805527622272879723aebdadd759fef9ab7",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\d1c33bc07b5fcc09f8e6",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.setPaused(boolean)\" because \"unit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/OrcX02.w3x",
+      "sha256": "d6fd703a915518a2eb169dcd1cb494f58d8e4eba9c9be39407e02f9370643d3e",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\b7d2f80bf6f94f33eef7",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.setFlyHeight(float)\" because \"whichUnit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/OrcX02_02.w3x",
+      "sha256": "c0a21ab382e9dc6e0ec2a2639fc010c9c8e3f1d562b216c05539f91739ac3270",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\4996a95a2727f48f7340",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during ForGroup",
+        "Caused by: java.util.ConcurrentModificationException"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/OrcX02_03.w3x",
+      "sha256": "6668a5e6279f716910036b22b0293561bb439de5f2ad9433cbc710ad7417592f",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\4a3d9eda8498fe804d7d",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CItem.setPointAndCheckUnstuck(float, float, com.etheller.warsmash.viewer5.handlers.w3x.simulation.CSimulation)\" because \"whichWidget\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/OrcX02_07.w3x",
+      "sha256": "49833921b68d55df800f499028985f59c22b56bcff2ed3ab00cb237829702df1",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\660640ee06e62c9eb9cc",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.setFacing(float)\" because \"whichUnit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/OrcX03a.w3x",
+      "sha256": "9dd07906fa7da45946c94f9d1b02622aae788bc2a017b91c028219e7c1ac02af",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\ce6b00c7d9ebbbea220d",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.setFacing(float)\" because \"whichUnit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/OrcX03b.w3x",
+      "sha256": "9d602875f7decca828796412228404184ba4787214ff7e531865f21a17bd2844",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\6eebe8744d8999c6fabc",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.setFacing(float)\" because \"whichUnit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Undead02Interlude.w3m",
+      "sha256": "47402ffca9860584223fe3003c1f8767332c2357563f49c9645762f9b50fa02a",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\51297c7ae8023b8d340e",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"java.util.List.contains(Object)\" because \"force\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Undead03.w3m",
+      "sha256": "eeb5fb3497418c7d3488ae55c8e6c05621214a955dafe930067b973ad4527957",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\e644e22a9a70503c0082",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Units/Undead/Ghoul/GhoulWarcry1.wav",
+        "Caused by: java.io.IOException: StormLib entry read error=1392",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Units/Undead/Ghoul/GhoulWarcry1.wav",
+        "Caused by: java.io.IOException: StormLib entry read error=1392",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.setFacing(float)\" because \"whichUnit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Undead05interlude.w3m",
+      "sha256": "061dab9dd2ec94fc1a3b4eed22a3867633b6234afe936e7dc1a52a6121eb6146",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\08715292e39d36feeabc",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Units/Undead/Ghoul/GhoulWarcry1.wav",
+        "Caused by: java.io.IOException: StormLib entry read error=1392",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"java.util.List.contains(Object)\" because \"force\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/Undead08.w3m",
+      "sha256": "1476f191939adf8fb7f82586011128fdf792bfcd6904b36abf16f3413569105f",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\d1c960ae1ac667593398",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Units/Undead/Ghoul/GhoulWarcry1.wav",
+        "Caused by: java.io.IOException: StormLib entry read error=1392",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit.setFacing(float)\" because \"whichUnit\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Campaign/WarCraftIIICredits.w3m",
+      "sha256": "556fd1b2a784cc304a9352daadf0bf3a5f1b118bebd0eff9b1691cb82829070d",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\e2dc6e2d4c80d86b5241",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"java.util.List.contains(Object)\" because \"force\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/3c/3C+ORC+AI-V1.80U9争霸赛.w3x",
+      "sha256": "b87fcf4a0b6fad7c9afc16160678a8c6c3e8be4bfe63a4b7e740c32e17e07279",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\2c30698cf97cd31ebb84",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during ForForce",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.interpreter.ast.value.JassValue.visit(com.etheller.interpreter.ast.value.JassValueVisitor)\" because the return value of \"java.util.List.get(int)\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/3c/3C-ORC-AI-V1.70LeagueV.w3x",
+      "sha256": "75781711bbcbc5315f97db140b35cd24ce83c3153daa5b8d4d5db75a432c549d",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\9443de2aef51ef41adbe",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during ForForce",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.interpreter.ast.value.JassValue.visit(com.etheller.interpreter.ast.value.JassValueVisitor)\" because the return value of \"java.util.List.get(int)\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/3c/澄海_3c_5.45.w3x",
+      "sha256": "e1ab78ee5d71520ba5ae8a3a3d1cc451c23943127c4a71451d070927e3bf6ad9",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\79031c586ec4d98b957b",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: config"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/5v5/ACG 1.81 破解版.w3x",
+      "sha256": "33d15442f63ae2016959aa4845260966f80334044de967628cfb8b76f92261fd",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\922d3c323d7f816a0d3a",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" java.lang.IllegalArgumentException: A War3ID must be 4 ascii characters in length (got 2) 'XS'"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/5v5/幻想纷争（全语音）初.w3x",
+      "sha256": "322a938cd1a8bf41b80b03e72c8d14c2315711b581f53bd6569ef787f7c05660",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\87ed2566161a2429053a",
+      "failure_excerpts": [
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: WAV files must have 16 bits per sample: 8",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Abilities/Weapons/ColdArrow/ColdArrow1.wav",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: WAV files must have 16 bits per sample: 8",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Units/Human/Peasant/PeasantYes1.wav",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: WAV files must have 16 bits per sample: 8",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Units/Human/Peasant/PeasantYes2.wav",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: WAV files must have 16 bits per sample: 8",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.interpreter.ast.value.JassValue.visit(com.etheller.interpreter.ast.value.JassValueVisitor)\" because the return value of \"java.util.List.get(int)\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/5v5/火影忍者之巅峰对决4.97.w3x",
+      "sha256": "543349c78afdbaba5f159fbf9952c7b15e7ac22e6bfefc35451311936ac2d452",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\b359d059a73018ebfa0c",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" java.lang.IndexOutOfBoundsException: Index: 0"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/5v5/火影忍者无级别混战7.75.w3x",
+      "sha256": "72b02acc367fcc7b2bc6a13a7f834e1c0ec338505d29a8ef78839b642b0719e6",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\16f934a41f3a40282045",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.IllegalArgumentException: No enum constant com.etheller.warsmash.viewer5.handlers.w3x.simulation.combat.CDefenseType."
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(10)DustwallowKeys.w3m",
+      "sha256": "e7f83440cbe29de5eb727d82e1af3f1aeac871ea4870fed40f0b4cdfdec7330d",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\5f113db8f5ad1eebb64e",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(10)RagingStream.w3x",
+      "sha256": "4ee5c2df58b51fd330dfab4e267bfb2238d90b91c7acad82d96507658aad9402",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\e6592bda930ba4279d29",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(10)TranquilFury.w3x",
+      "sha256": "1440f38c813cabcd975f736ec35ed851c707668667f8f2d61dd3cb9a2e623fb3",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\b25d630811a13ef9efe0",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(11)Doom Chronicle.w3x",
+      "sha256": "79c36620f239a478cdc4d643aee644025b537a8037b2e7043f286172f9aaad73",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\fc8c1838701ad6393286",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(11)Ent Waltz.w3x",
+      "sha256": "79a6698332691a74890282b120c4cf0609b694bd398954a2131f844c6d73ee13",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\72e49ce44e9ce2e1e7a0",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Ascension.w3x",
+      "sha256": "0505366e72f792ed080bcb5a12a1605a3d92c89eea9da561e919bb5920297b2c",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\fd4e8a175e8a23152a90",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Century Park.w3x",
+      "sha256": "4cbc1be3b815348ffa4a0640088b412a0a6036e29055ad442cd9f45fd03fcf71",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\b9b2ae0103ccc932d337",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Chaotic Islands.w3x",
+      "sha256": "982f6c43c5d2b328da0d2fba6a767755cfe2b75f3ec480c3b0e8c3d33ed5b835",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\e38d786a94d2fce32bd0",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Colandora Castia.w3x",
+      "sha256": "0e2f056b8f811dc27cd27b156e2fe822f2606a196972ef564e5bc64ffcb488c4",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\239895b846686667b484",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)DivideAndConquer.w3m",
+      "sha256": "c0d903e19fbf9c4fbdc7c4cdb568d6d453576876da20189e2f73e6eb4955f533",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\5ab47a7d95e95e97862e",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)DungeonMaster.w3x",
+      "sha256": "6887536155859e4d4bd6d933bb0b01f86deaee34c21482d0bffd9f7b8f8f4ffe",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\d70cf6a06734996a428f",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)EmeraldGardens.w3x",
+      "sha256": "c32e7778bcbf856f29d45774be4b71059aa411298c8e7b1a50cbad2bcc36cace",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\b41a5ace2521381ec954",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Fellow Fall Canyon.w3x",
+      "sha256": "ea4ada391406aaba503468906dcbd9f2cb2e46d51df74adb3027a9ff3a876d5d",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\4e73637a6f25a556566c",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)FrozenNightmare v1.1.w3x",
+      "sha256": "8e480a16010269916de75f20a9b8c2a7af3e78ea88329fd803ad33ef68412169",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\8b7f864d3f130c877faf",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Gardens of Zirmiath 1.3.w3x",
+      "sha256": "c4f8e881edfe1b5c18f09016564b72fa61a70f515e9b4c7476366e5b97a4757c",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\e1c1e07131e04bae252a",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Glaciers.w3x",
+      "sha256": "dfc0b57625cbf49fd0a6c8f5d9e23fbe7f0a652f914b29466107dda7b23467ee",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\5d9f01b190a960cc95df",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)HangingGardens.w3x",
+      "sha256": "8ffb109cf5f4b66f6bfabdea6d9817ccf3f396cf776a2bfbf0513af58ab91e4b",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\1aa18d78358f79377081",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)HauntedGardensOfDalaran.w3x",
+      "sha256": "f1a34069a8a678d69f81e03c50da8f035a408f91cad0dd0ce9e34007efce9dfa",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\31a9096694eea3e2e6c2",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Heirarchy.w3x",
+      "sha256": "7b66ac7c79050493268bb107be63c0b9e50e6bfa4dfff8353f2ee6a30610755a",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\6397da96ad7d3e17f2e9",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Honey Agaricus.w3x",
+      "sha256": "14b159e3b233c7cb90af84661e6b5bd44956c0c089b309894cd711056cf7f2ca",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\6622f5eb32d21a62ebf0",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)IceCrown.w3m",
+      "sha256": "1c993e932e8061e9fb2e07c70ba849dc128d7bd28e6e619ef41f5637c44b1599",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\3bd5bbb042a5b96100e4",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Icecrown Glacier BETA V0.3.w3x",
+      "sha256": "c9c4c11de24391772fcb630e2bf31d8d20f72694aceb52641a44133d72f72da2",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\c9fa00e3b0df6166db59",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Inner City.w3x",
+      "sha256": "681d1e406206d13516c4d777cb546387019052242c8a032e23b263719ba623e1",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\91190d1cb090ed014ee0",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Inner Temple.w3x",
+      "sha256": "417f0aba83bd815b68bb0447b02307e253de770f785e4d034e0a45cd417900f0",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\4a905df5001a173b8f09",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: config"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)LastManStanding.w3x",
+      "sha256": "b7aa6c29313b58df7d98f8f042f32c833bdca907ceed35acc491422e33e2c374",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\ec69ffd4c8b7c74e7043",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Megapolis.w3x",
+      "sha256": "5f881eea73ccbd4a01f4157a3c3c0b7c2644368c915abb8c05f2b277290e37ce",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\74d2e360a3dacd0296c3",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Moonlight1.11.w3x",
+      "sha256": "db77106cb6484a37154113d7a92a5c694162b5ce37261c1e13c5b78c2336aee3",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\96c82d1f3d74b31bcba2",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Peel.w3x",
+      "sha256": "39ddfc2e5e1e24065c06b931c2ca66ca1ecc4cf0aeb087a12f471326674f8f51",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\25d7e8e2c78226d9e390",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Percolation.w3x",
+      "sha256": "a1f2b89177d1aa007bb57570406c619449dc333ab1f80ca5d07bf4efcc2afa7d",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\93f2c43924da79fff84b",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)RagnaroK-387.w3x",
+      "sha256": "fee8c10a1feef9df894f3eccdffd921e9decba19255efbc4c10db1754be76ff8",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\435900f652225209dced",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Ripple.w3x",
+      "sha256": "d1ca6efc4db79e8e06e77ed4a66a22361a7e9462fe89d73453e0e0c6c6ca10b6",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\a4dde32cabcae5857f51",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Risingjun.w3x",
+      "sha256": "190a1a299d7a7c75e56977ee2a758726a0f862d93bdf2225e4319559ceb63d47",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\282a2cfe8be67961003c",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)Splatter.w3x",
+      "sha256": "fe6d943b07a85fe09b8294a985469ac598b655681cc2e7cf58f689ebaad4b010",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\1a53653286117a855afb",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)TenPaces.w3x",
+      "sha256": "c5ccfc4f8dc16d14aaf57e2e6046574f9f2714bb7ba099a1278f82cc5295842c",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\bfef8871878760e0225e",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)TheMurlocIslands.w3x",
+      "sha256": "0c68dfb84a77db55bcab592a498541cc7a2d272df212f4c04b1b36d6e316f443",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\86f9da78aa18c478f3a9",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)TombOfSargeras.w3x",
+      "sha256": "a53a595130d9e8b8b4510a02d67c42d41f8831f83fc8c4f7e7e5aa9e8a1c64b1",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\19d83a5576b29055daba",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(12)UniteAndDestroy.w3x",
+      "sha256": "ab86b274eb7389a49954d535bea8dc08cc7e2fff9a08267a267c6d1de435962d",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\e54bc91219a1298c50bb",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(16)Dilapidated Fortress Arch.w3x",
+      "sha256": "e597ee0d2b3093b63a0929cfea863c7319eb2b7f2ef13a2d4d8574c55bbb1a6c",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\adaa0ed070c1f2e57479",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: config"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2) Apojii Islands v 1.04.w3x",
+      "sha256": "aa812bc7aae31ca334093972cdf56479e810c8e6ca412f0b693a51a3e21e2561",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\7d9b07ad7c3dafd77e0a",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2) Temple of AliSazh.w3x",
+      "sha256": "5970b72c0a44cb5d9114a2ade5d1dcf8c76980e63b52046592c196f2d3e30cf6",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\28b4831446a7b67d1498",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Abiogenesis.w3x",
+      "sha256": "6eb56c9bb312b3bcbba68d122de8b32ef5906ea60f77f3735805c442076ebf60",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\2ad2faadb72e61ab46b9",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Aetherium.w3x",
+      "sha256": "c92895ff58dcbddcf86d533ab5892102c40b1d2a23534916977f18792727cfa3",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\29f0d0dcdc26ed8dfd98",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Amazonia_b（AZ）.w3x",
+      "sha256": "925f85196a027b1c4f0ad9469f57fc8af2e2d3765093933ec50dff3ab2697b55",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\6a04fd0d950ea75f661b",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Ancient Isles 2.w3x",
+      "sha256": "386ab49d3196758adff267665b182df1f7f177b92adfbf8fd2640b4cda1e9417",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\a6a1230d063a2941b519",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)AncientWarfield.w3x",
+      "sha256": "02eecd1c7e3cc293826dd0b507c0e77cee421557728b4f396f2de84f4d774117",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\8cc0d5721792f0bf64f9",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)AppleValley.w3x",
+      "sha256": "9eaaec99a4aeba0117cc79be4bf7eb27c5916ceff2773e670cef42dc20a19d3d",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\b8f992e044f348b4a4b4",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)AsparagusForest.w3x",
+      "sha256": "1c35f104862734bab68f2924580d3c59b9f29ed703f94a7052818dd72f6ff677",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\5d9f3fc6573d64a677fb",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Atlantis Insight-2G.w3x",
+      "sha256": "9d11e72514a06fc298fd7880027891b41bd02489ce81546317aa07fd6d953d2e",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\9d15ad407cfd2b2f70ec",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Autumn Farms.w3x",
+      "sha256": "ce142c02d5a9b0c3f6c3e9a7f2937798fcc6b26d6bf9b573c6b51b31340cea5d",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\55cb760071ad90b4d833",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)AutumnForests.w3x",
+      "sha256": "02704c5b236e1ee088084a4c9ba61b1043055061141dc185a914e815de2000ac",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\73fae4655a3fb72a0ab6",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)BanditRidge.w3x",
+      "sha256": "d21e01fe611701cb43e31ae6c50856845595c7b5299af77dba070d1cd8bc3387",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\50897bd49e314aaa1f39",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)BankedOval.w3x",
+      "sha256": "9323a036d2d03062e355cf62148d3ff9bcb8d2fa7222ddc3955b7fc5ff6bccb2",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\1d88dd4965e7cb6732eb",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)BeigeRoads.w3x",
+      "sha256": "d14fbe41f288d6fe424bf5043eba49b329f3b7dd570680457f28972f4035c0d4",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\092947b9fc8fdbfe988f",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Blackoven Citadel.w3x",
+      "sha256": "0261329f56d425aa330cdae268b2a4534d33e37717e25aaf673559acae4ba878",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\40e5b7e36a9d24fe3c55",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Bloodwater Oasis.w3x",
+      "sha256": "9e157bb1fe27ed8a024164c5e8ea32c55d74ccddf697d59dc7cc02c1a3abc887",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\bf8d54b44764c31ea819",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Blooming_Valley.w3x",
+      "sha256": "93d1ebc00c3330e8cffc64047edc126f8f9a986e967df21b04d464b6f6e7cf0a",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\afbab5a26e7b69e935a6",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Boulder Vale v1.21.w3x",
+      "sha256": "1ceb4baef4531f8f068d0306d8ebfcad19cc466073a3fe1216a45cc442ef2efc",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\26d5e0ab91b5a2e76343",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Bridge Too FarG.w3x",
+      "sha256": "29a53ce3594b7bfd5b2a2a6252dec7341ccff9d04d6dbdc129838b11eed6d115",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\d63ad20b678a9c336d15",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Broken cave.w3x",
+      "sha256": "67aaba738d903b2cfb2d91b972d2feb85413346897c024e2156649a8217a328d",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\381ca25d4e59a3933611",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Candlestick Gallery.w3x",
+      "sha256": "e5f1208634a023b29dacadcb6644e556e6238647dd871cf013c66eca0cb0c4fe",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\926d5c4b7bf2f55b66d6",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)CircleIsland.w3x",
+      "sha256": "747b65c61aac8ebe2c5bc591f9927d85fc12050869a0e211a6269d1f21e66bab",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\239003f64657fe91fb85",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Circumvention.w3x",
+      "sha256": "a53c942f27ca481abde8d5c1946efac079c99f3d13dc699a4eb26ad3acbc3696",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\5f5b04ec47e2705b0d9b",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)CobblerCove.w3x",
+      "sha256": "6f7c00dd212712c804fb2935d5ec7c492d4d9322d2d4ebb81de69cfbd62f7a67",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\402e2cf0c25dd44e3897",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)ConcealedHill.w3x",
+      "sha256": "b741420116c76f8527db93ed53dd8fde51cc007555b4c94a9ba1e1aeed79aa51",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\52fb6bfa3fb27a52624f",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)CraterTrench.w3x",
+      "sha256": "6a11ba10c045f78cc37708ad294aca9dbd1ead738834be4010c6ff6342cae3e1",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\c6a4a181614fbe1a6ff2",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)CrystalKingdom1.3.w3x",
+      "sha256": "39f726f918b8126ed0a73d6318ce9241da6b374848df9b98545a992e51456d38",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\110156557a29871fcb36",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)DE_Dust 2 larger.w3x",
+      "sha256": "761be141e4c23270fc5ff72a54acdd4c12bc909020488971b20973f573eeba58",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\6d79efd2e8330a849659",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)DarkTropical.w3x",
+      "sha256": "ae0bd2e8dd1641c6c7864bf635c4e6cc2ec2872efec343de1c137173bf0a88da",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\35acdfac41051e4b0e95",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)DeathRoad1.2.w3x",
+      "sha256": "0fb2bbc8d5052d634a54b634477f37b13e142c8fd1bf735640ad9ab9e19680c1",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\6d8d1c4cadcbe373ef64",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Dragonmaw Lands 1.00.w3x",
+      "sha256": "f74d265824925229a623aa1eb228f7b6d163354c24a20ec20c07bceefeba4a9f",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\fc4707d2ae38b9d0eb0a",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)EchoAtoll (v.1.01).w3x",
+      "sha256": "35991a807846f72a371264f9fcbd721f2b531e22e865bce9df4fc6944cd5d27a",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\6a66a5aba6d31a23ddeb",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)EchoIsles.w3x",
+      "sha256": "0c95eb1de41e6352f71b6b4fd80d378a96096fac94b5b3127bdde35b6ccac92c",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\2702a0e3f3ca09634a8e",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)FieldsOfOrmaan.w3x",
+      "sha256": "9a7a059dd945cdfca6a6ab9fb36bebb655f53225ae76874fc7f37a62c9598334",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\8eac9fe31ef5d15e4320",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)ForestBell.w3x",
+      "sha256": "a286bffcbcc4369effadfbf7b73a877baad3e0dd3a1e37d8afc0283c76bd7724",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\2c7253693c8ccfd1ec91",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)ForestVillage.w3x",
+      "sha256": "9e6fe9279effe41d2240e7438020865f90512112483f07d84148d2dd0db4bab5",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\54164162463a59705639",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)ForgottenAutumn.w3x",
+      "sha256": "164b39866ec938be039e0bdedcaff949f97f6ba1280c4413992f8767ea352d27",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\842570a25c9fa97760cd",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Frosty Woods.w3m",
+      "sha256": "7076ffdfb8c25c6b528abfda5cc4fb3a38badd1a7e65058051ed3d944ad08e20",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\41b25afd831929e26039",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)FrozenPass.w3x",
+      "sha256": "52547d03ca48281b184e1c12e2046e8d5b8adc4e50d7ed13289188134ac40392",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\424c2e0ce1d27c6dbe3f",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Gates of Elundris.w3x",
+      "sha256": "7c7066bced903c86060e0d2e2e221b2769c504288c144ee44e5d604c19d439be",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\a23e978fc80dc90af17b",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)GlacialThaw.w3x",
+      "sha256": "a71c833b37d7dd998e33a47056629bd449d35a7c0e679bcbe96f1edb23bb2299",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\636c5476e294e86ae99d",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)GoodLuck.w3x",
+      "sha256": "4ec29c88f05bded19fa6e93215751357f3fc17dc6e2d3f5054826ce9cdb92b1f",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\2a24da6a9a2b4087037e",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Graveblight.w3x",
+      "sha256": "9c6f7386ceb7a7b44be34112936b2b152a7c6c11a80a7744e1cd641b34fa18c7",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\08ac5a93b3011b4bf0a3",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)GreatGate.w3x",
+      "sha256": "a59894f98895c0accbb10f966f64912117b8bac6e37a68dcddea3756a160aebf",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\b6aba9e3780990e32c8a",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)GreenGreens.w3x",
+      "sha256": "de3158a74529a977ef2d815b456bb14a4d1870dca0317300d98cd54455d33dcd",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\89c4625e2a610b236bc4",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)GuavasWay.w3x",
+      "sha256": "4a96328c62a3630171f5e7575180baf18fcc8f10aed62ed960db30f284030426",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\61a4ec9151aca7b5430b",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Harrow.w3m",
+      "sha256": "b7ef6f8908479ddb5987ac9724a95eacaeb6e71ccb14a84aa0b2ff404dd04948",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\44637ad65bde1d04db60",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)HiddenEstuary.w3x",
+      "sha256": "1d812c8f94138e010b2875a4f54a13d06dfda92f41cdfbb1e0469cf428c1168f",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\5831d620338e695cbafd",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)High Road.w3x",
+      "sha256": "035960fd73fb7a0420c2c23c8c59e995bcf298d4be2a0372d29e23d4ab3719cc",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\84fc186b04579efb6dee",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Hylia.w3x",
+      "sha256": "d3dbcd6208691d069c0bf761194462b16b83437ac8eecf4c13003f79264758ab",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\90c16afa30d233990421",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Iceland River.w3x",
+      "sha256": "93d710e74ca18f91d10df2940e00c6e35dc8803b1e3e62e78a30fb4d3fd63dc2",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\5917a2f537375f59ac67",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Icemond Burlums.w3x",
+      "sha256": "a0ece3735c4772a318d37499c2a5d3029cae98d1ce34944e8439768347ed8f8c",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\00eb20b472f8dd76d533",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)KingsAncientOath.w3x",
+      "sha256": "4c5e04caf7ffe227c6cb9eeaf192e15cb42bc04fd0a4bd4e7d3db9a68a99e1b7",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\80fad8abea33782162c4",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Korea.w3x",
+      "sha256": "a393d4224f1d197d6fc508e0aee35c396ad55d93fb83dc1d739c37b263bdccb5",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\6ca88954dcb3e24bf891",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Last Refuge 1.3.w3x",
+      "sha256": "ce66286e5f5acd7c367e584e669b021f6b4a17cc85c40561d788a3239b5f66c7",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\01555537d631976b2441",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)LavaCrossing.w3x",
+      "sha256": "cb00a1cb34743a5d875e4e30e3d09ef71c685f75de184f3eb43e19d0246b9292",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\e756087f1b7224cd0e24",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Lavfier.w3x",
+      "sha256": "e0f2d9e6c80494a206c29caa42764076f48d04c80a7443354ed73a5d8a41f747",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\cc6c4b4c81970fb86bba",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)LeafIsland.w3x",
+      "sha256": "719f3902e7357045f0c033209bb50820ccee4ab6e2b50178d043276fcbf9146f",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\50f2a95c5fa49e225f7a",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)LittleSources.w3x",
+      "sha256": "1ed579f4ea5f10b4d7377a54e121b389c36da88c4bedb0111702df8e488baffc",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\e84be2b9c060aa299e80",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)LowTide.w3x",
+      "sha256": "2d6325a5db037bde93e549bc83b8c3faa2760a27d86bf71be6ef6f3d81669d69",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\af8cff19d27372560ad8",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)MagmaMarble.w3x",
+      "sha256": "8fb0be6b9b5578415f09ab67e959e9b391674ea7c4ba3e917508c59ca94c3a42",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\fbb9f7f0172f6c00aaa5",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)MapleMorning.w3x",
+      "sha256": "6f7247cdd4875bb8a7e4f34959fef7dfa8a7c72d79eea8602c96f6a3fdaabeb1",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\82330bb196c645e1c555",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)MeltingValley.w3x",
+      "sha256": "7aa767b1b92f7cae09ddb5e07adf4a6630063840af6d0eee1c271ab0d56780d1",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\6bf09b982e96745e39b3",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Northern War.w3x",
+      "sha256": "f0f1184c65bc1f46ffa6f2613a7188fcb67ad775b923a980566cbe304f663ac9",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\bd220d2cda0a0ed4f480",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)NorthernIsles.w3x",
+      "sha256": "93d79eb4f491b1326edc227ad28056f2f3048e87152609e1704a8e5a475330a9",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\5a6e594ba7699302bfe4",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Ores Cryptic.w3x",
+      "sha256": "a699a21e6b82227c904fd3820d2f9c95de3c6822359545c2127a26284f144d83",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\422ebcbc5992a78e2713",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)Plaguelands.w3x",
+      "sha256": "3d0311af92861288ba8f4d0a299280502665c341fa9150296e7db866b9f14bb4",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\9e6552c8166dbba54a41",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)PlunderIsle.w3m",
+      "sha256": "f6d4260c406624682c108e83e5fb1e20b4cf27b5cf6e90c738b5d1170cf3e024",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\e8b2606a3fc0bf43c363",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)autumnleaves_s2_v2.0.w3x",
+      "sha256": "0c84ed093a258c2838e3b6fa78b3c658d4197d192d41a088e159bafb0ecf1d5c",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\b6af3b32ad7a1b1de0d0",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)echoisles_s2_v2.2.w3x",
+      "sha256": "d7d6290b5aa85d71cc8c91dd703f6c2f45785aa5443f07b97721cdeb73c2342b",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\820675f44451abb971aa",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(2)lastrefuge_s2_v1.5.w3x",
+      "sha256": "16660bc13cab348dc4da9ecdf714230b421e1c52121b88562ebf4035dd06da68",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\f630b8afc3c46989c70b",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 27 out of bounds for length 16"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/4V4无限人口大混战AI变态版.w3x",
+      "sha256": "ee8bf5443fe886a0f7a8c9f64482679a7fe75aa098d4ae481913dd92331380ea",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\14e0bef871289be0dbe6",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: com.badlogic.gdx.utils.GdxRuntimeException: Error reading WAV file: Units/Undead/Ghoul/GhoulWarcry1.wav",
+        "Caused by: java.io.IOException: StormLib entry read error=1392",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.badlogic.gdx.math.Rectangle.getX()\" because \"rect\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/【对抗】Dota 6.84 AI.w3x",
+      "sha256": "f4c346777e57f68511044ac502241df5a6dfc317c452e8f246ccd2108573b2d6",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\384e207331799049abd7",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" java.lang.StringIndexOutOfBoundsException: Range [10, 6) out of bounds for length 14"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/【防守】火影忍者羁绊6.92.w3x",
+      "sha256": "cf31fbdebe433fa666b52c153233071eb39023aee546f30f1c547a2930758073",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\746f868c290f39e15b5e",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" java.lang.StringIndexOutOfBoundsException: Range [12, 5) out of bounds for length 13"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/光的继承者-加坦杰厄.w3x",
+      "sha256": "6d7ebae5e69549497e521ec1a1bea2e761853f3fdab3ad979026e7180b5a1518",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\3df66a6c791f763ac63d",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.interpreter.ast.value.JassValue.visit(com.etheller.interpreter.ast.value.JassValueVisitor)\" because the return value of \"java.util.List.get(int)\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/地球生存日.w3x",
+      "sha256": "43ea4253aa637ee360fbafbec0786a26c1bb9c4bedc4b26d19eb9d7c968aafc1",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\8db354886bbbf4e70bbe",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" java.lang.StringIndexOutOfBoundsException: Range [9, 5) out of bounds for length 13"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/挑战无人区.w3x",
+      "sha256": "37d98cf0c118c95cf20a072a8cdfe2d02a1ef47febab1920a22ff021ffb19e5e",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\cf3fcb366dd86cda2601",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: config"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/星际争霸SA2.03-1.24 (1).w3x",
+      "sha256": "db11776604318ba728e697481e54b0783fe98245bcc11c7595c7dbf4d0e0cacb",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\93fa88b45f1dbe697b4a",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.interpreter.ast.value.JassValue.visit(com.etheller.interpreter.ast.value.JassValueVisitor)\" because the return value of \"java.util.List.get(int)\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/绝处逢生3.2.48.w3x",
+      "sha256": "b0a66a23f10df3eac6a0fc87a0582b83973e60492fbb198e75e28829b2266881",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\86821c8bbde0f57d80f7",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: config"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/自定义三国生存.w3x",
+      "sha256": "fba5415038591ed04b239dbd664426474e22413446d90fdd3de1f116a5fd7fed",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\7441e7025584ad7a5d31",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.interpreter.ast.value.JassValue.visit(com.etheller.interpreter.ast.value.JassValueVisitor)\" because the return value of \"java.util.List.get(int)\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/讨伐大魔王.w3x",
+      "sha256": "6308612699e663610fa9d2b65d11fa894d63df52031b2affaba842d1704d6110",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\dfda3243395c026d100d",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: config"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/赛尔金.w3x",
+      "sha256": "133ad503bf9b4348a1210da0c75052ff7f50d57fe63850069f9fa93b7b2cc9a8",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\63bb75a23af32fed4630",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: config"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/转职与逃生v1.09.w3x",
+      "sha256": "3de9dce93269cb9b4b1a170c80a6f64e09f264f2abee7eca32d952d0bcf42532",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\5192dd2c75204f8092a7",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.interpreter.ast.value.JassValue.visit(com.etheller.interpreter.ast.value.JassValueVisitor)\" because the return value of \"java.util.List.get(int)\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/轮回审判场_2023年5月9日.w3x",
+      "sha256": "8937dcd251112f6cc008d480fc2761eccc559e4a981d8aed3f014c4e68851e83",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\4ade9a11e2e392e65e4a",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception on Line -1",
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: config"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Download/a/魔力宝贝1.7.w3x",
+      "sha256": "4a5919ba386b6bad711fbd1a5297ad4a1d673a3c0e40eb8ec4dc9053e1fb555a",
+      "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\9e91982e5f29295e2339",
+      "failure_excerpts": [
+        "Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "Caused by: java.lang.NullPointerException: Cannot invoke \"com.etheller.interpreter.ast.value.JassValue.visit(com.etheller.interpreter.ast.value.JassValueVisitor)\" because the return value of \"java.util.List.get(int)\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/FrozenThrone/(4)HearthglenHills.w3x",
+      "sha256": "6eb8821229951a12e3aab88ec198e4ba66ddf4c750b13ea68b3d36a0c74e1559",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\5fd9ac53286248193e88",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CRace.getId()\" because \"race\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/FrozenThrone/(4)PhantomGrove.w3x",
+      "sha256": "b5b0a76c681034c4c7503da0776d093eacc78732efb73c62913f746f3d22c6c7",
+      "build_id": null,
+      "status": "EXIT_WITHOUT_300_TICKS",
+      "runtime_300_ticks": false,
+      "exit_code": 0,
+      "process_cleanup_timeout": null,
+      "observed_java_alloc_peak_kib": null,
+      "evidence_directory": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\desktop-runtime-smoke\\71d219b378a697a63924",
+      "failure_excerpts": [
+        "Exception in thread \"LWJGL Application\" java.lang.NullPointerException: Cannot invoke \"com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CRace.getId()\" because \"race\" is null"
+      ],
+      "classification": "NEEDS_REVIEW"
+    }
+  ],
+  "build_ids": {
+    "UNRECORDED": 127,
+    "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44": 167
+  },
+  "note": "Snapshot of completed runs. Failure excerpts are evidence, not inferred root cause.300ticks does not establish visual/audio/combat correctness."
+}

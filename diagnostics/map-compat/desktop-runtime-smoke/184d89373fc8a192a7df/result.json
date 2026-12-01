@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(3)Forestwalk.w3m",
+  "sha256": "893ea9b8c4ce79a9c40c917edd1516475895e856d3439ea36228f9dfca26b0b3",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(3)Forestwalk.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091807603,
+      "MAIN_INITIALIZED": 1796091824259,
+      "RUN_300_TICKS": 1796091839263
+    }
+  }
+}

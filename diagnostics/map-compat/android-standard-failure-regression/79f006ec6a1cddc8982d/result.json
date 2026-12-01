@@ -1,0 +1,28 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/FrozenThrone/Scenario/(8)FunnyBunnysEggHunt.w3x",
+  "sha256": "a2f2def2d1fa373cac0ff233eaf0148c218938d1a8f30c27234b042befea386e",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21107,
+    70416,
+    173689,
+    193283,
+    199069,
+    216765
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 25708,
+  "progress": {
+    "map": "Maps/Compat/79f006ec6a1cddc8982d.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796100927891,
+      "MAIN_INITIALIZED": 1796100949735
+    }
+  },
+  "observed_java_alloc_peak_kib": 216765,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

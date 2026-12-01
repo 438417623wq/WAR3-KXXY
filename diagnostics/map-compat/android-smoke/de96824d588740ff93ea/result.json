@@ -1,0 +1,35 @@
+{
+  "map": "Maps/Scenario/(8)AzureTowerDefense.w3x",
+  "sha256": "0e0e6bff2d2c655e7fcf923e8c8c00448562b8664a7e56c6833536c0b8fd2d7a",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21000,
+    58281,
+    213785,
+    224305,
+    231971,
+    240909,
+    240202,
+    246706,
+    242200,
+    242550,
+    243117,
+    242718
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 22428,
+  "progress": {
+    "map": "Maps/Compat/de96824d588740ff93ea.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796098242689,
+      "MAIN_INITIALIZED": 1796098271450,
+      "RUN_300_TICKS": 1796098286482
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 246706,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

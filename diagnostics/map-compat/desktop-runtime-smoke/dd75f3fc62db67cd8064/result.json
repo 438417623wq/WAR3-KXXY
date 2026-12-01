@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/Campaign/OrcX02_05.w3x",
+  "sha256": "fc455d006e157b9589db5e269079ce1c44a03747745a79cd1cc939f56dc7491a",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Campaign/OrcX02_05.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796107355341,
+      "MPQ_OPEN": 1796107355348,
+      "W3I_PARSED": 1796107355348,
+      "CONFIG_ENTRY_RETURNED": 1796107355642,
+      "W3E_PARSED": 1796107356668,
+      "WPM_PARSED": 1796107356719,
+      "OBJECT_DATA_PARSED": 1796107358124,
+      "DOO_PARSED": 1796107358386,
+      "MAIN_INITIALIZED": 1796107368700,
+      "RUN_300_TICKS": 1796107383770
+    }
+  }
+}

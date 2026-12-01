@@ -1,0 +1,11 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/cs/▲魔兽争霸Ⅲ全单位测试地图【2021.02.14】.w3x",
+  "sha256": "fe17e592724cd1a6fff3f366cf9b85afb454824d365cd157f203ea2a29c73e99",
+  "mode": "isolated_process",
+  "status": "HARNESS_ERROR",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "error": "adb failed: ['shell', 'am', 'force-stop', 'com.war3.mobile'] see diagnostics\\map-compat\\android-remaining\\2afbb67735e350cf1c5c\\stop.log"
+}

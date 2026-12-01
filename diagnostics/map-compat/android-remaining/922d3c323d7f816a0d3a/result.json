@@ -1,0 +1,23 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/5v5/ACG 1.81 破解版.w3x",
+  "sha256": "33d15442f63ae2016959aa4845260966f80334044de967628cfb8b76f92261fd",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21093,
+    29811
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 29554,
+  "progress": {
+    "map": "Maps/Compat/922d3c323d7f816a0d3a.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103112866
+    }
+  },
+  "observed_java_alloc_peak_kib": 29811,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

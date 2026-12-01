@@ -1,0 +1,18 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Campaign/Orc04Interlude.w3m",
+  "sha256": "9b59d47e16e30961e24361d3e5d304247aa61a31a4622abdb176f2984e3eb3eb",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Campaign/Orc04Interlude.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796100154403,
+      "MAIN_INITIALIZED": 1796100163619
+    }
+  }
+}

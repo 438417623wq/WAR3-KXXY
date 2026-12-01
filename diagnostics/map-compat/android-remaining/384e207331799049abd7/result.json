@@ -1,0 +1,23 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/a/【对抗】Dota 6.84 AI.w3x",
+  "sha256": "f4c346777e57f68511044ac502241df5a6dfc317c452e8f246ccd2108573b2d6",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21308,
+    75340
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 32166,
+  "progress": {
+    "map": "Maps/Compat/384e207331799049abd7.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103285745
+    }
+  },
+  "observed_java_alloc_peak_kib": 75340,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

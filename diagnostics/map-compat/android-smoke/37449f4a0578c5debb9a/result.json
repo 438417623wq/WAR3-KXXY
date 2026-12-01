@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(4)WindyWaste.w3x",
+  "sha256": "adc7f11a2ab8027da4f7f7f0bca76938e87beb08644b729e1c7e9788787c17bb",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20929,
+    90609,
+    141047,
+    144388,
+    154854,
+    186524,
+    164110,
+    164078,
+    164093,
+    164302
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 27092,
+  "progress": {
+    "map": "Maps/Compat/37449f4a0578c5debb9a.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094374380,
+      "MAIN_INITIALIZED": 1796094391898,
+      "RUN_300_TICKS": 1796094406913
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 186524,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,25 @@
+{
+  "build_id": "287be6c12b7ef930e5a9fbc948b6dd0a6d01bd30afa5f9577b3609e83abb30c7",
+  "map": "Maps/Scenario/(4)WarChasers.w3m",
+  "sha256": "2e20cc37f939bac5341520d6d1d10bf30dfbd57ac25c0b0a949d80d100b401c6",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Scenario/(4)WarChasers.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796102848494,
+      "MPQ_OPEN": 1796102848502,
+      "W3I_PARSED": 1796102848502,
+      "CONFIG_ENTRY_RETURNED": 1796102848737,
+      "W3E_PARSED": 1796102849625,
+      "WPM_PARSED": 1796102849685,
+      "OBJECT_DATA_PARSED": 1796102850819,
+      "DOO_PARSED": 1796102851017,
+      "MAIN_INITIALIZED": 1796102857380
+    }
+  }
+}

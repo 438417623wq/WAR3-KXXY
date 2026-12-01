@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/Download/xunhuanquan/诛仙TD_1.0正式版.w3x",
+  "sha256": "61909f5dded137d9b502b60a9d6198960e26357a63fbd1a21072e730c0463fe0",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/xunhuanquan/诛仙TD_1.0正式版.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796111400093,
+      "MPQ_OPEN": 1796111400103,
+      "W3I_PARSED": 1796111400103,
+      "CONFIG_ENTRY_RETURNED": 1796111400384,
+      "W3E_PARSED": 1796111401277,
+      "WPM_PARSED": 1796111401322,
+      "OBJECT_DATA_PARSED": 1796111402526,
+      "DOO_PARSED": 1796111402742,
+      "MAIN_INITIALIZED": 1796111409204,
+      "RUN_300_TICKS": 1796111424220
+    }
+  }
+}

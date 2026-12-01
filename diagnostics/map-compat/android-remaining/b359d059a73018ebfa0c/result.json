@@ -1,0 +1,24 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/5v5/火影忍者之巅峰对决4.97.w3x",
+  "sha256": "543349c78afdbaba5f159fbf9952c7b15e7ac22e6bfefc35451311936ac2d452",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21046,
+    55288,
+    175181
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 30592,
+  "progress": {
+    "map": "Maps/Compat/b359d059a73018ebfa0c.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103190602
+    }
+  },
+  "observed_java_alloc_peak_kib": 175181,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

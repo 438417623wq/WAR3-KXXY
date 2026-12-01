@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(6)TimbermawHold.w3m",
+  "sha256": "4b793bd40c4807a874a9b44487a925ee37d4ffd4af56be2cda03bbc7f277bead",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(6)TimbermawHold.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092620622,
+      "MAIN_INITIALIZED": 1796092633239,
+      "RUN_300_TICKS": 1796092648263
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(6)GnollWood.w3x",
+  "sha256": "2652a59d4b72a30093cbf5126c20eb52b77b6f20a60a5abff402fb4190ce11b0",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20996,
+    54692,
+    181845,
+    188512,
+    197513,
+    203236,
+    213043,
+    222562,
+    238104,
+    270694,
+    238382,
+    238540,
+    239022
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 10388,
+  "progress": {
+    "map": "Maps/Compat/61167c097739d07342fc.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094935669,
+      "MAIN_INITIALIZED": 1796094969488,
+      "RUN_300_TICKS": 1796094984497
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 270694,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

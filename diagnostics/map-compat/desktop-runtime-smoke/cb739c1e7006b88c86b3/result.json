@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(4)Dunes of Wealth.w3x",
+  "sha256": "b955a5ebd40a94eec0b4924330d49feb9c88b28dc6eba8b47fa745e859bab5ca",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(4)Dunes of Wealth.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796102089359
+    }
+  }
+}

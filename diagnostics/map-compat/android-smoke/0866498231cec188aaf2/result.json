@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(2)TerenasStand.w3x",
+  "sha256": "3a5c888fe252879bc9336a4f29827e310506c32c3eaa4b9009e23337b7ec6e12",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20922,
+    112443,
+    141244,
+    151903,
+    149312,
+    182823,
+    160216,
+    160136,
+    160152,
+    160089
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 13052,
+  "progress": {
+    "map": "Maps/Compat/0866498231cec188aaf2.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092377038,
+      "MAIN_INITIALIZED": 1796092396137,
+      "RUN_300_TICKS": 1796092411165
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 182823,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,18 @@
+{
+  "desktop": "E:\\deepseek-harness\\WAR3\\warsmash\\final-map.png",
+  "android": "E:\\deepseek-harness\\WAR3\\warsmash\\final-map.png",
+  "size": [
+    2400,
+    1080
+  ],
+  "mean_absolute_rgba": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "maximum_channel_error": 0,
+  "different_pixels": 0,
+  "total_pixels": 2592000,
+  "note": "Screenshot difference only. Camera, animation, GPU and UI layout differences require manual interpretation; this does not establish texture decoder accuracy."
+}

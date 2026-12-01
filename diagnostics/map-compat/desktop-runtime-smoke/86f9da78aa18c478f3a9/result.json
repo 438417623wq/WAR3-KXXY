@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(12)TheMurlocIslands.w3x",
+  "sha256": "0c68dfb84a77db55bcab592a498541cc7a2d272df212f4c04b1b36d6e316f443",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(12)TheMurlocIslands.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101456045
+    }
+  }
+}

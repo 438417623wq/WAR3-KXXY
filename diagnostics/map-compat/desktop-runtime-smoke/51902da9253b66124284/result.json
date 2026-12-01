@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(6)Moonglade.w3x",
+  "sha256": "e1f773d815610d4ab7ed92328ec6e2d5870a56af49b0ee9b730a3df2c180f1dc",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)Moonglade.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105160732,
+      "MPQ_OPEN": 1796105160741,
+      "W3I_PARSED": 1796105160742,
+      "CONFIG_ENTRY_RETURNED": 1796105161074,
+      "W3E_PARSED": 1796105162089,
+      "WPM_PARSED": 1796105162130,
+      "OBJECT_DATA_PARSED": 1796105163432,
+      "DOO_PARSED": 1796105163747,
+      "MAIN_INITIALIZED": 1796105176218,
+      "RUN_300_TICKS": 1796105191271
+    }
+  }
+}

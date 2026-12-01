@@ -1,0 +1,68 @@
+{
+  "inventory_maps": 707,
+  "maps_with_any_recorded_run": 357,
+  "cohorts": [
+    {
+      "name": "android-standard-original",
+      "file": "diagnostics\\map-compat\\android-smoke\\results.jsonl",
+      "completed": 170,
+      "statuses": {
+        "RUN_300_TICKS": 158,
+        "PROCESS_EXITED": 12
+      },
+      "builds": {
+        "UNRECORDED": 170
+      }
+    },
+    {
+      "name": "android-race-fix",
+      "file": "diagnostics\\map-compat\\android-race-regression\\results.jsonl",
+      "completed": 2,
+      "statuses": {
+        "RUN_300_TICKS": 2
+      },
+      "builds": {
+        "136987edfa3517bdbec277b6311ce8b81396f8ae3e99e34d0be5ab88a9d62b60": 2
+      }
+    },
+    {
+      "name": "android-standard-failures-new",
+      "file": "diagnostics\\map-compat\\android-standard-failure-regression\\results.jsonl",
+      "completed": 12,
+      "statuses": {
+        "RUN_300_TICKS": 5,
+        "PROCESS_EXITED": 7
+      },
+      "builds": {
+        "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48": 12
+      }
+    },
+    {
+      "name": "android-remaining",
+      "file": "diagnostics\\map-compat\\android-remaining\\results.jsonl",
+      "completed": 30,
+      "statuses": {
+        "PROCESS_EXITED": 17,
+        "RUN_300_TICKS": 13
+      },
+      "builds": {
+        "136987edfa3517bdbec277b6311ce8b81396f8ae3e99e34d0be5ab88a9d62b60": 21,
+        "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48": 9
+      }
+    },
+    {
+      "name": "desktop-runtime",
+      "file": "diagnostics\\map-compat\\desktop-runtime-smoke\\results.jsonl",
+      "completed": 290,
+      "statuses": {
+        "RUN_300_TICKS": 134,
+        "EXIT_WITHOUT_300_TICKS": 156
+      },
+      "builds": {
+        "UNRECORDED": 127,
+        "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44": 163
+      }
+    }
+  ],
+  "note": "Each cohort/version remains separate. No mixed-version aggregate compatibility pass rate. Missing metadata is UNRECORDED, not inferred."
+}

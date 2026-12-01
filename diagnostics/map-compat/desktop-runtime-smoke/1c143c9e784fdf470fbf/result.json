@@ -1,0 +1,20 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/ZZQ/忍法战场.w3x",
+  "sha256": "090afb44659e02755d78ce66dfead1fc8bf5ca46239e6c921554c2c67ce8a201",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/ZZQ/忍法战场.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796104702985,
+      "MPQ_OPEN": 1796104703622,
+      "W3I_PARSED": 1796104703976,
+      "CONFIG_ENTRY_RETURNED": 1796104704806
+    }
+  }
+}

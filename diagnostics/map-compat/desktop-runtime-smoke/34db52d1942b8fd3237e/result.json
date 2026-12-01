@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(6)DrywaterGulch.w3m",
+  "sha256": "5e28bbe690345b04b21616a7431675026c7042a21c96f13b982cc0608017a813",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(6)DrywaterGulch.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092424194,
+      "MAIN_INITIALIZED": 1796092438539,
+      "RUN_300_TICKS": 1796092453571
+    }
+  }
+}

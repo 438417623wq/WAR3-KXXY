@@ -1,0 +1,17 @@
+{
+  "map": "Maps/Campaign/BonusCredits.w3m",
+  "sha256": "0ab5fe11a76f605b9db696cf4f33382a249abd1d89dea467ce814e7dda64c2e4",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Campaign/BonusCredits.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796098948007,
+      "MAIN_INITIALIZED": 1796098958152
+    }
+  }
+}

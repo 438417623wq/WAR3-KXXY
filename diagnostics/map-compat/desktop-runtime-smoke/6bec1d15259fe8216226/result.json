@@ -1,0 +1,19 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(8)ShamrockReef.w3x",
+  "sha256": "03295c93287ad5d2fc1b71ca65ce1dd43c62e19e9642296f6b4f59034f3da21c",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(8)ShamrockReef.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796104022427,
+      "MPQ_OPEN": 1796104022457,
+      "W3I_PARSED": 1796104022457
+    }
+  }
+}

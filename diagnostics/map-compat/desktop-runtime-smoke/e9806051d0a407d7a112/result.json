@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(2)OgreMound.w3m",
+  "sha256": "2b1218841883eb6fdc0b9b9e62e3bb40f74c8159b39d597e8ae3fd4be0f2eb72",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(2)OgreMound.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091747553,
+      "MAIN_INITIALIZED": 1796091757747,
+      "RUN_300_TICKS": 1796091772807
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(6)Demon'sCrossing.w3x",
+  "sha256": "ffedd9b43a24ff1f9b81ccf49be7e8061c71660a2813c0c274d4f3a2f3bcb225",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)Demon'sCrossing.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796098412505,
+      "MAIN_INITIALIZED": 1796098427323,
+      "RUN_300_TICKS": 1796098442354
+    }
+  }
+}

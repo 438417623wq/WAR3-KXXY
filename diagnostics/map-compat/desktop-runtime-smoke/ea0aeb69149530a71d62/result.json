@@ -1,0 +1,24 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/xunhuanquan/《三国演义》TD赤壁1.6终结版.w3x",
+  "sha256": "16b1645e383e642e00f5e89273dfe73ea59e18bdfac187c4710b4eee2431eee0",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/xunhuanquan/《三国演义》TD赤壁1.6终结版.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796104582225,
+      "MPQ_OPEN": 1796104582625,
+      "W3I_PARSED": 1796104582694,
+      "CONFIG_ENTRY_RETURNED": 1796104583047,
+      "W3E_PARSED": 1796104584179,
+      "WPM_PARSED": 1796104584223,
+      "OBJECT_DATA_PARSED": 1796104585468,
+      "DOO_PARSED": 1796104585670
+    }
+  }
+}

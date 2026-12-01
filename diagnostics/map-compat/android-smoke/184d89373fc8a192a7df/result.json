@@ -1,0 +1,33 @@
+{
+  "map": "Maps/(3)Forestwalk.w3m",
+  "sha256": "893ea9b8c4ce79a9c40c917edd1516475895e856d3439ea36228f9dfca26b0b3",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20929,
+    182300,
+    198841,
+    203618,
+    213185,
+    273727,
+    226876,
+    226746,
+    226747,
+    226732
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 10796,
+  "progress": {
+    "map": "Maps/Compat/184d89373fc8a192a7df.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089659535,
+      "MAIN_INITIALIZED": 1796089677965,
+      "RUN_300_TICKS": 1796089692948
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 273727,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

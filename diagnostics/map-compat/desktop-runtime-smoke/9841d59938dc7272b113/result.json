@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)StoneColdMountain.w3x",
+  "sha256": "0bcfb8baf284ec0efb00c38d9926fe0ca7074c19b43cd19d0550fd3d3c382896",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)StoneColdMountain.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094441522,
+      "MAIN_INITIALIZED": 1796094455286,
+      "RUN_300_TICKS": 1796094470323
+    }
+  }
+}

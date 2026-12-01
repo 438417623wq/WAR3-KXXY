@@ -1,0 +1,33 @@
+{
+  "map": "Maps/(6)ScorchedBasin.w3m",
+  "sha256": "3c4a317814fdaeb9df6d0a2e287a26cf0ed253f1f902f55974e916480772fd0f",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21044,
+    119874,
+    160725,
+    170673,
+    173813,
+    201744,
+    193048,
+    190431,
+    190286,
+    190128
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 7761,
+  "progress": {
+    "map": "Maps/Compat/9fdacc7297fe27ae2b42.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090715148,
+      "MAIN_INITIALIZED": 1796090734287,
+      "RUN_300_TICKS": 1796090749316
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 201744,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

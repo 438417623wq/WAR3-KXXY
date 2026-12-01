@@ -1,0 +1,32 @@
+{
+  "map": "Maps/FrozenThrone/Scenario/(10)Skibi'sCastleTD.w3x",
+  "sha256": "7f684f2562494de76ab801361854af83f0ebd37084f83a5a8633860112180b1d",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21235,
+    137611,
+    185379,
+    184805,
+    199414,
+    231095,
+    233892,
+    246609,
+    231029
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 12860,
+  "progress": {
+    "map": "Maps/Compat/5dc814c7242eed4b4c36.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097849052,
+      "MAIN_INITIALIZED": 1796097868279,
+      "RUN_300_TICKS": 1796097883567
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 246609,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

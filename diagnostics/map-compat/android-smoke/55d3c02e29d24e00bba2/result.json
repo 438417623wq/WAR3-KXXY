@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(8)TwilightRuins.w3x",
+  "sha256": "f6ea882b52e51160b6faad60242dc40c3a77d5d2c43aa7f53d6c51c54471da77",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21003,
+    55327,
+    207988,
+    219633,
+    228059,
+    236732,
+    266662,
+    265265,
+    267862,
+    340507,
+    302106,
+    294920,
+    295101
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 9754,
+  "progress": {
+    "map": "Maps/Compat/55d3c02e29d24e00bba2.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097691013,
+      "MAIN_INITIALIZED": 1796097724819,
+      "RUN_300_TICKS": 1796097739948
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 340507,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

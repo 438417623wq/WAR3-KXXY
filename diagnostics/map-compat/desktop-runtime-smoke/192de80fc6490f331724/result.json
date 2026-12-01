@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(2)Shortfuse.w3x",
+  "sha256": "9509766fa383ef2775ca2186d93836bfe534dd7df6c1bb1605b870f99a38fb4c",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(2)Shortfuse.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101830268
+    }
+  }
+}

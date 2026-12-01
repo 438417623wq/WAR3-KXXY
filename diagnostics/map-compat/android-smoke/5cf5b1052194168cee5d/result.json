@@ -1,0 +1,31 @@
+{
+  "map": "Maps/(4)Deadwaterdrop.w3m",
+  "sha256": "e913afba0f8357e899eb1ae2ef41d5a67ec8a59070a20b2631c1fa2cdf4f42a9",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20876,
+    144260,
+    155682,
+    155305,
+    168190,
+    161073,
+    161155,
+    161041
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 16985,
+  "progress": {
+    "map": "Maps/Compat/5cf5b1052194168cee5d.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089854587,
+      "MAIN_INITIALIZED": 1796089866855,
+      "RUN_300_TICKS": 1796089881870
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 168190,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

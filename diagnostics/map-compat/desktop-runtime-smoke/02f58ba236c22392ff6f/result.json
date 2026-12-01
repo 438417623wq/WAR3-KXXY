@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(6)DarkForest.w3m",
+  "sha256": "566b98635c695693cc011f6f417ecaa1677acdaf02e6d67962bbb4b9d4c5b967",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(6)DarkForest.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092354216,
+      "MAIN_INITIALIZED": 1796092370212,
+      "RUN_300_TICKS": 1796092385253
+    }
+  }
+}

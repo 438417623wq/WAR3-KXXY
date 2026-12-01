@@ -1,0 +1,38 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/FrozenThrone/(4)PhantomGrove.w3x",
+  "sha256": "b5b0a76c681034c4c7503da0776d093eacc78732efb73c62913f746f3d22c6c7",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21077,
+    76712,
+    158332,
+    164720,
+    171449,
+    179533,
+    185963,
+    193964,
+    190753,
+    239856,
+    219263,
+    210628,
+    211081,
+    210360
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 16336,
+  "progress": {
+    "map": "Maps/Compat/71d219b378a697a63924.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796100570211,
+      "MAIN_INITIALIZED": 1796100605195,
+      "RUN_300_TICKS": 1796100620519
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 239856,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

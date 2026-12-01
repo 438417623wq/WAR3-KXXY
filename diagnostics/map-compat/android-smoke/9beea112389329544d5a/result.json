@@ -1,0 +1,37 @@
+{
+  "map": "Maps/FrozenThrone/(8)RockQuarry.w3x",
+  "sha256": "307aa57486df74b987f46ae795dd8aa7231d99a3fb8df58a0fd0386ccc4fb64e",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20931,
+    53465,
+    212050,
+    220300,
+    226797,
+    233673,
+    244987,
+    256052,
+    260398,
+    275213,
+    348643,
+    292291,
+    285479,
+    286256
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 30960,
+  "progress": {
+    "map": "Maps/Compat/9beea112389329544d5a.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097327354,
+      "MAIN_INITIALIZED": 1796097366195,
+      "RUN_300_TICKS": 1796097381215
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 348643,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

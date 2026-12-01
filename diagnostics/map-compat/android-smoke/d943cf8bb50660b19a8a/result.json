@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(8)MarketSquare.w3x",
+  "sha256": "1190e88482e985ce6db62d1fb038e6f90f0ed56725eabebb089b9a0d58ae8212",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20933,
+    53751,
+    208364,
+    218779,
+    235718,
+    233519,
+    249306,
+    288820,
+    270425,
+    263656,
+    263560
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 26171,
+  "progress": {
+    "map": "Maps/Compat/d943cf8bb50660b19a8a.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097078579,
+      "MAIN_INITIALIZED": 1796097103940,
+      "RUN_300_TICKS": 1796097118933
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 288820,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

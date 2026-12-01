@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/cs/▲Test：War3 All-Units【2021.02.14】.w3x",
+  "sha256": "55c718b9ea954e262d437fbaaa5da25fc25a70fcbb9ef401adf8da8218163f76",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/cs/▲Test：War3 All-Units【2021.02.14】.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796104324745,
+      "MPQ_OPEN": 1796104324864,
+      "W3I_PARSED": 1796104324871,
+      "CONFIG_ENTRY_RETURNED": 1796104325122,
+      "W3E_PARSED": 1796104326039,
+      "WPM_PARSED": 1796104326077,
+      "OBJECT_DATA_PARSED": 1796104327176,
+      "DOO_PARSED": 1796104327380,
+      "MAIN_INITIALIZED": 1796104335609,
+      "RUN_300_TICKS": 1796104353080
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(2)TornMountain.w3x",
+  "sha256": "d24b06d6674ea92f50be9589bb3ec9e275c36ee43d567cf4ec6f400b4e4c3b2b",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(2)TornMountain.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101880665
+    }
+  }
+}

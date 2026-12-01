@@ -1,0 +1,8 @@
+id=0 race=0 name=TRIGSTR_232
+id=1 race=0 name=TRIGSTR_233
+id=2 race=0 name=TRIGSTR_234
+id=3 race=0 name=TRIGSTR_235
+id=4 race=4 name=TRIGSTR_013
+id=5 race=4 name=TRIGSTR_013
+id=6 race=4 name=TRIGSTR_013
+id=7 race=4 name=TRIGSTR_013

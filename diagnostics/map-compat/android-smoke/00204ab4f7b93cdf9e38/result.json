@@ -1,0 +1,33 @@
+{
+  "map": "Maps/(10)DustwallowKeys.w3m",
+  "sha256": "0191e7555a702cb336fd9b4d132d6bbc4cc5bde4118a2608e2aa7c844b489818",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20877,
+    217017,
+    227901,
+    232976,
+    252155,
+    270129,
+    288288,
+    338186,
+    282718,
+    282709,
+    282081
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 30271,
+  "progress": {
+    "map": "Maps/Compat/00204ab4f7b93cdf9e38.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089234022,
+      "MAIN_INITIALIZED": 1796089259151,
+      "RUN_300_TICKS": 1796089274165
+    }
+  },
+  "observed_java_alloc_peak_kib": 338186,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

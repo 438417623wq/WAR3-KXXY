@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(6)WizardsRetreat.w3x",
+  "sha256": "41d2021fa16ef7aef8eccaf54cbe8fe60f04dc218770c97bba82328c8535c567",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20931,
+    66038,
+    157462,
+    164330,
+    174102,
+    181701,
+    178331,
+    226304,
+    209690,
+    201272,
+    201435,
+    200664
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 8514,
+  "progress": {
+    "map": "Maps/Compat/4f55849dde7b2876438b.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796096217820,
+      "MAIN_INITIALIZED": 1796096244228,
+      "RUN_300_TICKS": 1796096259248
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 226304,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

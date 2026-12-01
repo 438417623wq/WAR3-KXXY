@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(6)Stromguarde.w3m",
+  "sha256": "38eea4a9b56746c9ce6a1244cca9be1349e50654484bdf68fb274b02a586c16c",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(6)Stromguarde.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092556159,
+      "MAIN_INITIALIZED": 1796092570082,
+      "RUN_300_TICKS": 1796092585098
+    }
+  }
+}

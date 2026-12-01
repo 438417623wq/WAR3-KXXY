@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(4)Whirlwind.w3x",
+  "sha256": "f5e3bc7aad27233e1d8e23bc4d453c9c19099b242fb80e45cf1398b5c4346269",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20998,
+    92802,
+    145964,
+    153427,
+    160860,
+    173701,
+    205589,
+    180707,
+    180743,
+    180743
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 26110,
+  "progress": {
+    "map": "Maps/Compat/e89d10f3059540c9dbb3.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094326847,
+      "MAIN_INITIALIZED": 1796094348325,
+      "RUN_300_TICKS": 1796094363361
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 205589,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

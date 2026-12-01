@@ -1,0 +1,33 @@
+{
+  "map": "Maps/(6)TimbermawHold.w3m",
+  "sha256": "4b793bd40c4807a874a9b44487a925ee37d4ffd4af56be2cda03bbc7f277bead",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21048,
+    134830,
+    160521,
+    169883,
+    189268,
+    201603,
+    234160,
+    204919,
+    205087,
+    205152
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 11661,
+  "progress": {
+    "map": "Maps/Compat/2d5913f949ee09e5b013.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090863430,
+      "MAIN_INITIALIZED": 1796090884941,
+      "RUN_300_TICKS": 1796090899956
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 234160,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

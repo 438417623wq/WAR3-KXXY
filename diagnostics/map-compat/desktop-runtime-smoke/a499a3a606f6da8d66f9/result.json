@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(8)PlainsOfSnow.w3m",
+  "sha256": "8928578dacc0ee7ca831ff4251be0db2d524fba5a82b3e0e4c0b6359e929e61a",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(8)PlainsOfSnow.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092893126,
+      "MAIN_INITIALIZED": 1796092912198,
+      "RUN_300_TICKS": 1796092927235
+    }
+  }
+}

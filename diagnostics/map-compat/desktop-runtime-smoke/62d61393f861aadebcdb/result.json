@@ -1,0 +1,25 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/Campaign/War3XRegularCreditsIce.w3x",
+  "sha256": "1b8c2e437fd35d72ddc8bca0d20ca3689e4d19498d446148e134b5b8f25e9e91",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Campaign/War3XRegularCreditsIce.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796107837453,
+      "MPQ_OPEN": 1796107837460,
+      "W3I_PARSED": 1796107837460,
+      "CONFIG_ENTRY_RETURNED": 1796107837725,
+      "W3E_PARSED": 1796107838765,
+      "WPM_PARSED": 1796107838804,
+      "OBJECT_DATA_PARSED": 1796107840122,
+      "DOO_PARSED": 1796107840364,
+      "MAIN_INITIALIZED": 1796107847889
+    }
+  }
+}

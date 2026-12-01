@@ -1,0 +1,25 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/Campaign/HumanX04Interlude.w3x",
+  "sha256": "41cdba7f8c8dc8bb740581247444059efab5e7544d4cb30c9c2db2df71ae9ec3",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Campaign/HumanX04Interlude.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796113460060,
+      "MPQ_OPEN": 1796113460088,
+      "W3I_PARSED": 1796113460092,
+      "CONFIG_ENTRY_RETURNED": 1796113460368,
+      "W3E_PARSED": 1796113461280,
+      "WPM_PARSED": 1796113461297,
+      "OBJECT_DATA_PARSED": 1796113462300,
+      "DOO_PARSED": 1796113462551,
+      "MAIN_INITIALIZED": 1796113470912
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "map": "Maps/(12)IceCrown.w3m",
+  "sha256": "75b8d0da99bc9010ffd0f0178e6b8c68f44b38b26ad63aa3d6e3908cb101270f",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21125,
+    218460,
+    226725,
+    226413,
+    247756,
+    260497,
+    257172,
+    343986,
+    282533,
+    283452,
+    283486
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 379,
+  "progress": {
+    "map": "Maps/Compat/a49e7350ccd59ba77833.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089332508,
+      "MAIN_INITIALIZED": 1796089356506,
+      "RUN_300_TICKS": 1796089371507
+    }
+  },
+  "observed_java_alloc_peak_kib": 343986,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

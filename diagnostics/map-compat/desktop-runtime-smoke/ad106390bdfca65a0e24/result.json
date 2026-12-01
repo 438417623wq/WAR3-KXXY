@@ -1,0 +1,10 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(8)Dilapidated Fortress.w3x",
+  "sha256": "c26e157242fb0e44097f2304d968728bc7db7a5f401c4d6f25120051ef3d162c",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0
+}

@@ -1,0 +1,37 @@
+{
+  "map": "Maps/FrozenThrone/(8)GoldRush.w3x",
+  "sha256": "7ee107a9c3ce56b580da94e3d3cda497b8832fb566b302986a7146d9b2d6d134",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20960,
+    51037,
+    209220,
+    216083,
+    227921,
+    234637,
+    245222,
+    259317,
+    255879,
+    293102,
+    317991,
+    281231,
+    282424,
+    282650
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 22512,
+  "progress": {
+    "map": "Maps/Compat/6cf12109f9186f1b30c3.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796096891671,
+      "MAIN_INITIALIZED": 1796096928119,
+      "RUN_300_TICKS": 1796096943562
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 317991,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

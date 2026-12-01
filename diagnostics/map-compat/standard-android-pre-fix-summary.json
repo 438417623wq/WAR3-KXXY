@@ -1,0 +1,178 @@
+{
+  "tested_standard_candidates": 170,
+  "runtime_300_tick_milestones": 158,
+  "exited_or_failed": 12,
+  "milestone_rate": 0.9294117647058824,
+  "note": "Pre-race-fix version; directory-based standard candidates include scenarios. NOT full compatibility/visual/combat acceptance. V4>=95% not reached on this cohort.",
+  "failures": [
+    {
+      "map": "Maps/FrozenThrone/(4)HearthglenHills.w3x",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\5fd9ac53286248193e88\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 10:50:08.711  4586  4648 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 10:50:08.712  4586  4648 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 10:50:08.713  4586  4648 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 10:50:24.624  4586  4648 E AndroidRuntime: FATAL EXCEPTION: GLThread 43",
+        "12-01 10:50:24.624  4586  4648 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'int com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CRace.getId()' on a null object reference"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/FrozenThrone/(4)PhantomGrove.w3x",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\71d219b378a697a63924\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 10:55:57.424 14382 14413 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 10:55:57.425 14382 14413 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 10:55:57.426 14382 14413 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 10:56:09.812 14382 14413 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 10:56:09.813 14382 14413 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 10:56:09.814 14382 14413 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 10:56:15.101 14382 14413 E AndroidRuntime: FATAL EXCEPTION: GLThread 44",
+        "12-01 10:56:15.101 14382 14413 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'int com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CRace.getId()' on a null object reference"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/FrozenThrone/Scenario/(10)ExtremeCandyWar2004.w3x",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\0944059d14716342549e\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 12:03:40.951 12584 12613 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:03:40.952 12584 12613 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:03:40.983 12584 12613 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:03:40.984 12584 12613 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:03:40.986 12584 12613 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:03:55.031 12584 12613 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:03:55.850 12584 12613 E AndroidRuntime: FATAL EXCEPTION: GLThread 43",
+        "12-01 12:03:55.850 12584 12613 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'int java.lang.String.indexOf(int)' on a null object reference"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/FrozenThrone/Scenario/(12)WormWar.w3x",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\a3b547c27aa8c78b3af7\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 12:05:08.554 15564 15593 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:05:17.243 15564 15593 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:05:17.579 15564 15593 W System.err: Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "12-01 12:05:18.112 15564 15593 W System.err: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)",
+        "12-01 12:05:18.113 15564 15593 W System.err: Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'java.lang.Object com.etheller.interpreter.ast.value.JassValue.visit(com.etheller.interpreter.ast.value.JassValueVisitor)' on a null object reference",
+        "12-01 12:05:18.302 15564 15593 E AndroidRuntime: FATAL EXCEPTION: GLThread 43",
+        "12-01 12:05:18.302 15564 15593 E AndroidRuntime: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "12-01 12:05:18.302 15564 15593 E AndroidRuntime: Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'java.lang.Object com.etheller.interpreter.ast.value.JassValue.visit(com.etheller.interpreter.ast.value.JassValueVisitor)' on a null object reference"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/FrozenThrone/Scenario/(4)Monolith.w3x",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\10e11590a47c93a8f2b0\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 12:05:30.937 15934 15963 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:05:38.075 15934 15963 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:05:38.077 15934 15963 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:05:38.078 15934 15963 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:05:47.765 15934 15963 E AndroidRuntime: FATAL EXCEPTION: GLThread 44",
+        "12-01 12:05:47.765 15934 15963 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'int com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CRace.getId()' on a null object reference"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/FrozenThrone/Scenario/(6)BlizzardTD.w3x",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\011e23ab8288da326a9f\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 12:05:55.100 16171 16202 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:06:02.741 16171 16202 E AndroidRuntime: FATAL EXCEPTION: GLThread 43",
+        "12-01 12:06:02.741 16171 16202 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'int java.lang.String.indexOf(java.lang.String)' on a null object reference"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/FrozenThrone/Scenario/(6)BomberCommand.w3x",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\077c1c43ddc52f246a0c\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 12:06:08.783 16376 16410 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:06:16.345 16376 16410 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:06:23.450 16376 16410 E AndroidRuntime: FATAL EXCEPTION: GLThread 43",
+        "12-01 12:06:23.450 16376 16410 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'int java.lang.String.indexOf(int)' on a null object reference"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/FrozenThrone/Scenario/(8)AzerothGrandPrix.w3x",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\5bf987d20fd76ff0d0fe\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 12:07:02.423 16611 16641 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:07:02.966 16611 16641 W System.err: Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "12-01 12:07:08.739 16611 16641 W System.err: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)",
+        "12-01 12:07:08.740 16611 16641 W System.err: Caused by: java.lang.StringIndexOutOfBoundsException: begin 0, end -4, length 0",
+        "12-01 12:07:08.941 16611 16641 E AndroidRuntime: FATAL EXCEPTION: GLThread 43",
+        "12-01 12:07:08.941 16611 16641 E AndroidRuntime: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "12-01 12:07:08.941 16611 16641 E AndroidRuntime: Caused by: java.lang.StringIndexOutOfBoundsException: begin 0, end -4, length 0"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/FrozenThrone/Scenario/(8)FunnyBunnysEggHunt.w3x",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\79f006ec6a1cddc8982d\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 12:08:40.986 18449 18479 W System.err: Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "12-01 12:08:43.128 18449 18479 W System.err: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)",
+        "12-01 12:08:43.128 18449 18479 W System.err: Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CMapControl com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayerJass.getController()' on a null object reference",
+        "12-01 12:08:43.327 18449 18479 E AndroidRuntime: FATAL EXCEPTION: GLThread 43",
+        "12-01 12:08:43.327 18449 18479 E AndroidRuntime: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "12-01 12:08:43.327 18449 18479 E AndroidRuntime: Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during BoolExprCondition",
+        "12-01 12:08:43.327 18449 18479 E AndroidRuntime: Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "12-01 12:08:43.327 18449 18479 E AndroidRuntime: Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CMapControl com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayerJass.getController()' on a null object reference"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Scenario/(1)TheDeathSheep.w3m",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\5f9665f7f40b787dd3bd\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 12:08:57.447 19013 19042 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:09:03.641 19013 19042 E AndroidRuntime: FATAL EXCEPTION: GLThread 44",
+        "12-01 12:09:03.641 19013 19042 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'int java.lang.String.indexOf(java.lang.String)' on a null object reference"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Scenario/(4)WarChasers.w3m",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\1f13b26f66afb17c159b\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 12:09:20.166 19255 19289 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:09:29.317 19255 19289 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:09:29.764 19255 19289 W System.err: Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "12-01 12:09:41.639 19255 19289 W System.err: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)",
+        "12-01 12:09:41.639 19255 19289 W System.err: Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'void java.util.List.clear()' on a null object reference",
+        "12-01 12:09:41.841 19255 19289 E AndroidRuntime: FATAL EXCEPTION: GLThread 43",
+        "12-01 12:09:41.841 19255 19289 E AndroidRuntime: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "12-01 12:09:41.841 19255 19289 E AndroidRuntime: Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'void java.util.List.clear()' on a null object reference"
+      ],
+      "classification": "NEEDS_REVIEW"
+    },
+    {
+      "map": "Maps/Scenario/(6)BlizzardTD.w3x",
+      "status": "PROCESS_EXITED",
+      "evidence": "E:\\deepseek-harness\\WAR3\\warsmash\\diagnostics\\map-compat\\android-smoke\\1fb6b97fffcfd4231247\\runtime.log",
+      "fatal_excerpt": [
+        "12-01 12:10:21.945 21528 21557 W System.err: Caused by: java.io.IOException: Missing image stream",
+        "12-01 12:10:22.518 21528 21557 W System.err: Caused by: java.lang.IllegalStateException: Unable to spawn jass thread for function name: abilities_main",
+        "12-01 12:10:31.388 21528 21557 E AndroidRuntime: FATAL EXCEPTION: GLThread 43",
+        "12-01 12:10:31.388 21528 21557 E AndroidRuntime: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception",
+        "12-01 12:10:31.388 21528 21557 E AndroidRuntime: Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'com.badlogic.gdx.math.Vector3 com.badlogic.gdx.math.collision.BoundingBox.getMax(com.badlogic.gdx.math.Vector3)' on a null object reference"
+      ],
+      "classification": "NEEDS_REVIEW"
+    }
+  ]
+}

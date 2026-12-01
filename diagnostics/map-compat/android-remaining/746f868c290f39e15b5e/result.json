@@ -1,0 +1,23 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/a/【防守】火影忍者羁绊6.92.w3x",
+  "sha256": "cf31fbdebe433fa666b52c153233071eb39023aee546f30f1c547a2930758073",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21177,
+    50457
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 32361,
+  "progress": {
+    "map": "Maps/Compat/746f868c290f39e15b5e.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103303114
+    }
+  },
+  "observed_java_alloc_peak_kib": 50457,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

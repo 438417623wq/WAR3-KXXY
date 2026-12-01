@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/cs/▲魔兽争霸Ⅲ全单位测试地图【2021.02.14】.w3x",
+  "sha256": "fe17e592724cd1a6fff3f366cf9b85afb454824d365cd157f203ea2a29c73e99",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/cs/▲魔兽争霸Ⅲ全单位测试地图【2021.02.14】.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796104425355,
+      "MPQ_OPEN": 1796104425601,
+      "W3I_PARSED": 1796104426066,
+      "CONFIG_ENTRY_RETURNED": 1796104426343,
+      "W3E_PARSED": 1796104427322,
+      "WPM_PARSED": 1796104427369,
+      "OBJECT_DATA_PARSED": 1796104428483,
+      "DOO_PARSED": 1796104428689,
+      "MAIN_INITIALIZED": 1796104435611,
+      "RUN_300_TICKS": 1796104451664
+    }
+  }
+}

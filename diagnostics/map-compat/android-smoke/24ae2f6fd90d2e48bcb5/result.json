@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(6)WheelofChaos.w3x",
+  "sha256": "ba382fa6071ececda58d456b097192087349a92aed6a4d2a72f7a7e9d7ad3a1d",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20997,
+    66155,
+    157011,
+    165140,
+    180919,
+    188658,
+    217969,
+    197231,
+    195358,
+    195363,
+    195604
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 6928,
+  "progress": {
+    "map": "Maps/Compat/24ae2f6fd90d2e48bcb5.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796096164340,
+      "MAIN_INITIALIZED": 1796096186231,
+      "RUN_300_TICKS": 1796096201243
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 217969,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(6)Monsoon.w3x",
+  "sha256": "4b23faac3ef79dd14371c817d01fd955b0e757755d284711a4158fb4125df734",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20995,
+    74323,
+    180276,
+    189288,
+    198790,
+    216078,
+    213841,
+    252519,
+    267157,
+    234203,
+    234064,
+    234415
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 17764,
+  "progress": {
+    "map": "Maps/Compat/754f74c2db61c3d8ac69.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095272018,
+      "MAIN_INITIALIZED": 1796095299752,
+      "RUN_300_TICKS": 1796095314828
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 267157,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

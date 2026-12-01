@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(6)RiceFields.w3x",
+  "sha256": "691f3390082aef0eb5daf3625bf4a7c1dc0a6858da54dd0bc6eaef1e0490f15c",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20997,
+    55930,
+    167309,
+    176712,
+    184515,
+    194828,
+    191447,
+    221849,
+    245872,
+    210758,
+    211164,
+    211213
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 20179,
+  "progress": {
+    "map": "Maps/Compat/0f39595fc286c914c347.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095383136,
+      "MAIN_INITIALIZED": 1796095410742,
+      "RUN_300_TICKS": 1796095425762
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 245872,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

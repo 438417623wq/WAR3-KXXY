@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(6)HinterlandRaid.w3x",
+  "sha256": "7ae4f8f126d3f3156068358ff2c67d96943fe2a6e5308a8bfa863cfcc3c55f66",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20985,
+    79336,
+    158031,
+    168401,
+    176772,
+    186434,
+    183268,
+    220742,
+    206831,
+    201932,
+    202304,
+    202226
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 14547,
+  "progress": {
+    "map": "Maps/Compat/a7587408872e71c82eb8.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095107096,
+      "MAIN_INITIALIZED": 1796095133614,
+      "RUN_300_TICKS": 1796095148642
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 220742,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

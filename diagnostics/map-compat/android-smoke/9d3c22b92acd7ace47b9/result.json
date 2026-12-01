@@ -1,0 +1,35 @@
+{
+  "map": "Maps/(6)DragonFire.w3m",
+  "sha256": "59368c4b0521a7d15a3cd1301b474856e20132c52926876061cb8eacaf4c6f8d",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21052,
+    101398,
+    184946,
+    192616,
+    202007,
+    217631,
+    214472,
+    244253,
+    248003,
+    230191,
+    230130,
+    230211
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 32168,
+  "progress": {
+    "map": "Maps/Compat/9d3c22b92acd7ace47b9.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090493464,
+      "MAIN_INITIALIZED": 1796090520284,
+      "RUN_300_TICKS": 1796090535296
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 248003,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

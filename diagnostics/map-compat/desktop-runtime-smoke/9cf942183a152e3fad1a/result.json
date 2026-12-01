@@ -1,0 +1,19 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(4)Voidwind Plateau.w3x",
+  "sha256": "781888dfa90e1f4c04eab0940b65541ea289e6adbdfb9f4a333b0003f9b14ced",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(4)Voidwind Plateau.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103541077,
+      "MPQ_OPEN": 1796103541110,
+      "W3I_PARSED": 1796103541111
+    }
+  }
+}

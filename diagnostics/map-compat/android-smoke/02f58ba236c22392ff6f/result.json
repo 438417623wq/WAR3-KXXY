@@ -1,0 +1,35 @@
+{
+  "map": "Maps/(6)DarkForest.w3m",
+  "sha256": "566b98635c695693cc011f6f417ecaa1677acdaf02e6d67962bbb4b9d4c5b967",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21043,
+    91183,
+    181834,
+    191842,
+    201299,
+    210566,
+    225635,
+    231249,
+    270298,
+    237750,
+    237912,
+    237369
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 31052,
+  "progress": {
+    "map": "Maps/Compat/02f58ba236c22392ff6f.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090437191,
+      "MAIN_INITIALIZED": 1796090466295,
+      "RUN_300_TICKS": 1796090481307
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 270298,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(4)Legends.w3m",
+  "sha256": "78ef6dd910f9d20b484105c1652427a4f9a640e257519dfdc1ea35ecfa1d86d8",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(4)Legends.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092157021,
+      "MAIN_INITIALIZED": 1796092171099,
+      "RUN_300_TICKS": 1796092186132
+    }
+  }
+}

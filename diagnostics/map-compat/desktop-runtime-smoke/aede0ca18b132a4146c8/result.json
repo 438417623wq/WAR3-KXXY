@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(4)Frostsabre.w3m",
+  "sha256": "1b198d58a4c211511bd507c5a4a9d97609016b5c20157389717f80c9d5cfcdb0",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(4)Frostsabre.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092060616,
+      "MAIN_INITIALIZED": 1796092073411,
+      "RUN_300_TICKS": 1796092088439
+    }
+  }
+}

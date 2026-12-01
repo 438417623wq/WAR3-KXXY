@@ -1,0 +1,1 @@
+{"maps":707,"metadata_complete":674,"metadata_failed":33,"backend":"storm","failure_stages":{"UNITS":33},"runtime_300_ticks_tested":0,"note":"Metadata parsing only; missing optional WPM/DOO can fail this strict probe. Does not establish gameplay compatibility or desktop/native backend parity."}

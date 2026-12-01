@@ -1,0 +1,18 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/a/4V4无限人口大混战AI变态版.w3x",
+  "sha256": "ee8bf5443fe886a0f7a8c9f64482679a7fe75aa098d4ae481913dd92331380ea",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/a/4V4无限人口大混战AI变态版.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101060143,
+      "MAIN_INITIALIZED": 1796101069831
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/AMAI3.5/(2)Plaguelands.w3x",
+  "sha256": "3d0311af92861288ba8f4d0a299280502665c341fa9150296e7db866b9f14bb4",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 4115,
+  "progress": {
+    "map": "Maps/Compat/9e6552c8166dbba54a41.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796110985641
+    }
+  },
+  "observed_java_alloc_peak_kib": null,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

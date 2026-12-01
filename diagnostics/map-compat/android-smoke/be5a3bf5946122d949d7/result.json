@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(2)AncientIsles.w3x",
+  "sha256": "1c73801e4013cf591a9a3b2f912ae42adf093e84d7b2eaa082994b6f7c498379",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20988,
+    100992,
+    140392,
+    146599,
+    161782,
+    160278,
+    195661,
+    170544,
+    170539,
+    170202,
+    170268
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 28374,
+  "progress": {
+    "map": "Maps/Compat/be5a3bf5946122d949d7.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091697629,
+      "MAIN_INITIALIZED": 1796091720118,
+      "RUN_300_TICKS": 1796091735313
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 195661,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

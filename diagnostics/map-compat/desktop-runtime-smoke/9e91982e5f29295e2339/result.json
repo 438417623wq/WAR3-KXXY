@@ -1,0 +1,18 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/a/魔力宝贝1.7.w3x",
+  "sha256": "4a5919ba386b6bad711fbd1a5297ad4a1d673a3c0e40eb8ec4dc9053e1fb555a",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/a/魔力宝贝1.7.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101277656,
+      "MAIN_INITIALIZED": 1796101300652
+    }
+  }
+}

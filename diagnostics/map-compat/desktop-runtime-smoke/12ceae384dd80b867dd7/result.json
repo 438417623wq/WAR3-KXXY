@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(8)BlastedLands.w3m",
+  "sha256": "42c39d03d5686bff9e4778a133f26a1c1902c6c05f7433c8047277bc9efaf9da",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(8)BlastedLands.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092687399,
+      "MAIN_INITIALIZED": 1796092699749,
+      "RUN_300_TICKS": 1796092714797
+    }
+  }
+}

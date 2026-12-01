@@ -1,0 +1,16 @@
+{
+  "map": "Maps/FrozenThrone/(4)HearthglenHills.w3x",
+  "sha256": "6eb8821229951a12e3aab88ec198e4ba66ddf4c750b13ea68b3d36a0c74e1559",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)HearthglenHills.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796094127586
+    }
+  }
+}

@@ -1,0 +1,56 @@
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'com.etheller.warsmash.engine'
+    compileSdk 35
+    defaultConfig { minSdk 26 }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    sourceSets.main.java.srcDirs = ['build/generated/portable', '../mobile-image/src']
+}
+
+def preparePortable = tasks.register('preparePortable') {
+    inputs.dir('../core/src')
+    outputs.dir('build/generated/portable')
+    doLast {
+        def out = file('build/generated/portable')
+        copy {
+            from '../core/src'
+            into out
+            include '**/*.java'
+            exclude '**/handlers/tga/ImageUtils.java', '**/handlers/tga/TgaFile.java'
+            filter { line -> line.replace('java.awt.image.BufferedImage', 'com.etheller.warsmash.portable.BufferedImage')
+                .replace('javax.imageio.ImageIO', 'com.etheller.warsmash.portable.ImageIO')
+                .replace('java.awt.geom.Point2D', 'com.etheller.warsmash.portable.Point2D')
+                .replace('java.awt.Desktop', 'com.etheller.warsmash.portable.Desktop')
+                .replace('java.util.zip.CRC32C', 'com.etheller.warsmash.portable.CRC32C') }
+            filteringCharset = 'UTF-8'
+        }
+        def util = new File(out, 'com/etheller/warsmash/util/ImageUtils.java')
+        def txt = util.getText('UTF-8').replaceAll('(?m)^import java\\.awt\\..*;\\s*$', '')
+        int start = txt.indexOf('\tpublic static BufferedImage forceBufferedImagesRGB(')
+        int end = txt.indexOf('\n\tprivate ImageUtils()', start)
+        txt = txt.substring(0,start) + '\tpublic static BufferedImage forceBufferedImagesRGB(final BufferedImage in) { return in; }\n' + txt.substring(end)
+        txt = txt.replace('ImageIO.read(stream)', 'com.etheller.warsmash.portable.BlpSourceReader.read(dataSource, path, stream)')
+        util.setText(txt, 'UTF-8')
+        ['BlpTexture', 'BlpGdxTexture'].each { name ->
+            def texture = new File(out, 'com/etheller/warsmash/viewer5/handlers/blp/' + name + '.java')
+            texture.setText(texture.getText('UTF-8').replace('ImageIO.read(src)', 'com.etheller.warsmash.portable.BlpSourceReader.read(this.viewer.dataSource, this.fetchUrl, src)'), 'UTF-8')
+        }
+        def rawTexture = new File(out, 'com/etheller/warsmash/viewer5/RawOpenGLTextureResource.java')
+        rawTexture.setText(rawTexture.getText('UTF-8').replace('final int imageWidth = image.getWidth();', 'com.etheller.warsmash.portable.TextureDiagnostics.dump(this.fetchUrl, image);\nfinal int imageWidth = image.getWidth();'), 'UTF-8')
+        def fonts = new File(out, 'com/etheller/warsmash/parsers/fdf/DynamicFontGeneratorHolder.java')
+        fonts.setText(fonts.getText('UTF-8').replaceAll('new FontGeneratorHolder\\(\\s*new FreeTypeFontGenerator\\(new DataSourceFileHandle\\(this.dataSource, fontName\\)\\)\\)', 'com.etheller.warsmash.portable.MobileFontPool.acquire(new DataSourceFileHandle(this.dataSource, fontName))').replace('generator.dispose();', 'com.etheller.warsmash.portable.MobileFontPool.release(generator);'), 'UTF-8')
+    }
+}
+tasks.named('preBuild').configure { dependsOn preparePortable }
+dependencies {
+    api project(':shared')
+    api project(':fdfparser')
+    api project(':jassparser')
+    api 'com.badlogicgames.gdx:gdx:1.12.1'
+    api 'com.badlogicgames.gdx:gdx-box2d:1.12.1'
+    api 'com.badlogicgames.gdx:gdx-freetype:1.12.1'
+    api 'com.google.guava:guava:23.5-android'
+    api 'org.apache.commons:commons-compress:1.20'
+    api files('../jars/gson-2.10.jar')
+}

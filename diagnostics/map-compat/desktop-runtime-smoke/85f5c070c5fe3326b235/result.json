@@ -1,0 +1,19 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(6)RiceFields.w3x",
+  "sha256": "4c79d2dbb145698cd1edef2f7e87927cbde2bd97abf08eb4d1e5553f73ae5604",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(6)RiceFields.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103675172,
+      "MPQ_OPEN": 1796103675293,
+      "W3I_PARSED": 1796103675295
+    }
+  }
+}

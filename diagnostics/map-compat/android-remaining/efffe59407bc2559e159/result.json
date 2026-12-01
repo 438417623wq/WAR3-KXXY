@@ -1,0 +1,36 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Campaign/Prologue02.w3m",
+  "sha256": "5984a21bf8ed5a43d7e0539d7241a2afa1f44c99172396f8a7877f4800199341",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21116,
+    77228,
+    146648,
+    158284,
+    163583,
+    174494,
+    173061,
+    178464,
+    175937,
+    185722,
+    184737,
+    185279
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 32489,
+  "progress": {
+    "map": "Maps/Compat/efffe59407bc2559e159.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796102374125,
+      "MAIN_INITIALIZED": 1796102402301,
+      "RUN_300_TICKS": 1796102417314
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 185722,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

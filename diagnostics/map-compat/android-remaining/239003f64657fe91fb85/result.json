@@ -1,0 +1,12 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/AMAI3.5/(2)CircleIsland.w3x",
+  "sha256": "747b65c61aac8ebe2c5bc591f9927d85fc12050869a0e211a6269d1f21e66bab",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "observed_java_alloc_peak_kib": null,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

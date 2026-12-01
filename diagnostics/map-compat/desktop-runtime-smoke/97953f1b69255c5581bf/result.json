@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(4)TempleField.w3x",
+  "sha256": "e99a42ac80c68fbf63fbbec37c62721f3017456489ffb03f29df2e69e0f086bc",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(4)TempleField.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796102311675
+    }
+  }
+}

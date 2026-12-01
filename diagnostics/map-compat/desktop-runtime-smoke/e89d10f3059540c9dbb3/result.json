@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)Whirlwind.w3x",
+  "sha256": "f5e3bc7aad27233e1d8e23bc4d453c9c19099b242fb80e45cf1398b5c4346269",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)Whirlwind.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796098252309,
+      "MAIN_INITIALIZED": 1796098265455,
+      "RUN_300_TICKS": 1796098280512
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(2)ShrineOfTheAncients.w3x",
+  "sha256": "03a6e4004f617cf897e07dec82d1e86ca24536ce001990a431ad15977e335727",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20995,
+    97891,
+    148575,
+    165958,
+    162549,
+    189437,
+    178550,
+    178576,
+    178960,
+    179025
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 12235,
+  "progress": {
+    "map": "Maps/Compat/ab630480b5ed5f4f7bec.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092330557,
+      "MAIN_INITIALIZED": 1796092349982,
+      "RUN_300_TICKS": 1796092365013
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 189437,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

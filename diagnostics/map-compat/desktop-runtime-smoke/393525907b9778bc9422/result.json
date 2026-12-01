@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(4)Dusknoll Wall.w3x",
+  "sha256": "8289d20f08ea97da92aca134beda3c517fee4e4cb2784ae135d02b1f3cea823e",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(4)Dusknoll Wall.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796102093535
+    }
+  }
+}

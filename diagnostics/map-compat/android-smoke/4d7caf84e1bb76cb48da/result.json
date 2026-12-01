@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(2)SecretValley.w3x",
+  "sha256": "121b9caa65d29e32d5d2463528e21a457772d1c7054eb4c057f392df52c30b6d",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20980,
+    76844,
+    158633,
+    166860,
+    178604,
+    194737,
+    190736,
+    228421,
+    199580,
+    199398,
+    199591,
+    199401
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 11105,
+  "progress": {
+    "map": "Maps/Compat/4d7caf84e1bb76cb48da.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092274213,
+      "MAIN_INITIALIZED": 1796092300807,
+      "RUN_300_TICKS": 1796092315809
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 228421,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

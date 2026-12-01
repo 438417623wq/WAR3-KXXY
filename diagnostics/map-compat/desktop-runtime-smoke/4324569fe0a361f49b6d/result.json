@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(6)SilverpineForest.w3x",
+  "sha256": "3190aa884268c5dae233ac17f6f42313385a048036ec4d24a25d9b18a302cd19",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)SilverpineForest.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105421782,
+      "MPQ_OPEN": 1796105421814,
+      "W3I_PARSED": 1796105421815,
+      "CONFIG_ENTRY_RETURNED": 1796105422129,
+      "W3E_PARSED": 1796105423159,
+      "WPM_PARSED": 1796105423232,
+      "OBJECT_DATA_PARSED": 1796105424481,
+      "DOO_PARSED": 1796105424845,
+      "MAIN_INITIALIZED": 1796105441180,
+      "RUN_300_TICKS": 1796105456207
+    }
+  }
+}

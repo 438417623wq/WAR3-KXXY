@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(6)HavenOfTheDamned.w3x",
+  "sha256": "d5b4b8ff3d02ffb58c9107c3dcf2df73a70d234b1c7cdc23939a179b17f0f016",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20929,
+    70696,
+    180601,
+    189379,
+    203359,
+    201253,
+    219990,
+    251220,
+    221186,
+    221228,
+    220999
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 11814,
+  "progress": {
+    "map": "Maps/Compat/59f94dada9beb1b06a39.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094999131,
+      "MAIN_INITIALIZED": 1796095023014,
+      "RUN_300_TICKS": 1796095038054
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 251220,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

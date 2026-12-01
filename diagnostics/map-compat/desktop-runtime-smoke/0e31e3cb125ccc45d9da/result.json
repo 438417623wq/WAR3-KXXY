@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)TirisfalGlades.w3x",
+  "sha256": "5c8104190ac5a1e80d28765cad6b25ed369028e5161fc1435f1ddc18448c25d6",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)TirisfalGlades.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093576269,
+      "MAIN_INITIALIZED": 1796093586690,
+      "RUN_300_TICKS": 1796093601713
+    }
+  }
+}

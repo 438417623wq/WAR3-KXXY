@@ -1,0 +1,1 @@
+ui\Glues\BattleNet\BattlenetLoginGlue\Battlenet-Login-RightDoor05.blp

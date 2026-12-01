@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(4)Adrenaline.w3m",
+  "sha256": "ae35675dde01f754f316842ec4f03827dcf75ee6d97e4a19b10db1f32f04d09c",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(4)Adrenaline.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091905496,
+      "MAIN_INITIALIZED": 1796091915265,
+      "RUN_300_TICKS": 1796091930308
+    }
+  }
+}

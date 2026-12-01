@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(6)RollingHills.w3x",
+  "sha256": "1209aa1239b4dba8cc9a27e0f9769f20412ce0b30e4c1d26cf5b707cfccfeba1",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20885,
+    56019,
+    177787,
+    186286,
+    194048,
+    201664,
+    213143,
+    224612,
+    257485,
+    221276,
+    221132,
+    221326
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 22634,
+  "progress": {
+    "map": "Maps/Compat/976617c0c8649d322245.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095496493,
+      "MAIN_INITIALIZED": 1796095526241,
+      "RUN_300_TICKS": 1796095541251
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 257485,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

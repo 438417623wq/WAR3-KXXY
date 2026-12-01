@@ -1,0 +1,28 @@
+{
+  "map": "Maps/Scenario/(4)WarChasers.w3m",
+  "sha256": "2e20cc37f939bac5341520d6d1d10bf30dfbd57ac25c0b0a949d80d100b401c6",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21006,
+    54978,
+    191492,
+    189513,
+    203739,
+    208933,
+    245863
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 19255,
+  "progress": {
+    "map": "Maps/Compat/1f13b26f66afb17c159b.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796098153710,
+      "MAIN_INITIALIZED": 1796098169764
+    }
+  },
+  "observed_java_alloc_peak_kib": 245863,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

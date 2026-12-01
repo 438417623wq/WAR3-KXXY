@@ -1,0 +1,34 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/AMAI3.5/(2)NorthernIsles.w3x",
+  "sha256": "93d79eb4f491b1326edc227ad28056f2f3048e87152609e1704a8e5a475330a9",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    20857,
+    20852,
+    20852,
+    20852,
+    20852,
+    20852,
+    20852,
+    20852,
+    20852,
+    20852,
+    20852,
+    20852,
+    20852
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 3061,
+  "progress": {
+    "map": "Maps/Compat/5a6e594ba7699302bfe4.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796110925724
+    }
+  },
+  "observed_java_alloc_peak_kib": 20857,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

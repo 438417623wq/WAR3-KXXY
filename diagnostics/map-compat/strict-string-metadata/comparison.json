@@ -1,0 +1,5 @@
+{
+  "maps": 707,
+  "stage_changes": [],
+  "note": "Isolated parser regression, not gameplay validation"
+}

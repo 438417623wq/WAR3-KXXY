@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(8)SpiderFalls.w3x",
+  "sha256": "298115f6ee95dcb09403429046ba56e4c86676e8b66ec684f3da469e36def66e",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20997,
+    55672,
+    181712,
+    189516,
+    197994,
+    206795,
+    218207,
+    233286,
+    276022,
+    242645,
+    243129,
+    242680
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 7023,
+  "progress": {
+    "map": "Maps/Compat/9cf33f74ca31aa1ec32d.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097579978,
+      "MAIN_INITIALIZED": 1796097609427,
+      "RUN_300_TICKS": 1796097624427
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 276022,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

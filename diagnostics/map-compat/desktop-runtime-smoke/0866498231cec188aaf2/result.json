@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)TerenasStand.w3x",
+  "sha256": "3a5c888fe252879bc9336a4f29827e310506c32c3eaa4b9009e23337b7ec6e12",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)TerenasStand.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093515908,
+      "MAIN_INITIALIZED": 1796093526309,
+      "RUN_300_TICKS": 1796093541327
+    }
+  }
+}

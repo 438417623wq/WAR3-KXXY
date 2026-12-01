@@ -1,0 +1,24 @@
+{
+  "maps": 707,
+  "desktop_stages": {
+    "METADATA_COMPLETE": 674,
+    "METADATA_FAILED:UNITS": 32,
+    "METADATA_FAILED:W3I": 1
+  },
+  "android_stages": {
+    "RUN_300_TICKS": 58,
+    "PENDING": 649
+  },
+  "desktop_runtime_stages": {
+    "RUN_300_TICKS": 22,
+    "PENDING": 685
+  },
+  "desktop_cleanup": {
+    "UNRECORDED": 1,
+    "TIMEOUT": 1,
+    "EXITED": 20,
+    "NOT_CHECKED": 685
+  },
+  "both_300_tick_milestones": 22,
+  "note": "Separate metadata and runtime milestones; no percentage of full compatibility claimed. Desktop stages reflect the supplied metadata baseline backend; native Storm baseline and backend comparison are recorded separately."
+}

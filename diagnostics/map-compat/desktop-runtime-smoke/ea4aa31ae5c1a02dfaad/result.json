@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)Predators.w3x",
+  "sha256": "b7f7f65eac0e1ee02b8db1241f7bc5bf9264e067953840d497e8c0a484f1c6e1",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)Predators.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094343233,
+      "MAIN_INITIALIZED": 1796094356433,
+      "RUN_300_TICKS": 1796094371484
+    }
+  }
+}

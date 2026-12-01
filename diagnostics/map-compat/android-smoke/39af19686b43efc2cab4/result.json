@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(6)SavageStorm.w3x",
+  "sha256": "73d927825b23f4605ff7691da674aa0fbba124d21562ff70b839de8bf482a6d2",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20993,
+    59165,
+    181850,
+    191572,
+    198028,
+    211868,
+    212177,
+    225776,
+    267371,
+    238112,
+    238994,
+    239044
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 24778,
+  "progress": {
+    "map": "Maps/Compat/39af19686b43efc2cab4.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095610644,
+      "MAIN_INITIALIZED": 1796095638715,
+      "RUN_300_TICKS": 1796095653753
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 267371,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

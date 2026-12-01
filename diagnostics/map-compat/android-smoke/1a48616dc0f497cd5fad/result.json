@@ -1,0 +1,33 @@
+{
+  "map": "Maps/(4)DragonMountain.w3m",
+  "sha256": "ffa722fb61bfd5c29187c241c82c87bac202cb2ca91f2cdd09b1db4127e65e75",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20878,
+    155812,
+    172663,
+    175931,
+    206789,
+    182333,
+    182381,
+    182399,
+    182431,
+    182415
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 18201,
+  "progress": {
+    "map": "Maps/Compat/1a48616dc0f497cd5fad.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089888472,
+      "MAIN_INITIALIZED": 1796089905103,
+      "RUN_300_TICKS": 1796089920143
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 206789,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

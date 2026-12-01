@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(4)Goldshire.w3x",
+  "sha256": "86a56a0c4f8758ccab05d59b00aa5cb0fd0dbf947ee0368e65ad7ecae56753cd",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20925,
+    82531,
+    159661,
+    166033,
+    175233,
+    183106,
+    187053,
+    207780,
+    239833,
+    208710,
+    208824,
+    209128
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 32258,
+  "progress": {
+    "map": "Maps/Compat/7e8a97afbe83692e6b5e.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093287042,
+      "MAIN_INITIALIZED": 1796093316569,
+      "RUN_300_TICKS": 1796093331602
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 239833,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

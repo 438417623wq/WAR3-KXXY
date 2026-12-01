@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(9)RoundVillage.w3x",
+  "sha256": "1e3a56f8de7164fcb2d19bb43c85adc51900cf72011eab0e9eedf4ded1b1cb49",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(9)RoundVillage.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796113376315,
+      "MPQ_OPEN": 1796113376315,
+      "W3I_PARSED": 1796113376315,
+      "CONFIG_ENTRY_RETURNED": 1796113376545,
+      "W3E_PARSED": 1796113377489,
+      "WPM_PARSED": 1796113377571,
+      "OBJECT_DATA_PARSED": 1796113378805,
+      "DOO_PARSED": 1796113379119,
+      "MAIN_INITIALIZED": 1796113393620,
+      "RUN_300_TICKS": 1796113408653
+    }
+  }
+}

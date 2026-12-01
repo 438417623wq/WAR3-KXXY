@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(8)Deathknell.w3x",
+  "sha256": "d0438f0efa68d25b6f45187f073da9a62fb686080f14c60271ba89708d6d5656",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20998,
+    54448,
+    181491,
+    188561,
+    196230,
+    205560,
+    221052,
+    218571,
+    269759,
+    242951,
+    236151,
+    235925,
+    235865
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 14886,
+  "progress": {
+    "map": "Maps/Compat/636f2a6485f1ab54b349.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796096519694,
+      "MAIN_INITIALIZED": 1796096550815,
+      "RUN_300_TICKS": 1796096565812
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 269759,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

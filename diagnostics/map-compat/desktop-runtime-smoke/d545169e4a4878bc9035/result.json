@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)TheTwoRivers.w3x",
+  "sha256": "1fb49a6787ce29387cdaae88d12232c3c1e49f535a858d99cbeec9c8fdcf6030",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)TheTwoRivers.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093545679,
+      "MAIN_INITIALIZED": 1796093556853,
+      "RUN_300_TICKS": 1796093571860
+    }
+  }
+}

@@ -1,0 +1,1 @@
+ui\Glues\BattleNet\BattlenetChatGlue\Expansion\CenterPanel02-Expansion.blp

@@ -1,0 +1,19 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Campaign/Undead06.w3m",
+  "sha256": "8da4d18bf97cdf112b7316a38eb692c7aa7ce643c8df7f5ee9cb8a5e5c1562e9",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Campaign/Undead06.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796100814201,
+      "MAIN_INITIALIZED": 1796100826621,
+      "RUN_300_TICKS": 1796100841656
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "map": "Maps/(5)TheGlaive.w3m",
+  "sha256": "c60ffda5e697fe5fe3d3010ffd84c84aa97725d515d000eee48b544cdc2cf12a",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21043,
+    131543,
+    162574,
+    182857,
+    180785,
+    216452,
+    199989,
+    198625,
+    198288,
+    198304
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 29848,
+  "progress": {
+    "map": "Maps/Compat/71bc55fc4c07876388fd.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090390400,
+      "MAIN_INITIALIZED": 1796090409254,
+      "RUN_300_TICKS": 1796090424246
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 216452,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(8)TheCrossroads.w3x",
+  "sha256": "f07cac721c37e8500d98c7dc6b089929fac7056c95d0d78bf74b1aa66ee296dc",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)TheCrossroads.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796106655950,
+      "MPQ_OPEN": 1796106655957,
+      "W3I_PARSED": 1796106655958,
+      "CONFIG_ENTRY_RETURNED": 1796106656184,
+      "W3E_PARSED": 1796106657129,
+      "WPM_PARSED": 1796106657201,
+      "OBJECT_DATA_PARSED": 1796106658535,
+      "DOO_PARSED": 1796106658832,
+      "MAIN_INITIALIZED": 1796106671545,
+      "RUN_300_TICKS": 1796106686586
+    }
+  }
+}

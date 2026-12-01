@@ -1,0 +1,32 @@
+{
+  "map": "Maps/(4)Borderlands.w3m",
+  "sha256": "d932829f0b2206213ba8f29f4e289ecb094cf134f4a5ebe598086ccffcec5b50",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20921,
+    142292,
+    152255,
+    167061,
+    177713,
+    169759,
+    169738,
+    169786,
+    169820
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 15820,
+  "progress": {
+    "map": "Maps/Compat/97e2402146a1286ce293.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089816646,
+      "MAIN_INITIALIZED": 1796089832096,
+      "RUN_300_TICKS": 1796089847120
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 177713,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,17 @@
+{
+  "map": "Maps/Campaign/Human04.w3m",
+  "sha256": "afc77e6afa632ea23f3f74dc85c7ced1b57aea11017aa09c613b4d106a9ddd1c",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Campaign/Human04.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796099079133,
+      "MAIN_INITIALIZED": 1796099091275
+    }
+  }
+}

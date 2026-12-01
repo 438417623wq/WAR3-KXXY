@@ -1,0 +1,2 @@
+{"map": "Maps/FrozenThrone/Campaign/OrcX02_03.w3x", "status": "CRASH", "reason": "Exception in thread", "first_error": "Exception in thread \"LWJGL Application\" java.lang.NullPointerException: Cannot invoke \"java.util.Collection.iterator()\" because \"c\" is null", "seconds": 27.7}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX07c.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 35.3}

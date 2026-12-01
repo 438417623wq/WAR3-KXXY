@@ -1,0 +1,31 @@
+# Font atlas ownership and completed-run failure audit
+
+2026-12-01. Source-only change while two runtime batches own compiled classes/devices.
+
+## Cached font disposal
+
+FontGeneratorHolder.dispose previously only called FreeTypeFontGenerator.dispose; cached incrementalBitmapFonts neverdisposed. Thosefonts own atlas/glyphpacker resources, so closing theface alone is incomplete.
+
+Now disposal:
+- idempotent guard;
+- identitydeduplicate sizecachefonts,disposeeachbeforeface;
+- clearcacheandcloseface infinally;
+- rejectgenerateFontafterdispose.
+
+Android MobileFontPool already referencecounts eachholder; thischange runs onlywhenlastownerreleases,notwhileretainedmenu stillsharesface. Desktopholdersnosharing perUIshouldreleaseatlasesonmapexit. Exactcontributionto6.4MiBcyclegrowthunknownuntilfreshcycleprobe.
+
+StandaloneFontOwnershipTest loadsactualFreeTypefacefromWindowsArialfont, injectsnonGLfakeBitmapFontsintocache,verifiesduplicatedfontcachedat2sizesdisposedonce,secondfontdisposedonce,cachecleared,repeatedholderdisposeandpostdisposegenerationrejected. PASS. Itvalidatesownershipcodeandnativefaceclose,notdriveratlasdeletionorAndroidcyclepeak.
+
+NoGradlebuild/APKinstallthisround; testoutputs tests/font-classes only. PendingWTS/tooltipandfontchangesnotinrunningbatchversion.
+
+## Failure audit
+
+Newtests/audit_runtime_failures.py readscompletedimmutablepermapresult.jsonfilesandextractslastfatal/exceptionlinesfromactualPIDlog,recordsmaphash/buildID/evidencepaths. Doesnotmutatedeviceorassumeexceptionrootcause.
+
+SnapshotAndroidremaining11complete:5RUN3006PROCESS_EXITED,allbuild136987edfa3517bdbec277b6311ce8b81396f8ae3e99e34d0be5ab88a9d62b60. Snapshotdesktop123complete111RUN30012EXITWITHOUT. Thesearepartial,notdenominatorforfullcompatibility.
+
+EarlycampaignfailuresincludeJASSnullunit/trigger,StormLibreaderror1004andmissingscript/assets. DoNOTpaper overnullsimulationobjects toclaimcampaignsupport; missingobjectcreationmustbetraced. Fullcohortcontinuing. Auditoutputsdiagnostics/map-compat/android-remaining-audit.jsonanddesktop-runtime-audit.json. Allresultsremainavailableforlaterclassification.
+
+## Next
+
+Collectfullbatchesorcoordinatedpausebeforefullbuild,runfresh10cyclewithfontfixandprobeexit0,thenAndroid10cycleswithpeak/nativeGPUobservability. Need full707matrix/currentversionstandardretest95%,actualaudio/GPUcapture/externalstorage/version2 acceptance. No release yet.

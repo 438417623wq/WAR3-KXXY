@@ -1,0 +1,25 @@
+{
+  "map": "Maps/FrozenThrone/Scenario/(10)ExtremeCandyWar2004.w3x",
+  "sha256": "16f2269c2df5d260b28274da059de0e03fe201cebffbc813c7bb0fc72980cc66",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21132,
+    130465,
+    186548,
+    192427,
+    201714
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 12584,
+  "progress": {
+    "map": "Maps/Compat/0944059d14716342549e.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796097814782
+    }
+  },
+  "observed_java_alloc_peak_kib": 201714,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

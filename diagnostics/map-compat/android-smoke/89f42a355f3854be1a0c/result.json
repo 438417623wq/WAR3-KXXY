@@ -1,0 +1,32 @@
+{
+  "map": "Maps/(6)SwampOfSorrows.w3m",
+  "sha256": "27a34eda0340ffe533b91b64af842b00b40a4eb4800ce1175ed4856648b0a953",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    24061,
+    163126,
+    191746,
+    213013,
+    227362,
+    263301,
+    231314,
+    230933,
+    231704
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 10450,
+  "progress": {
+    "map": "Maps/Compat/89f42a355f3854be1a0c.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090813782,
+      "MAIN_INITIALIZED": 1796090833297,
+      "RUN_300_TICKS": 1796090848285
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 263301,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

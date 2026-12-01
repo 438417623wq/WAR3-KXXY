@@ -1,0 +1,30 @@
+{
+  "build_id": "136987edfa3517bdbec277b6311ce8b81396f8ae3e99e34d0be5ab88a9d62b60",
+  "map": "Maps/Campaign/NightElf02.w3m",
+  "sha256": "a5a366b605747a62dc13de3da0b5e9e366bdb0f2b69aeba173e5e65993130686",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    29620,
+    153401,
+    152386,
+    159250,
+    168175,
+    165461,
+    190745,
+    205725
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 18979,
+  "progress": {
+    "map": "Maps/Compat/d62614d22b218de21373.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796099597656,
+      "MAIN_INITIALIZED": 1796099621843
+    }
+  },
+  "observed_java_alloc_peak_kib": 205725,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

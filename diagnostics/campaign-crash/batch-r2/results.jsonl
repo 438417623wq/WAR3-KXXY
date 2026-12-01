@@ -1,0 +1,53 @@
+{"map": "Maps/FrozenThrone/Campaign/HumanX01.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 43.7}
+{"map": "Maps/FrozenThrone/Campaign/HumanX02.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 47.2}
+{"map": "Maps/FrozenThrone/Campaign/HumanX03.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 37.5}
+{"map": "Maps/FrozenThrone/Campaign/HumanX03Interlude.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 34.5}
+{"map": "Maps/FrozenThrone/Campaign/HumanX03Secret.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 34.9}
+{"map": "Maps/FrozenThrone/Campaign/HumanX04.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 36.6}
+{"map": "Maps/FrozenThrone/Campaign/HumanX04Interlude.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 37.6}
+{"map": "Maps/FrozenThrone/Campaign/HumanX05.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 40.2}
+{"map": "Maps/FrozenThrone/Campaign/HumanX06.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 40.5}
+{"map": "Maps/FrozenThrone/Campaign/HumanX06Finale.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 37.7}
+{"map": "Maps/FrozenThrone/Campaign/NightElfX01.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 44.3}
+{"map": "Maps/FrozenThrone/Campaign/NightElfX02.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 44.7}
+{"map": "Maps/FrozenThrone/Campaign/NightElfX03.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 40.3}
+{"map": "Maps/FrozenThrone/Campaign/NightElfX04.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 40.0}
+{"map": "Maps/FrozenThrone/Campaign/NightElfX04Interlude.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 36.2}
+{"map": "Maps/FrozenThrone/Campaign/NightElfX05.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 39.4}
+{"map": "Maps/FrozenThrone/Campaign/NightElfX06.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 42.6}
+{"map": "Maps/FrozenThrone/Campaign/NightElfX06Interlude.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 37.0}
+{"map": "Maps/FrozenThrone/Campaign/NightElfX07.w3x", "status": "CRASH", "reason": "Exception in thread", "first_error": "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception | Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during Trigger action execute", "seconds": 32.2}
+{"map": "Maps/FrozenThrone/Campaign/NightElfX08.w3x", "status": "CRASH", "reason": "Exception in thread", "first_error": "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception | Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during Trigger action execute", "seconds": 32.3}
+{"map": "Maps/FrozenThrone/Campaign/NightElfX08Finale.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 36.3}
+{"map": "Maps/FrozenThrone/Campaign/OrcX01.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 42.8}
+{"map": "Maps/FrozenThrone/Campaign/OrcX01_02.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 36.0}
+{"map": "Maps/FrozenThrone/Campaign/OrcX01_03.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 37.3}
+{"map": "Maps/FrozenThrone/Campaign/OrcX01_04.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 37.8}
+{"map": "Maps/FrozenThrone/Campaign/OrcX01_05.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 36.4}
+{"map": "Maps/FrozenThrone/Campaign/OrcX02.w3x", "status": "CRASH", "reason": "Exception in thread", "first_error": "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception | Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during Trigger action execute", "seconds": 29.4}
+{"map": "Maps/FrozenThrone/Campaign/OrcX02_02.w3x", "status": "CRASH", "reason": "Exception in thread", "first_error": "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception | Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during Trigger action execute", "seconds": 29.6}
+{"map": "Maps/FrozenThrone/Campaign/OrcX02_03.w3x", "status": "CRASH", "reason": "Exception in thread", "first_error": "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception | Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during Trigger action execute", "seconds": 30.4}
+{"map": "Maps/FrozenThrone/Campaign/OrcX02_04.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 37.4}
+{"map": "Maps/FrozenThrone/Campaign/OrcX02_05.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 37.7}
+{"map": "Maps/FrozenThrone/Campaign/OrcX02_06.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 38.0}
+{"map": "Maps/FrozenThrone/Campaign/OrcX02_07.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 34.7}
+{"map": "Maps/FrozenThrone/Campaign/OrcX02_08.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 35.6}
+{"map": "Maps/FrozenThrone/Campaign/OrcX02_09.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 38.9}
+{"map": "Maps/FrozenThrone/Campaign/OrcX02_10.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 40.0}
+{"map": "Maps/FrozenThrone/Campaign/OrcX03a.w3x", "status": "CRASH", "reason": "Exception in thread", "first_error": "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception | Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during Trigger action execute", "seconds": 28.1}
+{"map": "Maps/FrozenThrone/Campaign/OrcX03b.w3x", "status": "CRASH", "reason": "Exception in thread", "first_error": "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception | Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during Trigger action execute", "seconds": 29.8}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX01.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 52.8}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX01Interlude.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 42.3}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX02.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 39.5}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX02Interlude.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 35.9}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX03.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 41.8}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX04.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 36.8}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX05.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 39.4}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX06.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 39.7}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX07Interlude.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 34.5}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX07a.w3x", "status": "CRASH", "reason": "Exception in thread", "first_error": "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception during Trigger action execute | Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception", "seconds": 22.7}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX07b.w3x", "status": "CRASH", "reason": "Exception in thread", "first_error": "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: Exception during Trigger action execute | Caused by: com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception", "seconds": 21.2}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX07c.w3x", "status": "CRASH", "reason": "Exception in thread", "first_error": "Exception in thread \"LWJGL Application\" com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception | Caused by: com.etheller.interpreter.ast.debug.JassException: Exception during Trigger action execute", "seconds": 20.2}
+{"map": "Maps/FrozenThrone/Campaign/UndeadX08.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 39.7}
+{"map": "Maps/FrozenThrone/Campaign/War3XBonusCredits.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 33.5}
+{"map": "Maps/FrozenThrone/Campaign/War3XRegularCreditsIce.w3x", "status": "PASS", "reason": "reached snapshot 300", "first_error": "", "seconds": 33.0}

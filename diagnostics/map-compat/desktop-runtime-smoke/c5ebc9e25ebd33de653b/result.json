@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)Venetia.w3x",
+  "sha256": "4f7ea2308234abd96018d5ccda203a574c81f5e4ddffc8a7a8e3fb784ff09625",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)Venetia.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796098191793,
+      "MAIN_INITIALIZED": 1796098202507,
+      "RUN_300_TICKS": 1796098217584
+    }
+  }
+}

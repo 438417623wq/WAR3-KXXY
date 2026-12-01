@@ -1,0 +1,19 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(8)BlastedLands.w3m",
+  "sha256": "2d94947bd0c4c19e1344c74c15de41942ff392afb196293ad4ec22df1e255735",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(8)BlastedLands.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103780799,
+      "MPQ_OPEN": 1796103780839,
+      "W3I_PARSED": 1796103780841
+    }
+  }
+}

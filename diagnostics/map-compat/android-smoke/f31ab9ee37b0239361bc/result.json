@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(6)Everfrost.w3x",
+  "sha256": "7ed8b540e423a40df0cf852dfb0336d189aef574b12a50e1a3466a62192bf14e",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20950,
+    69814,
+    167683,
+    177240,
+    185883,
+    193557,
+    207720,
+    204719,
+    248055,
+    227579,
+    222754,
+    223121,
+    223428
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 8926,
+  "progress": {
+    "map": "Maps/Compat/f31ab9ee37b0239361bc.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094872749,
+      "MAIN_INITIALIZED": 1796094903878,
+      "RUN_300_TICKS": 1796094919214
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 248055,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

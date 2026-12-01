@@ -1,0 +1,17 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/AMAI3.5/(2)RightTriangleIsland.w3x",
+  "sha256": "9c664d53af54211936352b4af5040aa9b5ce3acfec81c24656088a0f4b1e6de0",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    8560,
+    16675,
+    24885
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 5260,
+  "observed_java_alloc_peak_kib": 24885,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

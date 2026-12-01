@@ -1,0 +1,3 @@
+known_candidates=17130
+resolved_read_ok=408
+read_errors=0

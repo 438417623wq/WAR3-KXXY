@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/Scenario/(8)AzureTowerDefense.w3x",
+  "sha256": "f7d9fd63a61fd7ec935f1eb43e6b3d6639a580ca68f290a4af4128c8c178a330",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21036,
+    53752,
+    218759,
+    221679,
+    229794,
+    239303,
+    240414,
+    242416,
+    242164,
+    242339,
+    242789,
+    243157
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 17879,
+  "progress": {
+    "map": "Maps/Compat/3c1aa91f222946f9df4d.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796098042258,
+      "MAIN_INITIALIZED": 1796098071781,
+      "RUN_300_TICKS": 1796098086783
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 243157,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

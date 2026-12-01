@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)Deathrose.w3x",
+  "sha256": "50f939a3a124e82a6ba3c59abc7db2730e09b99de772914115c1a916a8435a0b",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)Deathrose.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093830950,
+      "MAIN_INITIALIZED": 1796093849382,
+      "RUN_300_TICKS": 1796093864445
+    }
+  }
+}

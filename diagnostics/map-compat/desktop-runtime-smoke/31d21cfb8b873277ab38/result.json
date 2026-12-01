@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(4)MysticIsles.w3m",
+  "sha256": "d30b8a4a3804b8f718eb57c6f06388590eda9176151ef674b94d7187e87d1f08",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(4)MysticIsles.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092225397,
+      "MAIN_INITIALIZED": 1796092237531,
+      "RUN_300_TICKS": 1796092252573
+    }
+  }
+}

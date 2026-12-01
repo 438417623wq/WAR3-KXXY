@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(2)TheTwoRivers.w3x",
+  "sha256": "1fb49a6787ce29387cdaae88d12232c3c1e49f535a858d99cbeec9c8fdcf6030",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20995,
+    89175,
+    140702,
+    147680,
+    151362,
+    164885,
+    158445,
+    158373,
+    158390,
+    158505,
+    158536
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 14048,
+  "progress": {
+    "map": "Maps/Compat/d545169e4a4878bc9035.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092424667,
+      "MAIN_INITIALIZED": 1796092445666,
+      "RUN_300_TICKS": 1796092460689
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 164885,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

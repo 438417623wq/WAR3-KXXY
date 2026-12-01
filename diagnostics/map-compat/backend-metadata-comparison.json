@@ -1,0 +1,40 @@
+{
+  "maps": 707,
+  "different_stage_outcomes": 1,
+  "differences": [
+    {
+      "map": "Maps/Download/Dota AI/DotA AI 6.88Alpha E.w3x",
+      "java": {
+        "map": "Maps/Download/Dota AI/DotA AI 6.88Alpha E.w3x",
+        "backend": "java",
+        "lastStage": "MPQ_OPEN",
+        "failedStage": "W3I",
+        "error": "java.lang.NullPointerException: Cannot invoke \"mpq.HashTable.lookupBlock(mpq.HashLookup)\" because \"this.hashTable\" is null",
+        "elapsedMillis": 18,
+        "metadataComplete": false,
+        "passedStages": [
+          "MPQ_OPEN"
+        ]
+      },
+      "storm": {
+        "map": "Maps/Download/Dota AI/DotA AI 6.88Alpha E.w3x",
+        "backend": "storm",
+        "lastStage": "DOO",
+        "failedStage": "UNITS",
+        "error": "java.io.IOException: Map has no war3mapUnits.doo; strict metadata probe cannot parse units (not proof of map protection)",
+        "elapsedMillis": 83,
+        "metadataComplete": false,
+        "passedStages": [
+          "MPQ_OPEN",
+          "W3I",
+          "W3E",
+          "WPM",
+          "DOO"
+        ]
+      }
+    }
+  ],
+  "java_metadata_complete": 674,
+  "storm_metadata_complete": 674,
+  "note": "Stage parity only. Parsed values not byte-compared and neither baseline renders or executes JASS."
+}

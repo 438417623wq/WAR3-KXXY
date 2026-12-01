@@ -1,0 +1,19 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(8)royalgardens_s2_v1.2.w3x",
+  "sha256": "3cef9acdb49592efc5f98dc33fc79659cd8d0d609622a007ec910f4cc36db7ae",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(8)royalgardens_s2_v1.2.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796104009982,
+      "MPQ_OPEN": 1796104010019,
+      "W3I_PARSED": 1796104010020
+    }
+  }
+}

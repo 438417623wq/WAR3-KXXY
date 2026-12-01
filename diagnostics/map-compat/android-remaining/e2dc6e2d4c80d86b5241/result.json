@@ -1,0 +1,26 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Campaign/WarCraftIIICredits.w3m",
+  "sha256": "556fd1b2a784cc304a9352daadf0bf3a5f1b118bebd0eff9b1691cb82829070d",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21118,
+    103653,
+    126059,
+    123703
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 20808,
+  "progress": {
+    "map": "Maps/Compat/e2dc6e2d4c80d86b5241.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796102921719,
+      "MAIN_INITIALIZED": 1796102936140
+    }
+  },
+  "observed_java_alloc_peak_kib": 126059,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

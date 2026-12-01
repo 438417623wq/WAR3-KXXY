@@ -1,0 +1,20 @@
+# Desktop ten-cycle result and remaining leak work
+
+2026-12-01. Ten same-process return cycles completed, but no no-growth/Android acceptance.
+
+Authoritative second run diagnostics/lifecycle-desktop-second/result.json PID21984:
+- requested10, returned10, complete marker true.
+- sameprocess enteredEchoIsles300tickandreturnedmenu/disposed10times.
+- Java used after requestedGC from200127360 to206858216bytes: growth6730856bytes (~6.42MiB) across9intervals.
+- committedheap grew428867584->709885952; commitmentisnotusedheap.
+- process exit4294967295(-1unsigned),no timeout. LocalLwjglApplication normalshutdownforceExit callsSystem.exit(-1), confirmedsource; probe-mode exit changedto0 onlyfor300tickorcycleflags. ThisdoesNOTprove anyotherexitwasclean.
+
+Original harnessincorrectlyreturned0whenmarkerspresentdespitenonzeroexit; now cycle completion andclean_exit splitandrequiresbothforharnesssuccess. Preserveoriginalresultforevidence, doNOTrewritetoPASS. Probeexitfixrebuiltonly,tenfreshcyclesnotyetrepeatedwithcorrectexitcode.
+
+Memorygrowthstillneedsroots/nativeGPUanalysis. NoAndroid10cycle,notproductionno-growth. CurrentdevelopmentteardowndoesreleaseexplicitGLownerpaths butUI/sounds/sharedmanagedregistries mayretainresources. Needinspectretainedobjectsbetween1/10cyclesbeforeassumptions.
+
+Phonebatchstillactive170standardcandidates. Mostrecent153records151RUN300twofail; nextreadmayhavemore. DoNOTinstallormutatephonewhilebatchownsdevice.
+
+DesktopstandardbatchresumingjobtrackedV4status usingnewprobeexit0andsameoutputskips93donecases. Newcompiledcorejarsnowguaranteedexportdependencies. No claimalldone.
+
+Race-null rootcodepath: CSimulation constructsdefaultRacenull whenplayerconfigcontainsnoneoftheconfiguredraceprefs; MeleeUI assumesnonnullforUIskin. Twofailures HearthglenHills/PhantomGrovesharedbothplatforms. Needextract/configactualracebitmaskandmapflagsbeforechangingrules. Noarbitrarysimulationracefallbackimplemented.

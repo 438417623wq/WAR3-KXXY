@@ -1,0 +1,33 @@
+{
+  "map": "Maps/(3)IsleOfDread.w3m",
+  "sha256": "ec3c4b09c9c77f1a16a9e2c35049c6c8f6edf9807ee0406943e9c7089d4271c5",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20878,
+    174438,
+    194055,
+    211273,
+    212421,
+    265968,
+    223466,
+    222623,
+    222624,
+    222753
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 11990,
+  "progress": {
+    "map": "Maps/Compat/600787d56bec1ecf26e8.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089702097,
+      "MAIN_INITIALIZED": 1796089719938,
+      "RUN_300_TICKS": 1796089735036
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 265968,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

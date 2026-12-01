@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(8)Plaguelands.w3m",
+  "sha256": "ff422653c3a3236ffca395a9c8d7a9cf54e9b10949f97a54dd1c2076b47e6a0a",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(8)Plaguelands.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092860379,
+      "MAIN_INITIALIZED": 1796092873875,
+      "RUN_300_TICKS": 1796092888872
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Typed-null Scenario regression / unavailable model bounds
+
+2026-12-01.
+
+13originalScenariofilesdesktoppost-array-fix cohortcomplete:6RUN3007EXITWITHOUT. outputdesktop-jass-array-scenarios,build287be6c12b7ef930e5a9fbc948b6dd0a6d01bd30afa5f9577b3609e83abb30c7. job5ceee42e8b3e422ecollected. Notfullvisual/gameplayacceptance.
+
+WormWar advancedpastJava-nullJassValue.visit to renderPeer.instance null; typedarrayfixworksasrepresentation,butactualmapstillfails. Monolithnullitem persists. FunnyBunnycontroller-null,WarChasersgroup-null,AzerothGrandPrixemptymodelpath remain. DoNOTignoretheseoperationsorclaimfixed.
+
+BlizzardTD stack: SetTextTagPosUnit -> Bounds.getEstimatedMaxZ -> boundingBoxnull. Modelmissingpath_.mdx repeatedinlog. Texttagheightqueryoptionalmodelbounds,doesnotjustifytreatingmissingmodelasloaded.
+
+Bounds availability change:
+- fast rayintersectionreturnsfalsewhenboxabsent,matchingexistingslowintersectionbehavior.
+- estimatedmaxZ usesexplicitinitializedsphereupperextent z+max(r,0) whenboxabsent; itdoesnotcreateboxormarkmodelok.
+- loadedboxheight/raybehaviorunchanged.
+- IndependentBoundsAvailabilityTestPASSdefaultempty/sphereextent/loadedbox regressions. outputtests/bounds-classes,noactiveenginechangeduntilnextbuild.
+
+Fullbuildv4-model-bounds-build.logcurrentlyrunning; resultneedscollect. NextactualTDmapregressionseparatecohorttodistinguishcrashpreventionfrommissingvisualresource. PhoneAndroidremaining537activeunchanged,current64completed28RUN30036exit. Originalsourceassetsunchanged.

@@ -1,0 +1,26 @@
+{
+  "build_id": "287be6c12b7ef930e5a9fbc948b6dd0a6d01bd30afa5f9577b3609e83abb30c7",
+  "map": "Maps/FrozenThrone/Scenario/(6)BomberCommand.w3x",
+  "sha256": "f9e77c0a531ecff638ea18ca8b9b159da69ce2828223b61c6daf9cb35513eaf0",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Scenario/(6)BomberCommand.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796102713633,
+      "MPQ_OPEN": 1796102713640,
+      "W3I_PARSED": 1796102713640,
+      "CONFIG_ENTRY_RETURNED": 1796102713937,
+      "W3E_PARSED": 1796102715092,
+      "WPM_PARSED": 1796102715146,
+      "OBJECT_DATA_PARSED": 1796102716980,
+      "DOO_PARSED": 1796102717182,
+      "MAIN_INITIALIZED": 1796102723148,
+      "RUN_300_TICKS": 1796102738205
+    }
+  }
+}

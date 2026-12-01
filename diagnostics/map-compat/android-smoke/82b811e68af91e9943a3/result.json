@@ -1,0 +1,34 @@
+{
+  "map": "Maps/(4)Duskwood.w3m",
+  "sha256": "1c05bc40cbc813a3ef337f5e84f076aebe2f1ae7342ee8dad03744b08159a55b",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    26001,
+    152347,
+    163284,
+    173567,
+    186135,
+    197983,
+    235003,
+    206190,
+    205933,
+    205729,
+    205714
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 19030,
+  "progress": {
+    "map": "Maps/Compat/82b811e68af91e9943a3.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089931711,
+      "MAIN_INITIALIZED": 1796089952637,
+      "RUN_300_TICKS": 1796089967649
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 235003,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

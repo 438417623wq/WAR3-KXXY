@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(4)StoneColdMountain.w3x",
+  "sha256": "0bcfb8baf284ec0efb00c38d9926fe0ca7074c19b43cd19d0550fd3d3c382896",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20927,
+    85887,
+    159715,
+    168177,
+    175701,
+    181393,
+    179499,
+    223433,
+    210191,
+    201416,
+    201353,
+    201317
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 17900,
+  "progress": {
+    "map": "Maps/Compat/9841d59938dc7272b113.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093956869,
+      "MAIN_INITIALIZED": 1796093983981,
+      "RUN_300_TICKS": 1796093999063
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 223433,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

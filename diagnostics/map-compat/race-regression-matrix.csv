@@ -1,0 +1,5 @@
+﻿path,bytes,sha256,category,desktop_stage,android_stage,runtime_300_ticks,failure_class,desktop_runtime_stage,desktop_cleanup
+Maps/Download/AMAI3.5/(4)HearthglenHills.w3x,785109,950b2ece7769536581b8732cfe7428da9da9c671b4bd6094e7a8d65644c97021,custom,METADATA_COMPLETE,PENDING,NOT_TESTED,,PENDING,NOT_CHECKED
+Maps/Download/AMAI3.5/(4)PhantomGrove.w3x,763858,1f5d374586f84c8009e136e86b7d78573a0361917df55419f2f5d85a78f520a5,custom,METADATA_COMPLETE,PENDING,NOT_TESTED,,PENDING,NOT_CHECKED
+Maps/FrozenThrone/(4)HearthglenHills.w3x,229304,6eb8821229951a12e3aab88ec198e4ba66ddf4c750b13ea68b3d36a0c74e1559,standard-candidate,METADATA_COMPLETE,PENDING,NOT_TESTED,,PENDING,NOT_CHECKED
+Maps/FrozenThrone/(4)PhantomGrove.w3x,208119,b5b0a76c681034c4c7503da0776d093eacc78732efb73c62913f746f3d22c6c7,standard-candidate,METADATA_COMPLETE,PENDING,NOT_TESTED,,PENDING,NOT_CHECKED

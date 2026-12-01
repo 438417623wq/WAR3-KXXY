@@ -1,0 +1,26 @@
+{
+  "build_id": "287be6c12b7ef930e5a9fbc948b6dd0a6d01bd30afa5f9577b3609e83abb30c7",
+  "map": "Maps/Scenario/(1)TheDeathSheep.w3m",
+  "sha256": "e2caee092e9e43f45cf2c2bb40cc2aa3c41c4b7a8be96a8e4edbec8f0529e4d9",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Scenario/(1)TheDeathSheep.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796102821214,
+      "MPQ_OPEN": 1796102821223,
+      "W3I_PARSED": 1796102821224,
+      "CONFIG_ENTRY_RETURNED": 1796102821409,
+      "W3E_PARSED": 1796102822288,
+      "WPM_PARSED": 1796102822325,
+      "OBJECT_DATA_PARSED": 1796102823349,
+      "DOO_PARSED": 1796102823540,
+      "MAIN_INITIALIZED": 1796102829201,
+      "RUN_300_TICKS": 1796102844244
+    }
+  }
+}

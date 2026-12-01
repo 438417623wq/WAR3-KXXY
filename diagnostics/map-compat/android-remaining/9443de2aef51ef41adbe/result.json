@@ -1,0 +1,30 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/3c/3C-ORC-AI-V1.70LeagueV.w3x",
+  "sha256": "75781711bbcbc5315f97db140b35cd24ce83c3153daa5b8d4d5db75a432c549d",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21379,
+    66549,
+    155501,
+    157931,
+    168760,
+    221957,
+    221656,
+    252996
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 23872,
+  "progress": {
+    "map": "Maps/Compat/9443de2aef51ef41adbe.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796102998800,
+      "MAIN_INITIALIZED": 1796103016106
+    }
+  },
+  "observed_java_alloc_peak_kib": 252996,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

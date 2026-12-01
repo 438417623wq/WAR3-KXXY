@@ -1,0 +1,18 @@
+{
+  "map": "Maps/Campaign/NightElf01.w3m",
+  "sha256": "7edc5893e51f375fd18b4571d96a7ede9508b628aa7bceebfadc262635e3accf",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Campaign/NightElf01.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796099272077,
+      "MAIN_INITIALIZED": 1796099285242,
+      "RUN_300_TICKS": 1796099300248
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/5v5/JUMPdasai_v2.6zs.w3x",
+  "sha256": "ac0f8e2f4e0788e95be6e22bfb84ca23777ac0985cce75ad756cd48fff747e60",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21083
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 29725,
+  "progress": {
+    "map": "Maps/Compat/0745f88aed825cca2c3a.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103132126
+    }
+  },
+  "observed_java_alloc_peak_kib": 21083,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(8)GardenOfWar.w3x",
+  "sha256": "17f9e8412a3e394285770f008d1103e3df112594fc0edcf516cc042e75176134",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)GardenOfWar.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796106147320,
+      "MPQ_OPEN": 1796106147326,
+      "W3I_PARSED": 1796106147327,
+      "CONFIG_ENTRY_RETURNED": 1796106147592,
+      "W3E_PARSED": 1796106148554,
+      "WPM_PARSED": 1796106148625,
+      "OBJECT_DATA_PARSED": 1796106149965,
+      "DOO_PARSED": 1796106150274,
+      "MAIN_INITIALIZED": 1796106164751,
+      "RUN_300_TICKS": 1796106179810
+    }
+  }
+}

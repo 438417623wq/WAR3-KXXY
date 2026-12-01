@@ -1,0 +1,169 @@
+tasks.register('testAudioOwnership', JavaExec) {
+    dependsOn classes
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.etheller.warsmash.desktop.AudioOwnershipTest'
+}
+
+tasks.register('exportRuntimeClasspath') {
+    dependsOn classes, ':core:jar', ':shared:jar', ':fdfparser:jar', ':jassparser:jar'
+    doLast {
+        rootProject.file('diagnostics/desktop-runtime-classpath.json').setText(groovy.json.JsonOutput.toJson(sourceSets.main.runtimeClasspath.files.collect { it.absolutePath }), 'UTF-8')
+    }
+}
+
+tasks.register('verifyStormArchive', JavaExec) {
+    dependsOn classes
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.etheller.warsmash.desktop.StormArchiveVerification'
+    systemProperty 'java.library.path', rootProject.file('native/build-windows').absolutePath
+    environment 'PATH', rootProject.file('.tools/llvm-mingw-20261117-ucrt-x86_64/bin').absolutePath + File.pathSeparator + System.getenv('PATH')
+    args rootProject.file('../war3data').absolutePath, rootProject.file('diagnostics/storm-desktop-crosscheck').absolutePath
+}
+
+tasks.register('mapMetadataStormBaseline', JavaExec) {
+    dependsOn classes
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.etheller.warsmash.desktop.MapMetadataBatch'
+    maxHeapSize = '1024m'
+    systemProperty 'warsmash.mpq.backend', 'storm'
+    systemProperty 'java.library.path', rootProject.file('native/build-windows').absolutePath
+    environment 'PATH', rootProject.file('.tools/llvm-mingw-20261117-ucrt-x86_64/bin').absolutePath + File.pathSeparator + System.getenv('PATH')
+    args rootProject.file('../war3data/Maps').absolutePath, rootProject.file('diagnostics/map-compat/storm-desktop').absolutePath
+}
+
+tasks.register('mapMetadataBaseline', JavaExec) {
+    dependsOn classes
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.etheller.warsmash.desktop.MapMetadataBatch'
+    maxHeapSize = '1024m'
+    args rootProject.file('../war3data/Maps').absolutePath, rootProject.file('diagnostics/map-compat').absolutePath
+}
+
+tasks.register('testPathGridAllocation', JavaExec) {
+    dependsOn classes
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.etheller.warsmash.desktop.PathGridAllocationTest'
+}
+
+tasks.register('validateShaders') {
+    dependsOn 'exportShaders'
+    doLast {
+        def toolPath = System.getenv('GLSLANG_VALIDATOR')
+        def tool = toolPath ? file(toolPath) : rootProject.file('.tools/glslang-16.6.0/bin/glslang.exe')
+        if (!tool.isFile()) throw new GradleException('Install pinned validator with tests/install-glslang.ps1 or set GLSLANG_VALIDATOR')
+        def dir = rootProject.file('diagnostics/shader-inventory')
+        def logs = new File(dir, 'logs'); logs.mkdirs()
+        def rows = new File(dir, 'manifest.tsv').readLines('UTF-8').drop(1)
+        def failures = []
+        rows.each { row ->
+            def columns = row.split('\\t')
+            def log = new File(logs, columns[0] + '-' + columns[1] + '.log')
+            def process = new ProcessBuilder(tool.absolutePath, '-l', new File(dir, columns[2]).absolutePath,
+                new File(dir, columns[3]).absolutePath).redirectErrorStream(true).redirectOutput(log).start()
+            if (process.waitFor() != 0) failures.add(columns[0] + ':' + columns[1])
+        }
+        new File(dir, 'gradle-validation.txt').setText('pairs=' + rows.size() + '\nfailed=' + failures.size() + '\n' + failures.join('\n'), 'UTF-8')
+        if (!failures.empty) throw new GradleException('Shader validation failed: ' + failures.join(', '))
+        println 'Shader compile and link validation passed: ' + rows.size() + ' pairs'
+    }
+}
+
+tasks.register('exportShaders', JavaExec) {
+    dependsOn classes
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.etheller.warsmash.desktop.ShaderInventory'
+    args rootProject.file('diagnostics/shader-inventory').absolutePath
+}
+
+tasks.register('textureReference', JavaExec) {
+    dependsOn classes
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.etheller.warsmash.desktop.TextureReference'
+    args rootProject.file('../war3data').absolutePath, rootProject.file('diagnostics/texture-reference').absolutePath,
+         rootProject.file('diagnostics/device-first-pass/diag/textures').absolutePath
+}
+
+apply plugin: 'application'
+
+java { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
+
+sourceSets.main.java.srcDirs = [ "src/" ]
+
+project.ext.mainClassName = "com.etheller.warsmash.desktop.DesktopLauncher"
+project.ext.assetsDir = new File("../core/assets");
+
+import org.gradle.internal.os.OperatingSystem
+
+if(project.hasProperty("args")) {
+    ext.cmdargs = project.getProperty("args")
+} else {
+    ext.cmdargs = ""
+}
+
+application {
+	mainClass = project.ext.mainClassName
+	applicationName = 'warsmash'
+	applicationDefaultJvmArgs = []
+}
+
+task runGame(dependsOn: classes, type: JavaExec) {
+    mainClass = project.mainClassName
+    classpath = sourceSets.main.runtimeClasspath
+    standardInput = System.in
+    workingDir = project.assetsDir
+    ignoreExitValue = true
+    args cmdargs.split()
+}
+
+task runViewer(dependsOn: classes, type: JavaExec) {
+    mainClass = "com.etheller.warsmash.desktop.editor.mdx.MdxEditorMain"
+    classpath = sourceSets.main.runtimeClasspath
+    standardInput = System.in
+    workingDir = project.assetsDir
+    ignoreExitValue = true
+    args cmdargs.split()
+}
+
+task debug(dependsOn: classes, type: JavaExec) {
+    mainClass = project.mainClassName
+    classpath = sourceSets.main.runtimeClasspath
+    standardInput = System.in
+    workingDir = project.assetsDir
+    ignoreExitValue = true
+    debug = true
+}
+
+task dist(type: Jar) {
+    duplicatesStrategy(DuplicatesStrategy.EXCLUDE)
+    manifest {
+        attributes 'Main-Class': project.mainClassName
+    }
+    dependsOn configurations.runtimeClasspath
+
+    from files(sourceSets.main.output.classesDirs)
+    from files(sourceSets.main.output.resourcesDir)
+    from {configurations.runtimeClasspath.collect {zipTree(it)}}
+    from files(project.assetsDir)
+
+    with jar
+}
+
+dist.dependsOn classes
+
+eclipse {
+    project {
+        name = appName + "-desktop"
+        linkedResource name: 'assets', type: '2', location: 'PARENT-1-PROJECT_LOC/core/assets'
+    }
+}
+
+task afterEclipseImport(description: "Post processing after project generation", group: "IDE") {
+  doLast {
+    def classpath = new XmlParser().parse(file(".classpath"))
+    new Node(classpath, "classpathentry", [ kind: 'src', path: 'assets' ]);
+    def writer = new FileWriter(file(".classpath"))
+    def printer = new XmlNodePrinter(new PrintWriter(writer))
+    printer.setPreserveWhitespace(true)
+    printer.print(classpath)
+  }
+}

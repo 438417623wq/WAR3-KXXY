@@ -1,0 +1,19 @@
+{
+  "map": "Maps/(12)DivideAndConquer.w3m",
+  "sha256": "fb4f5ac7abcfdb48c69a5522313386b5fc3499ec18c6f36374837266e260542d",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 1,
+  "process_cleanup_timeout": true,
+  "progress": {
+    "map": "Maps/(12)DivideAndConquer.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090969876,
+      "MAIN_INITIALIZED": 1796090987867,
+      "RUN_300_TICKS": 1796091002930
+    }
+  }
+}

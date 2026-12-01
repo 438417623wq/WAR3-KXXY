@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(6)DragonFire.w3m",
+  "sha256": "59368c4b0521a7d15a3cd1301b474856e20132c52926876061cb8eacaf4c6f8d",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(6)DragonFire.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092389480,
+      "MAIN_INITIALIZED": 1796092404774,
+      "RUN_300_TICKS": 1796092419781
+    }
+  }
+}

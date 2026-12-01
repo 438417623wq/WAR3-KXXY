@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/(6)RiceFields.w3x",
+  "sha256": "691f3390082aef0eb5daf3625bf4a7c1dc0a6858da54dd0bc6eaef1e0490f15c",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)RiceFields.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105196471,
+      "MPQ_OPEN": 1796105196561,
+      "W3I_PARSED": 1796105196561,
+      "CONFIG_ENTRY_RETURNED": 1796105196860,
+      "W3E_PARSED": 1796105197896,
+      "WPM_PARSED": 1796105197957,
+      "OBJECT_DATA_PARSED": 1796105199357,
+      "DOO_PARSED": 1796105199658,
+      "MAIN_INITIALIZED": 1796105214160,
+      "RUN_300_TICKS": 1796105229207
+    }
+  }
+}

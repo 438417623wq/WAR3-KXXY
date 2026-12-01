@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(2)MeltingValley.w3x",
+  "sha256": "90e74ee0f2a5595b1a86b10f0af1c3f05bf2ece902ee387ac5a85a808a286a41",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20925,
+    95757,
+    147104,
+    155055,
+    162975,
+    178351,
+    175191,
+    204671,
+    186703,
+    187264,
+    187073,
+    187109
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 8930,
+  "progress": {
+    "map": "Maps/Compat/339648d225e8d2fab080.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092166001,
+      "MAIN_INITIALIZED": 1796092193217,
+      "RUN_300_TICKS": 1796092208265
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 204671,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

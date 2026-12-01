@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(6)CopperCanyon.w3x",
+  "sha256": "4296056c0e685a0d217a8e35ab0e41e0c80c23c58b5f555b0517a70220ee674f",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20999,
+    66069,
+    158110,
+    165736,
+    174677,
+    176903,
+    187383,
+    222371,
+    195105,
+    195033,
+    194972
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 30257,
+  "progress": {
+    "map": "Maps/Compat/348c28bac74360b1abe2.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094528834,
+      "MAIN_INITIALIZED": 1796094552823,
+      "RUN_300_TICKS": 1796094567829
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 222371,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

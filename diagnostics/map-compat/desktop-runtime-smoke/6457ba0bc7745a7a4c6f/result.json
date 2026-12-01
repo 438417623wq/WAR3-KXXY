@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(8)DragonFalls.w3x",
+  "sha256": "77709787e9ee0def18c483030a38df0424ff56d9f52c98ea4ff7e1801723adf9",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)DragonFalls.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105988215,
+      "MPQ_OPEN": 1796105988222,
+      "W3I_PARSED": 1796105988223,
+      "CONFIG_ENTRY_RETURNED": 1796105988474,
+      "W3E_PARSED": 1796105989462,
+      "WPM_PARSED": 1796105989540,
+      "OBJECT_DATA_PARSED": 1796105990919,
+      "DOO_PARSED": 1796105991291,
+      "MAIN_INITIALIZED": 1796106004147,
+      "RUN_300_TICKS": 1796106019174
+    }
+  }
+}

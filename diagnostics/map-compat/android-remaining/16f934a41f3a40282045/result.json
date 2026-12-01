@@ -1,0 +1,25 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/5v5/火影忍者无级别混战7.75.w3x",
+  "sha256": "72b02acc367fcc7b2bc6a13a7f834e1c0ec338505d29a8ef78839b642b0719e6",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21032,
+    117928,
+    126993,
+    135861
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 30989,
+  "progress": {
+    "map": "Maps/Compat/16f934a41f3a40282045.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103218147
+    }
+  },
+  "observed_java_alloc_peak_kib": 135861,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

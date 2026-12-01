@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(8)Mur'gulOasis.w3x",
+  "sha256": "1e79e44d9d6c90d3021c92444a7593b09841d124d294d9e3a887dc76d5deeea3",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20961,
+    53157,
+    180772,
+    190684,
+    199198,
+    207152,
+    220304,
+    228134,
+    259696,
+    242977,
+    237670,
+    238102,
+    238506
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 27282,
+  "progress": {
+    "map": "Maps/Compat/546d16a2703f389a247b.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097133423,
+      "MAIN_INITIALIZED": 1796097163978,
+      "RUN_300_TICKS": 1796097179036
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 259696,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

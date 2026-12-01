@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)WindyWaste.w3x",
+  "sha256": "adc7f11a2ab8027da4f7f7f0bca76938e87beb08644b729e1c7e9788787c17bb",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)WindyWaste.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796098284758,
+      "MAIN_INITIALIZED": 1796098294426,
+      "RUN_300_TICKS": 1796098309473
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(4)HarvestMoon.w3m",
+  "sha256": "17d524fd98501d384b09ac45d54a946018f88be42e053e4b41032b4688e6369b",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(4)HarvestMoon.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796102148487
+    }
+  }
+}

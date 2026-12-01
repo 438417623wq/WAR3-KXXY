@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(4)phantomgrove_s2_v2.0.w3x",
+  "sha256": "f75735d2892e0d5c6771e735ffa326e8fb0181e40601c0296a97f09038f75c07",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(4)phantomgrove_s2_v2.0.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796102232264
+    }
+  }
+}

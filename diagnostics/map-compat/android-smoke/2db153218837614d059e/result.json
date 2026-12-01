@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(2)BanditRidge.w3x",
+  "sha256": "41ea9d5ad475dc22fa0f33b5cc2b3fed31c53323014ee351db1f15d9df97d452",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20987,
+    72326,
+    155801,
+    164731,
+    173152,
+    180076,
+    175914,
+    213870,
+    186417,
+    186619,
+    186489,
+    186282
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 29426,
+  "progress": {
+    "map": "Maps/Compat/2db153218837614d059e.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091750368,
+      "MAIN_INITIALIZED": 1796091776627,
+      "RUN_300_TICKS": 1796091791610
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 213870,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

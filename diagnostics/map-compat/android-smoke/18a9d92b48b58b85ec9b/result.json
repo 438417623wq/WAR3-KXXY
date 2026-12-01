@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(8)Northshire.w3x",
+  "sha256": "e9e6efd310c9324f18fb173696760a1cec6e5252897063e40f57b91b5c602824",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20961,
+    57984,
+    181949,
+    192333,
+    200279,
+    208237,
+    220412,
+    218538,
+    253059,
+    279173,
+    241897,
+    241003,
+    240847
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 28321,
+  "progress": {
+    "map": "Maps/Compat/18a9d92b48b58b85ec9b.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097194769,
+      "MAIN_INITIALIZED": 1796097226949,
+      "RUN_300_TICKS": 1796097242382
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 279173,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

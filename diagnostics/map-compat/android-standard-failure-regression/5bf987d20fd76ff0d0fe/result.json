@@ -1,0 +1,31 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/FrozenThrone/Scenario/(8)AzerothGrandPrix.w3x",
+  "sha256": "74ac9ebba28df2e337d95dd1ba19c99c1d16175f7f456acbb908952bd147b22a",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21106,
+    54344,
+    247255,
+    258829,
+    265160,
+    276404,
+    292494,
+    288642,
+    343713
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 24289,
+  "progress": {
+    "map": "Maps/Compat/5bf987d20fd76ff0d0fe.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796100872677,
+      "MAIN_INITIALIZED": 1796100904940
+    }
+  },
+  "observed_java_alloc_peak_kib": 343713,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(8)Slalom.w3x",
+  "sha256": "d59d98fd9c623202ff706855aea01e774713cf2a8c5627c46f71a14ce3817906",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)Slalom.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796113227744,
+      "MPQ_OPEN": 1796113227749,
+      "W3I_PARSED": 1796113227749,
+      "CONFIG_ENTRY_RETURNED": 1796113227984,
+      "W3E_PARSED": 1796113228886,
+      "WPM_PARSED": 1796113228952,
+      "OBJECT_DATA_PARSED": 1796113230112,
+      "DOO_PARSED": 1796113230383,
+      "MAIN_INITIALIZED": 1796113245214,
+      "RUN_300_TICKS": 1796113260232
+    }
+  }
+}

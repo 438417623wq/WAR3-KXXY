@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/(6)DragonBlight.w3x",
+  "sha256": "ec48c078d86049b8c0c24bc87c090d96ef709b4d0cc576d06a44681f6a002b97",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)DragonBlight.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796104710275,
+      "MPQ_OPEN": 1796104710391,
+      "W3I_PARSED": 1796104710391,
+      "CONFIG_ENTRY_RETURNED": 1796104710672,
+      "W3E_PARSED": 1796104711686,
+      "WPM_PARSED": 1796104711745,
+      "OBJECT_DATA_PARSED": 1796104713062,
+      "DOO_PARSED": 1796104713448,
+      "MAIN_INITIALIZED": 1796104730909,
+      "RUN_300_TICKS": 1796104745977
+    }
+  }
+}

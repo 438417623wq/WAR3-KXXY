@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(8)HurricaneIsle.w3x",
+  "sha256": "50f4c1e9df12df41d355cded29d0d8db515346fd71a77c68ebf8b6da0d2b451a",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20960,
+    55543,
+    209470,
+    218911,
+    225787,
+    239505,
+    264507,
+    270973,
+    380758,
+    342461,
+    307348,
+    307591
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 23839,
+  "progress": {
+    "map": "Maps/Compat/9abf9fc2919148db3932.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796096959474,
+      "MAIN_INITIALIZED": 1796096989730,
+      "RUN_300_TICKS": 1796097004750
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 380758,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

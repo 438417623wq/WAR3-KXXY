@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(4)Duskwood.w3m",
+  "sha256": "1c05bc40cbc813a3ef337f5e84f076aebe2f1ae7342ee8dad03744b08159a55b",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(4)Duskwood.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092026997,
+      "MAIN_INITIALIZED": 1796092041375,
+      "RUN_300_TICKS": 1796092056433
+    }
+  }
+}

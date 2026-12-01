@@ -1,0 +1,33 @@
+{
+  "map": "Maps/(4)MysticIsles.w3m",
+  "sha256": "d30b8a4a3804b8f718eb57c6f06388590eda9176151ef674b94d7187e87d1f08",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20979,
+    122449,
+    159281,
+    168492,
+    189737,
+    204947,
+    241118,
+    212423,
+    212214,
+    211914
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 26404,
+  "progress": {
+    "map": "Maps/Compat/31d21cfb8b873277ab38.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090237532,
+      "MAIN_INITIALIZED": 1796090258366,
+      "RUN_300_TICKS": 1796090273395
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 241118,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

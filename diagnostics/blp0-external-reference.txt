@@ -1,0 +1,99 @@
+﻿Compiled from "ExternalMipmapManager.java"
+class com.hiveworkshop.blizzard.blp.ExternalMipmapManager {
+  private final java.nio.file.Path root;
+
+  private final java.lang.String name;
+
+  private java.nio.file.Path getMipmapFilePath(int);
+    Code:
+       0: aload_0
+       1: getfield      #12                 // Field root:Ljava/nio/file/Path;
+       4: new           #14                 // class java/lang/StringBuilder
+       7: dup
+       8: aload_0
+       9: getfield      #16                 // Field name:Ljava/lang/String;
+      12: invokestatic  #18                 // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      15: invokespecial #24                 // Method java/lang/StringBuilder."<init>":(Ljava/lang/String;)V
+      18: ldc           #28                 // String .b%02d
+      20: iconst_1
+      21: anewarray     #3                  // class java/lang/Object
+      24: dup
+      25: iconst_0
+      26: iload_1
+      27: invokestatic  #30                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      30: aastore
+      31: invokestatic  #35                 // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      34: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      37: invokevirtual #43                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      40: invokeinterface #47,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      45: areturn
+
+  public com.hiveworkshop.blizzard.blp.ExternalMipmapManager(java.nio.file.Path) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokespecial #63                 // Method java/lang/Object."<init>":()V
+       4: aload_1
+       5: invokeinterface #66,  1           // InterfaceMethod java/nio/file/Path.getFileName:()Ljava/nio/file/Path;
+      10: invokeinterface #70,  1           // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+      15: astore_2
+      16: aload_2
+      17: ldc           #71                 // String .blp
+      19: invokevirtual #73                 // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      22: ifne          51
+      25: new           #77                 // class javax/imageio/IIOException
+      28: dup
+      29: ldc           #79                 // String Malformed file path: Got \'%s\' expected \'*.blp\'.
+      31: iconst_1
+      32: anewarray     #3                  // class java/lang/Object
+      35: dup
+      36: iconst_0
+      37: aload_1
+      38: invokeinterface #70,  1           // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+      43: aastore
+      44: invokestatic  #35                 // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      47: invokespecial #81                 // Method javax/imageio/IIOException."<init>":(Ljava/lang/String;)V
+      50: athrow
+      51: aload_0
+      52: aload_1
+      53: invokeinterface #82,  1           // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+      58: putfield      #12                 // Field root:Ljava/nio/file/Path;
+      61: aload_0
+      62: aload_2
+      63: iconst_0
+      64: aload_2
+      65: invokevirtual #85                 // Method java/lang/String.length:()I
+      68: ldc           #71                 // String .blp
+      70: invokevirtual #85                 // Method java/lang/String.length:()I
+      73: isub
+      74: invokevirtual #89                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+      77: putfield      #16                 // Field name:Ljava/lang/String;
+      80: return
+
+  public byte[] getMipmapDataChunk(int) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokespecial #98                 // Method getMipmapFilePath:(I)Ljava/nio/file/Path;
+       5: invokestatic  #100                // Method java/nio/file/Files.readAllBytes:(Ljava/nio/file/Path;)[B
+       8: areturn
+
+  public void setMipmapDataChunk(int, byte[]) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokespecial #98                 // Method getMipmapFilePath:(I)Ljava/nio/file/Path;
+       5: astore_3
+       6: aload_2
+       7: ifnonnull     16
+      10: aload_3
+      11: invokestatic  #108                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+      14: pop
+      15: return
+      16: aload_3
+      17: aload_2
+      18: iconst_0
+      19: anewarray     #112                // class java/nio/file/OpenOption
+      22: invokestatic  #114                // Method java/nio/file/Files.write:(Ljava/nio/file/Path;[B[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+      25: pop
+      26: return
+}

@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(5)TheGlaive.w3m",
+  "sha256": "c60ffda5e697fe5fe3d3010ffd84c84aa97725d515d000eee48b544cdc2cf12a",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(5)TheGlaive.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092322917,
+      "MAIN_INITIALIZED": 1796092334883,
+      "RUN_300_TICKS": 1796092349930
+    }
+  }
+}

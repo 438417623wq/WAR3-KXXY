@@ -1,0 +1,25 @@
+{
+  "build_id": "287be6c12b7ef930e5a9fbc948b6dd0a6d01bd30afa5f9577b3609e83abb30c7",
+  "map": "Maps/FrozenThrone/Scenario/(4)Monolith.w3x",
+  "sha256": "c82a1534aba784d332aa09f82f2a4ba2e9a8d550d9798acd292fcf241f2561ee",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Scenario/(4)Monolith.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796102669102,
+      "MPQ_OPEN": 1796102669109,
+      "W3I_PARSED": 1796102669109,
+      "CONFIG_ENTRY_RETURNED": 1796102669327,
+      "W3E_PARSED": 1796102670213,
+      "WPM_PARSED": 1796102670260,
+      "OBJECT_DATA_PARSED": 1796102671335,
+      "DOO_PARSED": 1796102671567,
+      "MAIN_INITIALIZED": 1796102682159
+    }
+  }
+}

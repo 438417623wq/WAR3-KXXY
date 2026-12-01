@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/a/挑战无人区.w3x",
+  "sha256": "37d98cf0c118c95cf20a072a8cdfe2d02a1ef47febab1920a22ff021ffb19e5e",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/a/挑战无人区.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101187078
+    }
+  }
+}

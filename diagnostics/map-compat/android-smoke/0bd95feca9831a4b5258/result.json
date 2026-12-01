@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(3)NomadIsles1.2.w3x",
+  "sha256": "ebc5e4277f594a6833f8dc3ff3ca849f5fa0e84e1d3b67443a31c59cbcd34fc8",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20872,
+    71263,
+    156894,
+    165644,
+    174749,
+    183568,
+    189695,
+    204094,
+    236472,
+    206600,
+    206739,
+    207065
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 15962,
+  "progress": {
+    "map": "Maps/Compat/0bd95feca9831a4b5258.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092521685,
+      "MAIN_INITIALIZED": 1796092550840,
+      "RUN_300_TICKS": 1796092565840
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 236472,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

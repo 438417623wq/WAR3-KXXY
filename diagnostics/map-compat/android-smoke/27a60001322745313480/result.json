@@ -1,0 +1,37 @@
+{
+  "map": "Maps/FrozenThrone/(8)PlainsOfSnow.w3x",
+  "sha256": "029bb83d1647ecd7f3efed4fad7ba27551325aeb7a1ee64498e6b10de80bfd89",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21002,
+    52991,
+    181662,
+    190272,
+    198314,
+    206469,
+    212123,
+    222147,
+    230635,
+    238947,
+    271943,
+    250960,
+    244168,
+    244088
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 29621,
+  "progress": {
+    "map": "Maps/Compat/27a60001322745313480.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097258539,
+      "MAIN_INITIALIZED": 1796097297315,
+      "RUN_300_TICKS": 1796097312337
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 271943,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

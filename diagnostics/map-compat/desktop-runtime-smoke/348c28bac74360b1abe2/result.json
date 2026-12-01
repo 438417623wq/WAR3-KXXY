@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(6)CopperCanyon.w3x",
+  "sha256": "4296056c0e685a0d217a8e35ab0e41e0c80c23c58b5f555b0517a70220ee674f",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)CopperCanyon.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796098379992,
+      "MAIN_INITIALIZED": 1796098393258,
+      "RUN_300_TICKS": 1796098408293
+    }
+  }
+}

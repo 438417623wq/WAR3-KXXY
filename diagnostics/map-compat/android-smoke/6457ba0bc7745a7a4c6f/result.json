@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(8)DragonFalls.w3x",
+  "sha256": "77709787e9ee0def18c483030a38df0424ff56d9f52c98ea4ff7e1801723adf9",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20995,
+    51818,
+    178916,
+    190491,
+    199608,
+    211797,
+    219977,
+    252460,
+    235261,
+    229464,
+    229799,
+    229992
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 15897,
+  "progress": {
+    "map": "Maps/Compat/6457ba0bc7745a7a4c6f.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796096580326,
+      "MAIN_INITIALIZED": 1796096606350,
+      "RUN_300_TICKS": 1796096621369
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 252460,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

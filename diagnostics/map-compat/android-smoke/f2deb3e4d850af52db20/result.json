@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(8)TheCrossroads.w3x",
+  "sha256": "f07cac721c37e8500d98c7dc6b089929fac7056c95d0d78bf74b1aa66ee296dc",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20953,
+    52087,
+    181793,
+    188393,
+    195229,
+    216833,
+    229720,
+    259848,
+    245998,
+    238537,
+    238569
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 8437,
+  "progress": {
+    "map": "Maps/Compat/f2deb3e4d850af52db20.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097637333,
+      "MAIN_INITIALIZED": 1796097663437,
+      "RUN_300_TICKS": 1796097678474
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 259848,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

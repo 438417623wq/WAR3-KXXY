@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(6)DragonBlight.w3x",
+  "sha256": "ec48c078d86049b8c0c24bc87c090d96ef709b4d0cc576d06a44681f6a002b97",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20999,
+    66413,
+    181810,
+    190519,
+    198448,
+    206374,
+    213719,
+    223017,
+    232300,
+    270362,
+    244909,
+    238147,
+    238260
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 32589,
+  "progress": {
+    "map": "Maps/Compat/b8fe996b4af2d2d101d0.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094637767,
+      "MAIN_INITIALIZED": 1796094672190,
+      "RUN_300_TICKS": 1796094687191
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 270362,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

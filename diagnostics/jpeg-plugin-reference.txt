@@ -1,0 +1,811 @@
+﻿Compiled from "JPEGMipmapProcessor.java"
+class com.hiveworkshop.blizzard.blp.JPEGMipmapProcessor extends com.hiveworkshop.blizzard.blp.MipmapProcessor {
+  private static final int MAX_SHARED_HEADER_LENGTH;
+
+  private static final int[] JPEG_BAND_ARRAY;
+
+  private final java.awt.image.ColorModel jpegBLPColorModel;
+
+  private byte[] jpegHeader;
+
+  static {};
+    Code:
+       0: iconst_4
+       1: newarray       int
+       3: dup
+       4: iconst_0
+       5: iconst_2
+       6: iastore
+       7: dup
+       8: iconst_1
+       9: iconst_1
+      10: iastore
+      11: dup
+      12: iconst_3
+      13: iconst_3
+      14: iastore
+      15: putstatic     #18                 // Field JPEG_BAND_ARRAY:[I
+      18: return
+
+  public com.hiveworkshop.blizzard.blp.JPEGMipmapProcessor(int);
+    Code:
+       0: aload_0
+       1: invokespecial #24                 // Method com/hiveworkshop/blizzard/blp/MipmapProcessor."<init>":()V
+       4: aload_0
+       5: aconst_null
+       6: putfield      #26                 // Field jpegHeader:[B
+       9: getstatic     #28                 // Field com/hiveworkshop/blizzard/blp/BLPEncodingType.JPEG:Lcom/hiveworkshop/blizzard/blp/BLPEncodingType;
+      12: iload_1
+      13: invokevirtual #34                 // Method com/hiveworkshop/blizzard/blp/BLPEncodingType.isAlphaBitsValid:(I)Z
+      16: ifne          29
+      19: new           #38                 // class java/lang/IllegalArgumentException
+      22: dup
+      23: ldc           #40                 // String Unsupported alphaBits.
+      25: invokespecial #42                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+      28: athrow
+      29: iload_1
+      30: bipush        8
+      32: if_icmpne     39
+      35: iconst_1
+      36: goto          40
+      39: iconst_0
+      40: istore_2
+      41: aload_0
+      42: new           #45                 // class java/awt/image/ComponentColorModel
+      45: dup
+      46: sipush        1004
+      49: invokestatic  #47                 // Method java/awt/color/ColorSpace.getInstance:(I)Ljava/awt/color/ColorSpace;
+      52: iload_2
+      53: iconst_0
+      54: iload_2
+      55: ifeq          62
+      58: iconst_3
+      59: goto          63
+      62: iconst_1
+      63: iconst_0
+      64: invokespecial #53                 // Method java/awt/image/ComponentColorModel."<init>":(Ljava/awt/color/ColorSpace;ZZII)V
+      67: putfield      #56                 // Field jpegBLPColorModel:Ljava/awt/image/ColorModel;
+      70: return
+
+  public boolean mustPostProcess();
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public java.util.List<byte[]> postProcessMipmapData(java.util.List<byte[]>, java.util.function.Consumer<com.hiveworkshop.lang.LocalizedFormatedString>);
+    Code:
+       0: aload_1
+       1: iconst_0
+       2: invokeinterface #70,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+       7: checkcast     #76                 // class "[B"
+      10: invokevirtual #77                 // Method "[B".clone:()Ljava/lang/Object;
+      13: checkcast     #76                 // class "[B"
+      16: astore_3
+      17: aload_3
+      18: arraylength
+      19: istore        4
+      21: aload_1
+      22: invokeinterface #81,  1           // InterfaceMethod java/util/List.size:()I
+      27: istore        5
+      29: iconst_1
+      30: istore        6
+      32: goto          86
+      35: aload_1
+      36: iload         6
+      38: invokeinterface #70,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      43: checkcast     #76                 // class "[B"
+      46: astore        7
+      48: iconst_0
+      49: istore        8
+      51: goto          76
+      54: aload         7
+      56: iload         8
+      58: baload
+      59: aload_3
+      60: iload         8
+      62: baload
+      63: if_icmpeq     73
+      66: iload         8
+      68: istore        4
+      70: goto          83
+      73: iinc          8, 1
+      76: iload         8
+      78: iload         4
+      80: if_icmplt     54
+      83: iinc          6, 1
+      86: iload         6
+      88: iload         5
+      90: if_icmplt     35
+      93: iload         4
+      95: sipush        624
+      98: invokestatic  #85                 // Method java/lang/Math.min:(II)I
+     101: istore        4
+     103: iload         4
+     105: bipush        64
+     107: if_icmpge     139
+     110: aload_2
+     111: new           #91                 // class com/hiveworkshop/lang/LocalizedFormatedString
+     114: dup
+     115: ldc           #93                 // String com.hiveworkshop.text.blp
+     117: ldc           #95                 // String JPEGSmallShared
+     119: iconst_1
+     120: anewarray     #97                 // class java/lang/Object
+     123: dup
+     124: iconst_0
+     125: iload         4
+     127: invokestatic  #99                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     130: aastore
+     131: invokespecial #105                // Method com/hiveworkshop/lang/LocalizedFormatedString."<init>":(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+     134: invokeinterface #108,  2          // InterfaceMethod java/util/function/Consumer.accept:(Ljava/lang/Object;)V
+     139: aload_0
+     140: aload_3
+     141: iload         4
+     143: invokestatic  #114                // Method java/util/Arrays.copyOf:([BI)[B
+     146: putfield      #26                 // Field jpegHeader:[B
+     149: aload_0
+     150: iconst_1
+     151: putfield      #120                // Field canDecode:Z
+     154: iload         4
+     156: ifne          161
+     159: aload_1
+     160: areturn
+     161: new           #123                // class java/util/ArrayList
+     164: dup
+     165: iload         5
+     167: invokespecial #125                // Method java/util/ArrayList."<init>":(I)V
+     170: astore        6
+     172: iconst_0
+     173: istore        7
+     175: goto          212
+     178: aload_1
+     179: iload         7
+     181: invokeinterface #70,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+     186: checkcast     #76                 // class "[B"
+     189: astore        8
+     191: aload         6
+     193: aload         8
+     195: iload         4
+     197: aload         8
+     199: arraylength
+     200: invokestatic  #127                // Method java/util/Arrays.copyOfRange:([BII)[B
+     203: invokeinterface #131,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     208: pop
+     209: iinc          7, 1
+     212: iload         7
+     214: iload         5
+     216: if_icmplt     178
+     219: aload         6
+     221: areturn
+
+  public byte[] encodeMipmap(java.awt.image.BufferedImage, javax.imageio.ImageWriteParam, java.util.function.Consumer<com.hiveworkshop.lang.LocalizedFormatedString>) throws java.io.IOException;
+    Code:
+       0: aconst_null
+       1: astore        4
+       3: aload_2
+       4: instanceof    #155                // class com/hiveworkshop/blizzard/blp/BLPWriteParam
+       7: ifeq          35
+      10: aload_2
+      11: checkcast     #155                // class com/hiveworkshop/blizzard/blp/BLPWriteParam
+      14: invokevirtual #157                // Method com/hiveworkshop/blizzard/blp/BLPWriteParam.getJPEGSpi:()Ljavax/imageio/spi/ImageWriterSpi;
+      17: ifnull        35
+      20: aload_2
+      21: checkcast     #155                // class com/hiveworkshop/blizzard/blp/BLPWriteParam
+      24: invokevirtual #157                // Method com/hiveworkshop/blizzard/blp/BLPWriteParam.getJPEGSpi:()Ljavax/imageio/spi/ImageWriterSpi;
+      27: invokevirtual #161                // Method javax/imageio/spi/ImageWriterSpi.createWriterInstance:()Ljavax/imageio/ImageWriter;
+      30: astore        4
+      32: goto          82
+      35: ldc           #167                // String jpeg
+      37: invokestatic  #169                // Method javax/imageio/ImageIO.getImageWritersByFormatName:(Ljava/lang/String;)Ljava/util/Iterator;
+      40: astore        5
+      42: goto          72
+      45: aload         5
+      47: invokeinterface #175,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      52: checkcast     #180                // class javax/imageio/ImageWriter
+      55: astore        6
+      57: aload         6
+      59: invokevirtual #182                // Method javax/imageio/ImageWriter.canWriteRasters:()Z
+      62: ifeq          72
+      65: aload         6
+      67: astore        4
+      69: goto          82
+      72: aload         5
+      74: invokeinterface #185,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      79: ifne          45
+      82: aload         4
+      84: ifnonnull     97
+      87: new           #188                // class javax/imageio/IIOException
+      90: dup
+      91: ldc           #190                // String No suitable JPEG ImageWriter installed.
+      93: invokespecial #192                // Method javax/imageio/IIOException."<init>":(Ljava/lang/String;)V
+      96: athrow
+      97: aload         4
+      99: invokevirtual #182                // Method javax/imageio/ImageWriter.canWriteRasters:()Z
+     102: ifne          133
+     105: new           #188                // class javax/imageio/IIOException
+     108: dup
+     109: ldc           #193                // String JPEG ImageWriter cannot write raster: vendor = %s.
+     111: iconst_1
+     112: anewarray     #97                 // class java/lang/Object
+     115: dup
+     116: iconst_0
+     117: aload         4
+     119: invokevirtual #195                // Method javax/imageio/ImageWriter.getOriginatingProvider:()Ljavax/imageio/spi/ImageWriterSpi;
+     122: invokevirtual #198                // Method javax/imageio/spi/ImageWriterSpi.getVendorName:()Ljava/lang/String;
+     125: aastore
+     126: invokestatic  #202                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     129: invokespecial #192                // Method javax/imageio/IIOException."<init>":(Ljava/lang/String;)V
+     132: athrow
+     133: aload_1
+     134: invokevirtual #208                // Method java/awt/image/BufferedImage.getRaster:()Ljava/awt/image/WritableRaster;
+     137: astore        5
+     139: aload         5
+     141: invokevirtual #214                // Method java/awt/image/WritableRaster.getSampleModel:()Ljava/awt/image/SampleModel;
+     144: astore        6
+     146: aload         6
+     148: invokevirtual #220                // Method java/awt/image/SampleModel.getHeight:()I
+     151: istore        7
+     153: aload         6
+     155: invokevirtual #225                // Method java/awt/image/SampleModel.getWidth:()I
+     158: istore        8
+     160: iconst_0
+     161: iload         8
+     163: iload         7
+     165: getstatic     #18                 // Field JPEG_BAND_ARRAY:[I
+     168: arraylength
+     169: aconst_null
+     170: invokestatic  #228                // Method java/awt/image/WritableRaster.createBandedRaster:(IIIILjava/awt/Point;)Ljava/awt/image/WritableRaster;
+     173: astore        9
+     175: aload         6
+     177: invokevirtual #232                // Method java/awt/image/SampleModel.getSampleSize:()[I
+     180: arraylength
+     181: istore        10
+     183: iload         10
+     185: getstatic     #18                 // Field JPEG_BAND_ARRAY:[I
+     188: arraylength
+     189: if_icmpne     202
+     192: aload         9
+     194: aload         5
+     196: invokevirtual #236                // Method java/awt/image/WritableRaster.setRect:(Ljava/awt/image/Raster;)V
+     199: goto          327
+     202: getstatic     #18                 // Field JPEG_BAND_ARRAY:[I
+     205: arraylength
+     206: iload         10
+     208: invokestatic  #85                 // Method java/lang/Math.min:(II)I
+     211: istore        11
+     213: aload_0
+     214: getfield      #56                 // Field jpegBLPColorModel:Ljava/awt/image/ColorModel;
+     217: invokevirtual #240                // Method java/awt/image/ColorModel.hasAlpha:()Z
+     220: ifeq          236
+     223: iload         11
+     225: getstatic     #18                 // Field JPEG_BAND_ARRAY:[I
+     228: arraylength
+     229: if_icmplt     236
+     232: iconst_0
+     233: goto          237
+     236: iconst_1
+     237: istore        12
+     239: iconst_0
+     240: istore        13
+     242: goto          320
+     245: iconst_0
+     246: istore        14
+     248: goto          310
+     251: iconst_0
+     252: istore        15
+     254: goto          282
+     257: aload         9
+     259: iload         14
+     261: iload         13
+     263: iload         15
+     265: aload         5
+     267: iload         14
+     269: iload         13
+     271: iload         15
+     273: invokevirtual #244                // Method java/awt/image/WritableRaster.getSample:(III)I
+     276: invokevirtual #248                // Method java/awt/image/WritableRaster.setSample:(IIII)V
+     279: iinc          15, 1
+     282: iload         15
+     284: iload         11
+     286: if_icmplt     257
+     289: iload         12
+     291: ifeq          307
+     294: aload         9
+     296: iload         14
+     298: iload         13
+     300: iconst_3
+     301: sipush        255
+     304: invokevirtual #248                // Method java/awt/image/WritableRaster.setSample:(IIII)V
+     307: iinc          14, 1
+     310: iload         14
+     312: iload         8
+     314: if_icmplt     251
+     317: iinc          13, 1
+     320: iload         13
+     322: iload         7
+     324: if_icmplt     245
+     327: new           #252                // class java/io/ByteArrayOutputStream
+     330: dup
+     331: ldc           #254                // int 102400
+     333: invokespecial #255                // Method java/io/ByteArrayOutputStream."<init>":(I)V
+     336: astore        11
+     338: new           #256                // class javax/imageio/stream/MemoryCacheImageOutputStream
+     341: dup
+     342: aload         11
+     344: invokespecial #258                // Method javax/imageio/stream/MemoryCacheImageOutputStream."<init>":(Ljava/io/OutputStream;)V
+     347: astore        12
+     349: aload         4
+     351: aload         12
+     353: invokevirtual #261                // Method javax/imageio/ImageWriter.setOutput:(Ljava/lang/Object;)V
+     356: aload         4
+     358: invokevirtual #264                // Method javax/imageio/ImageWriter.getDefaultWriteParam:()Ljavax/imageio/ImageWriteParam;
+     361: astore        13
+     363: aload         13
+     365: getstatic     #18                 // Field JPEG_BAND_ARRAY:[I
+     368: invokevirtual #268                // Method javax/imageio/ImageWriteParam.setSourceBands:([I)V
+     371: aload         13
+     373: iconst_2
+     374: invokevirtual #274                // Method javax/imageio/ImageWriteParam.setCompressionMode:(I)V
+     377: aload         13
+     379: invokevirtual #277                // Method javax/imageio/ImageWriteParam.getCompressionTypes:()[Ljava/lang/String;
+     382: astore        14
+     384: aload         14
+     386: ifnull        404
+     389: aload         14
+     391: arraylength
+     392: ifle          404
+     395: aload         13
+     397: aload         14
+     399: iconst_0
+     400: aaload
+     401: invokevirtual #281                // Method javax/imageio/ImageWriteParam.setCompressionType:(Ljava/lang/String;)V
+     404: aload_2
+     405: ifnull        435
+     408: aload_2
+     409: invokevirtual #284                // Method javax/imageio/ImageWriteParam.canWriteCompressed:()Z
+     412: ifeq          435
+     415: aload_2
+     416: invokevirtual #287                // Method javax/imageio/ImageWriteParam.getCompressionMode:()I
+     419: iconst_2
+     420: if_icmpne     435
+     423: aload         13
+     425: aload_2
+     426: invokevirtual #290                // Method javax/imageio/ImageWriteParam.getCompressionQuality:()F
+     429: invokevirtual #294                // Method javax/imageio/ImageWriteParam.setCompressionQuality:(F)V
+     432: goto          443
+     435: aload         13
+     437: ldc_w         #298                // float 0.8f
+     440: invokevirtual #294                // Method javax/imageio/ImageWriteParam.setCompressionQuality:(F)V
+     443: aload         4
+     445: new           #299                // class com/hiveworkshop/blizzard/blp/JPEGMipmapProcessor$1
+     448: dup
+     449: aload_0
+     450: aload_3
+     451: invokespecial #301                // Method com/hiveworkshop/blizzard/blp/JPEGMipmapProcessor$1."<init>":(Lcom/hiveworkshop/blizzard/blp/JPEGMipmapProcessor;Ljava/util/function/Consumer;)V
+     454: invokevirtual #304                // Method javax/imageio/ImageWriter.addIIOWriteWarningListener:(Ljavax/imageio/event/IIOWriteWarningListener;)V
+     457: aload         4
+     459: aconst_null
+     460: new           #308                // class javax/imageio/IIOImage
+     463: dup
+     464: aload         9
+     466: aconst_null
+     467: aconst_null
+     468: invokespecial #310                // Method javax/imageio/IIOImage."<init>":(Ljava/awt/image/Raster;Ljava/util/List;Ljavax/imageio/metadata/IIOMetadata;)V
+     471: aload         13
+     473: invokevirtual #313                // Method javax/imageio/ImageWriter.write:(Ljavax/imageio/metadata/IIOMetadata;Ljavax/imageio/IIOImage;Ljavax/imageio/ImageWriteParam;)V
+     476: aload         4
+     478: invokevirtual #317                // Method javax/imageio/ImageWriter.dispose:()V
+     481: aload         12
+     483: invokeinterface #320,  1          // InterfaceMethod javax/imageio/stream/ImageOutputStream.close:()V
+     488: aload         11
+     490: invokevirtual #325                // Method java/io/ByteArrayOutputStream.close:()V
+     493: aload         11
+     495: invokevirtual #326                // Method java/io/ByteArrayOutputStream.toByteArray:()[B
+     498: areturn
+
+  public java.awt.image.BufferedImage decodeMipmap(byte[], javax.imageio.ImageReadParam, int, int, java.util.function.Consumer<com.hiveworkshop.lang.LocalizedFormatedString>) throws java.io.IOException;
+    Code:
+       0: aload_2
+       1: ifnull        25
+       4: aload_2
+       5: instanceof    #364                // class com/hiveworkshop/blizzard/blp/BLPReadParam
+       8: ifeq          21
+      11: aload_2
+      12: checkcast     #364                // class com/hiveworkshop/blizzard/blp/BLPReadParam
+      15: invokevirtual #366                // Method com/hiveworkshop/blizzard/blp/BLPReadParam.isDirectRead:()Z
+      18: ifne          25
+      21: iconst_0
+      22: goto          26
+      25: iconst_1
+      26: istore        6
+      28: aconst_null
+      29: astore        7
+      31: aload_2
+      32: instanceof    #364                // class com/hiveworkshop/blizzard/blp/BLPReadParam
+      35: ifeq          63
+      38: aload_2
+      39: checkcast     #364                // class com/hiveworkshop/blizzard/blp/BLPReadParam
+      42: invokevirtual #369                // Method com/hiveworkshop/blizzard/blp/BLPReadParam.getJPEGSpi:()Ljavax/imageio/spi/ImageReaderSpi;
+      45: ifnull        63
+      48: aload_2
+      49: checkcast     #364                // class com/hiveworkshop/blizzard/blp/BLPReadParam
+      52: invokevirtual #369                // Method com/hiveworkshop/blizzard/blp/BLPReadParam.getJPEGSpi:()Ljavax/imageio/spi/ImageReaderSpi;
+      55: invokevirtual #372                // Method javax/imageio/spi/ImageReaderSpi.createReaderInstance:()Ljavax/imageio/ImageReader;
+      58: astore        7
+      60: goto          110
+      63: ldc           #167                // String jpeg
+      65: invokestatic  #378                // Method javax/imageio/ImageIO.getImageReadersByFormatName:(Ljava/lang/String;)Ljava/util/Iterator;
+      68: astore        8
+      70: goto          100
+      73: aload         8
+      75: invokeinterface #175,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      80: checkcast     #381                // class javax/imageio/ImageReader
+      83: astore        9
+      85: aload         9
+      87: invokevirtual #383                // Method javax/imageio/ImageReader.canReadRaster:()Z
+      90: ifeq          100
+      93: aload         9
+      95: astore        7
+      97: goto          110
+     100: aload         8
+     102: invokeinterface #185,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     107: ifne          73
+     110: aload         7
+     112: ifnonnull     126
+     115: new           #188                // class javax/imageio/IIOException
+     118: dup
+     119: ldc_w         #386                // String No suitable JPEG ImageReader installed.
+     122: invokespecial #192                // Method javax/imageio/IIOException."<init>":(Ljava/lang/String;)V
+     125: athrow
+     126: aload         7
+     128: invokevirtual #383                // Method javax/imageio/ImageReader.canReadRaster:()Z
+     131: ifne          163
+     134: new           #188                // class javax/imageio/IIOException
+     137: dup
+     138: ldc_w         #388                // String JPEG ImageReader cannot read raster: vendor = %s.
+     141: iconst_1
+     142: anewarray     #97                 // class java/lang/Object
+     145: dup
+     146: iconst_0
+     147: aload         7
+     149: invokevirtual #390                // Method javax/imageio/ImageReader.getOriginatingProvider:()Ljavax/imageio/spi/ImageReaderSpi;
+     152: invokevirtual #392                // Method javax/imageio/spi/ImageReaderSpi.getVendorName:()Ljava/lang/String;
+     155: aastore
+     156: invokestatic  #202                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     159: invokespecial #192                // Method javax/imageio/IIOException."<init>":(Ljava/lang/String;)V
+     162: athrow
+     163: aload_0
+     164: getfield      #26                 // Field jpegHeader:[B
+     167: aload_0
+     168: getfield      #26                 // Field jpegHeader:[B
+     171: arraylength
+     172: aload_1
+     173: arraylength
+     174: iadd
+     175: invokestatic  #114                // Method java/util/Arrays.copyOf:([BI)[B
+     178: astore        8
+     180: aload_1
+     181: iconst_0
+     182: aload         8
+     184: aload_0
+     185: getfield      #26                 // Field jpegHeader:[B
+     188: arraylength
+     189: aload_1
+     190: arraylength
+     191: invokestatic  #393                // Method java/lang/System.arraycopy:(Ljava/lang/Object;ILjava/lang/Object;II)V
+     194: new           #399                // class java/io/ByteArrayInputStream
+     197: dup
+     198: aload         8
+     200: invokespecial #401                // Method java/io/ByteArrayInputStream."<init>":([B)V
+     203: astore        9
+     205: new           #404                // class javax/imageio/stream/MemoryCacheImageInputStream
+     208: dup
+     209: aload         9
+     211: invokespecial #406                // Method javax/imageio/stream/MemoryCacheImageInputStream."<init>":(Ljava/io/InputStream;)V
+     214: astore        10
+     216: aload         7
+     218: aload         10
+     220: iconst_1
+     221: iconst_1
+     222: invokevirtual #409                // Method javax/imageio/ImageReader.setInput:(Ljava/lang/Object;ZZ)V
+     225: aload         7
+     227: new           #413                // class com/hiveworkshop/blizzard/blp/JPEGMipmapProcessor$2
+     230: dup
+     231: aload_0
+     232: aload         5
+     234: invokespecial #415                // Method com/hiveworkshop/blizzard/blp/JPEGMipmapProcessor$2."<init>":(Lcom/hiveworkshop/blizzard/blp/JPEGMipmapProcessor;Ljava/util/function/Consumer;)V
+     237: invokevirtual #416                // Method javax/imageio/ImageReader.addIIOReadWarningListener:(Ljavax/imageio/event/IIOReadWarningListener;)V
+     240: aload         7
+     242: invokevirtual #420                // Method javax/imageio/ImageReader.getDefaultReadParam:()Ljavax/imageio/ImageReadParam;
+     245: astore        11
+     247: aload         11
+     249: getstatic     #18                 // Field JPEG_BAND_ARRAY:[I
+     252: invokevirtual #424                // Method javax/imageio/ImageReadParam.setSourceBands:([I)V
+     255: iload         6
+     257: ifeq          275
+     260: aload         11
+     262: new           #427                // class java/awt/Rectangle
+     265: dup
+     266: iload_3
+     267: iload         4
+     269: invokespecial #429                // Method java/awt/Rectangle."<init>":(II)V
+     272: invokevirtual #432                // Method javax/imageio/ImageReadParam.setSourceRegion:(Ljava/awt/Rectangle;)V
+     275: aload         7
+     277: iconst_0
+     278: aload         11
+     280: invokevirtual #436                // Method javax/imageio/ImageReader.readRaster:(ILjavax/imageio/ImageReadParam;)Ljava/awt/image/Raster;
+     283: astore        12
+     285: aload         10
+     287: invokeinterface #440,  1          // InterfaceMethod javax/imageio/stream/ImageInputStream.close:()V
+     292: aload         7
+     294: invokevirtual #443                // Method javax/imageio/ImageReader.dispose:()V
+     297: iload         6
+     299: ifeq          394
+     302: aload         12
+     304: instanceof    #215                // class java/awt/image/WritableRaster
+     307: ifeq          394
+     310: aload         12
+     312: invokevirtual #444                // Method java/awt/image/Raster.getWidth:()I
+     315: iload_3
+     316: if_icmpne     394
+     319: aload         12
+     321: invokevirtual #447                // Method java/awt/image/Raster.getHeight:()I
+     324: iload         4
+     326: if_icmpne     394
+     329: aload         12
+     331: checkcast     #215                // class java/awt/image/WritableRaster
+     334: astore        13
+     336: aload_0
+     337: getfield      #56                 // Field jpegBLPColorModel:Ljava/awt/image/ColorModel;
+     340: invokevirtual #240                // Method java/awt/image/ColorModel.hasAlpha:()Z
+     343: ifne          378
+     346: aload         13
+     348: iconst_0
+     349: iconst_0
+     350: aload         13
+     352: invokevirtual #448                // Method java/awt/image/WritableRaster.getWidth:()I
+     355: aload         13
+     357: invokevirtual #449                // Method java/awt/image/WritableRaster.getHeight:()I
+     360: iconst_0
+     361: iconst_0
+     362: iconst_3
+     363: newarray       int
+     365: dup
+     366: iconst_1
+     367: iconst_1
+     368: iastore
+     369: dup
+     370: iconst_2
+     371: iconst_2
+     372: iastore
+     373: invokevirtual #450                // Method java/awt/image/WritableRaster.createWritableChild:(IIIIII[I)Ljava/awt/image/WritableRaster;
+     376: astore        13
+     378: new           #209                // class java/awt/image/BufferedImage
+     381: dup
+     382: aload_0
+     383: getfield      #56                 // Field jpegBLPColorModel:Ljava/awt/image/ColorModel;
+     386: aload         13
+     388: iconst_0
+     389: aconst_null
+     390: invokespecial #454                // Method java/awt/image/BufferedImage."<init>":(Ljava/awt/image/ColorModel;Ljava/awt/image/WritableRaster;ZLjava/util/Hashtable;)V
+     393: areturn
+     394: aload_0
+     395: getfield      #56                 // Field jpegBLPColorModel:Ljava/awt/image/ColorModel;
+     398: invokevirtual #240                // Method java/awt/image/ColorModel.hasAlpha:()Z
+     401: ifne          486
+     404: aload         12
+     406: iconst_0
+     407: iconst_0
+     408: aload         12
+     410: invokevirtual #444                // Method java/awt/image/Raster.getWidth:()I
+     413: aload         12
+     415: invokevirtual #447                // Method java/awt/image/Raster.getHeight:()I
+     418: iconst_3
+     419: aconst_null
+     420: invokevirtual #457                // Method java/awt/image/Raster.getSamples:(IIIII[I)[I
+     423: astore        13
+     425: aload         13
+     427: dup
+     428: astore        17
+     430: arraylength
+     431: istore        16
+     433: iconst_0
+     434: istore        15
+     436: goto          479
+     439: aload         17
+     441: iload         15
+     443: iaload
+     444: istore        14
+     446: iload         14
+     448: sipush        255
+     451: if_icmpeq     476
+     454: aload         5
+     456: new           #91                 // class com/hiveworkshop/lang/LocalizedFormatedString
+     459: dup
+     460: ldc           #93                 // String com.hiveworkshop.text.blp
+     462: ldc_w         #461                // String BadPixelAlpha
+     465: invokespecial #463                // Method com/hiveworkshop/lang/LocalizedFormatedString."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     468: invokeinterface #108,  2          // InterfaceMethod java/util/function/Consumer.accept:(Ljava/lang/Object;)V
+     473: goto          486
+     476: iinc          15, 1
+     479: iload         15
+     481: iload         16
+     483: if_icmplt     439
+     486: aload         12
+     488: invokevirtual #444                // Method java/awt/image/Raster.getWidth:()I
+     491: iload_3
+     492: if_icmpne     505
+     495: aload         12
+     497: invokevirtual #447                // Method java/awt/image/Raster.getHeight:()I
+     500: iload         4
+     502: if_icmpeq     565
+     505: aload         5
+     507: new           #91                 // class com/hiveworkshop/lang/LocalizedFormatedString
+     510: dup
+     511: ldc           #93                 // String com.hiveworkshop.text.blp
+     513: ldc_w         #466                // String JPEGDimensionMismatch
+     516: iconst_4
+     517: anewarray     #97                 // class java/lang/Object
+     520: dup
+     521: iconst_0
+     522: aload         12
+     524: invokevirtual #444                // Method java/awt/image/Raster.getWidth:()I
+     527: invokestatic  #99                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     530: aastore
+     531: dup
+     532: iconst_1
+     533: aload         12
+     535: invokevirtual #447                // Method java/awt/image/Raster.getHeight:()I
+     538: invokestatic  #99                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     541: aastore
+     542: dup
+     543: iconst_2
+     544: iload_3
+     545: invokestatic  #99                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     548: aastore
+     549: dup
+     550: iconst_3
+     551: iload         4
+     553: invokestatic  #99                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     556: aastore
+     557: invokespecial #105                // Method com/hiveworkshop/lang/LocalizedFormatedString."<init>":(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+     560: invokeinterface #108,  2          // InterfaceMethod java/util/function/Consumer.accept:(Ljava/lang/Object;)V
+     565: new           #209                // class java/awt/image/BufferedImage
+     568: dup
+     569: aload_0
+     570: getfield      #56                 // Field jpegBLPColorModel:Ljava/awt/image/ColorModel;
+     573: aload_0
+     574: getfield      #56                 // Field jpegBLPColorModel:Ljava/awt/image/ColorModel;
+     577: iload_3
+     578: iload         4
+     580: invokevirtual #468                // Method java/awt/image/ColorModel.createCompatibleWritableRaster:(II)Ljava/awt/image/WritableRaster;
+     583: iconst_0
+     584: aconst_null
+     585: invokespecial #454                // Method java/awt/image/BufferedImage."<init>":(Ljava/awt/image/ColorModel;Ljava/awt/image/WritableRaster;ZLjava/util/Hashtable;)V
+     588: astore        13
+     590: aload         13
+     592: invokevirtual #208                // Method java/awt/image/BufferedImage.getRaster:()Ljava/awt/image/WritableRaster;
+     595: astore        14
+     597: aload         14
+     599: aload         12
+     601: iconst_0
+     602: iconst_0
+     603: aload         12
+     605: invokevirtual #444                // Method java/awt/image/Raster.getWidth:()I
+     608: aload         12
+     610: invokevirtual #447                // Method java/awt/image/Raster.getHeight:()I
+     613: iconst_0
+     614: iconst_0
+     615: iconst_4
+     616: newarray       int
+     618: dup
+     619: iconst_1
+     620: iconst_1
+     621: iastore
+     622: dup
+     623: iconst_2
+     624: iconst_2
+     625: iastore
+     626: dup
+     627: iconst_3
+     628: iconst_3
+     629: iastore
+     630: aload_0
+     631: getfield      #56                 // Field jpegBLPColorModel:Ljava/awt/image/ColorModel;
+     634: invokevirtual #472                // Method java/awt/image/ColorModel.getNumComponents:()I
+     637: invokestatic  #475                // Method java/util/Arrays.copyOf:([II)[I
+     640: invokevirtual #478                // Method java/awt/image/Raster.createChild:(IIIIII[I)Ljava/awt/image/Raster;
+     643: invokevirtual #236                // Method java/awt/image/WritableRaster.setRect:(Ljava/awt/image/Raster;)V
+     646: aload         13
+     648: areturn
+
+  public java.util.Iterator<javax.imageio.ImageTypeSpecifier> getSupportedImageTypes(int, int);
+    Code:
+       0: iconst_1
+       1: anewarray     #508                // class javax/imageio/ImageTypeSpecifier
+       4: dup
+       5: iconst_0
+       6: new           #508                // class javax/imageio/ImageTypeSpecifier
+       9: dup
+      10: aload_0
+      11: getfield      #56                 // Field jpegBLPColorModel:Ljava/awt/image/ColorModel;
+      14: aload_0
+      15: getfield      #56                 // Field jpegBLPColorModel:Ljava/awt/image/ColorModel;
+      18: iload_1
+      19: iload_2
+      20: invokevirtual #510                // Method java/awt/image/ColorModel.createCompatibleSampleModel:(II)Ljava/awt/image/SampleModel;
+      23: invokespecial #514                // Method javax/imageio/ImageTypeSpecifier."<init>":(Ljava/awt/image/ColorModel;Ljava/awt/image/SampleModel;)V
+      26: aastore
+      27: invokestatic  #517                // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+      30: invokeinterface #521,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      35: areturn
+
+  public void readObject(javax.imageio.stream.ImageInputStream, java.util.function.Consumer<com.hiveworkshop.lang.LocalizedFormatedString>) throws java.io.IOException;
+    Code:
+       0: aload_1
+       1: getstatic     #528                // Field java/nio/ByteOrder.LITTLE_ENDIAN:Ljava/nio/ByteOrder;
+       4: invokeinterface #534,  2          // InterfaceMethod javax/imageio/stream/ImageInputStream.setByteOrder:(Ljava/nio/ByteOrder;)V
+       9: aload_1
+      10: invokeinterface #538,  1          // InterfaceMethod javax/imageio/stream/ImageInputStream.readInt:()I
+      15: istore_3
+      16: iload_3
+      17: newarray       byte
+      19: astore        4
+      21: aload_1
+      22: aload         4
+      24: iconst_0
+      25: aload         4
+      27: arraylength
+      28: invokeinterface #541,  4          // InterfaceMethod javax/imageio/stream/ImageInputStream.readFully:([BII)V
+      33: iload_3
+      34: sipush        624
+      37: if_icmple     78
+      40: aload_2
+      41: new           #91                 // class com/hiveworkshop/lang/LocalizedFormatedString
+      44: dup
+      45: ldc           #93                 // String com.hiveworkshop.text.blp
+      47: ldc_w         #545                // String JPEGBigShared
+      50: iconst_2
+      51: anewarray     #97                 // class java/lang/Object
+      54: dup
+      55: iconst_0
+      56: iload_3
+      57: invokestatic  #99                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      60: aastore
+      61: dup
+      62: iconst_1
+      63: sipush        624
+      66: invokestatic  #99                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      69: aastore
+      70: invokespecial #105                // Method com/hiveworkshop/lang/LocalizedFormatedString."<init>":(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+      73: invokeinterface #108,  2          // InterfaceMethod java/util/function/Consumer.accept:(Ljava/lang/Object;)V
+      78: aload_0
+      79: aload         4
+      81: putfield      #26                 // Field jpegHeader:[B
+      84: aload_0
+      85: iconst_1
+      86: putfield      #120                // Field canDecode:Z
+      89: return
+
+  public void writeObject(javax.imageio.stream.ImageOutputStream) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: getfield      #26                 // Field jpegHeader:[B
+       4: ifnull        14
+       7: aload_0
+       8: getfield      #26                 // Field jpegHeader:[B
+      11: goto          17
+      14: iconst_0
+      15: newarray       byte
+      17: astore_2
+      18: aload_1
+      19: getstatic     #528                // Field java/nio/ByteOrder.LITTLE_ENDIAN:Ljava/nio/ByteOrder;
+      22: invokeinterface #553,  2          // InterfaceMethod javax/imageio/stream/ImageOutputStream.setByteOrder:(Ljava/nio/ByteOrder;)V
+      27: aload_1
+      28: aload_2
+      29: arraylength
+      30: invokeinterface #554,  2          // InterfaceMethod javax/imageio/stream/ImageOutputStream.writeInt:(I)V
+      35: aload_1
+      36: aload_2
+      37: invokeinterface #557,  2          // InterfaceMethod javax/imageio/stream/ImageOutputStream.write:([B)V
+      42: return
+}

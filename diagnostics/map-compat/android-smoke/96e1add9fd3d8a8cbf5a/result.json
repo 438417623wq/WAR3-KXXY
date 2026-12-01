@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(4)LostTemple.w3x",
+  "sha256": "a60341e8b733dbc6468e355066783db920b046736b6ed0e52c761e5c5a2d769e",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20990,
+    53535,
+    180445,
+    190886,
+    198484,
+    206659,
+    219318,
+    215921,
+    250682,
+    253294,
+    236893,
+    236735,
+    237118
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 11736,
+  "progress": {
+    "map": "Maps/Compat/96e1add9fd3d8a8cbf5a.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093635831,
+      "MAIN_INITIALIZED": 1796093666900,
+      "RUN_300_TICKS": 1796093681903
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 253294,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

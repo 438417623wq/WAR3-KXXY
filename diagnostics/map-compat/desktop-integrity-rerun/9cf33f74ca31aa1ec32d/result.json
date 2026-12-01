@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(8)SpiderFalls.w3x",
+  "sha256": "298115f6ee95dcb09403429046ba56e4c86676e8b66ec684f3da469e36def66e",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)SpiderFalls.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796113265068,
+      "MPQ_OPEN": 1796113265074,
+      "W3I_PARSED": 1796113265074,
+      "CONFIG_ENTRY_RETURNED": 1796113265318,
+      "W3E_PARSED": 1796113266210,
+      "WPM_PARSED": 1796113266279,
+      "OBJECT_DATA_PARSED": 1796113267431,
+      "DOO_PARSED": 1796113267735,
+      "MAIN_INITIALIZED": 1796113281937,
+      "RUN_300_TICKS": 1796113296950
+    }
+  }
+}

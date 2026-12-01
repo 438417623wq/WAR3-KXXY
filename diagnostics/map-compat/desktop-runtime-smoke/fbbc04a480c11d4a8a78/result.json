@@ -1,0 +1,19 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Campaign/Orc07.w3m",
+  "sha256": "bcd41efff124de21175713dd33f1748634578b6edaf07f16d21aec11cff9db72",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Campaign/Orc07.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796100220564,
+      "MAIN_INITIALIZED": 1796100230749,
+      "RUN_300_TICKS": 1796100245756
+    }
+  }
+}

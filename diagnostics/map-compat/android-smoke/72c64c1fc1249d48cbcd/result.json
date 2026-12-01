@@ -1,0 +1,35 @@
+{
+  "map": "Maps/(8)TheCrucible.w3m",
+  "sha256": "395c6663fb1d05c1ea5b4ef0ab0909501d2e6e54057bd47d11050b1b863a9338",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20991,
+    93306,
+    183963,
+    189874,
+    198911,
+    207220,
+    217198,
+    233975,
+    263533,
+    236364,
+    236892,
+    236828
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 22533,
+  "progress": {
+    "map": "Maps/Compat/72c64c1fc1249d48cbcd.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091395459,
+      "MAIN_INITIALIZED": 1796091427189,
+      "RUN_300_TICKS": 1796091442189
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 263533,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

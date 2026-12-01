@@ -1,0 +1,19 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Campaign/Prologue01.w3m",
+  "sha256": "afa0607b16d090991d303a28ee4a8a0842daf3e69f8f22efce4d956ac02e28dc",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Campaign/Prologue01.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796100564646,
+      "MAIN_INITIALIZED": 1796100580132,
+      "RUN_300_TICKS": 1796100595174
+    }
+  }
+}

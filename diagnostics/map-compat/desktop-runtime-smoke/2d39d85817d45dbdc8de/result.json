@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(4)LostTemple.w3m",
+  "sha256": "e305ac0b9360b36a052a27f9ba4538eddf0c3f7ec5bb3c20d4b01416733bffa4",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(4)LostTemple.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092190509,
+      "MAIN_INITIALIZED": 1796092205972,
+      "RUN_300_TICKS": 1796092220974
+    }
+  }
+}

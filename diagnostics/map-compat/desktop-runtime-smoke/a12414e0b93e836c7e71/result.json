@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(8)ShamrockReef.w3x",
+  "sha256": "2c983fa945ad33a003de6b6121f312c4f4b247190e2f42f124cb553bf746026b",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)ShamrockReef.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796106540499,
+      "MPQ_OPEN": 1796106540505,
+      "W3I_PARSED": 1796106540506,
+      "CONFIG_ENTRY_RETURNED": 1796106540730,
+      "W3E_PARSED": 1796106541773,
+      "WPM_PARSED": 1796106541837,
+      "OBJECT_DATA_PARSED": 1796106543395,
+      "DOO_PARSED": 1796106543838,
+      "MAIN_INITIALIZED": 1796106559172,
+      "RUN_300_TICKS": 1796106574218
+    }
+  }
+}

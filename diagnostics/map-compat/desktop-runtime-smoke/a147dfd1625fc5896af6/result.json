@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)Korea.w3x",
+  "sha256": "d240aaa0d16d399df50a03c4f12c5d5daabd91d9ca792a419192f6d9cde78858",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)Korea.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093325293,
+      "MAIN_INITIALIZED": 1796093338039,
+      "RUN_300_TICKS": 1796093353060
+    }
+  }
+}

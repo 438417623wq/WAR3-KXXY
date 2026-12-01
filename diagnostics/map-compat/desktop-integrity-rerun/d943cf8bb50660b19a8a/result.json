@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(8)MarketSquare.w3x",
+  "sha256": "1190e88482e985ce6db62d1fb038e6f90f0ed56725eabebb089b9a0d58ae8212",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)MarketSquare.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796112964179,
+      "MPQ_OPEN": 1796112964185,
+      "W3I_PARSED": 1796112964185,
+      "CONFIG_ENTRY_RETURNED": 1796112964466,
+      "W3E_PARSED": 1796112965355,
+      "WPM_PARSED": 1796112965448,
+      "OBJECT_DATA_PARSED": 1796112966702,
+      "DOO_PARSED": 1796112966967,
+      "MAIN_INITIALIZED": 1796112978427,
+      "RUN_300_TICKS": 1796112993442
+    }
+  }
+}

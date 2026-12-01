@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(6)EmeraldShores.w3x",
+  "sha256": "c7065287f2ed3199119cc14e1139c438b848eb84f977d60b3a7719b520ae55e8",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)EmeraldShores.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796111525055,
+      "MPQ_OPEN": 1796111525061,
+      "W3I_PARSED": 1796111525062,
+      "CONFIG_ENTRY_RETURNED": 1796111525301,
+      "W3E_PARSED": 1796111526193,
+      "WPM_PARSED": 1796111526245,
+      "OBJECT_DATA_PARSED": 1796111527426,
+      "DOO_PARSED": 1796111527702,
+      "MAIN_INITIALIZED": 1796111539694,
+      "RUN_300_TICKS": 1796111554694
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(12)Glaciers.w3x",
+  "sha256": "dfc0b57625cbf49fd0a6c8f5d9e23fbe7f0a652f914b29466107dda7b23467ee",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(12)Glaciers.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101376885
+    }
+  }
+}

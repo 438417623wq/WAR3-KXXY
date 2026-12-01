@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)RoadToStratholme.w3x",
+  "sha256": "75de6ddd9084a101c5671f57f2aa5bea0733b69c6f39a6ff84363e7351e23cbf",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)RoadToStratholme.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093421261,
+      "MAIN_INITIALIZED": 1796093433268,
+      "RUN_300_TICKS": 1796093448291
+    }
+  }
+}

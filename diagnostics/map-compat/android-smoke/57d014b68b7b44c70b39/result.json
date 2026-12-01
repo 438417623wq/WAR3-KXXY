@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(4)Tanaris.w3x",
+  "sha256": "413b513468c72ed20b0d5486c62786387f45b5071043ce7ff805dde45b72a662",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20926,
+    71867,
+    168609,
+    176522,
+    192406,
+    200674,
+    229919,
+    218142,
+    210694,
+    211254,
+    211046
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 19093,
+  "progress": {
+    "map": "Maps/Compat/57d014b68b7b44c70b39.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094014558,
+      "MAIN_INITIALIZED": 1796094036735,
+      "RUN_300_TICKS": 1796094051751
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 229919,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

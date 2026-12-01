@@ -1,0 +1,37 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/FrozenThrone/(4)HearthglenHills.w3x",
+  "sha256": "6eb8821229951a12e3aab88ec198e4ba66ddf4c750b13ea68b3d36a0c74e1559",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21083,
+    71294,
+    158500,
+    165926,
+    173303,
+    176653,
+    194575,
+    193895,
+    194116,
+    248007,
+    214431,
+    215101,
+    215086
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 15052,
+  "progress": {
+    "map": "Maps/Compat/5fd9ac53286248193e88.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796100508046,
+      "MAIN_INITIALIZED": 1796100540585,
+      "RUN_300_TICKS": 1796100555588
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 248007,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

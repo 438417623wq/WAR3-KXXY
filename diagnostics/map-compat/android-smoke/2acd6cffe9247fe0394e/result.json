@@ -1,0 +1,37 @@
+{
+  "map": "Maps/FrozenThrone/(4)Deathrose.w3x",
+  "sha256": "50f939a3a124e82a6ba3c59abc7db2730e09b99de772914115c1a916a8435a0b",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20988,
+    57767,
+    182436,
+    194631,
+    204456,
+    214554,
+    224085,
+    233577,
+    239306,
+    234771,
+    304040,
+    272770,
+    267001,
+    267053
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 24176,
+  "progress": {
+    "map": "Maps/Compat/2acd6cffe9247fe0394e.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092900043,
+      "MAIN_INITIALIZED": 1796092939637,
+      "RUN_300_TICKS": 1796092954662
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 304040,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

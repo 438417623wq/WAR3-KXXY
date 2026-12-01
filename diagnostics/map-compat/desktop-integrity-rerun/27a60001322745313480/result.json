@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(8)PlainsOfSnow.w3x",
+  "sha256": "029bb83d1647ecd7f3efed4fad7ba27551325aeb7a1ee64498e6b10de80bfd89",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)PlainsOfSnow.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796113073189,
+      "MPQ_OPEN": 1796113073195,
+      "W3I_PARSED": 1796113073196,
+      "CONFIG_ENTRY_RETURNED": 1796113073435,
+      "W3E_PARSED": 1796113074316,
+      "WPM_PARSED": 1796113074383,
+      "OBJECT_DATA_PARSED": 1796113075528,
+      "DOO_PARSED": 1796113075827,
+      "MAIN_INITIALIZED": 1796113094112,
+      "RUN_300_TICKS": 1796113109128
+    }
+  }
+}

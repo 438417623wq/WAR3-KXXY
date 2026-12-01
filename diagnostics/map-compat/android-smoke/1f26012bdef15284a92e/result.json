@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(6)Jack-o-Lantern.w3x",
+  "sha256": "87a6fe1930bca0028845e85d857c8f81c74b34bcaac18054e6ffec8018eefd3f",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20990,
+    67442,
+    180763,
+    188329,
+    204126,
+    201530,
+    225050,
+    249681,
+    220180,
+    220175,
+    220893
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 15784,
+  "progress": {
+    "map": "Maps/Compat/1f26012bdef15284a92e.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095164968,
+      "MAIN_INITIALIZED": 1796095188881,
+      "RUN_300_TICKS": 1796095203901
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 249681,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

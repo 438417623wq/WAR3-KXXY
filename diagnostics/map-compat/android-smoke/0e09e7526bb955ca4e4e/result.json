@@ -1,0 +1,36 @@
+{
+  "map": "Maps/(8)PetrifiedForest.w3m",
+  "sha256": "c0aeed7ffd711b67dffd26b848864a90990bd91e23981f9e16e2bb7665a937e5",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20999,
+    54662,
+    192943,
+    202359,
+    211130,
+    221293,
+    230702,
+    236122,
+    252469,
+    286949,
+    257432,
+    257851,
+    257598
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 18777,
+  "progress": {
+    "map": "Maps/Compat/0e09e7526bb955ca4e4e.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091208680,
+      "MAIN_INITIALIZED": 1796091242017,
+      "RUN_300_TICKS": 1796091257050
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 286949,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

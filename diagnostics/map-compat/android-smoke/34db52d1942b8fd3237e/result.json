@@ -1,0 +1,35 @@
+{
+  "map": "Maps/(6)DrywaterGulch.w3m",
+  "sha256": "5e28bbe690345b04b21616a7431675026c7042a21c96f13b982cc0608017a813",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20934,
+    108666,
+    183400,
+    191828,
+    203004,
+    214923,
+    222115,
+    268630,
+    232664,
+    233514,
+    233353,
+    233176
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 1310,
+  "progress": {
+    "map": "Maps/Compat/34db52d1942b8fd3237e.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090548969,
+      "MAIN_INITIALIZED": 1796090574276,
+      "RUN_300_TICKS": 1796090589310
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 268630,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

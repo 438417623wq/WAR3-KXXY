@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(2)GreenGreens.w3x",
+  "sha256": "de3158a74529a977ef2d815b456bb14a4d1870dca0317300d98cd54455d33dcd",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(2)GreenGreens.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101671846
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(6)Andorhal.w3x",
+  "sha256": "f3896f7421d35bf46e6e4ff01c765aaefa7c11d75331960eb5bbda70410d53f4",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)Andorhal.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796098313945,
+      "MAIN_INITIALIZED": 1796098327916,
+      "RUN_300_TICKS": 1796098342938
+    }
+  }
+}

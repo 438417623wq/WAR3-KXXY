@@ -1,0 +1,30 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/5v5/幻想纷争（全语音）初.w3x",
+  "sha256": "322a938cd1a8bf41b80b03e72c8d14c2315711b581f53bd6569ef787f7c05660",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21375,
+    70872,
+    166590,
+    176591,
+    186271,
+    182747,
+    188455,
+    228979
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 29912,
+  "progress": {
+    "map": "Maps/Compat/87ed2566161a2429053a.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103147054,
+      "MAIN_INITIALIZED": 1796103172539
+    }
+  },
+  "observed_java_alloc_peak_kib": 228979,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(3)IsleOfDread.w3m",
+  "sha256": "ec3c4b09c9c77f1a16a9e2c35049c6c8f6edf9807ee0406943e9c7089d4271c5",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(3)IsleOfDread.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091843568,
+      "MAIN_INITIALIZED": 1796091856612,
+      "RUN_300_TICKS": 1796091871636
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/Scenario/(12)WormWar.w3x",
+  "sha256": "78bdb766d05abba47ed40a3ea34bc9cf0f8d2243d256194d94d7d60519bbf63f",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Scenario/(12)WormWar.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796107925806,
+      "MPQ_OPEN": 1796107925815,
+      "W3I_PARSED": 1796107925816,
+      "CONFIG_ENTRY_RETURNED": 1796107926049,
+      "W3E_PARSED": 1796107926942,
+      "WPM_PARSED": 1796107926971,
+      "OBJECT_DATA_PARSED": 1796107928030,
+      "DOO_PARSED": 1796107928253,
+      "MAIN_INITIALIZED": 1796107934132
+    }
+  }
+}

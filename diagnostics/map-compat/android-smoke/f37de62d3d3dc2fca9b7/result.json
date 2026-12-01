@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(4)CentaurGrove.w3x",
+  "sha256": "2e5348e1c5bd665597f545ad0773c5fc2b6cf4215862d0960527a27c1637735c",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20996,
+    88183,
+    158777,
+    166581,
+    175452,
+    183548,
+    193183,
+    189938,
+    220466,
+    233221,
+    212365,
+    212128,
+    212398
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 21756,
+  "progress": {
+    "map": "Maps/Compat/f37de62d3d3dc2fca9b7.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092785687,
+      "MAIN_INITIALIZED": 1796092817245,
+      "RUN_300_TICKS": 1796092832229
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 233221,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

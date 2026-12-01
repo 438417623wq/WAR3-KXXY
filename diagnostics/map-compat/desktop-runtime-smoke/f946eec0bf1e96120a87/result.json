@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(2)BootyBay.w3m",
+  "sha256": "3180a12a1df1cbacc3c11da9260e35fff2a3fe53314f63155e5f0735b2408b9e",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(2)BootyBay.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091654160,
+      "MAIN_INITIALIZED": 1796091666451,
+      "RUN_300_TICKS": 1796091681494
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "maps": 707,
+  "bytes": 1584859421,
+  "categories": {
+    "campaign": 109,
+    "custom": 428,
+    "standard-candidate": 170
+  },
+  "runtime_tested": 0,
+  "note": "Filesystem inventory only. Standard-candidate is directory-based, not proof of melee rules or engine compatibility."
+}

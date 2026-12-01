@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(12)EmeraldGardens.w3x",
+  "sha256": "5bd086e99ac8628a8c92b0244989e7dccdb731048a4b1b77613b32dc9a2ceb79",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(12)EmeraldGardens.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093036773,
+      "MAIN_INITIALIZED": 1796093052811,
+      "RUN_300_TICKS": 1796093067843
+    }
+  }
+}

@@ -1,0 +1,31 @@
+# Cohort-aware runtime matrix / parser-stage instrumentation
+
+2026-12-01.
+
+## Evidence ledger
+
+New report_map_cohorts.py recordsall707inventoryrows with per-map evidence lists andcohort/version/buildhash. ItdoesnotpreferPASSoverlaterFAILorcalculatemixedversioncompatibilityrate. UnknownhistoricalbuildsremainUNRECORDED. VerifiesmapSHA256againstinventoryfor everyrecord. ToleratesonlyincompleteactiveJSONLlastlinebyignoringmalformedline(pending recordnotcounted).
+
+Snapshotcohort-review/cohorts.json:
+-707inventory;357distinctmapswithatleastoneruntime record (oneorbothplatforms).
+-Androidoriginalstandard170=158RUN30012exit (buildunrecorded).
+-Androidracecohort2=2RUN300 hash136987...
+-Android12newregression5RUN3007exit hash5a0...
+-Androidremaining30=13RUN30017exit,21oldhash136...9newhash5a0...
+-Desktop290=134RUN300156EXITWITHOUT,127buildunrecorded163fingerprinted65e04...
+
+Countscontinuechangingwithbackgroundbatches,readactualfilesforlatest. No95%claimandnotcomplete707runtime.
+
+## New source-only stage hooks
+
+War3Map constructors emitMPQ_OPEN,readersafterreturn emitW3I/W3E/WPM/DOO/UNITS_PARSED andOBJECT_DATA_PARSED. MenuUI afterloadConfig.configreturn emitsCONFIG_ENTRY_RETURNED. ExistingMapCompatReport latestJSON persisting firsttimeeachstage.
+
+Caveat: currentreportstaticmapcontext initializedbyexplicitstartMap. Menu preview/read operationsaftercontext mayalsoreachsamehook; futureper-mapcontextbindingneededbeforeclaimexactactivearchiveattribution. Aparserreturnmaynotmeanzero internallycaughtwarnings. CONFIG_ENTRY_RETURNEDlikewisedoesnotmeanallnativesvalid. Historicalbatchrecordswithoutstagesmustnotbefilledbyassumption.
+
+Notbuilt/live-testedwhilebatchesactive. Needisolatedstageattributiontestandfullbuildbeforeusingnewhooksforacceptance.
+
+## Desktop failure audit
+
+Largecustommapexitcountnotblindlycalledplatformbug. ActualPIDlogsamplesincludeJASSJava-nullarrayargumentvisitsandmissingconfigfunction (pendingtypednullfixmayaddresssomebutnotproved). Android+desktophashcohortsdiffer; failuresneedlog-basedclassification. Separatemetadata707alreadycomplete,doesnotreplaceruntime.
+
+Activephoneandroid-remaininganddesktopall707continue,jobIDsV4status. Noappinstall/classrecompilethisround. MissingResource/JASSarray/stagehooksremainpendingcompile.

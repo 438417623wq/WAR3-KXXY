@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/a/绝处逢生3.2.48.w3x",
+  "sha256": "b0a66a23f10df3eac6a0fc87a0582b83973e60492fbb198e75e28829b2266881",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/a/绝处逢生3.2.48.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101210168
+    }
+  }
+}

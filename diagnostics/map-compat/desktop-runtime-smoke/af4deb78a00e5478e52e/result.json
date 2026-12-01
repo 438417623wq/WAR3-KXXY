@@ -1,0 +1,25 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/Campaign/NightElfX01.w3x",
+  "sha256": "5dbec2d65c81103361f5286b8ac3eb26119cf7f041d08cece4f11903e1e461c5",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Campaign/NightElfX01.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796106902261,
+      "MPQ_OPEN": 1796106902288,
+      "W3I_PARSED": 1796106902290,
+      "CONFIG_ENTRY_RETURNED": 1796106902627,
+      "W3E_PARSED": 1796106903604,
+      "WPM_PARSED": 1796106903639,
+      "OBJECT_DATA_PARSED": 1796106904867,
+      "DOO_PARSED": 1796106905151,
+      "MAIN_INITIALIZED": 1796106917947
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(3)NomadIsles1.2.w3x",
+  "sha256": "ebc5e4277f594a6833f8dc3ff3ca849f5fa0e84e1d3b67443a31c59cbcd34fc8",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(3)NomadIsles1.2.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093605930,
+      "MAIN_INITIALIZED": 1796093620396,
+      "RUN_300_TICKS": 1796093635436
+    }
+  }
+}

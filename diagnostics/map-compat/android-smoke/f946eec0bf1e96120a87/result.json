@@ -1,0 +1,32 @@
+{
+  "map": "Maps/(2)BootyBay.w3m",
+  "sha256": "3180a12a1df1cbacc3c11da9260e35fff2a3fe53314f63155e5f0735b2408b9e",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20877,
+    153586,
+    166838,
+    175305,
+    226294,
+    182413,
+    182307,
+    182325,
+    182293
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 3551,
+  "progress": {
+    "map": "Maps/Compat/f946eec0bf1e96120a87.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089468169,
+      "MAIN_INITIALIZED": 1796089482776,
+      "RUN_300_TICKS": 1796089497791
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 226294,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

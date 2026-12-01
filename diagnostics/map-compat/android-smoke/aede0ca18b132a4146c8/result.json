@@ -1,0 +1,33 @@
+{
+  "map": "Maps/(4)Frostsabre.w3m",
+  "sha256": "1b198d58a4c211511bd507c5a4a9d97609016b5c20157389717f80c9d5cfcdb0",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20898,
+    175803,
+    186974,
+    195110,
+    205792,
+    242035,
+    236891,
+    229272,
+    229191,
+    229079
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 20326,
+  "progress": {
+    "map": "Maps/Compat/aede0ca18b132a4146c8.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089983425,
+      "MAIN_INITIALIZED": 1796090002116,
+      "RUN_300_TICKS": 1796090017136
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 242035,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,35 @@
+{
+  "map": "Maps/(8)Plaguelands.w3m",
+  "sha256": "ff422653c3a3236ffca395a9c8d7a9cf54e9b10949f97a54dd1c2076b47e6a0a",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20983,
+    54326,
+    211060,
+    219489,
+    227521,
+    249477,
+    244083,
+    293783,
+    269820,
+    266724,
+    266837,
+    266644
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 20057,
+  "progress": {
+    "map": "Maps/Compat/ec627b55dbaccb4af427.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091269408,
+      "MAIN_INITIALIZED": 1796091296136,
+      "RUN_300_TICKS": 1796091311186
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 293783,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

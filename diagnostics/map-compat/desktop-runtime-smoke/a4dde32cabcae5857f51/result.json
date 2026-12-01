@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(12)Ripple.w3x",
+  "sha256": "d1ca6efc4db79e8e06e77ed4a66a22361a7e9462fe89d73453e0e0c6c6ca10b6",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(12)Ripple.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101439256
+    }
+  }
+}

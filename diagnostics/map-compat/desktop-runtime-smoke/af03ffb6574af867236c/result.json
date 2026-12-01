@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)Hellfire.w3x",
+  "sha256": "a18a16cd8ded8b36c8f5efb1151015be62020ffee2ce8b819c639e41b8f53b33",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)Hellfire.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094140849,
+      "MAIN_INITIALIZED": 1796094151269,
+      "RUN_300_TICKS": 1796094166329
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(8)Feralas.w3x",
+  "sha256": "8d9f5aa69b18187c6d193b9d55ce64092bfbde92d1b87b5278f20307847f1ab5",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20996,
+    69445,
+    168109,
+    179553,
+    185871,
+    190675,
+    206204,
+    206586,
+    208573,
+    257164,
+    230122,
+    229694,
+    230658
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 17062,
+  "progress": {
+    "map": "Maps/Compat/9ccce073b2987e67c757.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796096637776,
+      "MAIN_INITIALIZED": 1796096670190,
+      "RUN_300_TICKS": 1796096685201
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 257164,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

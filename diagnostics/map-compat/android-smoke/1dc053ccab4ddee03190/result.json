@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(6)TimbermawHold.w3x",
+  "sha256": "cc64a84abf0c8b0e02e0f25041959839f77cc5e1e9d97bcab5c4b34bc82cefac",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21002,
+    77933,
+    157854,
+    168183,
+    184782,
+    182628,
+    209244,
+    234192,
+    204396,
+    204943,
+    205025
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 31658,
+  "progress": {
+    "map": "Maps/Compat/1dc053ccab4ddee03190.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095948285,
+      "MAIN_INITIALIZED": 1796095972017,
+      "RUN_300_TICKS": 1796095987031
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 234192,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

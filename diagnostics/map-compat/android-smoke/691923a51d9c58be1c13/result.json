@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(4)Wetlands.w3x",
+  "sha256": "07fd1ca28deb7705d1fa3e383090b86ae557d3bda3626fb1c8f3c199225da321",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20994,
+    95262,
+    140158,
+    151619,
+    152713,
+    153066,
+    194672,
+    171075,
+    171335,
+    171351
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 25147,
+  "progress": {
+    "map": "Maps/Compat/691923a51d9c58be1c13.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094279073,
+      "MAIN_INITIALIZED": 1796094299339,
+      "RUN_300_TICKS": 1796094314340
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 194672,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

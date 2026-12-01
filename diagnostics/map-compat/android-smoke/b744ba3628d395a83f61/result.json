@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(9)RoundVillage.w3x",
+  "sha256": "1e3a56f8de7164fcb2d19bb43c85adc51900cf72011eab0e9eedf4ded1b1cb49",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20996,
+    52986,
+    209802,
+    221068,
+    228473,
+    239396,
+    247823,
+    259272,
+    316591,
+    275690,
+    271686,
+    272037
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 11137,
+  "progress": {
+    "map": "Maps/Compat/b744ba3628d395a83f61.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097756035,
+      "MAIN_INITIALIZED": 1796097785868,
+      "RUN_300_TICKS": 1796097800882
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 316591,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,19 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/ZZQ/20220506193404军团战争5.13正式版134.w3x",
+  "sha256": "c60b77bc4bbe035bd3ec07787e43555df38d93c3592f40c80328d93e62357c19",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/ZZQ/20220506193404军团战争5.13正式版134.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796104685210,
+      "MPQ_OPEN": 1796104685230,
+      "W3I_PARSED": 1796104685237
+    }
+  }
+}

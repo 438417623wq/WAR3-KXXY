@@ -1,0 +1,35 @@
+{
+  "map": "Maps/(8)BloodvenomFalls.w3m",
+  "sha256": "d3acc64c26d6a451bcf255d70ab1a7c2839a47d83feb74221019d0bab4e03dd7",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20973,
+    65816,
+    177848,
+    186640,
+    194849,
+    219290,
+    216536,
+    265369,
+    244841,
+    238306,
+    238128,
+    238528
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 15377,
+  "progress": {
+    "map": "Maps/Compat/2305972c4d2388724726.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091025259,
+      "MAIN_INITIALIZED": 1796091052206,
+      "RUN_300_TICKS": 1796091067213
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 265369,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

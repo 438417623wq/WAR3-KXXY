@@ -1,0 +1,34 @@
+{
+  "map": "Maps/(6)Moonglade.w3m",
+  "sha256": "afde34f101f4b1a1d91720268501c0e53ff4146cdd23d276e42ffb86406afba1",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21046,
+    130677,
+    148058,
+    161361,
+    172966,
+    185713,
+    206322,
+    184643,
+    184227,
+    184390,
+    184629
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 6405,
+  "progress": {
+    "map": "Maps/Compat/0e4c25e7d6877a9810a2.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090664712,
+      "MAIN_INITIALIZED": 1796090685603,
+      "RUN_300_TICKS": 1796090700628
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 206322,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

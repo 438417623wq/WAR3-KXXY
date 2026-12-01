@@ -1,0 +1,129 @@
+#version 300 es
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+precision highp samplerCube;
+precision highp sampler2DArray;
+precision highp sampler2DShadow;
+precision highp usampler2D;
+
+
+    uniform mat4 u_mvp;
+    uniform vec4 u_vertexColor;
+    uniform vec4 u_geosetColor;
+    uniform float u_layerAlpha;
+    uniform vec2 u_uvTrans;
+    uniform vec2 u_uvRot;
+    uniform float u_uvScale;
+    uniform bool u_hasBones;
+    uniform bool u_unshaded;
+    in vec3 a_position;
+    in vec3 a_normal;
+    in vec2 a_uv;
+    in vec4 a_bones;
+    #ifdef EXTENDED_BONES
+    in vec4 a_extendedBones;
+    #endif
+    in float a_boneNumber;
+    out vec2 v_uv;
+    out vec4 v_color;
+    out vec4 v_uvTransRot;
+    out float v_uvScale;
+    uniform sampler2D u_lightTexture;
+    uniform float u_lightCount;
+    uniform float u_lightTextureHeight;
+    uniform sampler2D u_boneMap;
+    uniform float u_vectorSize;
+    uniform float u_rowSize;
+    mat4 fetchMatrix(float column, float row) {
+      ivec2 p = ivec2(int(column) * 4, int(row));
+      return mat4(texelFetch(u_boneMap, p, 0),
+                  texelFetch(u_boneMap, p + ivec2(1, 0), 0),
+                  texelFetch(u_boneMap, p + ivec2(2, 0), 0),
+                  texelFetch(u_boneMap, p + ivec2(3, 0), 0));
+    }
+    void transform(inout vec3 position, inout vec3 normal) {
+      // For the broken models out there, since the game supports this.
+      if (a_boneNumber > 0.0) {
+        vec4 position4 = vec4(position, 1.0);
+        vec4 normal4 = vec4(normal, 0.0);
+        mat4 bone;
+        vec4 p = vec4(0.0,0.0,0.0,0.0);
+        vec4 n = vec4(0.0,0.0,0.0,0.0);
+        for (int i = 0; i < 4; i++) {
+          if (a_bones[i] > 0.0) {
+            bone = fetchMatrix(a_bones[i] - 1.0, 0.0);
+            p += bone * position4;
+            n += bone * normal4;
+          }
+        }
+        #ifdef EXTENDED_BONES
+          for (int i = 0; i < 4; i++) {
+            if (a_extendedBones[i] > 0.0) {
+              bone = fetchMatrix(a_extendedBones[i] - 1.0, 0.0);
+              p += bone * position4;
+              n += bone * normal4;
+            }
+          }
+        #endif
+        position = p.xyz / a_boneNumber;
+        normal = normalize(n.xyz);
+      } else {
+        position.x += 100.0;
+      }
+
+    }
+    void main() {
+      vec3 position = a_position;
+      vec3 normal = a_normal;
+      if (u_hasBones) {
+        transform(position, normal);
+      }
+      v_uv = a_uv;
+      v_color = u_vertexColor * u_geosetColor.bgra * vec4(1.0, 1.0, 1.0, u_layerAlpha);
+      v_uvTransRot = vec4(u_uvTrans, u_uvRot);
+      v_uvScale = u_uvScale;
+      gl_Position = u_mvp * vec4(position, 1.0);
+      if(!u_unshaded) {
+        vec3 lightFactor = vec3(0.0,0.0,0.0);
+        for(float lightIndex = 0.5; lightIndex < u_lightCount; lightIndex += 1.0) {
+          float rowPos = (lightIndex) / u_lightTextureHeight;
+          vec4 lightPosition = texture(u_lightTexture, vec2(0.125, rowPos));
+          vec3 lightExtra = texture(u_lightTexture, vec2(0.375, rowPos)).xyz;
+          vec4 lightColor = texture(u_lightTexture, vec2(0.625, rowPos));
+          vec4 lightAmbColor = texture(u_lightTexture, vec2(0.875, rowPos));
+          if(lightExtra.x > 1.5) {
+            // Ambient light;
+            float dist = length(position - vec3(lightPosition.xyz));
+            float attenuationStart = lightExtra.y;
+            float attenuationEnd = lightExtra.z;
+            if( dist <= attenuationEnd ) {
+              float attenuationDist = clamp((dist-attenuationStart), 0.001, (attenuationEnd-attenuationStart));
+              float attenuationFactor = 1.0/(attenuationDist);
+              lightFactor += attenuationFactor * lightAmbColor.a * lightAmbColor.rgb;
+              
+            }
+          } else if(lightExtra.x > 0.5) {
+            // Directional (sun) light;
+            vec3 lightDirection = vec3(lightPosition.xyz);
+            vec3 lightFactorContribution = lightColor.a * lightColor.rgb * clamp(dot(normal, lightDirection), 0.0, 1.0);
+            if(lightFactorContribution.r > 1.0 || lightFactorContribution.g > 1.0 || lightFactorContribution.b > 1.0) {
+              lightFactorContribution = clamp(lightFactorContribution, 0.0, 1.0);
+            }
+            lightFactor += lightFactorContribution + lightAmbColor.a * lightAmbColor.rgb;
+          } else {
+            // Omnidirectional light;
+            vec3 deltaBtwn = position - lightPosition.xyz;
+            float dist = length(position - vec3(lightPosition.xyz)) / 64.0 + 1.0;
+            vec3 lightDirection = normalize(-deltaBtwn);
+            vec3 lightFactorContribution = (lightColor.a/(pow(dist, 2.0))) * lightColor.rgb * clamp(dot(normal, lightDirection), 0.0, 1.0);
+            if(lightFactorContribution.r > 1.0 || lightFactorContribution.g > 1.0 || lightFactorContribution.b > 1.0) {
+              lightFactorContribution = clamp(lightFactorContribution, 0.0, 1.0);
+            }
+            lightFactor += lightFactorContribution + (lightAmbColor.a/(pow(dist, 2.0))) * lightAmbColor.rgb;
+          }
+        }
+
+        v_color.xyz *= clamp(lightFactor, 0.0, 1.0);
+      }
+    }

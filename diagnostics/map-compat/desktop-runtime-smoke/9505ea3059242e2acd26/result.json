@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(10)RagingStream.w3x",
+  "sha256": "ad616a685ec3bdb2cadd1d4ac130684c1482fd5225a23e6182fba313c234c010",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(10)RagingStream.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093003019,
+      "MAIN_INITIALIZED": 1796093017335,
+      "RUN_300_TICKS": 1796093032378
+    }
+  }
+}

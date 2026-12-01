@@ -1,0 +1,15 @@
+{
+  "map": "Maps/FrozenThrone/(2)Amazonia.w3x",
+  "device": "2d77a485",
+  "pid": 27416,
+  "request_log": "v4-picker-amazonia-start.log",
+  "runtime_log": "v4-picker-amazonia-runtime.log",
+  "observed_ticks": [
+    1894,
+    3815
+  ],
+  "unit_count": 108,
+  "source": "real native picker launch, not batch",
+  "desktop_tested": false,
+  "note": "Runtime milestone only; script errors/assets/combat/sound/peak memory not accepted. Does not establish 95% standard map compatibility."
+}

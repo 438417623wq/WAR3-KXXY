@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/(6)SunrockCove.w3x",
+  "sha256": "ef3a4310615a3e7cba761119aeee8d3b79a33309d90b86e8fafbe5f739fc6e17",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)SunrockCove.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105497287,
+      "MPQ_OPEN": 1796105497313,
+      "W3I_PARSED": 1796105497345,
+      "CONFIG_ENTRY_RETURNED": 1796105497642,
+      "W3E_PARSED": 1796105498692,
+      "WPM_PARSED": 1796105498790,
+      "OBJECT_DATA_PARSED": 1796105500311,
+      "DOO_PARSED": 1796105500687,
+      "MAIN_INITIALIZED": 1796105513030,
+      "RUN_300_TICKS": 1796105528056
+    }
+  }
+}

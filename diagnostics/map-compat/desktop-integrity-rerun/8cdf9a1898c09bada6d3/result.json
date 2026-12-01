@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(6)Wellspring.w3x",
+  "sha256": "2b1adbffeaf06d27250b7edb33f0a0288f0db7690789c8eb4587f0d5fe6b45f8",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)Wellspring.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796112386788,
+      "MPQ_OPEN": 1796112386800,
+      "W3I_PARSED": 1796112386800,
+      "CONFIG_ENTRY_RETURNED": 1796112387054,
+      "W3E_PARSED": 1796112387881,
+      "WPM_PARSED": 1796112387920,
+      "OBJECT_DATA_PARSED": 1796112388934,
+      "DOO_PARSED": 1796112389169,
+      "MAIN_INITIALIZED": 1796112398872,
+      "RUN_300_TICKS": 1796112413892
+    }
+  }
+}

@@ -1,0 +1,3 @@
+FrozenThrone/(2)EchoIsles.w3x
+FrozenThrone/(2)Amazonia.w3x
+FrozenThrone/(12)EmeraldGardens.w3x

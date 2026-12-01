@@ -1,0 +1,32 @@
+{
+  "map": "Maps/(2)HillsOfGlory.w3m",
+  "sha256": "43f54d56d0cb1a975c0442e9bb6ac1e47817becf58b936b2f04e0b41bb1771ca",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20885,
+    139352,
+    151746,
+    154640,
+    182259,
+    157688,
+    157767,
+    157703,
+    157720
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 7119,
+  "progress": {
+    "map": "Maps/Compat/97a101f779f0ff98dbea.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089545218,
+      "MAIN_INITIALIZED": 1796089560397,
+      "RUN_300_TICKS": 1796089575376
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 182259,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,19 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/5v5/JUMPdasai_v2.6zs.w3x",
+  "sha256": "ac0f8e2f4e0788e95be6e22bfb84ca23777ac0985cce75ad756cd48fff747e60",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/5v5/JUMPdasai_v2.6zs.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796100982907,
+      "MAIN_INITIALIZED": 1796100995430,
+      "RUN_300_TICKS": 1796101010482
+    }
+  }
+}

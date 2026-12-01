@@ -1,0 +1,33 @@
+{
+  "map": "Maps/(4)TurtleRock~3.w3x",
+  "sha256": "aad17787ba2490e49ea1cc264ae41e7a34962299c50c2750c4cb6088c788f004",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20978,
+    80607,
+    160876,
+    178556,
+    180268,
+    210668,
+    206016,
+    198834,
+    199484,
+    199742
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 28896,
+  "progress": {
+    "map": "Maps/Compat/b2acc6a6588fcd35b0d9.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090343268,
+      "MAIN_INITIALIZED": 1796090361999,
+      "RUN_300_TICKS": 1796090376997
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 210668,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

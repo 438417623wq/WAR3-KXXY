@@ -1,0 +1,25 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/Campaign/HumanX03Secret.w3x",
+  "sha256": "50f0c89e47148611bcc2c0010b4cbc9b7914f12470c1d02bcb0e4f61352279f8",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Campaign/HumanX03Secret.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796106799110,
+      "MPQ_OPEN": 1796106799118,
+      "W3I_PARSED": 1796106799118,
+      "CONFIG_ENTRY_RETURNED": 1796106799448,
+      "W3E_PARSED": 1796106800447,
+      "WPM_PARSED": 1796106800498,
+      "OBJECT_DATA_PARSED": 1796106801754,
+      "DOO_PARSED": 1796106802010,
+      "MAIN_INITIALIZED": 1796106809508
+    }
+  }
+}

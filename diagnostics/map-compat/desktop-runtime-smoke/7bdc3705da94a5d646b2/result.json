@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(4)TranquilPaths.w3m",
+  "sha256": "b2225220e4611f9c9410af01f57cdd1030066b53cfabf49bf074278e1e7ef429",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(4)TranquilPaths.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092257136,
+      "MAIN_INITIALIZED": 1796092272945,
+      "RUN_300_TICKS": 1796092287957
+    }
+  }
+}

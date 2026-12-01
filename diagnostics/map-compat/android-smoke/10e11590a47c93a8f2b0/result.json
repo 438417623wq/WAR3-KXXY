@@ -1,0 +1,24 @@
+{
+  "map": "Maps/FrozenThrone/Scenario/(4)Monolith.w3x",
+  "sha256": "c82a1534aba784d332aa09f82f2a4ba2e9a8d550d9798acd292fcf241f2561ee",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21029,
+    88366,
+    150348,
+    156696
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 15934,
+  "progress": {
+    "map": "Maps/Compat/10e11590a47c93a8f2b0.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796097932350
+    }
+  },
+  "observed_java_alloc_peak_kib": 156696,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

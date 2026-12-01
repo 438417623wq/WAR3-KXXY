@@ -1,0 +1,19 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(8)Northshire.w3x",
+  "sha256": "7c4959eb0faa8eef37ad3538f7e09b5cacaa094eb7919f8454da2e182e55550f",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(8)Northshire.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103962498,
+      "MPQ_OPEN": 1796103962505,
+      "W3I_PARSED": 1796103962506
+    }
+  }
+}

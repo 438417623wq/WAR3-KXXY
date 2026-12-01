@@ -1,0 +1,19 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(8)feralas_s2.w3x",
+  "sha256": "f2613895116771b9d5d44817217d7946967264ca01507d9071398bcecabc19bd",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(8)feralas_s2.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103844639,
+      "MPQ_OPEN": 1796103844647,
+      "W3I_PARSED": 1796103844647
+    }
+  }
+}

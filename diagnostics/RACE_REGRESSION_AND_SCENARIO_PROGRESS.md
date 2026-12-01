@@ -1,0 +1,20 @@
+# Race regression confirmed / remaining map runtime cohort
+
+2026-12-01.
+
+Actual post-fix independent runs:
+- HearthglenHills andPhantomGrove bothRUN_300_TICKS onAndroid anddesktop.
+- SeparateJSONL diagnostics/map-compat/android-race-regression/results.jsonl anddesktop-race-regression/results.jsonl preservebefore/after;AndroidrecordsnewAPKhash(build_id).
+- Thisdoesnotestablish95%170candidatecriterion; original158/170preserved,newcohortonly2affectedmaps. Don'tsumdifferentversionsandclaimuniformtestversion.
+
+Newrunningbatches:
+- Remaining537campaign/custommatrixcreateddiagnostics/map-compat/remaining-runtime-matrix.csv,Androidoutputandroid-remaining,jobinV4status,APKhashpassed.
+- Desktopall707runtime runnerresumed existingdesktop-runtime-smoke (skipsdone);mapsorderincludescampaign/custom,notonlyremainingstandard. JobinV4status. Currentcompiledenginehasrandomfix/audio/disposal/BLP0folderchanges.
+
+Nextsourcefixesnotcompiled:
+- AbilityDataUI.parseUbertip handlesabsentoptionaldescription as empty string. RootcrashCandyWar/BomberCommand wasnulloriginalText.
+- War3ObjectDataChangeset inlineWTS usedwts.get(key)whichmaybenullthenCollapsedObjectData.fieldValue.indexOf crashed. PreserveexplicitTRIGSTRreferenceandwarn ifmissing,resolvepresententry,ignore nonstringnulls inbulk inliner.
+- Unterminatedobjectstring EOF nowthrowsEOFException instead ofinfiniteappend(-1).
+- IsolatedMissingWtsTest PASS forcanonicalreferencepreservation,presenttranslation,numericnullignored;outputtests/wts-classes,notcompiledliveengine.
+
+Scenariofailureclassificationsstillrequireactualpostfixruns,notallnullswithsamecause. WormWar/JASSnull,GrandPrixemptytexture,WarChasersnullgroupandboundingboxTDremaining. Needsharedscriptsemanticsandassets,noincompatibilityassumption.

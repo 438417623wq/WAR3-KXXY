@@ -1,0 +1,613 @@
+﻿Compiled from "BLPReader.java"
+public class com.hiveworkshop.blizzard.blp.BLPReader extends javax.imageio.ImageReader {
+  private com.hiveworkshop.blizzard.blp.BLPStreamMetadata streamMeta;
+
+  private javax.imageio.stream.ImageInputStream intSrc;
+
+  private com.hiveworkshop.blizzard.blp.BLPReader$MipmapReader mipmapReader;
+
+  private com.hiveworkshop.blizzard.blp.MipmapProcessor mipmapProcessor;
+
+  public java.lang.String tempGetInfo() throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method loadHeader:()V
+       4: aload_0
+       5: getfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+       8: invokevirtual #25                 // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.toString:()Ljava/lang/String;
+      11: areturn
+
+  public com.hiveworkshop.blizzard.blp.BLPReader(javax.imageio.spi.ImageReaderSpi);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #36                 // Method javax/imageio/ImageReader."<init>":(Ljavax/imageio/spi/ImageReaderSpi;)V
+       5: aload_0
+       6: aconst_null
+       7: putfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+      10: aload_0
+      11: aconst_null
+      12: putfield      #38                 // Field intSrc:Ljavax/imageio/stream/ImageInputStream;
+      15: aload_0
+      16: aconst_null
+      17: putfield      #40                 // Field mipmapProcessor:Lcom/hiveworkshop/blizzard/blp/MipmapProcessor;
+      20: return
+
+  private void loadHeader() throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: getfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+       4: ifnull        8
+       7: return
+       8: aload_0
+       9: getfield      #44                 // Field input:Ljava/lang/Object;
+      12: ifnonnull     25
+      15: new           #48                 // class java/lang/IllegalStateException
+      18: dup
+      19: ldc           #50                 // String no input source has been set
+      21: invokespecial #52                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      24: athrow
+      25: aconst_null
+      26: astore_1
+      27: aload_0
+      28: getfield      #44                 // Field input:Ljava/lang/Object;
+      31: instanceof    #55                 // class java/nio/file/Path
+      34: ifeq          48
+      37: aload_0
+      38: getfield      #44                 // Field input:Ljava/lang/Object;
+      41: checkcast     #55                 // class java/nio/file/Path
+      44: astore_1
+      45: goto          69
+      48: aload_0
+      49: getfield      #44                 // Field input:Ljava/lang/Object;
+      52: instanceof    #57                 // class java/io/File
+      55: ifeq          69
+      58: aload_0
+      59: getfield      #44                 // Field input:Ljava/lang/Object;
+      62: checkcast     #57                 // class java/io/File
+      65: invokevirtual #59                 // Method java/io/File.toPath:()Ljava/nio/file/Path;
+      68: astore_1
+      69: aload_0
+      70: getfield      #44                 // Field input:Ljava/lang/Object;
+      73: instanceof    #63                 // class javax/imageio/stream/ImageInputStream
+      76: ifeq          90
+      79: aload_0
+      80: getfield      #44                 // Field input:Ljava/lang/Object;
+      83: checkcast     #63                 // class javax/imageio/stream/ImageInputStream
+      86: astore_2
+      87: goto          146
+      90: aload_1
+      91: ifnull        136
+      94: aload_0
+      95: new           #65                 // class javax/imageio/stream/FileImageInputStream
+      98: dup
+      99: aload_1
+     100: invokeinterface #67,  1           // InterfaceMethod java/nio/file/Path.toFile:()Ljava/io/File;
+     105: invokespecial #71                 // Method javax/imageio/stream/FileImageInputStream."<init>":(Ljava/io/File;)V
+     108: putfield      #38                 // Field intSrc:Ljavax/imageio/stream/ImageInputStream;
+     111: aload_0
+     112: getfield      #38                 // Field intSrc:Ljavax/imageio/stream/ImageInputStream;
+     115: ifnonnull     128
+     118: new           #48                 // class java/lang/IllegalStateException
+     121: dup
+     122: ldc           #74                 // String Cannot create ImageInputStream from path.
+     124: invokespecial #52                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     127: athrow
+     128: aload_0
+     129: getfield      #38                 // Field intSrc:Ljavax/imageio/stream/ImageInputStream;
+     132: astore_2
+     133: goto          146
+     136: new           #48                 // class java/lang/IllegalStateException
+     139: dup
+     140: ldc           #76                 // String bad input state
+     142: invokespecial #52                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     145: athrow
+     146: aload_2
+     147: lconst_0
+     148: invokeinterface #78,  3           // InterfaceMethod javax/imageio/stream/ImageInputStream.seek:(J)V
+     153: new           #26                 // class com/hiveworkshop/blizzard/blp/BLPStreamMetadata
+     156: dup
+     157: invokespecial #82                 // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata."<init>":()V
+     160: astore_3
+     161: aload_3
+     162: aload_0
+     163: invokedynamic #84,  0             // InvokeDynamic #0:accept:(Lcom/hiveworkshop/blizzard/blp/BLPReader;)Ljava/util/function/Consumer;
+     168: invokevirtual #88                 // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.setWarningHandler:(Ljava/util/function/Consumer;)V
+     171: aload_3
+     172: aload_2
+     173: invokevirtual #92                 // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.readObject:(Ljavax/imageio/stream/ImageInputStream;)V
+     176: aload_3
+     177: invokevirtual #96                 // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getVersion:()I
+     180: ifle          219
+     183: new           #100                // class com/hiveworkshop/blizzard/blp/InternalMipmapManager
+     186: dup
+     187: invokespecial #102                // Method com/hiveworkshop/blizzard/blp/InternalMipmapManager."<init>":()V
+     190: astore        6
+     192: aload         6
+     194: aload_2
+     195: invokevirtual #103                // Method com/hiveworkshop/blizzard/blp/InternalMipmapManager.readObject:(Ljavax/imageio/stream/ImageInputStream;)V
+     198: aload_0
+     199: astore        7
+     201: new           #104                // class com/hiveworkshop/blizzard/blp/BLPReader$1
+     204: dup
+     205: aload_0
+     206: aload         6
+     208: aload_2
+     209: aload         7
+     211: invokespecial #106                // Method com/hiveworkshop/blizzard/blp/BLPReader$1."<init>":(Lcom/hiveworkshop/blizzard/blp/BLPReader;Lcom/hiveworkshop/blizzard/blp/InternalMipmapManager;Ljavax/imageio/stream/ImageInputStream;Lcom/hiveworkshop/blizzard/blp/BLPReader;)V
+     214: astore        5
+     216: goto          258
+     219: aload_1
+     220: ifnull        248
+     223: new           #109                // class com/hiveworkshop/blizzard/blp/ExternalMipmapManager
+     226: dup
+     227: aload_1
+     228: invokespecial #111                // Method com/hiveworkshop/blizzard/blp/ExternalMipmapManager."<init>":(Ljava/nio/file/Path;)V
+     231: astore        6
+     233: new           #114                // class com/hiveworkshop/blizzard/blp/BLPReader$2
+     236: dup
+     237: aload_0
+     238: aload         6
+     240: invokespecial #116                // Method com/hiveworkshop/blizzard/blp/BLPReader$2."<init>":(Lcom/hiveworkshop/blizzard/blp/BLPReader;Lcom/hiveworkshop/blizzard/blp/ExternalMipmapManager;)V
+     243: astore        5
+     245: goto          258
+     248: new           #119                // class javax/imageio/IIOException
+     251: dup
+     252: ldc           #121                // String BLP0 image can only be loaded from Path or File input.
+     254: invokespecial #123                // Method javax/imageio/IIOException."<init>":(Ljava/lang/String;)V
+     257: athrow
+     258: aload_3
+     259: invokevirtual #124                // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getEncodingType:()Lcom/hiveworkshop/blizzard/blp/BLPEncodingType;
+     262: getstatic     #128                // Field com/hiveworkshop/blizzard/blp/BLPEncodingType.JPEG:Lcom/hiveworkshop/blizzard/blp/BLPEncodingType;
+     265: if_acmpne     284
+     268: aload_0
+     269: new           #134                // class com/hiveworkshop/blizzard/blp/JPEGMipmapProcessor
+     272: dup
+     273: bipush        8
+     275: invokespecial #136                // Method com/hiveworkshop/blizzard/blp/JPEGMipmapProcessor."<init>":(I)V
+     278: putfield      #40                 // Field mipmapProcessor:Lcom/hiveworkshop/blizzard/blp/MipmapProcessor;
+     281: goto          322
+     284: aload_3
+     285: invokevirtual #124                // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getEncodingType:()Lcom/hiveworkshop/blizzard/blp/BLPEncodingType;
+     288: getstatic     #139                // Field com/hiveworkshop/blizzard/blp/BLPEncodingType.INDEXED:Lcom/hiveworkshop/blizzard/blp/BLPEncodingType;
+     291: if_acmpne     312
+     294: aload_0
+     295: new           #142                // class com/hiveworkshop/blizzard/blp/IndexedMipmapProcessor
+     298: dup
+     299: aload_3
+     300: invokevirtual #144                // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getAlphaBits:()B
+     303: invokespecial #148                // Method com/hiveworkshop/blizzard/blp/IndexedMipmapProcessor."<init>":(I)V
+     306: putfield      #40                 // Field mipmapProcessor:Lcom/hiveworkshop/blizzard/blp/MipmapProcessor;
+     309: goto          322
+     312: new           #119                // class javax/imageio/IIOException
+     315: dup
+     316: ldc           #149                // String Unsupported content type.
+     318: invokespecial #123                // Method javax/imageio/IIOException."<init>":(Ljava/lang/String;)V
+     321: athrow
+     322: aload_0
+     323: getfield      #40                 // Field mipmapProcessor:Lcom/hiveworkshop/blizzard/blp/MipmapProcessor;
+     326: aload_2
+     327: aload_0
+     328: invokedynamic #84,  0             // InvokeDynamic #0:accept:(Lcom/hiveworkshop/blizzard/blp/BLPReader;)Ljava/util/function/Consumer;
+     333: invokevirtual #151                // Method com/hiveworkshop/blizzard/blp/MipmapProcessor.readObject:(Ljavax/imageio/stream/ImageInputStream;Ljava/util/function/Consumer;)V
+     336: aload_0
+     337: getfield      #156                // Field seekForwardOnly:Z
+     340: ifeq          349
+     343: aload         5
+     345: iconst_0
+     346: invokevirtual #160                // Method com/hiveworkshop/blizzard/blp/BLPReader$MipmapReader.flushTo:(I)V
+     349: aload_0
+     350: aload_3
+     351: putfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+     354: aload_0
+     355: aload         5
+     357: putfield      #165                // Field mipmapReader:Lcom/hiveworkshop/blizzard/blp/BLPReader$MipmapReader;
+     360: return
+
+  private void checkImageIndex(int);
+    Code:
+       0: aload_0
+       1: getfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+       4: invokevirtual #177                // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getMipmapCount:()I
+       7: iload_1
+       8: if_icmpgt     35
+      11: new           #180                // class java/lang/IndexOutOfBoundsException
+      14: dup
+      15: ldc           #182                // String Mipmap level does not exist: %d.
+      17: iconst_1
+      18: anewarray     #184                // class java/lang/Object
+      21: dup
+      22: iconst_0
+      23: iload_1
+      24: invokestatic  #186                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      27: aastore
+      28: invokestatic  #192                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      31: invokespecial #198                // Method java/lang/IndexOutOfBoundsException."<init>":(Ljava/lang/String;)V
+      34: athrow
+      35: iload_1
+      36: aload_0
+      37: getfield      #199                // Field minIndex:I
+      40: if_icmpge     77
+      43: new           #180                // class java/lang/IndexOutOfBoundsException
+      46: dup
+      47: ldc           #203                // String Violation of seekForwardOnly: at %d wanting %d.
+      49: iconst_2
+      50: anewarray     #184                // class java/lang/Object
+      53: dup
+      54: iconst_0
+      55: aload_0
+      56: getfield      #199                // Field minIndex:I
+      59: invokestatic  #186                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      62: aastore
+      63: dup
+      64: iconst_1
+      65: iload_1
+      66: invokestatic  #186                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      69: aastore
+      70: invokestatic  #192                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      73: invokespecial #198                // Method java/lang/IndexOutOfBoundsException."<init>":(Ljava/lang/String;)V
+      76: athrow
+      77: return
+
+  public void setInput(java.lang.Object, boolean, boolean);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: iload_3
+       4: invokespecial #208                // Method javax/imageio/ImageReader.setInput:(Ljava/lang/Object;ZZ)V
+       7: aload_0
+       8: getfield      #38                 // Field intSrc:Ljavax/imageio/stream/ImageInputStream;
+      11: ifnull        60
+      14: aload_0
+      15: getfield      #38                 // Field intSrc:Ljavax/imageio/stream/ImageInputStream;
+      18: invokeinterface #210,  1          // InterfaceMethod javax/imageio/stream/ImageInputStream.close:()V
+      23: goto          55
+      26: astore        4
+      28: aload_0
+      29: new           #213                // class com/hiveworkshop/lang/LocalizedFormatedString
+      32: dup
+      33: ldc           #215                // String com.hiveworkshop.text.blp
+      35: ldc           #217                // String ISCloseFail
+      37: iconst_1
+      38: anewarray     #184                // class java/lang/Object
+      41: dup
+      42: iconst_0
+      43: aload         4
+      45: invokevirtual #219                // Method java/io/IOException.getMessage:()Ljava/lang/String;
+      48: aastore
+      49: invokespecial #222                // Method com/hiveworkshop/lang/LocalizedFormatedString."<init>":(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+      52: invokevirtual #225                // Method processWarningOccurred:(Lcom/hiveworkshop/lang/LocalizedFormatedString;)V
+      55: aload_0
+      56: aconst_null
+      57: putfield      #38                 // Field intSrc:Ljavax/imageio/stream/ImageInputStream;
+      60: aload_0
+      61: aconst_null
+      62: putfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+      65: aload_0
+      66: aconst_null
+      67: putfield      #165                // Field mipmapReader:Lcom/hiveworkshop/blizzard/blp/BLPReader$MipmapReader;
+      70: return
+    Exception table:
+       from    to  target type
+          14    23    26   Class java/io/IOException
+
+  protected void processWarningOccurred(com.hiveworkshop.lang.LocalizedFormatedString);
+    Code:
+       0: aload_0
+       1: getfield      #232                // Field warningListeners:Ljava/util/List;
+       4: ifnonnull     8
+       7: return
+       8: aload_1
+       9: ifnonnull     22
+      12: new           #236                // class java/lang/IllegalArgumentException
+      15: dup
+      16: ldc           #238                // String msg is null.
+      18: invokespecial #240                // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+      21: athrow
+      22: aload_0
+      23: getfield      #232                // Field warningListeners:Ljava/util/List;
+      26: invokeinterface #241,  1          // InterfaceMethod java/util/List.size:()I
+      31: istore_2
+      32: iconst_0
+      33: istore_3
+      34: goto          94
+      37: aload_0
+      38: getfield      #232                // Field warningListeners:Ljava/util/List;
+      41: iload_3
+      42: invokeinterface #246,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      47: checkcast     #250                // class javax/imageio/event/IIOReadWarningListener
+      50: astore        4
+      52: aload_0
+      53: getfield      #252                // Field warningLocales:Ljava/util/List;
+      56: iload_3
+      57: invokeinterface #246,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      62: checkcast     #255                // class java/util/Locale
+      65: astore        5
+      67: aload         5
+      69: ifnonnull     77
+      72: invokestatic  #257                // Method java/util/Locale.getDefault:()Ljava/util/Locale;
+      75: astore        5
+      77: aload         4
+      79: aload_0
+      80: aload_1
+      81: aload         5
+      83: invokevirtual #261                // Method com/hiveworkshop/lang/LocalizedFormatedString.toString:(Ljava/util/Locale;)Ljava/lang/String;
+      86: invokeinterface #264,  3          // InterfaceMethod javax/imageio/event/IIOReadWarningListener.warningOccurred:(Ljavax/imageio/ImageReader;Ljava/lang/String;)V
+      91: iinc          3, 1
+      94: iload_3
+      95: iload_2
+      96: if_icmplt     37
+      99: return
+
+  public int getHeight(int) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method loadHeader:()V
+       4: aload_0
+       5: iload_1
+       6: invokespecial #278                // Method checkImageIndex:(I)V
+       9: aload_0
+      10: getfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+      13: iload_1
+      14: invokevirtual #280                // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getHeight:(I)I
+      17: ireturn
+
+  public javax.imageio.metadata.IIOMetadata getImageMetadata(int) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokespecial #278                // Method checkImageIndex:(I)V
+       5: aconst_null
+       6: areturn
+
+  public java.util.Iterator<javax.imageio.ImageTypeSpecifier> getImageTypes(int) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method loadHeader:()V
+       4: aload_0
+       5: iload_1
+       6: invokespecial #278                // Method checkImageIndex:(I)V
+       9: aload_0
+      10: getfield      #40                 // Field mipmapProcessor:Lcom/hiveworkshop/blizzard/blp/MipmapProcessor;
+      13: aload_0
+      14: getfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+      17: iload_1
+      18: invokevirtual #288                // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getWidth:(I)I
+      21: aload_0
+      22: getfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+      25: iload_1
+      26: invokevirtual #280                // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getHeight:(I)I
+      29: invokevirtual #291                // Method com/hiveworkshop/blizzard/blp/MipmapProcessor.getSupportedImageTypes:(II)Ljava/util/Iterator;
+      32: areturn
+
+  public int getNumImages(boolean) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method loadHeader:()V
+       4: aload_0
+       5: getfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+       8: invokevirtual #177                // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getMipmapCount:()I
+      11: ireturn
+
+  public javax.imageio.metadata.IIOMetadata getStreamMetadata() throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method loadHeader:()V
+       4: aload_0
+       5: getfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+       8: areturn
+
+  public int getWidth(int) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method loadHeader:()V
+       4: aload_0
+       5: iload_1
+       6: invokespecial #278                // Method checkImageIndex:(I)V
+       9: aload_0
+      10: getfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+      13: iload_1
+      14: invokevirtual #288                // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getWidth:(I)I
+      17: ireturn
+
+  public java.awt.image.BufferedImage read(int, javax.imageio.ImageReadParam) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method loadHeader:()V
+       4: aload_0
+       5: iload_1
+       6: invokespecial #278                // Method checkImageIndex:(I)V
+       9: aload_0
+      10: getfield      #156                // Field seekForwardOnly:Z
+      13: ifeq          40
+      16: aload_0
+      17: getfield      #199                // Field minIndex:I
+      20: iload_1
+      21: if_icmpge     40
+      24: aload_0
+      25: iload_1
+      26: putfield      #199                // Field minIndex:I
+      29: aload_0
+      30: getfield      #165                // Field mipmapReader:Lcom/hiveworkshop/blizzard/blp/BLPReader$MipmapReader;
+      33: aload_0
+      34: getfield      #199                // Field minIndex:I
+      37: invokevirtual #160                // Method com/hiveworkshop/blizzard/blp/BLPReader$MipmapReader.flushTo:(I)V
+      40: aload_0
+      41: getfield      #40                 // Field mipmapProcessor:Lcom/hiveworkshop/blizzard/blp/MipmapProcessor;
+      44: invokevirtual #302                // Method com/hiveworkshop/blizzard/blp/MipmapProcessor.canDecode:()Z
+      47: ifne          61
+      50: new           #119                // class javax/imageio/IIOException
+      53: dup
+      54: ldc_w         #306                // String Mipmap processor cannot decode.
+      57: invokespecial #123                // Method javax/imageio/IIOException."<init>":(Ljava/lang/String;)V
+      60: athrow
+      61: aload_0
+      62: iload_1
+      63: invokevirtual #308                // Method processImageStarted:(I)V
+      66: aload_0
+      67: getfield      #165                // Field mipmapReader:Lcom/hiveworkshop/blizzard/blp/BLPReader$MipmapReader;
+      70: iload_1
+      71: invokevirtual #311                // Method com/hiveworkshop/blizzard/blp/BLPReader$MipmapReader.getMipmapDataChunk:(I)[B
+      74: astore_3
+      75: aload_0
+      76: getfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+      79: iload_1
+      80: invokevirtual #288                // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getWidth:(I)I
+      83: istore        4
+      85: aload_0
+      86: getfield      #23                 // Field streamMeta:Lcom/hiveworkshop/blizzard/blp/BLPStreamMetadata;
+      89: iload_1
+      90: invokevirtual #280                // Method com/hiveworkshop/blizzard/blp/BLPStreamMetadata.getHeight:(I)I
+      93: istore        5
+      95: aload_0
+      96: getfield      #40                 // Field mipmapProcessor:Lcom/hiveworkshop/blizzard/blp/MipmapProcessor;
+      99: aload_3
+     100: aload_2
+     101: iload         4
+     103: iload         5
+     105: aload_0
+     106: invokedynamic #84,  0             // InvokeDynamic #0:accept:(Lcom/hiveworkshop/blizzard/blp/BLPReader;)Ljava/util/function/Consumer;
+     111: invokevirtual #315                // Method com/hiveworkshop/blizzard/blp/MipmapProcessor.decodeMipmap:([BLjavax/imageio/ImageReadParam;IILjava/util/function/Consumer;)Ljava/awt/image/BufferedImage;
+     114: astore        6
+     116: aload_2
+     117: ifnull        137
+     120: aload_2
+     121: instanceof    #319                // class com/hiveworkshop/blizzard/blp/BLPReadParam
+     124: ifeq          144
+     127: aload_2
+     128: checkcast     #319                // class com/hiveworkshop/blizzard/blp/BLPReadParam
+     131: invokevirtual #321                // Method com/hiveworkshop/blizzard/blp/BLPReadParam.isDirectRead:()Z
+     134: ifeq          144
+     137: aload         6
+     139: astore        8
+     141: goto          381
+     144: aload_2
+     145: aload_0
+     146: iload_1
+     147: invokevirtual #324                // Method getImageTypes:(I)Ljava/util/Iterator;
+     150: iload         4
+     152: iload         5
+     154: invokestatic  #326                // Method getDestination:(Ljavax/imageio/ImageReadParam;Ljava/util/Iterator;II)Ljava/awt/image/BufferedImage;
+     157: astore        8
+     159: aload_2
+     160: aload         6
+     162: invokevirtual #330                // Method java/awt/image/BufferedImage.getSampleModel:()Ljava/awt/image/SampleModel;
+     165: invokevirtual #336                // Method java/awt/image/SampleModel.getNumBands:()I
+     168: aload         8
+     170: invokevirtual #330                // Method java/awt/image/BufferedImage.getSampleModel:()Ljava/awt/image/SampleModel;
+     173: invokevirtual #336                // Method java/awt/image/SampleModel.getNumBands:()I
+     176: invokestatic  #341                // Method checkReadParamBandSettings:(Ljavax/imageio/ImageReadParam;II)V
+     179: new           #345                // class java/awt/Rectangle
+     182: dup
+     183: invokespecial #347                // Method java/awt/Rectangle."<init>":()V
+     186: astore        9
+     188: new           #345                // class java/awt/Rectangle
+     191: dup
+     192: invokespecial #347                // Method java/awt/Rectangle."<init>":()V
+     195: astore        10
+     197: aload_2
+     198: iload         4
+     200: iload         5
+     202: aload         8
+     204: aload         9
+     206: aload         10
+     208: invokestatic  #348                // Method computeRegions:(Ljavax/imageio/ImageReadParam;IILjava/awt/image/BufferedImage;Ljava/awt/Rectangle;Ljava/awt/Rectangle;)V
+     211: aload_2
+     212: invokevirtual #352                // Method javax/imageio/ImageReadParam.getSourceBands:()[I
+     215: astore        11
+     217: aload_2
+     218: invokevirtual #358                // Method javax/imageio/ImageReadParam.getDestinationBands:()[I
+     221: astore        12
+     223: aload_2
+     224: invokevirtual #361                // Method javax/imageio/ImageReadParam.getSourceXSubsampling:()I
+     227: istore        13
+     229: aload_2
+     230: invokevirtual #364                // Method javax/imageio/ImageReadParam.getSourceYSubsampling:()I
+     233: istore        14
+     235: aload         6
+     237: invokevirtual #367                // Method java/awt/image/BufferedImage.getRaster:()Ljava/awt/image/WritableRaster;
+     240: aload         9
+     242: getfield      #371                // Field java/awt/Rectangle.x:I
+     245: aload         9
+     247: getfield      #374                // Field java/awt/Rectangle.y:I
+     250: aload         9
+     252: getfield      #377                // Field java/awt/Rectangle.width:I
+     255: aload         9
+     257: getfield      #380                // Field java/awt/Rectangle.height:I
+     260: iconst_0
+     261: iconst_0
+     262: aload         11
+     264: invokevirtual #383                // Method java/awt/image/WritableRaster.createWritableChild:(IIIIII[I)Ljava/awt/image/WritableRaster;
+     267: astore        15
+     269: aload         8
+     271: invokevirtual #367                // Method java/awt/image/BufferedImage.getRaster:()Ljava/awt/image/WritableRaster;
+     274: aload         10
+     276: getfield      #371                // Field java/awt/Rectangle.x:I
+     279: aload         10
+     281: getfield      #374                // Field java/awt/Rectangle.y:I
+     284: aload         10
+     286: getfield      #377                // Field java/awt/Rectangle.width:I
+     289: aload         10
+     291: getfield      #380                // Field java/awt/Rectangle.height:I
+     294: iconst_0
+     295: iconst_0
+     296: aload         12
+     298: invokevirtual #383                // Method java/awt/image/WritableRaster.createWritableChild:(IIIIII[I)Ljava/awt/image/WritableRaster;
+     301: astore        16
+     303: aconst_null
+     304: astore        17
+     306: iconst_0
+     307: istore        18
+     309: goto          371
+     312: iconst_0
+     313: istore        19
+     315: goto          358
+     318: iload         13
+     320: iload         19
+     322: imul
+     323: istore        20
+     325: iload         14
+     327: iload         18
+     329: imul
+     330: istore        21
+     332: aload         15
+     334: iload         20
+     336: iload         21
+     338: aconst_null
+     339: invokevirtual #389                // Method java/awt/image/WritableRaster.getDataElements:(IILjava/lang/Object;)Ljava/lang/Object;
+     342: astore        17
+     344: aload         16
+     346: iload         19
+     348: iload         18
+     350: aload         17
+     352: invokevirtual #393                // Method java/awt/image/WritableRaster.setDataElements:(IILjava/lang/Object;)V
+     355: iinc          19, 1
+     358: iload         19
+     360: aload         10
+     362: getfield      #377                // Field java/awt/Rectangle.width:I
+     365: if_icmplt     318
+     368: iinc          18, 1
+     371: iload         18
+     373: aload         10
+     375: getfield      #380                // Field java/awt/Rectangle.height:I
+     378: if_icmplt     312
+     381: aload_0
+     382: invokevirtual #397                // Method processImageComplete:()V
+     385: aload         8
+     387: areturn
+
+  public void dispose();
+    Code:
+       0: aload_0
+       1: aconst_null
+       2: invokevirtual #424                // Method setInput:(Ljava/lang/Object;)V
+       5: return
+
+  public javax.imageio.ImageReadParam getDefaultReadParam();
+    Code:
+       0: new           #319                // class com/hiveworkshop/blizzard/blp/BLPReadParam
+       3: dup
+       4: invokespecial #429                // Method com/hiveworkshop/blizzard/blp/BLPReadParam."<init>":()V
+       7: areturn
+}

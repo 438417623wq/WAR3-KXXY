@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(4)ParadiseIslands.w3x",
+  "sha256": "5fd3e00487e044e853c8c778c102ce5d9981e6be710f5a177923cd56f1068666",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20984,
+    77478,
+    157763,
+    167007,
+    180955,
+    178576,
+    188989,
+    229138,
+    203087,
+    203289,
+    203337
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 13149,
+  "progress": {
+    "map": "Maps/Compat/69729056ddae5f753ef4.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093698199,
+      "MAIN_INITIALIZED": 1796093722271,
+      "RUN_300_TICKS": 1796093737312
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 229138,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)DeathRoad1.2.w3x",
+  "sha256": "9b2276954778f508558bcc0bd3b1b7285ae0af6b4399d63f2f74933a16a53ced",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)DeathRoad1.2.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093230369,
+      "MAIN_INITIALIZED": 1796093242886,
+      "RUN_300_TICKS": 1796093257894
+    }
+  }
+}

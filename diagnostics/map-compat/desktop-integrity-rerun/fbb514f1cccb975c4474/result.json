@@ -1,0 +1,19 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/Download/AMAI3.5/(8)SpiderFalls.w3x",
+  "sha256": "4d52c48f03c7e769628741cd6ead64fa8eefdb92e9c09bd83705a6e2a37b9a6d",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(8)SpiderFalls.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796111270313,
+      "MPQ_OPEN": 1796111270322,
+      "W3I_PARSED": 1796111270323
+    }
+  }
+}

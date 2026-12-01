@@ -1,0 +1,5 @@
+﻿StormLib 9.41
+archive=/data/user/0/com.war3.mobile/files/War3/war3patch.mpq
+(listfile) bytes=31933 lines=468 sha256=f6701362ad5f974e7a5d8eed86a81cef40332117c58d1a31295e76961862fb2a
+Scripts\common.j bytes=166690 lines=2417 sha256=9cb04da1c75dd30025d96fec12b4302c2f6a1f1a8c864b66d6cf52c65ecde924
+Scripts\Blizzard.j bytes=451847 lines=10229 sha256=d290865bd673f8394f4e6fb7b4d6720412fed3a447877523cec9e54e65b8e62c

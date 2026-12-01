@@ -1,0 +1,35 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/a/魔力宝贝1.7.w3x",
+  "sha256": "4a5919ba386b6bad711fbd1a5297ad4a1d673a3c0e40eb8ec4dc9053e1fb555a",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21089,
+    47301,
+    166525,
+    222506,
+    442381,
+    444595,
+    436593,
+    441723,
+    496569,
+    509654,
+    490719,
+    500498,
+    496671,
+    524113
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 13571,
+  "progress": {
+    "map": "Maps/Compat/9e91982e5f29295e2339.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103638809
+    }
+  },
+  "observed_java_alloc_peak_kib": 524113,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

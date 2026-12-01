@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(6)EmeraldShores.w3x",
+  "sha256": "c7065287f2ed3199119cc14e1139c438b848eb84f977d60b3a7719b520ae55e8",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20992,
+    167535,
+    177313,
+    185358,
+    206530,
+    225514,
+    250846,
+    224741,
+    221820,
+    222095
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 4591,
+  "progress": {
+    "map": "Maps/Compat/878d20fe6201e8b2f663.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094761123,
+      "MAIN_INITIALIZED": 1796094786368,
+      "RUN_300_TICKS": 1796094801401
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 250846,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

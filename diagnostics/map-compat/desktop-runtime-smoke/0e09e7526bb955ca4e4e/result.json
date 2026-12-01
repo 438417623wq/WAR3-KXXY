@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(8)PetrifiedForest.w3m",
+  "sha256": "c0aeed7ffd711b67dffd26b848864a90990bd91e23981f9e16e2bb7665a937e5",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(8)PetrifiedForest.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092824019,
+      "MAIN_INITIALIZED": 1796092840855,
+      "RUN_300_TICKS": 1796092855926
+    }
+  }
+}

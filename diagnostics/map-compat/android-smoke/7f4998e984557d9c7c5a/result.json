@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(6)RuinsOfStratholme.w3x",
+  "sha256": "5a9880ce313455eb82947c5274e6b02457ebc5c87533418351cc98edec0314f2",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20929,
+    56125,
+    182887,
+    190327,
+    197567,
+    219432,
+    214018,
+    238218,
+    264732,
+    233842,
+    234205,
+    233673
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 23822,
+  "progress": {
+    "map": "Maps/Compat/7f4998e984557d9c7c5a.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095554156,
+      "MAIN_INITIALIZED": 1796095582293,
+      "RUN_300_TICKS": 1796095597314
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 264732,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(6)Monsoon.w3x",
+  "sha256": "4b23faac3ef79dd14371c817d01fd955b0e757755d284711a4158fb4125df734",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)Monsoon.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105122057,
+      "MPQ_OPEN": 1796105122108,
+      "W3I_PARSED": 1796105122110,
+      "CONFIG_ENTRY_RETURNED": 1796105122423,
+      "W3E_PARSED": 1796105123500,
+      "WPM_PARSED": 1796105123559,
+      "OBJECT_DATA_PARSED": 1796105124828,
+      "DOO_PARSED": 1796105125166,
+      "MAIN_INITIALIZED": 1796105140131,
+      "RUN_300_TICKS": 1796105155175
+    }
+  }
+}

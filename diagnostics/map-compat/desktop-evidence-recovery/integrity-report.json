@@ -1,0 +1,2575 @@
+{
+  "journal_rows": 830,
+  "unique_journal_maps": 702,
+  "durable_maps": 702,
+  "durable_statuses": {
+    "RUN_300_TICKS": 213,
+    "EXIT_WITHOUT_300_TICKS": 489
+  },
+  "review_required_maps": 128,
+  "issues": [
+    {
+      "map": "Maps/Download/AMAI3.5/(9)RoundVillage.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)FullScaleAssault.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/HumanX02.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Scenario/(10)ExtremeCandyWar2004.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)ScorchedBasin.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX02_06.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX01.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX01_02.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)RiceFields.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)Duststorm.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)StranglethornVale.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)Northshire.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(9)Riverrun.w3m",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/ZZQ/忍法战场.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)Sanctuary.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)TimbermawHold.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)Jack-o-Lantern.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX02_09.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)WheelofChaos.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX02Interlude.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(8)TheCrossroads.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(8)TwilightRuins.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)PlainsOfSnow.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)EnakrosWay.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX01_03.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/ZZQ/幻想模拟战.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/NightElfX02.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX03.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)SavageStorm.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/NightElfX06.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/War3XBonusCredits.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX02_03.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)GardenOfWar.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX04.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(8)Vanguard Point v1.31.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/ZZQ/20220506193404军团战争5.13正式版134.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)SilverpineForest.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/HumanX03Interlude.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX07c.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/HumanX04.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)WizardsRetreat.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)Moonglade.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/HumanX06.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)Mur'gulOasis.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)TwilightRuins.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)Typhoon.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)HavenOfTheDamned.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(8)twilightruins_s2.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)ThunderLake.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/cs/▲Test：War3 All-Units【2016.05.15】.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/NightElfX08Finale.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX01_05.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)Friends.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX02_07.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX02_04.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/xunhuanquan/诛仙TD_1.0正式版.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)GnollWood.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(8)失落的神殿.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/War3XRegularCreditsIce.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)Deathknell.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/NightElfX04.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/NightElfX06Interlude.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)DragonFalls.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX07a.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX07b.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)GoldRush.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/HumanX05.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)Monsoon.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX02_08.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)RuinsOfStratholme.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX03b.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)Cherryville.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX02_10.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)EmeraldShores.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)Wellspring.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX02.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX01Interlude.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)RollingHills.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)HurricaneIsle.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(8)TheCrucible2.w3m",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)RockQuarry.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX05.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)Feralas.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)SpiderFalls.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX06.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/xunhuanquan/生物危机- TD.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)ShamrockReef.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX01_04.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)Slalom.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)HinterlandRaid.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX01.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX07Interlude.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/NightElfX01.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)Deadlands.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(8)WellspringTemple(泉水神庙).w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)UpperKingdom.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/HumanX06Finale.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(9)RoundVillage.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX03a.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)DragonBlight.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX02_02.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/xunhuanquan/次元td.09(u9).w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/HumanX03.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/HumanX01.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/NightElfX04Interlude.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)SunrockCove.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)Battleground.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/NightElfX03.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)MarketSquare.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)Highperch.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/OrcX02_05.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/HumanX03Secret.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/NightElfX08.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)RiverOfSouls.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/HumanX04Interlude.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(8)Tarancor.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/NightElfX07.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)TheCrossroads.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)Everfrost.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/ZZQ/买技生存1.0.3正式版.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX02.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(6)JungleFever.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/cs/▲Test：War3 All-Units【2017.01.19】.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/UndeadX08.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/Download/AMAI3.5/(8)SpiderFalls.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)Deadlock.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/(8)LastManStanding.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        },
+        {
+          "status": "RUN_300_TICKS",
+          "runtime_300_ticks": true,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        }
+      ],
+      "durable_status": "RUN_300_TICKS",
+      "durable_build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    },
+    {
+      "map": "Maps/FrozenThrone/Campaign/NightElfX05.w3x",
+      "journal_records": 2,
+      "different_outcomes_or_builds": true,
+      "journal_outcomes": [
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3"
+        },
+        {
+          "status": "EXIT_WITHOUT_300_TICKS",
+          "runtime_300_ticks": false,
+          "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328"
+        }
+      ],
+      "durable_status": "EXIT_WITHOUT_300_TICKS",
+      "durable_build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+      "evidence_warning": "Directory log/screenshot may have been overwritten by concurrent runner. Rerun in a fresh directory for acceptance."
+    }
+  ],
+  "journal_without_result": [],
+  "pending": 5,
+  "note": "Recovery snapshot only. Duplicate evidence not silently certified; original journal unchanged. Directory outcome is not a substitute for conflicting overwritten logs."
+}

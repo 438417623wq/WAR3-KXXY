@@ -1,0 +1,34 @@
+{
+  "map": "Maps/(12)DivideAndConquer.w3m",
+  "sha256": "fb4f5ac7abcfdb48c69a5522313386b5fc3499ec18c6f36374837266e260542d",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20878,
+    205526,
+    221834,
+    226230,
+    246062,
+    259128,
+    262096,
+    352154,
+    278834,
+    279989,
+    279761,
+    279747
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 31656,
+  "progress": {
+    "map": "Maps/Compat/57366a0034076a2d87be.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089281145,
+      "MAIN_INITIALIZED": 1796089306785,
+      "RUN_300_TICKS": 1796089321801
+    }
+  },
+  "observed_java_alloc_peak_kib": 352154,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

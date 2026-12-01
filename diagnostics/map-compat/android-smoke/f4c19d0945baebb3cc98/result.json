@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(4)IceFlow.w3x",
+  "sha256": "25844a9d840dd3b8ffb020adbde0e2ddeb12d1ffcde3f7feee98d216aa2eac13",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20996,
+    100727,
+    141052,
+    148251,
+    155554,
+    183243,
+    164439,
+    164847,
+    164782,
+    164605
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 7498,
+  "progress": {
+    "map": "Maps/Compat/f4c19d0945baebb3cc98.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093482938,
+      "MAIN_INITIALIZED": 1796093501032,
+      "RUN_300_TICKS": 1796093516391
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 183243,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

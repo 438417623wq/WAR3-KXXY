@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(6)ThunderLake.w3x",
+  "sha256": "bbd40d4971960d0c8620ca9f47dd99bf5cbba70d58e0db27087cc8a194929a30",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20997,
+    56375,
+    180933,
+    188578,
+    195193,
+    205066,
+    216010,
+    218510,
+    235681,
+    275961,
+    240556,
+    241169,
+    241089
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 30419,
+  "progress": {
+    "map": "Maps/Compat/5b0de8bce61b31f6c71f.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095885658,
+      "MAIN_INITIALIZED": 1796095919089,
+      "RUN_300_TICKS": 1796095934130
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 275961,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

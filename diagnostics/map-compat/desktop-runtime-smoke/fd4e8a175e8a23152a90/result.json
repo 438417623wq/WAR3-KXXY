@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(12)Ascension.w3x",
+  "sha256": "0505366e72f792ed080bcb5a12a1605a3d92c89eea9da561e919bb5920297b2c",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(12)Ascension.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101334666
+    }
+  }
+}

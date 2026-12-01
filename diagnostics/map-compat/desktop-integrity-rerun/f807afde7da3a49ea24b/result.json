@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(6)JungleFever.w3x",
+  "sha256": "c5e67be204656a04223859000e2ecdac812b500240d3e89f762fde549b39535f",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)JungleFever.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796111811378,
+      "MPQ_OPEN": 1796111811386,
+      "W3I_PARSED": 1796111811387,
+      "CONFIG_ENTRY_RETURNED": 1796111811627,
+      "W3E_PARSED": 1796111812520,
+      "WPM_PARSED": 1796111812580,
+      "OBJECT_DATA_PARSED": 1796111813786,
+      "DOO_PARSED": 1796111814057,
+      "MAIN_INITIALIZED": 1796111826104,
+      "RUN_300_TICKS": 1796111841131
+    }
+  }
+}

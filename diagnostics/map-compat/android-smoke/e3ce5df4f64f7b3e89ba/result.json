@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(6)RiverOfSouls.w3x",
+  "sha256": "3716055b0fd9f8419e90f72097cf8718614c0648fb376cb6ee1f99bacf84d2d2",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21000,
+    54840,
+    181597,
+    189438,
+    199800,
+    205528,
+    212164,
+    215923,
+    266028,
+    230486,
+    231162,
+    231260
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 21460,
+  "progress": {
+    "map": "Maps/Compat/e3ce5df4f64f7b3e89ba.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095439592,
+      "MAIN_INITIALIZED": 1796095468372,
+      "RUN_300_TICKS": 1796095483378
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 266028,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

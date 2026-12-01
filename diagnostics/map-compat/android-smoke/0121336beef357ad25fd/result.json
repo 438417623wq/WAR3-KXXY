@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(2)LastRefuge-1.3.w3x",
+  "sha256": "67c05cfdf0220d6bc71f80caa9f4e4f538160877cc59c29c847ebe09adffaff8",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20980,
+    102623,
+    137916,
+    147703,
+    154897,
+    170704,
+    193475,
+    168177,
+    168089,
+    168232
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 7492,
+  "progress": {
+    "map": "Maps/Compat/0121336beef357ad25fd.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092117394,
+      "MAIN_INITIALIZED": 1796092138633,
+      "RUN_300_TICKS": 1796092153652
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 193475,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(8)LastManStanding.w3x",
+  "sha256": "94c26ddea954cc0eed844a63734a25ad8bc4e3986b9b7b542025669f8c0c01fd",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20991,
+    54283,
+    208803,
+    218318,
+    228763,
+    250301,
+    247412,
+    285403,
+    316185,
+    282067,
+    281468,
+    282761
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 24978,
+  "progress": {
+    "map": "Maps/Compat/fcd173b7f4dfdd7b4581.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097019282,
+      "MAIN_INITIALIZED": 1796097046765,
+      "RUN_300_TICKS": 1796097061829
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 316185,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

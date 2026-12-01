@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(2)HillsOfGlory.w3m",
+  "sha256": "43f54d56d0cb1a975c0442e9bb6ac1e47817becf58b936b2f04e0b41bb1771ca",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(2)HillsOfGlory.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091716694,
+      "MAIN_INITIALIZED": 1796091728049,
+      "RUN_300_TICKS": 1796091743086
+    }
+  }
+}

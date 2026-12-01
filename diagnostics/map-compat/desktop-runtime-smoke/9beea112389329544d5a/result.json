@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(8)RockQuarry.w3x",
+  "sha256": "307aa57486df74b987f46ae795dd8aa7231d99a3fb8df58a0fd0386ccc4fb64e",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)RockQuarry.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796106460602,
+      "MPQ_OPEN": 1796106460608,
+      "W3I_PARSED": 1796106460609,
+      "CONFIG_ENTRY_RETURNED": 1796106460885,
+      "W3E_PARSED": 1796106461987,
+      "WPM_PARSED": 1796106462078,
+      "OBJECT_DATA_PARSED": 1796106463448,
+      "DOO_PARSED": 1796106463874,
+      "MAIN_INITIALIZED": 1796106482421,
+      "RUN_300_TICKS": 1796106497471
+    }
+  }
+}

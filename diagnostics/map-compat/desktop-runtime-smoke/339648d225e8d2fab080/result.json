@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)MeltingValley.w3x",
+  "sha256": "90e74ee0f2a5595b1a86b10f0af1c3f05bf2ece902ee387ac5a85a808a286a41",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)MeltingValley.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093387993,
+      "MAIN_INITIALIZED": 1796093401838,
+      "RUN_300_TICKS": 1796093416886
+    }
+  }
+}

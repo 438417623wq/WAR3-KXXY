@@ -1,0 +1,17 @@
+{
+  "build_id": "65e04c493e384f1b51c659c57c533ce8437cd983b948ce6dbe708d1c9cd1cb44",
+  "map": "Maps/Download/AMAI3.5/(2)Frosty Woods.w3m",
+  "sha256": "7076ffdfb8c25c6b528abfda5cc4fb3a38badd1a7e65058051ed3d944ad08e20",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(2)Frosty Woods.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101641790
+    }
+  }
+}

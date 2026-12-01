@@ -1,0 +1,32 @@
+{
+  "map": "Maps/(3)Nighthaven.w3m",
+  "sha256": "eee600acbb988d253b3803baacb2f115c201870c1386e975407d90ff1ea56045",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20922,
+    138020,
+    151823,
+    168617,
+    164637,
+    159475,
+    159589,
+    159607,
+    159656
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 13112,
+  "progress": {
+    "map": "Maps/Compat/4f4fc4fd0d233823f943.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089745466,
+      "MAIN_INITIALIZED": 1796089758592,
+      "RUN_300_TICKS": 1796089773583
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 168617,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,72 @@
+{
+  "requested_cycles": 10,
+  "pid": 21984,
+  "mode": "same_process_desktop",
+  "exit_code": 4294967295,
+  "timed_out": false,
+  "returned_cycles": 10,
+  "complete_marker": true,
+  "samples": [
+    {
+      "cycle": 1,
+      "java_used_bytes": 200127360,
+      "java_committed_bytes": 428867584,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 2,
+      "java_used_bytes": 201103264,
+      "java_committed_bytes": 659554304,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 3,
+      "java_used_bytes": 202236920,
+      "java_committed_bytes": 692060160,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 4,
+      "java_used_bytes": 202738600,
+      "java_committed_bytes": 688914432,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 5,
+      "java_used_bytes": 203415256,
+      "java_committed_bytes": 696254464,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 6,
+      "java_used_bytes": 204236680,
+      "java_committed_bytes": 699400192,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 7,
+      "java_used_bytes": 204807920,
+      "java_committed_bytes": 699400192,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 8,
+      "java_used_bytes": 205393936,
+      "java_committed_bytes": 702545920,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 9,
+      "java_used_bytes": 206134976,
+      "java_committed_bytes": 706740224,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 10,
+      "java_used_bytes": 206858216,
+      "java_committed_bytes": 709885952,
+      "returned_to_menu": true
+    }
+  ],
+  "note": "Desktop heap samples after requested GC, not Android peak or native/GPU retention proof."
+}

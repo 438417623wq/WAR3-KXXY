@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)DesertStrife.w3x",
+  "sha256": "a29fb690f137fe41e31ec54186f7c2e934073476672efa98df2365b5e479bc3a",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)DesertStrife.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093868898,
+      "MAIN_INITIALIZED": 1796093878774,
+      "RUN_300_TICKS": 1796093893790
+    }
+  }
+}

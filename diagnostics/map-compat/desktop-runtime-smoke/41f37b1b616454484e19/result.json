@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(2)PlunderIsle.w3m",
+  "sha256": "8849d88997ed41192079189a363053067c1c44881cf3ff3947fc847bbc5068a7",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(2)PlunderIsle.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091776988,
+      "MAIN_INITIALIZED": 1796091788207,
+      "RUN_300_TICKS": 1796091803247
+    }
+  }
+}

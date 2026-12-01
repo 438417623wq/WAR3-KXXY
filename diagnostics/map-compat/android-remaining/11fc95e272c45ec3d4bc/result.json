@@ -1,0 +1,24 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/AMAI3.5/(2)Skylands.w3x",
+  "sha256": "0d02ecc9478a283e851517ac4c7748a6f95b608cab274f4817bc1674127317c6",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    8556,
+    9969,
+    21023
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 12067,
+  "progress": {
+    "map": "Maps/Compat/11fc95e272c45ec3d4bc.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796111536920
+    }
+  },
+  "observed_java_alloc_peak_kib": 21023,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

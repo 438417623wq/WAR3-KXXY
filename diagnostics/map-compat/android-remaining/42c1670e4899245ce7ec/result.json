@@ -1,0 +1,45 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/AMAI3.5/(20)迷宫乐园.w3x",
+  "sha256": "0936a2f5fa7211b5d396d65e86fb703898138d310f7cc2fb1091691e1b5084cb",
+  "mode": "isolated_process",
+  "status": "HARNESS_ERROR",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    20839,
+    20834,
+    20834,
+    20834,
+    20834,
+    20834,
+    20834,
+    20834,
+    20850,
+    20850,
+    20834,
+    20850,
+    20834,
+    20834,
+    20834,
+    20834,
+    20834,
+    20850,
+    20850,
+    20850,
+    20834,
+    20850,
+    20850,
+    20835,
+    20835
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 17035,
+  "progress": {
+    "map": "Maps/Compat/42c1670e4899245ce7ec.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796112172829
+    }
+  },
+  "error": "Command '['C:\\\\Users\\\\Administrator\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\platform-tools\\\\adb.exe', '-s', '2d77a485', 'logcat', '-d', '--pid=17035']' timed out after 30.0 seconds"
+}

@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(6)Duststorm.w3x",
+  "sha256": "6b216312fca5caf131e4cb53d434f5b5bd48033f1ceaec0cbbcce976730ffd6a",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)Duststorm.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796111489586,
+      "MPQ_OPEN": 1796111489593,
+      "W3I_PARSED": 1796111489594,
+      "CONFIG_ENTRY_RETURNED": 1796111489838,
+      "W3E_PARSED": 1796111490733,
+      "WPM_PARSED": 1796111490794,
+      "OBJECT_DATA_PARSED": 1796111491972,
+      "DOO_PARSED": 1796111492243,
+      "MAIN_INITIALIZED": 1796111505184,
+      "RUN_300_TICKS": 1796111520191
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "map": "Maps/(10)DustwallowKeys.w3m",
+  "sha256": "0191e7555a702cb336fd9b4d132d6bbc4cc5bde4118a2608e2aa7c844b489818",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "progress": {
+    "map": "Maps/(10)DustwallowKeys.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090805833,
+      "MAIN_INITIALIZED": 1796090839023,
+      "RUN_300_TICKS": 1796090855896
+    }
+  }
+}

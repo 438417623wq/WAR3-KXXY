@@ -1,0 +1,1191 @@
+{
+  "build_id": "287be6c12b7ef930e5a9fbc948b6dd0a6d01bd30afa5f9577b3609e83abb30c7",
+  "artifacts": [
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/badlogic/gdx/backends/lwjgl/LwjglApplication$1.class",
+      "bytes": 1777,
+      "sha256": "dd28cddcfb549ed0d2d8ab3e54804188ca0a237ee5062a0e4133383b357c013e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/badlogic/gdx/backends/lwjgl/LwjglApplication$2.class",
+      "bytes": 791,
+      "sha256": "ca081441eacc9dbd9ea13d623dfdf60e38ea9aad8f4838c9d9f479da81612e97"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/badlogic/gdx/backends/lwjgl/LwjglApplication.class",
+      "bytes": 14560,
+      "sha256": "fb32da7db4969529586acf3c63355849b4f689b2cd3619878319fe746811ee74"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/badlogic/gdx/backends/lwjgl/LwjglCanvas$1$1.class",
+      "bytes": 897,
+      "sha256": "5f09607e3e01aa64dbc15c73696f20b3372d2f64f0594e0fefcc10474dfc3a75"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/badlogic/gdx/backends/lwjgl/LwjglCanvas$1.class",
+      "bytes": 1519,
+      "sha256": "ceba73ae25c85af9d3a59fa3ae42dace427f79caa3b0cc9a58b4c1fe14326b02"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/badlogic/gdx/backends/lwjgl/LwjglCanvas$2.class",
+      "bytes": 1868,
+      "sha256": "d0d4cf20c4f0df89d3e38b40a3a10e9ddee51376d0af131b45dc1fb2aeacc339"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/badlogic/gdx/backends/lwjgl/LwjglCanvas$3.class",
+      "bytes": 2860,
+      "sha256": "fa5caf5821e09c4001eb903afc32ac0adfa59c9edf03ace8ad0ace85a9f855ea"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/badlogic/gdx/backends/lwjgl/LwjglCanvas$4.class",
+      "bytes": 1924,
+      "sha256": "0cdabe4d0b4a6cef17053af2008b86329fb8c01ca942dff61f5d7938d22f5250"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/badlogic/gdx/backends/lwjgl/LwjglCanvas$5.class",
+      "bytes": 1111,
+      "sha256": "6cbba5bee7a2c9d149ac7804bf26d11c615520d44dc6d2904d444e1fb615f3c6"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/badlogic/gdx/backends/lwjgl/LwjglCanvas.class",
+      "bytes": 10946,
+      "sha256": "e47df93afc129b6d7c134a31b331bcc8be2bb00a660a2dcfa5fce2a24e119529"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Flac$Music.class",
+      "bytes": 2514,
+      "sha256": "53194604ba846342c2caa9a65ed47182ee7d63d5e95f7911e0a55a3489b805b3"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Flac$Sound.class",
+      "bytes": 2333,
+      "sha256": "345e917dc1a2c40f9635090fd801a5d1d329ebcd68ecce37398f7c1558305d25"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Flac.class",
+      "bytes": 3795,
+      "sha256": "51d4294c89b0a1eb453258b9956d3b91452dc8eb4827773df685ec5b8bb7cb53"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/JavaSoundAudioRecorder.class",
+      "bytes": 2083,
+      "sha256": "e4b12352e47d7d3d12de4ed92c0af79548ce98eda6515926851a1d2125e1f7e2"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Mp3$Music.class",
+      "bytes": 3181,
+      "sha256": "348234bc08225fdc8063009994ba1e2525842a9837cbb9d6d45901db8aec2355"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Mp3$Sound.class",
+      "bytes": 2501,
+      "sha256": "478b1eb96bf97dfd97282cfce6b13ade7647114cec0f7ba7ed700783a09128e6"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Mp3.class",
+      "bytes": 457,
+      "sha256": "616fe624b3347265714a62842c2ad3b8edcb799144e646e360f244d9a232c593"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Ogg$Music.class",
+      "bytes": 1703,
+      "sha256": "8f1634ac44fa03e8ec395a72173538ef89f956a6857b9cfe6dff28def70d661c"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Ogg$Sound.class",
+      "bytes": 1689,
+      "sha256": "46bb1a3d96e851acc5d927b4ba80409ac2d0125f0a93ff0c893787e605839b82"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Ogg.class",
+      "bytes": 457,
+      "sha256": "0db30d0aca72ee20158abd019ea4fdee553cc99bd56ccfde407cb9f6bc08e8da"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/OggInputStream.class",
+      "bytes": 8189,
+      "sha256": "fd0b4bab6ceaf4f19d56ad05d584bff8c0c8cba49bd9b6f0592f85319f193fa7"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/OpenALAudio$1.class",
+      "bytes": 1481,
+      "sha256": "e51c26fcf56f2e69314b3f04d8117de5ecd5ac6cb04623cffc8c7c458835a9a5"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/OpenALAudio$2.class",
+      "bytes": 929,
+      "sha256": "efc915baa790d108bdd72935ab533e34af8a0d9eff07293263ef0e11106385c3"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/OpenALAudio.class",
+      "bytes": 14058,
+      "sha256": "4fe16de97af551b7803b3dd6cae5cd02f31ff4fa0831354d8d3c39e9b0d074db"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/OpenALAudioDevice.class",
+      "bytes": 5667,
+      "sha256": "d3757a2309b19bb8a7ed3b54065d0e4e509d63b24b836713c527fd9b077d2eb2"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/OpenALMusic.class",
+      "bytes": 7598,
+      "sha256": "529c8f79f1ef4aed5a6b04027048da92ebd1c469c59bcec723e060c449190388"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/OpenALSound.class",
+      "bytes": 5221,
+      "sha256": "16496e2bb59cc57297b33a3971b410a85b78c8d5c1a92c3cf770dee197e42e99"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Wav$Music.class",
+      "bytes": 2207,
+      "sha256": "2c1cffe2a59750d64efefa80736b7ec6e9ce3f0c1047162de8b1eadf12e88c27"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Wav$Sound.class",
+      "bytes": 2160,
+      "sha256": "35be3cac2848d858704bc9a0e94cb12e89747938818dffbcd692b192dd751dd1"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Wav$WavInputStream.class",
+      "bytes": 4317,
+      "sha256": "a961a8af8dccc591cc63f1b537227451d53fc115e3a460372f89bfa979a916e9"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/audio/Wav.class",
+      "bytes": 536,
+      "sha256": "c5b8bd81345fc594e8d66ac4054347048cf86f2c34bd722dcb675478b23f8003"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/AudioOwnershipTest$1.class",
+      "bytes": 2847,
+      "sha256": "fcdf70ab3d749021762fa087befcadfa76cb296f1ac4068968abf069a84488cc"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/AudioOwnershipTest.class",
+      "bytes": 3914,
+      "sha256": "21626c79fdbd32cb33e6cfe165736600cddd4a36872e3d125b3300c2d4269b5d"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/DesktopLauncher$1.class",
+      "bytes": 1802,
+      "sha256": "7afcd5d0ce51020aa64da878ba3434b347285987a12cede68cb31ec67f10182c"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/DesktopLauncher$2.class",
+      "bytes": 1234,
+      "sha256": "57ddf9c1a404b0ab26cb7c3a5afe170200994907474546b256d455aad0a78506"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/DesktopLauncher$3.class",
+      "bytes": 912,
+      "sha256": "33ae334a00a72630a7b7ae6264ba5a3f031baa7e8aec244519e031fc22ef721b"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/DesktopLauncher$4.class",
+      "bytes": 709,
+      "sha256": "5dbe753f22aa4e15e40cde25116a7dd277f1c12812ebde1d130d191a0f505adb"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/DesktopLauncher$5$1.class",
+      "bytes": 2008,
+      "sha256": "05b92179303d33a90a931e3840bc0835598e1cffaeeb408d003e40e3433a3d75"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/DesktopLauncher$5$2.class",
+      "bytes": 832,
+      "sha256": "8447a1477de086ed79817ed9710e84e6fa41384d8d3515233be8500ebfe12cf1"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/DesktopLauncher$5.class",
+      "bytes": 2252,
+      "sha256": "944b5720ec92900cc936e46efbcf6e80843da2a5e5b3601b73bb92413137d45c"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/DesktopLauncher.class",
+      "bytes": 6834,
+      "sha256": "eacd919b0dd5b0e810676069c2a94b12f9f297d138d3e5247f0b002bcf985cfe"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/DumpMpq.class",
+      "bytes": 3936,
+      "sha256": "ec6d3e1c45b5957377785215b6d4fb450e5a3ce876532d5613e5d4ecea0255e7"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderConfigTree.class",
+      "bytes": 9491,
+      "sha256": "ff846c87d91a93946229433d8cc30796d00c5b9db945d39eb12b84dff42b0973"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderDupeCellRenderer.class",
+      "bytes": 1754,
+      "sha256": "c69f885b603b9bf429924193f0a7d3c699c3207d3192159646a7d6e967900c76"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderJassBrainstorm$1.class",
+      "bytes": 1368,
+      "sha256": "4d1edf23d1753f143d80b589e7a422aad04f7d0ad04065aa9f52a3d3cd0f3cf0"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderJassBrainstorm.class",
+      "bytes": 9369,
+      "sha256": "e88ac30e1981ed56a5c8a5f6e8d01583e2f77351774fd39632f54a07566ece39"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderSmashJassBrainstorm$1.class",
+      "bytes": 1388,
+      "sha256": "79a9ea390bb5d22b5dc697ef07617fb3dcfbd3d4c7f385f74c953aeb36aef4b0"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderSmashJassBrainstorm$2.class",
+      "bytes": 1872,
+      "sha256": "aebfc46ed03cc8bc3187d2d2134dc7bdf5367112be8757270e1bfeb5436a40ab"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderSmashJassBrainstorm.class",
+      "bytes": 9996,
+      "sha256": "d243b7d4b65bfaecd03b747b37b2fc65592a5723f2f991bfd5975b78b62c9fad"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderUIMain$1.class",
+      "bytes": 1603,
+      "sha256": "ec714e9d422ed2b26af366432b94fccd93ec0ae7560994078dfc21f3c2ea4bf9"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderUIMain.class",
+      "bytes": 743,
+      "sha256": "8e72e75c8fa39ba76ae2a795b566a39137c1bd2b04fbb41a6d6d413d3dd4e886"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderUIPanel$1.class",
+      "bytes": 1852,
+      "sha256": "d362349e0920c9afb9b29e1b31ebf022d13b57ee021594308d1eb3832c58af55"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderUIPanel$2.class",
+      "bytes": 1063,
+      "sha256": "c9dec2213c30636ceb7f8faf1af9dd1bc25e5cfdaf1126b6417c7c11dc585d65"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/AbilityBuilderUIPanel.class",
+      "bytes": 7772,
+      "sha256": "464e8289292f9a23f8bbb431c07b8a599704e079e44cd456af94474e7fa2fa19"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/abilitybuilder/JassGeneratorForType.class",
+      "bytes": 9509,
+      "sha256": "3318736d85581c7096b459d0095f09c501cf4dd305351be49f8d8d8f48322516"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/listeners/YseraGUIListener$YseraGUINotifier.class",
+      "bytes": 1519,
+      "sha256": "b3ea1a6085c20ef9b9245fe65c222d80d9f2541ab028fced7ea95bb30bd68393"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/listeners/YseraGUIListener.class",
+      "bytes": 428,
+      "sha256": "5444126e4dcf1813257300319dbe663f6b4c89e3e05717461e1b5ade2700df78"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/MdxEditorMain$1.class",
+      "bytes": 964,
+      "sha256": "234df2dae08f77be1485657167adde1fac6056d0c82d2891ca70ce8e66dbcc1a"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/MdxEditorMain.class",
+      "bytes": 1670,
+      "sha256": "c7c9ffb15252ca5bed70a90c83ceb15dd0d4fdb3f2e1b8ad8a2ef639664ce7fe"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/AnimationControllerFrame.class",
+      "bytes": 1361,
+      "sha256": "55678c9407f972e75142ad178dc5b6f5b3b58c0823def9726c8d54661db81637"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/AnimationControllerPanel$1.class",
+      "bytes": 2177,
+      "sha256": "9d6dc7833532080c3ec60ab7580f3dc8b8bd55b498678982d9b5631499bb8182"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/AnimationControllerPanel$2.class",
+      "bytes": 1052,
+      "sha256": "d5a2f5ac3491dec6d4109689c6a1c103e37ca721c8206317d5dcb1b4733874b4"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/AnimationControllerPanel$3.class",
+      "bytes": 1609,
+      "sha256": "bb60927b59a2166bc4fe6ec832b98cb1c3e296ef12051c809ac0090378c52ee5"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/AnimationControllerPanel$4.class",
+      "bytes": 1058,
+      "sha256": "0454a26485010ab08204a94c23583b44546328720a801260a068c2e14ed954a6"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/AnimationControllerPanel$5.class",
+      "bytes": 1052,
+      "sha256": "1196d730c3c201a22c52e66f4d4be73650f0faca54d27d616e0f54f4fff9a3dc"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/AnimationControllerPanel$6.class",
+      "bytes": 1052,
+      "sha256": "a746a8ccb99d5fd47485d7247cd990be9e59e30b01043a9a7946020a7d48d4be"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/AnimationControllerPanel$7.class",
+      "bytes": 1020,
+      "sha256": "3781fb4b54f646e2edea5d15bfdc9b0394175886c6fa80920ee8d9ae51495906"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/AnimationControllerPanel.class",
+      "bytes": 7811,
+      "sha256": "4671d83adc5afaadd57d09c14a82f07e0df98e7969307bade0ebed4b59530e8e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/YseraFrame$1.class",
+      "bytes": 1563,
+      "sha256": "716397e1443488f957acb9943eb00cc0911f36082d0fc1201a640809914652c3"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/YseraFrame.class",
+      "bytes": 1557,
+      "sha256": "21178a6ab0e0aee79b886e3de691518619c0fc80dd7b9539ac7635440dfd2483"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/YseraPanel$1.class",
+      "bytes": 2372,
+      "sha256": "0f7819dbba0d9dea259878305c8aee7485618446630953371855f2906a538545"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/YseraPanel$2.class",
+      "bytes": 1970,
+      "sha256": "953c35905ea83f773de8eff646f4a5cf3e92699c07869dc7565209603e50ca82"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/YseraPanel$CameraMouseHandler.class",
+      "bytes": 3437,
+      "sha256": "bde31114e4ceb6a5cafe1e9b46f992f9d9011f242177f2c18d0bece6ea2216ae"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/mdx/ui/YseraPanel.class",
+      "bytes": 4365,
+      "sha256": "d8af568f20dde0ada40018eb7fb352ac917cd61632faa2d1fe24a4daadc572c8"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/util/ExceptionPopup$1.class",
+      "bytes": 1917,
+      "sha256": "7e2258d28a99d3bdcc424ecdbf23574005f2504e67e399bff1518f47736068fb"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/util/ExceptionPopup$2.class",
+      "bytes": 1935,
+      "sha256": "8e29f0bba5eb76dd98472caac9bf1c32bf974a5eedc52444dd0c74a749e32277"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/util/ExceptionPopup.class",
+      "bytes": 1972,
+      "sha256": "cf9de86cd8d923c0be39a9334aa1bfed59ba2ea6fdd69a77e398422e61a0f35e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/automated/ScriptedW3eFix.class",
+      "bytes": 2757,
+      "sha256": "363268fef08ccb98798bb66004aa199c0f4ca9b4b1e78e83ecd4d156d846ee53"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/AbstractWorldEditorPanel$1.class",
+      "bytes": 1100,
+      "sha256": "29bddc2e64f22800eb35b7298b60b8bc78c3029c9cd9813b808c07b58f611674"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/AbstractWorldEditorPanel$2.class",
+      "bytes": 1100,
+      "sha256": "cea6815bc5838ac36c6efd8c35e19a652a88221806c0a48e9ecf1d69263b369a"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/AbstractWorldEditorPanel$3.class",
+      "bytes": 1100,
+      "sha256": "2c3acc31e67529519d46d5705264e7b811b91634e733b954f4f175bc958367a2"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/AbstractWorldEditorPanel$ToolbarButtonAction.class",
+      "bytes": 853,
+      "sha256": "f168f6fbdb24a606b9c7f1ca8e8e97e077f74f97a8624d07a6744515ca1e0d00"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/AbstractWorldEditorPanel.class",
+      "bytes": 6673,
+      "sha256": "238501d7020e23b32b2482bcadce93315a7eb95e22681f44940222dd21b5aed9"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/editors/terrain/TerrainEditorPanel$1$1$1.class",
+      "bytes": 1692,
+      "sha256": "31f4dacac77ad36afe7868fbd28a12cfc421bfaa79c27fe9fe2ff278db43608e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/editors/terrain/TerrainEditorPanel$1$1$2.class",
+      "bytes": 1328,
+      "sha256": "99af26ee0fef3538453d428131fb1b7c8c6de39951d8f413404db04b8312183c"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/editors/terrain/TerrainEditorPanel$1$1.class",
+      "bytes": 5142,
+      "sha256": "d4c8f2e53314684aa4a3b8f54608375e5d607d33fdcbae57220ce0ecbd5c2bb9"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/editors/terrain/TerrainEditorPanel$1.class",
+      "bytes": 3016,
+      "sha256": "c45ff0fe26dc846c650c4786a3871f8c41699a53d7f32530f669538ddeac6c83"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/editors/terrain/TerrainEditorPanel.class",
+      "bytes": 5526,
+      "sha256": "8c36c3495a6e4bd616acb6aedf8dd46c3e5479790b93e2f5e74968b7f103565e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/WorldEditorFrame$1.class",
+      "bytes": 1599,
+      "sha256": "6a9f8b3afab36deaf2c0c5d2095e6b84e864f327383a1e2b8a221835357b05a3"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/ui/WorldEditorFrame.class",
+      "bytes": 1410,
+      "sha256": "ed2bb5bfcfd29698cd8e8f4d9bc0f7576b3663a32223584b56d7213ae83fcaf4"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/util/IconUtils$1.class",
+      "bytes": 1291,
+      "sha256": "8493d4f0e511e3d421ee9488dc0e0b7f9537b09b1df6131cb6150ff43487b1d9"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/util/IconUtils.class",
+      "bytes": 7217,
+      "sha256": "9881c9447ca7b8963050058c78c2c3a810350f90c8f8e6ef4b48eca60b4a208a"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/util/TransferActionListener.class",
+      "bytes": 1874,
+      "sha256": "9223dda08dd6a3f555d685cf57650eedceda386e01f93f1c599d203f3c4fb63e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/util/WorldEditArt.class",
+      "bytes": 2693,
+      "sha256": "7aea0546d3452a8e7fb9c5d7cfac62109fd5925ef354a5a0364a930f395b602d"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/WorldEditorMain$1.class",
+      "bytes": 984,
+      "sha256": "8da37295e8ec11dbdc47b3e41d183b5f27792fa4ef99b139eb93eaf6bd3a1919"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/editor/w3m/WorldEditorMain.class",
+      "bytes": 1564,
+      "sha256": "1c7d815966258b2199ee3c72b30340bf9723052bb3e2dfa96067fd9ff3ac2e2e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/ListMpq.class",
+      "bytes": 3907,
+      "sha256": "08e3fa0f5c5ba737b190d0945b2ed5e95dbef9356713636a8bc886a23ce60c2e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/MapMetadataBatch.class",
+      "bytes": 7677,
+      "sha256": "8c771db8ce458ebe066cbb41467b44535d0b432139e95802ddcd7183cdd6ec20"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/PathGridAllocationTest.class",
+      "bytes": 4719,
+      "sha256": "b7d16fe957c2c1773ce701e6a517e1f00da9a191c648b65aa6105636aa9a526e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/ShaderInventory.class",
+      "bytes": 36413,
+      "sha256": "de59f97c2528fe3517c1c929191fa306d48f8b442cd233fbdaf114e89dbe703a"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/StormArchiveVerification.class",
+      "bytes": 7287,
+      "sha256": "eddf274cb564bd3f771b125aa71473659cc93843e5ce38d35f530327a4365d23"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/TextureReference.class",
+      "bytes": 9821,
+      "sha256": "a16075220dbc2c9e8e79686bc88dba60fc7a306ea3a590fb0bc66610d4445b80"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/util/TerrainView.class",
+      "bytes": 2459,
+      "sha256": "555e0f5f6ff0ec9bcf8328f32f4ba49aef087a09a41b351862863f604c06dd4a"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/util/TerrainViewPanel$1.class",
+      "bytes": 1322,
+      "sha256": "e2e90debe4049342aac7af9f55b419b8181ce407f3fb9b6b6c18aef7fdd3690c"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/com/etheller/warsmash/desktop/util/TerrainViewPanel.class",
+      "bytes": 2797,
+      "sha256": "feba1e7030ebd610046f30c4e250d575f46ae49cfb2d04a853081d45628a2e1e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/app/DecodeFlacToWav.class",
+      "bytes": 3438,
+      "sha256": "58ed36d707afc65140b0819350c2662904d3ed4f73a03aa72fcd560940877d5b"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/app/EncodeWavToFlac.class",
+      "bytes": 5216,
+      "sha256": "7329f420ac71125ab22978ad2d14d51283153b31bc7fa3e7f2674556a6f3912e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/app/SeekableFlacPlayerGui$1.class",
+      "bytes": 1120,
+      "sha256": "370933b8ddcb62b52a445e9536b257f1c05a91be694e73726b96b62c1babe84e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/app/SeekableFlacPlayerGui$AudioPlayerGui$1.class",
+      "bytes": 1454,
+      "sha256": "df33f59e2041e15a560c678ca2b60b5dc15761bf2d70bdb31edbc9bb038eec24"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/app/SeekableFlacPlayerGui$AudioPlayerGui$2.class",
+      "bytes": 996,
+      "sha256": "eb3faaa26fa3bd1139fc070d5540c00d2e4f96583d71813da364e59973596a8b"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/app/SeekableFlacPlayerGui$AudioPlayerGui$3.class",
+      "bytes": 1164,
+      "sha256": "9b861551e56074d0c7e37de8316e4fc072d1c06216778938bfa324f89cb26024"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/app/SeekableFlacPlayerGui$AudioPlayerGui$4.class",
+      "bytes": 1226,
+      "sha256": "64c88918787d65fa212dc0b5fd772ce2b82afbc8f19ba57376a91b6e1b843dfd"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/app/SeekableFlacPlayerGui$AudioPlayerGui$Listener.class",
+      "bytes": 420,
+      "sha256": "e7cdaebe9882a3fc478ffabd3593f1356cedee5583ce5c0555f0fcec9655639c"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/app/SeekableFlacPlayerGui$AudioPlayerGui.class",
+      "bytes": 2853,
+      "sha256": "4222857f48b1170f8749e5bf3610488363efdb6949e967e6844a297b07ac50cd"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/app/SeekableFlacPlayerGui.class",
+      "bytes": 4404,
+      "sha256": "83f3760f9eaa1975a87c04399308102417e767ef6343e265f48e8f917e8d626d"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/app/ShowFlacFileStats.class",
+      "bytes": 9737,
+      "sha256": "17a3455d58a0a8a2427ab2332ef2481bd63ad23088efedf6be1477457df45b92"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/common/FrameInfo.class",
+      "bytes": 6740,
+      "sha256": "983ad4f3036e56b55a9adcba754661b07e615aa1300f2f5620fb469c15788313"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/common/SeekTable$SeekPoint.class",
+      "bytes": 490,
+      "sha256": "a5de5ec6e67af33b1d9c2751834a43dbe3288e841edb8f580af48cd28ee957fc"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/common/SeekTable.class",
+      "bytes": 3083,
+      "sha256": "25517347f6ead01380acd768dc5efd6969cadbc244407d40a8a70bf74cbd9451"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/common/StreamInfo.class",
+      "bytes": 5134,
+      "sha256": "283ae1b541085b46fbdcd52d909f57482819cfb5ac20f960969a1561526d76a0"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/decode/AbstractFlacLowLevelInput.class",
+      "bytes": 6193,
+      "sha256": "d4e7d97e8e48d4c7ab33c05dca3c618913a240c37f4e73fd21d74961545a9815"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/decode/ByteArrayFlacInput.class",
+      "bytes": 1409,
+      "sha256": "9bfd9d9cd34293a651efbee3ab09eae6c8363aee501cc491f1d03a817c916f73"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/decode/DataFormatException.class",
+      "bytes": 651,
+      "sha256": "04085db4c338094058a4e033922c9760f1c540fea5e767c794d698d237e51b8d"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/decode/FlacDecoder.class",
+      "bytes": 5792,
+      "sha256": "391ee863152ed8827dc81aa1bf7a1fc583056e37c9cdfda747b1a1cdd40eee2c"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/decode/FlacLowLevelInput.class",
+      "bytes": 595,
+      "sha256": "a08daf4dcdcf7ea076e9771fb2a416a0381f8db16758a051e209bf4d29e415e8"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/decode/FrameDecoder.class",
+      "bytes": 7912,
+      "sha256": "14c138b6698305737f34beb39608104112e92daabaa7237f0ddeca680cee42a3"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/decode/SeekableFileFlacInput.class",
+      "bytes": 1472,
+      "sha256": "1cde9daca97eee134df65b0ca659b6250f67086307373162a94f33eaeb7b93bc"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/AdvancedFlacEncoder.class",
+      "bytes": 4463,
+      "sha256": "ee13e550ffb251830449fcf85c108ff990afe1aed87cd947324b26bfdb1efd3e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/BitOutputStream.class",
+      "bytes": 2805,
+      "sha256": "8f2ec5455fde6305eb75a69a1b7f3362aa608733c5194cf7101a0c847a2bef87"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/ConstantEncoder.class",
+      "bytes": 1739,
+      "sha256": "d9d07f9802975fc285f671e1e9e2aac5b23b2545c80bf48731ee9f7f88404bac"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/FastDotProduct.class",
+      "bytes": 1550,
+      "sha256": "1fc8327a51047381316ae5c05c6ff6566ab921d59bed2c799a3ae139a3f31057"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/FixedPredictionEncoder.class",
+      "bytes": 2284,
+      "sha256": "b4dbe35b65782ac4f3f26ecaee8275b59a2984118bb04f1233b2c08fc7af0719"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/FlacEncoder.class",
+      "bytes": 2823,
+      "sha256": "a69e0f82332824cec44b00f82c7a95f0926047e6c0ef98185a13a8810936e61d"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/FrameEncoder.class",
+      "bytes": 5146,
+      "sha256": "97788f31ee9952bd622d7db69df3b5262a80b2c0c9b6017afe77e510d1129f13"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/LinearPredictiveEncoder$1.class",
+      "bytes": 1174,
+      "sha256": "3fa6127628b5f2e3d803195a2055b4a334abf5ab42e96a7e401c6d8207a8051b"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/LinearPredictiveEncoder.class",
+      "bytes": 6588,
+      "sha256": "a56e1795ca936f802a5e8fa25ea271e984b1714cf5cf691305b0a1961c278f9d"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/RandomAccessFileOutputStream.class",
+      "bytes": 1291,
+      "sha256": "86ba6b8cc9b058f590e1e09adb4c517ba85cb6ff14200a548a4b560e287bd54e"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/RiceEncoder.class",
+      "bytes": 4521,
+      "sha256": "90c3a39a30ab3cc9ce58f714c2933ba98012a3cd78f42eae5a856f28a7e90ea6"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/SizeEstimate.class",
+      "bytes": 1188,
+      "sha256": "29070eab9615e3701eb254252ca701b1e6908a04736591549a00ad1c0bd612e2"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/SubframeEncoder$SearchOptions.class",
+      "bytes": 1479,
+      "sha256": "9a64a2c9dae31b2f4050c1204ca8d543af373efa70816fc6b9fbca1a2280d426"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/SubframeEncoder.class",
+      "bytes": 4271,
+      "sha256": "8a5c00e429a13eb317d58d84240190a9a458e8e8fcd390af638f1660403db3fe"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\desktop\\build\\classes\\java\\main/io/nayuki/flac/encode/VerbatimEncoder.class",
+      "bytes": 1341,
+      "sha256": "ccc9cf55d1fa8ab2c163e0cf30f03951ab202d4f2b2a08e52ae744c55a1f018e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-backend-lwjgl\\1.12.1\\82ef2637694ab920beeaa8e808e33dd3c360d80f\\gdx-backend-lwjgl-1.12.1.jar",
+      "bytes": 147333,
+      "sha256": "18218daded23fd217cbc90887c8aaf0e9a2077a4e271b3549f3797839dd804ec"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-platform\\1.12.1\\5737be5ce3a4e8f9f77c2d9ab95ab479f9c3705f\\gdx-platform-1.12.1-natives-desktop.jar",
+      "bytes": 483136,
+      "sha256": "3febada94c22363610917b9fb8c24b0f9e61e3e6c69c73bd0d35038584c0e1ed"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-box2d-platform\\1.12.1\\4e82228fcdd2e8a7673fe7952588acfdb33d7820\\gdx-box2d-platform-1.12.1-natives-desktop.jar",
+      "bytes": 825001,
+      "sha256": "9b42cc49af51194442bd3d056c2225f31137a7e37f1208f87dda0fdacaf2b3cb"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-freetype-platform\\1.12.1\\a32f9ecca13ae01370d9649e48a30201080d4c18\\gdx-freetype-platform-1.12.1-natives-desktop.jar",
+      "bytes": 2672720,
+      "sha256": "d60e59376d505a993ec8ba20a30477af06902b1e2927ff2e375effdbf425d941"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\build\\libs\\core-1.0.jar",
+      "bytes": 4041590,
+      "sha256": "fdd49471b5175e120e394bc73e665d78b41f9236b829a9c1d8d265a6a604a883"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\jars\\blp-iio-plugin.jar",
+      "bytes": 64414,
+      "sha256": "958b03a2bcf4620c883415531c0fbec7427b559e0b28bc081704ad7ea29ef02d"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\jars\\gson-2.10.jar",
+      "bytes": 286235,
+      "sha256": "0cdd163ce3598a20fc04eee71b140b24f6f2a3b35f0a499dbbdd9852e83fbfaf"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.google.guava\\guava\\23.5-jre\\e9ce4989adf6092a3dab6152860e93d989e8cf88\\guava-23.5-jre.jar",
+      "bytes": 2658862,
+      "sha256": "c9467788effbc7e6b0654a3fd7c7e0444d704664a322d218ea8c7276b16422bb"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-compress\\1.20\\b8df472b31e1f17c232d2ad78ceb1c84e00c641b\\commons-compress-1.20.jar",
+      "bytes": 632424,
+      "sha256": "0aeb625c948c697ea7b205156e112363b59ed5e2551212cd4e460bdb72c7c06e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.nikr\\dds\\1.0.0\\3501b2cab0803fa2d3a01f24382737cc7f8115e0\\dds-1.0.0.jar",
+      "bytes": 49313,
+      "sha256": "df7624ff876989d4c1b6fd5049ddada1aa252a7b0ab6adbf5a56f851c9e3c1d0"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-box2d\\1.12.1\\6c37ed04f97d062f1bdc4afe1f583182e539a269\\gdx-box2d-1.12.1.jar",
+      "bytes": 70680,
+      "sha256": "73c68403fc5a1889d54698776c4b1142dde1d59b8f228ffbf6be7bc2af5763e7"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-freetype\\1.12.1\\d5826997b0cfa595a72889610fadb18405056c1c\\gdx-freetype-1.12.1.jar",
+      "bytes": 37116,
+      "sha256": "adb8ec9006bb61dad6d2976c95a1de18de5e1a65142d18a5807d0e524c8bf165"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx\\1.12.1\\a2d066c09329c457045c284c42d6f37122840aa\\gdx-1.12.1.jar",
+      "bytes": 2041345,
+      "sha256": "8d3209e948211fde9cdacc2b01faced323e548aa52ef78e5c760845a88746970"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.lwjgl.lwjgl\\lwjgl\\2.9.3\\3df168ac74e4a8c96562cdff24ad352e255bf89c\\lwjgl-2.9.3.jar",
+      "bytes": 1053471,
+      "sha256": "527d509f60132e5b2653c7fc0f8cf299d6f698f4a8013342bef47705dc57ed3f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.jlayer\\jlayer\\1.0.1-gdx\\7cca83cec5c1b2f011362f4d85aabd71a73b049d\\jlayer-1.0.1-gdx.jar",
+      "bytes": 89845,
+      "sha256": "aabcdedc2e3fa41c4e138870523d743337f189931080630ba1a2285538cd00fb"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.jcraft\\jorbis\\0.0.17\\8872d22b293e8f5d7d56ff92be966e6dc28ebdc6\\jorbis-0.0.17.jar",
+      "bytes": 99701,
+      "sha256": "e067f29a3701426b67ed973036949c6e58ca5bb53eef7240b2e71e286d252a9e"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.google.code.findbugs\\jsr305\\1.3.9\\40719ea6961c0cb6afaeb6a921eaa1f6afd4cfdf\\jsr305-1.3.9.jar",
+      "bytes": 33015,
+      "sha256": "905721a0eea90a81534abb7ee6ef4ea2e5e645fa1def0a5cd88402df1b46c9ed"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.checkerframework\\checker-qual\\2.0.0\\518929596ee3249127502a8573b2e008e2d51ed3\\checker-qual-2.0.0.jar",
+      "bytes": 343222,
+      "sha256": "fc8441632f5fa5537492c9f026d1c8b1adb6a7796f46031b04b4cc0622427995"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.google.errorprone\\error_prone_annotations\\2.0.18\\5f65affce1684999e2f4024983835efc3504012e\\error_prone_annotations-2.0.18.jar",
+      "bytes": 12078,
+      "sha256": "cb4cfad870bf563a07199f3ebea5763f0dec440fcda0b318640b1feaa788656b"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.google.j2objc\\j2objc-annotations\\1.1\\ed28ded51a8b1c6b112568def5f4b455e6809019\\j2objc-annotations-1.1.jar",
+      "bytes": 8782,
+      "sha256": "2994a7eb78f2710bd3d3bfb639b2c94e219cedac0d4d084d516e78c16dddecf6"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.codehaus.mojo\\animal-sniffer-annotations\\1.14\\775b7e22fb10026eed3f86e8dc556dfafe35f2d5\\animal-sniffer-annotations-1.14.jar",
+      "bytes": 3482,
+      "sha256": "2068320bd6bad744c3673ab048f67e30bef8f518996fa380033556600669905d"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\jassparser\\build\\libs\\jassparser-1.0.jar",
+      "bytes": 457888,
+      "sha256": "e92cbe8079e4cc229d923f65904abc183f56ed04294d8c488faa30f05f15e6e6"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\shared\\build\\libs\\shared-1.0.jar",
+      "bytes": 113123,
+      "sha256": "d95a66194b82852d824a57381e5f3d57513d30aed68170755e69b542eb57af73"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\fdfparser\\build\\libs\\fdfparser-1.0.jar",
+      "bytes": 107870,
+      "sha256": "040675aa08bdaef6cd4cf13ca8727da5b8642ee9d4480d8afc55d72ee3709007"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-jnigen-loader\\2.3.1\\2d472f69243631fbcb3d4c3f93dd2e137a6cb084\\gdx-jnigen-loader-2.3.1.jar",
+      "bytes": 6702,
+      "sha256": "6490dda225a61c7602c27bbec4e481137ff595f8ce0b2ddba414f0c3406aee60"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.lwjgl.lwjgl\\lwjgl-platform\\2.9.3\\fbc2afb3e288578e9942578decb6291a490549a0\\lwjgl-platform-2.9.3-natives-windows.jar",
+      "bytes": 613744,
+      "sha256": "7d4dd95bee064d91e1110918b0a7f63a5294e2fd9a48833a13d37d68c9c06d23"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.lwjgl.lwjgl\\lwjgl-platform\\2.9.3\\b1eafe80093381c56415731e1d64279e6140bcd0\\lwjgl-platform-2.9.3-natives-linux.jar",
+      "bytes": 578675,
+      "sha256": "bde1c15125d668f4a1a2be996c8e4cc1b299748803fe8fe9cd367d4dfa4c052a"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.lwjgl.lwjgl\\lwjgl-platform\\2.9.3\\6686cf6ddaa20b4290aa6599a09bc0d17369be05\\lwjgl-platform-2.9.3-natives-osx.jar",
+      "bytes": 426817,
+      "sha256": "a7e07294da3eb6f6747c2edd4cc43f8936a0aa1b8c6be5652e8bec62045619ec"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput\\2.0.5\\39c7796b469a600f72380316f6b1f11db6c2c7c4\\jinput-2.0.5.jar",
+      "bytes": 208338,
+      "sha256": "79b5a4f5829e1a49a415711f7fb8eb5b9ad22defa72929fda2da96ec30d3f018"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.antlr\\antlr4\\4.7\\cd6df46532bccabd8127c18c9ca5ef481962e931\\antlr4-4.7.jar",
+      "bytes": 1192233,
+      "sha256": "7867257028b3373af011dee7b6ce9b587a8fd5c7a0b25f68b2ff4cb90be8aa07"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.java.jutils\\jutils\\1.0.0\\e12fe1fda814bd348c1579329c86943d2cd3c6a6\\jutils-1.0.0.jar",
+      "bytes": 7508,
+      "sha256": "c3334ff39cf0ab3b54925619101054c90098b7c733b1e7834c7b75e4c41e84a5"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput-platform\\2.0.5\\7ff832a6eb9ab6a767f1ade2b548092d0fa64795\\jinput-platform-2.0.5-natives-linux.jar",
+      "bytes": 10362,
+      "sha256": "1ab4d194277816b6105253d224c8c69f1b6d720690efe7c85f3ce884f0ea273d"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput-platform\\2.0.5\\385ee093e01f587f30ee1c8a2ee7d408fd732e16\\jinput-platform-2.0.5-natives-windows.jar",
+      "bytes": 155179,
+      "sha256": "24afbd5e1fab17da57d16a4d3f19d53f36155ef46a9976484201a4bb9722287f"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput-platform\\2.0.5\\53f9c919f34d2ca9de8c51fc4e1e8282029a9232\\jinput-platform-2.0.5-natives-osx.jar",
+      "bytes": 12186,
+      "sha256": "171024b00f9a743b92388b48733dc30fd3f6d3a7da4f66f9821531fbcf1aa074"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.antlr\\antlr4-runtime\\4.7\\30b13b7efc55b7feea667691509cf59902375001\\antlr4-runtime-4.7.jar",
+      "bytes": 334662,
+      "sha256": "2a61943f803bbd1d0e02dffd19b92a418f83340c994346809e3b51e2231aa6c0"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.antlr\\ST4\\4.0.8\\a1c55e974f8a94d78e2348fa6ff63f4fa1fae64\\ST4-4.0.8.jar",
+      "bytes": 239543,
+      "sha256": "58caabc40c9f74b0b5993fd868e0f64a50c0759094e6a251aaafad98edfc7a3b"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.antlr\\antlr-runtime\\3.5.2\\cd9cd41361c155f3af0f653009dcecb08d8b4afd\\antlr-runtime-3.5.2.jar",
+      "bytes": 167761,
+      "sha256": "ce3fc8ecb10f39e9a3cddcbb2ce350d272d9cd3d0b1e18e6fe73c3b9389c8734"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.abego.treelayout\\org.abego.treelayout.core\\1.0.3\\457216e8e6578099ae63667bb1e4439235892028\\org.abego.treelayout.core-1.0.3.jar",
+      "bytes": 26773,
+      "sha256": "fa5e31395c39c2e7d46aca0f81f72060931607b2fa41bd36038eb2cb6fb93326"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.glassfish\\javax.json\\1.0.4\\3178f73569fd7a1e5ffc464e680f7a8cc784b85a\\javax.json-1.0.4.jar",
+      "bytes": 85147,
+      "sha256": "0e1dec40a1ede965941251eda968aeee052cc4f50378bc316cc48e8159bdbeb4"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.ibm.icu\\icu4j\\58.2\\db9fd4b4c189cf1518db14c67d14a2cfcfbe59f6\\icu4j-58.2.jar",
+      "bytes": 11667818,
+      "sha256": "953e1e83b2be7c3ea2f88da86c13614f47e9e71d3578c8521d7f187756b63962"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/auras.json",
+      "bytes": 3226,
+      "sha256": "a40f80100a09f827b88dc38bc30dbdaad85e632ad887bd1664c1846b13fe9056"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/generalPassives.json",
+      "bytes": 47226,
+      "sha256": "7f1089c2affb31e2083dc1ab6ecdefb0f47207329fac86776e0a292df1f3e32c"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/humanHeroActives.json",
+      "bytes": 18069,
+      "sha256": "b69335c054e4515cfb20c14b932a11598eb4bbac432f2ae68c61100ad57cecc5"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/humanUnitActives.json",
+      "bytes": 34103,
+      "sha256": "a92f3435c07b9c513c03dfce3ab22042c5c05313d7cc64fff18af8a743a721b5"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/itemSimple.json",
+      "bytes": 2636,
+      "sha256": "962e097f916422ecde7bfa09947d51e182461ec7aa79305c1dbb9a9304a0f93d"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/neutralHeroUnitActives.json",
+      "bytes": 15465,
+      "sha256": "bbf013760813603787396c0d92dce069e36a6deb5a8644740c379017a5a07817"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/neutralUnitActives.json",
+      "bytes": 598,
+      "sha256": "57102127094a2da9560f52c9711a58bbfeb4ccc226d40c1b05a5063334a6ef94"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/nightElfHeroUnitActives.json",
+      "bytes": 11415,
+      "sha256": "3755baefcd3ed6df4a50945ae2e1bedf86b22ede65c198e1a07875ea813bf737"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/nightElfUnitActives.json",
+      "bytes": 42034,
+      "sha256": "cadff6f3ca3e2e7aed214575cb102f13e14352d957c1c5d966ca3f8e645a5fa2"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/orcHeroActives.json",
+      "bytes": 5126,
+      "sha256": "4f1ec2aa5745c605767893f9f5713d88c97dffde22f160c2b3b25bcf2f8beafb"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/RaiseDead.json",
+      "bytes": 23984,
+      "sha256": "6fb09429ea62d400c4fa1cab7df1034d6738ae457d7a6632db8f42f394e752c4"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/reactions.json",
+      "bytes": 46146,
+      "sha256": "7aae009966ce90a6197bb9fae5d0ac03d3ec0461354e5cb391e525876777ae26"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/Transformations.json",
+      "bytes": 67603,
+      "sha256": "a7b953d0f9f583bb9812dc99a22e49dd65b237332b11f0af735b9875d561efd9"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/undeadHeroUnitActives.json",
+      "bytes": 18710,
+      "sha256": "642f5b2c1f92002cdbb95812fe289e706336e37d2d25eb1305518bc27b3943c6"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/abilityBehaviors/undeadUnitActives.json",
+      "bytes": 17313,
+      "sha256": "f7c173707daf8f111423ae8b87d8606ab2d3696901f562db68521a3b038d8354"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/resources/Icon128.png",
+      "bytes": 13345,
+      "sha256": "5947eb56ba46397e7b37d370955a31a464811a5e99dea9425b071379a11fdb8a"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/resources/Icon16.png",
+      "bytes": 1097,
+      "sha256": "0fe15bcb6c263b815cac26d120c471687c8d40f3791cd6ea3d242262b445b53d"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/resources/Icon32.png",
+      "bytes": 1905,
+      "sha256": "39dd57f7fe343c995c124e0f97ba826dc8fe36e2f3bc08460684f8a226b21410"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/resources/Icon64.png",
+      "bytes": 3949,
+      "sha256": "51312ebce6232ab9a18c050aba45ad51a653cb326052a6a174e7508f071352cf"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/warsmash.ini",
+      "bytes": 2209,
+      "sha256": "1eef6b715b5d605095e0b560c73c9d9e08fefb87999d53c10520475129f934b9"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/warsmash127.ini",
+      "bytes": 730,
+      "sha256": "09d891aae0e34f4e0f95dbfb1c44b9453b52078b904c6551157f1a3a3ff273c4"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/warsmash131notworking.ini",
+      "bytes": 1182,
+      "sha256": "1af779dad3ceb87c6b911e32098b7a6957f0239ec098d7e71a3cdb155234ffe6"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/warsmash_131.ini",
+      "bytes": 726,
+      "sha256": "b09be9b6c520da31c6a57c6ffcb4b6513edfaf604481700b324a30e51a0ee5ba"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/warsmash_myHD.ini",
+      "bytes": 249,
+      "sha256": "b860f36118be5581eb6508438d46c966f43c190c24a4c0b52e5ec337f82bb1de"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/warsmashPRSCMOD.ini",
+      "bytes": 875,
+      "sha256": "4cf22441970f093b5e4d40bcefa1006e609f7040cd9dfb9ed6541e9ab4896f8d"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/warsmashRF.ini",
+      "bytes": 1287,
+      "sha256": "f6bab1f4483863dd65973d54809130fcb423cb3101b9650fcb3c462d0092a508"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/warsmashTTOR.ini",
+      "bytes": 721,
+      "sha256": "6b8c772992fc59a71a0ee5ac38905a4b5cf21856ddc00c07276fafa949c80335"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\core\\assets/warsmashUF.ini",
+      "bytes": 705,
+      "sha256": "8627a7bd72e0839e823e631164bfb1ee9961d2c8f99b4d8ca417b885789e5612"
+    },
+    {
+      "path": "E:\\deepseek-harness\\WAR3\\warsmash\\native\\build-windows\\war3mpq.dll",
+      "bytes": 584192,
+      "sha256": "4695b38efc7c2387c896fda2b20fa8fccd4b56dea3b40b6910666066b3e23e70"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Human/Archmage/Blizzard.j",
+      "bytes": 5428,
+      "sha256": "61d503e9d46e6d95551a3d3183c3f7474e58d69e3471dc4d784195e05f0f1e36"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Human/Archmage/Brilliance.j",
+      "bytes": 1952,
+      "sha256": "47d06d94f17406427b4de034333a6187d716ef23734b2203bbef8f57fd942fda"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Human/Archmage/MassTeleport.j",
+      "bytes": 4796,
+      "sha256": "7df852016de1ebf8c0855dd910b1ba5e30f4b994281a29fa7c60701332f97fb2"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Human/Archmage/SummonWaterElemental.j",
+      "bytes": 1724,
+      "sha256": "d5fe4d9f62673d14cef3a992a9af2cb409d02e0041b850446b886a6c1b52b191"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Human/MountainKing/Avatar.j",
+      "bytes": 3673,
+      "sha256": "b0718d76ac4f47b4926a755709afc0ab7db0ddf45af36517856966bbff0bab4a"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Human/MountainKing/StormBolt.j",
+      "bytes": 2848,
+      "sha256": "83d358696698dbce2a521520848f202f43b7b4729a70b3928532227203ecc6da"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Human/MountainKing/ThunderClap.j",
+      "bytes": 2247,
+      "sha256": "f104c7c83e237645740ca327ad35c579d1765fb7dd2afa7f8e51fa5752418caf"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Human/Paladin/Devotion.j",
+      "bytes": 1866,
+      "sha256": "38dbbed2cfb12fda49e46967bb15cec6f9d2b708e95f47220dc47ad6ce1b44bd"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Human/Paladin/DivineShield.j",
+      "bytes": 1878,
+      "sha256": "693be92eb3c92ca619ada333f54ab4b808f21f50cb2473c63e326ec2c75eac40"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Human/Paladin/HolyLight.j",
+      "bytes": 2729,
+      "sha256": "2949384910c7376d9fd1f275633d551e267e83b4eae67498f9fb3b19e4fa69ca"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Human/Paladin/Resurrect.j",
+      "bytes": 2386,
+      "sha256": "9de273fe0af70f2806daab69253b43b417c250bf55a83b8ef7d06025e7afec91"
+    },
+    {
+      "path": "engine-resources/Scripts/Abilities/Orc/TaurenChieftain/AbilityWarStomp.j",
+      "bytes": 1333,
+      "sha256": "c400415654a924735c0c7c8f662e17a5a420b271bee33951e267e80596876f58"
+    },
+    {
+      "path": "engine-resources/Scripts/abilitiesCommon.j",
+      "bytes": 212389,
+      "sha256": "7c7b274752b71a4ae3c85c0277b490b08cac211b8ee26d5c9d19b3f1347eaa54"
+    },
+    {
+      "path": "engine-resources/Scripts/abilitiesCommon2.j",
+      "bytes": 70615,
+      "sha256": "a9b480d3c2a9fc8c16ce02b3f64435187496a470c96c42a1ffae4c4b0b88319e"
+    },
+    {
+      "path": "engine-resources/Scripts/abilitiesCommon3.j",
+      "bytes": 1043,
+      "sha256": "400ca48c8506c9305e2ffe5bcd167ec9c8a2dab882b6b879cf926e811d975c39"
+    },
+    {
+      "path": "engine-resources/Scripts/abilitiesDefaults.j",
+      "bytes": 545,
+      "sha256": "b84efc5d1478daf3783683b2ca0895b387c873f776f9f1050d271927b0431ba2"
+    },
+    {
+      "path": "engine-resources/Scripts/abilitiesUtils.j",
+      "bytes": 57874,
+      "sha256": "fc451b8032614ef4d9101940d8307e524a319540dda54b547a4e4c928d04328b"
+    },
+    {
+      "path": "engine-resources/Scripts/common.jui",
+      "bytes": 8940,
+      "sha256": "902d04bcfaa2fbac97881dd15b94c0b61a2b72f30674aa92d9ccb4b2551da61c"
+    },
+    {
+      "path": "engine-resources/Scripts/melee.jui",
+      "bytes": 2871,
+      "sha256": "4bff2888d8348c45c7efc9165051bc3752636d7ded5e1b415e95196bb5277d8c"
+    },
+    {
+      "path": "engine-resources/UI/FrameDef/SmashFrameDef.toc",
+      "bytes": 186,
+      "sha256": "38626a83075de7ac91327282c0924fbed24788883070f3f8c42d9989979a7c88"
+    },
+    {
+      "path": "engine-resources/UI/FrameDef/SmashUI/Compat127.fdf",
+      "bytes": 1023,
+      "sha256": "7ab72c6c6ca0d48f005f9c1246e959656c57b10007fa368ebc4a9a8c9a2bbb38"
+    },
+    {
+      "path": "engine-resources/UI/FrameDef/SmashUI/InventoryCover.fdf",
+      "bytes": 372,
+      "sha256": "ec4de7153de0d498be2fd087f51eb784f0eb12908eed461fd602bf607e5e2803"
+    },
+    {
+      "path": "engine-resources/UI/FrameDef/SmashUI/SmashConsoleUI.fdf",
+      "bytes": 2190,
+      "sha256": "bbefde1ffe6e22842f531844e8f16d99d7350a45dbfb02a4ede30db066d05330"
+    },
+    {
+      "path": "engine-resources/UI/FrameDef/SmashUI/TimeOfDayIndicator.fdf",
+      "bytes": 146,
+      "sha256": "8d8c9f7515699417ee66013ea108aef710ba7157a5083b2546dfd1cde6787b60"
+    },
+    {
+      "path": "engine-resources/UI/FrameDef/SmashUI/ToolTip.fdf",
+      "bytes": 2908,
+      "sha256": "3aab6b71cd75c8c0de29a17e85e34396093f429d94f8375ebb9d2027fcf29730"
+    },
+    {
+      "path": "engine-resources/UI/FrameDef/SmashUI/UnitPortrait.fdf",
+      "bytes": 1106,
+      "sha256": "31d9ac2f50f00847c648f5ecf070555e449d006aa036a06982363bfade567cfc"
+    }
+  ],
+  "note": "Compiled inputs plus engine resources; paths included, so identity is local-workspace specific. Original game MPQ hashes recorded separately."
+}

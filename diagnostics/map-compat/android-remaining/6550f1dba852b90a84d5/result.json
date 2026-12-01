@@ -1,0 +1,35 @@
+{
+  "build_id": "136987edfa3517bdbec277b6311ce8b81396f8ae3e99e34d0be5ab88a9d62b60",
+  "map": "Maps/Campaign/Human02.w3m",
+  "sha256": "8d60ef60e4f01fbe98e78816e7737b403c2bd62d3c6974cedf890f5d160ce17d",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21078,
+    50648,
+    156762,
+    165571,
+    171201,
+    170701,
+    197283,
+    191524,
+    188899,
+    190164,
+    190649
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 29981,
+  "progress": {
+    "map": "Maps/Compat/6550f1dba852b90a84d5.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796099018584,
+      "MAIN_INITIALIZED": 1796099041421,
+      "RUN_300_TICKS": 1796099056444
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 197283,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

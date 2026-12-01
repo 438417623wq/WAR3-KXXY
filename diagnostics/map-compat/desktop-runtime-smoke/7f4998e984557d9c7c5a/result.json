@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(6)RuinsOfStratholme.w3x",
+  "sha256": "5a9880ce313455eb82947c5274e6b02457ebc5c87533418351cc98edec0314f2",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)RuinsOfStratholme.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105311372,
+      "MPQ_OPEN": 1796105311380,
+      "W3I_PARSED": 1796105311380,
+      "CONFIG_ENTRY_RETURNED": 1796105311619,
+      "W3E_PARSED": 1796105312624,
+      "WPM_PARSED": 1796105312684,
+      "OBJECT_DATA_PARSED": 1796105314045,
+      "DOO_PARSED": 1796105314448,
+      "MAIN_INITIALIZED": 1796105328548,
+      "RUN_300_TICKS": 1796105343582
+    }
+  }
+}

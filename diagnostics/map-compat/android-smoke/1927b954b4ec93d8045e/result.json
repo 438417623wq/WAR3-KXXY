@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(4)HailStone.w3x",
+  "sha256": "d566d39d1907b4b75cca433b26a503c52d99099406d220b8f4cad2fa763fb7ef",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20927,
+    73192,
+    157766,
+    163365,
+    172787,
+    184448,
+    182104,
+    205033,
+    231722,
+    201695,
+    202068,
+    201955
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 2118,
+  "progress": {
+    "map": "Maps/Compat/1927b954b4ec93d8045e.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093345888,
+      "MAIN_INITIALIZED": 1796093373703,
+      "RUN_300_TICKS": 1796093388713
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 231722,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

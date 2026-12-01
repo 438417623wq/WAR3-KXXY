@@ -1,0 +1,19 @@
+{
+  "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+  "map": "Maps/Download/AMAI3.5/(8)TheCrossroads.w3x",
+  "sha256": "8a3c297ab7d9d08f11d5fb1ab36507aca026686faefbe4591d430eb96cbb6a92",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(8)TheCrossroads.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796104045780,
+      "MPQ_OPEN": 1796104045787,
+      "W3I_PARSED": 1796104045788
+    }
+  }
+}

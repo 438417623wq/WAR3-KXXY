@@ -1,0 +1,38 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/FrozenThrone/Scenario/(10)ExtremeCandyWar2004.w3x",
+  "sha256": "16f2269c2df5d260b28274da059de0e03fe201cebffbc813c7bb0fc72980cc66",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21237,
+    70681,
+    180793,
+    191277,
+    198905,
+    206187,
+    217373,
+    215112,
+    224924,
+    276166,
+    309074,
+    289646,
+    278109,
+    273250
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 17491,
+  "progress": {
+    "map": "Maps/Compat/0944059d14716342549e.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796100635663,
+      "MAIN_INITIALIZED": 1796100667501,
+      "RUN_300_TICKS": 1796100689923
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 309074,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

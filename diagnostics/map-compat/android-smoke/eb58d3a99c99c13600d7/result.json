@@ -1,0 +1,36 @@
+{
+  "map": "Maps/(8)GardenOfWar.w3m",
+  "sha256": "c3ed227cbc3bc9571b5d54c88e91f54b5b2464f301de4d7eaf46b35b51dbae50",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20870,
+    54006,
+    180418,
+    189506,
+    196491,
+    204640,
+    214459,
+    224401,
+    258891,
+    238286,
+    231281,
+    232276,
+    232600
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 16386,
+  "progress": {
+    "map": "Maps/Compat/eb58d3a99c99c13600d7.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091081515,
+      "MAIN_INITIALIZED": 1796091111553,
+      "RUN_300_TICKS": 1796091126589
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 258891,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

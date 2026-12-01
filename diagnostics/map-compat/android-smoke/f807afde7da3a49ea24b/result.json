@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(6)JungleFever.w3x",
+  "sha256": "c5e67be204656a04223859000e2ecdac812b500240d3e89f762fde549b39535f",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20994,
+    53692,
+    178057,
+    189304,
+    197473,
+    209142,
+    223423,
+    257941,
+    221344,
+    221855,
+    221613
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 16769,
+  "progress": {
+    "map": "Maps/Compat/f807afde7da3a49ea24b.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095217781,
+      "MAIN_INITIALIZED": 1796095243536,
+      "RUN_300_TICKS": 1796095258525
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 257941,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

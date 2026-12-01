@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(4)HeartToHeart.w3m",
+  "sha256": "46afce0cf1695e230235901550fc9079b86bde9816d81ac4de74ca526069550f",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(4)HeartToHeart.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092125912,
+      "MAIN_INITIALIZED": 1796092137596,
+      "RUN_300_TICKS": 1796092152638
+    }
+  }
+}

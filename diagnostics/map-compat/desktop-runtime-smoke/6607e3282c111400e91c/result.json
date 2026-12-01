@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)FrozenClover.w3x",
+  "sha256": "08cc3ef6750e33d68c814b686833b1a46b226699930b26be8d977d6ab6a36cff",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)FrozenClover.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094029269,
+      "MAIN_INITIALIZED": 1796094040813,
+      "RUN_300_TICKS": 1796094055846
+    }
+  }
+}

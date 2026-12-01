@@ -1,0 +1,31 @@
+{
+  "map": "Maps/(4)Adrenaline.w3m",
+  "sha256": "ae35675dde01f754f316842ec4f03827dcf75ee6d97e4a19b10db1f32f04d09c",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20875,
+    129122,
+    141030,
+    137193,
+    146457,
+    146436,
+    146636,
+    146588
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 14493,
+  "progress": {
+    "map": "Maps/Compat/4ff919ec83a43889563c.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089782882,
+      "MAIN_INITIALIZED": 1796089795050,
+      "RUN_300_TICKS": 1796089810057
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 146636,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

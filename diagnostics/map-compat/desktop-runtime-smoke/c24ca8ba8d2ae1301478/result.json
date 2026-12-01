@@ -1,0 +1,19 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(8)Phantom Rampart.w3x",
+  "sha256": "1a1ab82f877fa634e7a97d6b10ece32dec7eee1081008040f110576751c22cc4",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(8)Phantom Rampart.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103984551,
+      "MPQ_OPEN": 1796103985196,
+      "W3I_PARSED": 1796103985198
+    }
+  }
+}

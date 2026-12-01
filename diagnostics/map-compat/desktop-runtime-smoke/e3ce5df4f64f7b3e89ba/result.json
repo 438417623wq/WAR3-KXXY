@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/(6)RiverOfSouls.w3x",
+  "sha256": "3716055b0fd9f8419e90f72097cf8718614c0648fb376cb6ee1f99bacf84d2d2",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)RiverOfSouls.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105234235,
+      "MPQ_OPEN": 1796105234277,
+      "W3I_PARSED": 1796105234279,
+      "CONFIG_ENTRY_RETURNED": 1796105234535,
+      "W3E_PARSED": 1796105235509,
+      "WPM_PARSED": 1796105235576,
+      "OBJECT_DATA_PARSED": 1796105236868,
+      "DOO_PARSED": 1796105237528,
+      "MAIN_INITIALIZED": 1796105252366,
+      "RUN_300_TICKS": 1796105267403
+    }
+  }
+}

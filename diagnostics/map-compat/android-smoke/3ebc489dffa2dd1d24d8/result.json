@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(8)GardenOfWar.w3x",
+  "sha256": "17f9e8412a3e394285770f008d1103e3df112594fc0edcf516cc042e75176134",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20961,
+    53344,
+    180205,
+    186666,
+    196375,
+    203613,
+    205237,
+    206922,
+    260761,
+    228908,
+    229603,
+    229242
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 21228,
+  "progress": {
+    "map": "Maps/Compat/3ebc489dffa2dd1d24d8.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796096832464,
+      "MAIN_INITIALIZED": 1796096861123,
+      "RUN_300_TICKS": 1796096876114
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 260761,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

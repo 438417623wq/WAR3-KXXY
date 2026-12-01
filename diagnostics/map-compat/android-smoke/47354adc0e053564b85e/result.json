@@ -1,0 +1,36 @@
+{
+  "map": "Maps/(9)Riverrun.w3m",
+  "sha256": "b28d4eb67f85acff5b505339b43fb9946958c965700743fe7b443b3f7f35d247",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20987,
+    52975,
+    208379,
+    219319,
+    228557,
+    237444,
+    248244,
+    260113,
+    311749,
+    338334,
+    287641,
+    288105,
+    288090
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 23733,
+  "progress": {
+    "map": "Maps/Compat/47354adc0e053564b85e.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091457749,
+      "MAIN_INITIALIZED": 1796091492385,
+      "RUN_300_TICKS": 1796091507415
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 338334,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

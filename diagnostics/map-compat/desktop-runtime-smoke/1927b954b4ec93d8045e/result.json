@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)HailStone.w3x",
+  "sha256": "d566d39d1907b4b75cca433b26a503c52d99099406d220b8f4cad2fa763fb7ef",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)HailStone.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094094260,
+      "MAIN_INITIALIZED": 1796094108162,
+      "RUN_300_TICKS": 1796094123234
+    }
+  }
+}

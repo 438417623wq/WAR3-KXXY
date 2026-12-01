@@ -1,0 +1,30 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/a/光的继承者-加坦杰厄.w3x",
+  "sha256": "6d7ebae5e69549497e521ec1a1bea2e761853f3fdab3ad979026e7180b5a1518",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21157,
+    47445,
+    356874,
+    395407,
+    412025,
+    407441,
+    419925,
+    445999
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 1894,
+  "progress": {
+    "map": "Maps/Compat/3df66a6c791f763ac63d.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103363179,
+      "MAIN_INITIALIZED": 1796103388984
+    }
+  },
+  "observed_java_alloc_peak_kib": 445999,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

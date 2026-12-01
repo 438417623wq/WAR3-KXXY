@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(2)GlacialThaw.w3x",
+  "sha256": "0f932a7c6cdd79e57586dab8d0e4f7bf9f810b061aa6f99bf865392595cd9e4f",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20923,
+    80493,
+    158262,
+    169676,
+    175936,
+    183139,
+    198327,
+    226220,
+    196701,
+    196479,
+    196605,
+    196687
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 3941,
+  "progress": {
+    "map": "Maps/Compat/0ebd16cfac07aa8d6c2c.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092009990,
+      "MAIN_INITIALIZED": 1796092036171,
+      "RUN_300_TICKS": 1796092051199
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 226220,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

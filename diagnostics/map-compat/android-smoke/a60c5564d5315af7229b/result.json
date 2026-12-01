@@ -1,0 +1,36 @@
+{
+  "map": "Maps/FrozenThrone/(8)Slalom.w3x",
+  "sha256": "d59d98fd9c623202ff706855aea01e774713cf2a8c5627c46f71a14ce3817906",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21002,
+    57320,
+    178497,
+    189941,
+    196915,
+    204751,
+    211922,
+    209105,
+    260999,
+    237683,
+    232512,
+    232739,
+    232196
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 4277,
+  "progress": {
+    "map": "Maps/Compat/a60c5564d5315af7229b.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796097517217,
+      "MAIN_INITIALIZED": 1796097548044,
+      "RUN_300_TICKS": 1796097563052
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 260999,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,34 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/a/勇者闯魔城 1.0 白银版（单人地图）.w3x",
+  "sha256": "24ef9fde7c0d46ad49bee1468702e48e4d013871e92048a6d2c1c7519cc9c408",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21690,
+    126868,
+    131295,
+    132524,
+    142989,
+    168560,
+    151339,
+    151191,
+    151192,
+    151192
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 3140,
+  "progress": {
+    "map": "Maps/Compat/62dde2b004005cb3523e.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796103412468,
+      "MAIN_INITIALIZED": 1796103431041,
+      "RUN_300_TICKS": 1796103446041
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 168560,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

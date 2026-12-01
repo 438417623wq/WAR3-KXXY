@@ -1,0 +1,19 @@
+# Desktop font-fixed lifecycle result and Android probe in progress
+
+2026-12-01.
+
+## Actual desktop ten cycles
+
+`diagnostics/lifecycle-desktop-font-fixed/result.json`: PID26776,10requested/10returned,completionmarkertrue,exitcode0,no timeout. Sameprocess eachmapran300ticksbeforecleanup.
+
+UsedheapafterrequestedGC samples(bytes):200488528,200870416,200764800,200748264,200837592,200814664,200768576,200786432,200905384,200818496. First-to-last+329968(~0.315MiB),range416856(~0.398MiB). Afterwarmupfluctuatesratherthanpreviousmonotonic6.4MiBgrowth. This supportsfontcleanupimprovement,notproofzeroGL/nativeleak. Desktopheapcommitgrew413->689MBbutcommitnotused. NoAndroidmemorycriterioninferredfromdesktop.
+
+## Target phone lifecycle
+
+Previousremainingmapbatchstoppedexplicitly(pwsh-b7c9df8a6c414198),completedrecordsretained. NewAPKbuild v4-android-cycle-build.log passesincluding58shaderpairs; includesAndroiddebuglifecycleCyclesandcurrentfont/WTS/tooltipfixes.
+
+Hosttests/android_lifecycle_probe.py checksoldphonecycleevidenceandrefusestocombinepriorruns,installsAPK,force-stopsapp,startsmapwithcycles10,recordsPIDs+percycleJSON+memorysamplesandrequiresonePID+complete10marker. Approx4ssampleintervalnotexactallocationpeak. Noautomaticdiagnosticevidencedeletion. RealAndroidtestactivejobtrackedV4status,outputdiagnostics/lifecycle-android-first. Needcollectresultsbeforeclaim.
+
+## Parallel batches
+
+FullDesktopall707runtime resumed aftercycleclassesfixed, withfingerprints; activejobtrackedV4status. Phone remaining537paused;doNOTstartanotherdevicebatchbeforelifecycleprobeends. Afterphoneprobe export resultthenresumeremainingwithnewAPKhashseparatecohortoutput/label. Earliercohortfailuresevidencepreserved.

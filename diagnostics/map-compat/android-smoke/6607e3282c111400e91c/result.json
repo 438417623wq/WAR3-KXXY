@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(4)FrozenClover.w3x",
+  "sha256": "08cc3ef6750e33d68c814b686833b1a46b226699930b26be8d977d6ab6a36cff",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20996,
+    63497,
+    182474,
+    190567,
+    202513,
+    212729,
+    246779,
+    217401,
+    217330,
+    217857
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 31103,
+  "progress": {
+    "map": "Maps/Compat/6607e3282c111400e91c.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093237838,
+      "MAIN_INITIALIZED": 1796093259543,
+      "RUN_300_TICKS": 1796093274568
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 246779,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

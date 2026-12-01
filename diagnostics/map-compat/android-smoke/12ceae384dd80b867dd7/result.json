@@ -1,0 +1,34 @@
+{
+  "map": "Maps/(8)BlastedLands.w3m",
+  "sha256": "42c39d03d5686bff9e4778a133f26a1c1902c6c05f7433c8047277bc9efaf9da",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20990,
+    79259,
+    180809,
+    190052,
+    203534,
+    225936,
+    259622,
+    223291,
+    223196,
+    223918,
+    223936
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 14064,
+  "progress": {
+    "map": "Maps/Compat/12ceae384dd80b867dd7.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090971365,
+      "MAIN_INITIALIZED": 1796090993454,
+      "RUN_300_TICKS": 1796091008498
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 259622,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

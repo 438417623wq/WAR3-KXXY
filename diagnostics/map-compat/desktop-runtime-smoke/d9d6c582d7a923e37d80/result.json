@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/(6)Highperch.w3x",
+  "sha256": "b3c1ef2893d3a183bd598fe1aec74b78742a2610f629895eeb8b41b2b7d6c4d6",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)Highperch.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796104978612,
+      "MPQ_OPEN": 1796104978621,
+      "W3I_PARSED": 1796104978621,
+      "CONFIG_ENTRY_RETURNED": 1796104978909,
+      "W3E_PARSED": 1796104979945,
+      "WPM_PARSED": 1796104980008,
+      "OBJECT_DATA_PARSED": 1796104981332,
+      "DOO_PARSED": 1796104981679,
+      "MAIN_INITIALIZED": 1796104993677,
+      "RUN_300_TICKS": 1796105008725
+    }
+  }
+}

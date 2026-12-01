@@ -1,0 +1,25 @@
+{
+  "build_id": "287be6c12b7ef930e5a9fbc948b6dd0a6d01bd30afa5f9577b3609e83abb30c7",
+  "map": "Maps/FrozenThrone/Scenario/(8)AzerothGrandPrix.w3x",
+  "sha256": "74ac9ebba28df2e337d95dd1ba19c99c1d16175f7f456acbb908952bd147b22a",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Scenario/(8)AzerothGrandPrix.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796102742691,
+      "MPQ_OPEN": 1796102742697,
+      "W3I_PARSED": 1796102742697,
+      "CONFIG_ENTRY_RETURNED": 1796102742945,
+      "W3E_PARSED": 1796102743843,
+      "WPM_PARSED": 1796102743943,
+      "OBJECT_DATA_PARSED": 1796102745310,
+      "DOO_PARSED": 1796102745607,
+      "MAIN_INITIALIZED": 1796102758652
+    }
+  }
+}

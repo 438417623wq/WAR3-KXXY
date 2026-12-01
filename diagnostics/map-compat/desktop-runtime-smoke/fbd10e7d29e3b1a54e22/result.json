@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/(8)Deadlock.w3x",
+  "sha256": "d0948baa57507d7d89a6cc35a39d9abd1f909dc2096f82e24ffcadc87928ef20",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)Deadlock.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105908889,
+      "MPQ_OPEN": 1796105908938,
+      "W3I_PARSED": 1796105908939,
+      "CONFIG_ENTRY_RETURNED": 1796105909269,
+      "W3E_PARSED": 1796105910297,
+      "WPM_PARSED": 1796105910363,
+      "OBJECT_DATA_PARSED": 1796105911666,
+      "DOO_PARSED": 1796105912082,
+      "MAIN_INITIALIZED": 1796105927603,
+      "RUN_300_TICKS": 1796105942614
+    }
+  }
+}

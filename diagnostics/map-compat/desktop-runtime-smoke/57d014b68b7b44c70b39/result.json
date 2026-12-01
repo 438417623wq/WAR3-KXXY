@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)Tanaris.w3x",
+  "sha256": "413b513468c72ed20b0d5486c62786387f45b5071043ce7ff805dde45b72a662",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)Tanaris.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094474582,
+      "MAIN_INITIALIZED": 1796094486108,
+      "RUN_300_TICKS": 1796094501135
+    }
+  }
+}

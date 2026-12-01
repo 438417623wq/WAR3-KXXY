@@ -1,0 +1,25 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/Campaign/UndeadX02.w3x",
+  "sha256": "a642d1c059c90be45a89abdfe5b686faf2b7735aba12a8fc5a39eebf821a1b39",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Campaign/UndeadX02.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796114341224,
+      "MPQ_OPEN": 1796114341368,
+      "W3I_PARSED": 1796114341368,
+      "CONFIG_ENTRY_RETURNED": 1796114341641,
+      "W3E_PARSED": 1796114342527,
+      "WPM_PARSED": 1796114342563,
+      "OBJECT_DATA_PARSED": 1796114343645,
+      "DOO_PARSED": 1796114343906,
+      "MAIN_INITIALIZED": 1796114353550
+    }
+  }
+}

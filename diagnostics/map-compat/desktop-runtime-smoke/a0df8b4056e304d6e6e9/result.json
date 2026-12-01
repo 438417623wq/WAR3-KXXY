@@ -1,0 +1,24 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/Dota AI/DotA v6.78c AI 1.4e 雨色空改.w3x",
+  "sha256": "a181dc0431296509c4eb58a3914834f6ca0967076687c0cf1e799b67805c816c",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/Dota AI/DotA v6.78c AI 1.4e 雨色空改.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796104505131,
+      "MPQ_OPEN": 1796104505364,
+      "W3I_PARSED": 1796104505369,
+      "CONFIG_ENTRY_RETURNED": 1796104506337,
+      "W3E_PARSED": 1796104507456,
+      "WPM_PARSED": 1796104507500,
+      "OBJECT_DATA_PARSED": 1796104509680,
+      "DOO_PARSED": 1796104509938
+    }
+  }
+}

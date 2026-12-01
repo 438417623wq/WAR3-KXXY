@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(8)BloodvenomFalls.w3m",
+  "sha256": "d3acc64c26d6a451bcf255d70ab1a7c2839a47d83feb74221019d0bab4e03dd7",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(8)BloodvenomFalls.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092719190,
+      "MAIN_INITIALIZED": 1796092733530,
+      "RUN_300_TICKS": 1796092748569
+    }
+  }
+}

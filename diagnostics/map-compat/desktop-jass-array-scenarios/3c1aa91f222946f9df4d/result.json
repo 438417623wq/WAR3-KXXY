@@ -1,0 +1,26 @@
+{
+  "build_id": "287be6c12b7ef930e5a9fbc948b6dd0a6d01bd30afa5f9577b3609e83abb30c7",
+  "map": "Maps/FrozenThrone/Scenario/(8)AzureTowerDefense.w3x",
+  "sha256": "f7d9fd63a61fd7ec935f1eb43e6b3d6639a580ca68f290a4af4128c8c178a330",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/Scenario/(8)AzureTowerDefense.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796102766987,
+      "MPQ_OPEN": 1796102767826,
+      "W3I_PARSED": 1796102767827,
+      "CONFIG_ENTRY_RETURNED": 1796102768110,
+      "W3E_PARSED": 1796102771534,
+      "WPM_PARSED": 1796102771613,
+      "OBJECT_DATA_PARSED": 1796102772783,
+      "DOO_PARSED": 1796102773048,
+      "MAIN_INITIALIZED": 1796102785121,
+      "RUN_300_TICKS": 1796102800172
+    }
+  }
+}

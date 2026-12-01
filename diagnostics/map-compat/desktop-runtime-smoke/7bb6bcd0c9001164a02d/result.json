@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)IceForge.w3x",
+  "sha256": "09de10fc3dc4cef4aed3cf95b7039b3bae56a7c28424152b43168299d6a2e8a7",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)IceForge.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094199805,
+      "MAIN_INITIALIZED": 1796094211835,
+      "RUN_300_TICKS": 1796094226877
+    }
+  }
+}

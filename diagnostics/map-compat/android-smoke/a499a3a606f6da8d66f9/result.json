@@ -1,0 +1,37 @@
+{
+  "map": "Maps/(8)PlainsOfSnow.w3m",
+  "sha256": "8928578dacc0ee7ca831ff4251be0db2d524fba5a82b3e0e4c0b6359e929e61a",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20990,
+    55441,
+    180931,
+    190921,
+    198690,
+    206844,
+    215198,
+    224453,
+    224780,
+    226425,
+    275893,
+    243686,
+    244337,
+    244499
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 21310,
+  "progress": {
+    "map": "Maps/Compat/a499a3a606f6da8d66f9.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796091327150,
+      "MAIN_INITIALIZED": 1796091363751,
+      "RUN_300_TICKS": 1796091378754
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 275893,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

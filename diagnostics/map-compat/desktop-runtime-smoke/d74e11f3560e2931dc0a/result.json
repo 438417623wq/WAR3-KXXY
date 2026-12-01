@@ -1,0 +1,10 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/Download/AMAI3.5/(8)Dread Yard.w3x",
+  "sha256": "9d2ab8a63eacd56adffa26f7b02215c9b6b22db513d4a783c7c5b5896e1eb2fe",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 1
+}

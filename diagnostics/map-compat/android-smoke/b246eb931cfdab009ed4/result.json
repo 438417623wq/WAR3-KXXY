@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(8)Deadlands.w3x",
+  "sha256": "04ccff3d7f58df0eddfd405f33f0c55b7c05e379c43e6f9da98b73dd409111c4",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20996,
+    94491,
+    167496,
+    174163,
+    183864,
+    195108,
+    193444,
+    230041,
+    250940,
+    218951,
+    219167,
+    218882
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 12708,
+  "progress": {
+    "map": "Maps/Compat/b246eb931cfdab009ed4.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796096403744,
+      "MAIN_INITIALIZED": 1796096431333,
+      "RUN_300_TICKS": 1796096446330
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 250940,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

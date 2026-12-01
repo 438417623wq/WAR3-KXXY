@@ -1,0 +1,34 @@
+{
+  "map": "Maps/(6)Stromguarde.w3m",
+  "sha256": "38eea4a9b56746c9ce6a1244cca9be1349e50654484bdf68fb274b02a586c16c",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21043,
+    102057,
+    187040,
+    195979,
+    206563,
+    219000,
+    217103,
+    258403,
+    234504,
+    234859,
+    234892
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 9053,
+  "progress": {
+    "map": "Maps/Compat/4a23ca5364a74ec92a3a.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796090761947,
+      "MAIN_INITIALIZED": 1796090785924,
+      "RUN_300_TICKS": 1796090800920
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 258403,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

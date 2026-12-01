@@ -1,0 +1,499 @@
+{
+  "mode": "android_same_process",
+  "requested_cycles": 10,
+  "map": "Maps/EchoIsles.w3x",
+  "apk_sha256": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "samples": [
+    {
+      "monotonic": 417133.218,
+      "java_alloc_kib": 21016,
+      "java_size_kib": 84065,
+      "completed_cycles": 0
+    },
+    {
+      "monotonic": 417138.187,
+      "java_alloc_kib": 138732,
+      "java_size_kib": 237036,
+      "completed_cycles": 0
+    },
+    {
+      "monotonic": 417143.234,
+      "java_alloc_kib": 151724,
+      "java_size_kib": 250028,
+      "completed_cycles": 0
+    },
+    {
+      "monotonic": 417148.359,
+      "java_alloc_kib": 166874,
+      "java_size_kib": 265146,
+      "completed_cycles": 0
+    },
+    {
+      "monotonic": 417153.578,
+      "java_alloc_kib": 180041,
+      "java_size_kib": 278329,
+      "completed_cycles": 0
+    },
+    {
+      "monotonic": 417158.953,
+      "java_alloc_kib": 182348,
+      "java_size_kib": 280652,
+      "completed_cycles": 0
+    },
+    {
+      "monotonic": 417164.234,
+      "java_alloc_kib": 176669,
+      "java_size_kib": 274973,
+      "completed_cycles": 0
+    },
+    {
+      "monotonic": 417169.531,
+      "java_alloc_kib": 176914,
+      "java_size_kib": 275218,
+      "completed_cycles": 0
+    },
+    {
+      "monotonic": 417174.906,
+      "java_alloc_kib": 213300,
+      "java_size_kib": 311604,
+      "completed_cycles": 1
+    },
+    {
+      "monotonic": 417180.812,
+      "java_alloc_kib": 316954,
+      "java_size_kib": 415242,
+      "completed_cycles": 1
+    },
+    {
+      "monotonic": 417186.718,
+      "java_alloc_kib": 331824,
+      "java_size_kib": 430112,
+      "completed_cycles": 1
+    },
+    {
+      "monotonic": 417192.687,
+      "java_alloc_kib": 349664,
+      "java_size_kib": 447968,
+      "completed_cycles": 1
+    },
+    {
+      "monotonic": 417198.109,
+      "java_alloc_kib": 176789,
+      "java_size_kib": 275093,
+      "completed_cycles": 1
+    },
+    {
+      "monotonic": 417203.406,
+      "java_alloc_kib": 176611,
+      "java_size_kib": 274915,
+      "completed_cycles": 1
+    },
+    {
+      "monotonic": 417208.765,
+      "java_alloc_kib": 176868,
+      "java_size_kib": 275172,
+      "completed_cycles": 1
+    },
+    {
+      "monotonic": 417214.734,
+      "java_alloc_kib": 328008,
+      "java_size_kib": 426296,
+      "completed_cycles": 2
+    },
+    {
+      "monotonic": 417220.593,
+      "java_alloc_kib": 316795,
+      "java_size_kib": 415099,
+      "completed_cycles": 2
+    },
+    {
+      "monotonic": 417226.546,
+      "java_alloc_kib": 331009,
+      "java_size_kib": 429281,
+      "completed_cycles": 2
+    },
+    {
+      "monotonic": 417232.546,
+      "java_alloc_kib": 340463,
+      "java_size_kib": 438767,
+      "completed_cycles": 2
+    },
+    {
+      "monotonic": 417237.953,
+      "java_alloc_kib": 177030,
+      "java_size_kib": 275334,
+      "completed_cycles": 2
+    },
+    {
+      "monotonic": 417243.265,
+      "java_alloc_kib": 176863,
+      "java_size_kib": 275167,
+      "completed_cycles": 2
+    },
+    {
+      "monotonic": 417248.671,
+      "java_alloc_kib": 172225,
+      "java_size_kib": 270529,
+      "completed_cycles": 2
+    },
+    {
+      "monotonic": 417254.843,
+      "java_alloc_kib": 307435,
+      "java_size_kib": 405739,
+      "completed_cycles": 3
+    },
+    {
+      "monotonic": 417260.75,
+      "java_alloc_kib": 322365,
+      "java_size_kib": 420653,
+      "completed_cycles": 3
+    },
+    {
+      "monotonic": 417266.718,
+      "java_alloc_kib": 317679,
+      "java_size_kib": 415963,
+      "completed_cycles": 3
+    },
+    {
+      "monotonic": 417272.906,
+      "java_alloc_kib": 372416,
+      "java_size_kib": 470716,
+      "completed_cycles": 3
+    },
+    {
+      "monotonic": 417278.281,
+      "java_alloc_kib": 176695,
+      "java_size_kib": 274999,
+      "completed_cycles": 3
+    },
+    {
+      "monotonic": 417283.781,
+      "java_alloc_kib": 177077,
+      "java_size_kib": 275381,
+      "completed_cycles": 3
+    },
+    {
+      "monotonic": 417289.218,
+      "java_alloc_kib": 204730,
+      "java_size_kib": 302998,
+      "completed_cycles": 4
+    },
+    {
+      "monotonic": 417295.14,
+      "java_alloc_kib": 313957,
+      "java_size_kib": 412261,
+      "completed_cycles": 4
+    },
+    {
+      "monotonic": 417301.093,
+      "java_alloc_kib": 332094,
+      "java_size_kib": 430382,
+      "completed_cycles": 4
+    },
+    {
+      "monotonic": 417307.062,
+      "java_alloc_kib": 316531,
+      "java_size_kib": 414835,
+      "completed_cycles": 4
+    },
+    {
+      "monotonic": 417313.515,
+      "java_alloc_kib": 366213,
+      "java_size_kib": 464517,
+      "completed_cycles": 4
+    },
+    {
+      "monotonic": 417318.968,
+      "java_alloc_kib": 177178,
+      "java_size_kib": 275482,
+      "completed_cycles": 4
+    },
+    {
+      "monotonic": 417324.328,
+      "java_alloc_kib": 177101,
+      "java_size_kib": 275405,
+      "completed_cycles": 4
+    },
+    {
+      "monotonic": 417329.968,
+      "java_alloc_kib": 249549,
+      "java_size_kib": 347853,
+      "completed_cycles": 5
+    },
+    {
+      "monotonic": 417335.937,
+      "java_alloc_kib": 316986,
+      "java_size_kib": 415274,
+      "completed_cycles": 5
+    },
+    {
+      "monotonic": 417342.0,
+      "java_alloc_kib": 331732,
+      "java_size_kib": 430016,
+      "completed_cycles": 5
+    },
+    {
+      "monotonic": 417348.109,
+      "java_alloc_kib": 346060,
+      "java_size_kib": 444348,
+      "completed_cycles": 5
+    },
+    {
+      "monotonic": 417353.64,
+      "java_alloc_kib": 184432,
+      "java_size_kib": 282736,
+      "completed_cycles": 5
+    },
+    {
+      "monotonic": 417359.031,
+      "java_alloc_kib": 176660,
+      "java_size_kib": 274964,
+      "completed_cycles": 5
+    },
+    {
+      "monotonic": 417364.421,
+      "java_alloc_kib": 176854,
+      "java_size_kib": 275158,
+      "completed_cycles": 5
+    },
+    {
+      "monotonic": 417370.093,
+      "java_alloc_kib": 262556,
+      "java_size_kib": 360828,
+      "completed_cycles": 6
+    },
+    {
+      "monotonic": 417376.0,
+      "java_alloc_kib": 312915,
+      "java_size_kib": 411203,
+      "completed_cycles": 6
+    },
+    {
+      "monotonic": 417381.984,
+      "java_alloc_kib": 328254,
+      "java_size_kib": 426558,
+      "completed_cycles": 6
+    },
+    {
+      "monotonic": 417388.0,
+      "java_alloc_kib": 313159,
+      "java_size_kib": 411443,
+      "completed_cycles": 6
+    },
+    {
+      "monotonic": 417394.406,
+      "java_alloc_kib": 358207,
+      "java_size_kib": 456511,
+      "completed_cycles": 6
+    },
+    {
+      "monotonic": 417399.843,
+      "java_alloc_kib": 177050,
+      "java_size_kib": 275354,
+      "completed_cycles": 6
+    },
+    {
+      "monotonic": 417405.281,
+      "java_alloc_kib": 176383,
+      "java_size_kib": 274686,
+      "completed_cycles": 6
+    },
+    {
+      "monotonic": 417410.906,
+      "java_alloc_kib": 245802,
+      "java_size_kib": 344074,
+      "completed_cycles": 7
+    },
+    {
+      "monotonic": 417416.906,
+      "java_alloc_kib": 317156,
+      "java_size_kib": 415460,
+      "completed_cycles": 7
+    },
+    {
+      "monotonic": 417422.968,
+      "java_alloc_kib": 325932,
+      "java_size_kib": 424236,
+      "completed_cycles": 7
+    },
+    {
+      "monotonic": 417429.015,
+      "java_alloc_kib": 311820,
+      "java_size_kib": 410104,
+      "completed_cycles": 7
+    },
+    {
+      "monotonic": 417435.484,
+      "java_alloc_kib": 360879,
+      "java_size_kib": 459183,
+      "completed_cycles": 7
+    },
+    {
+      "monotonic": 417440.937,
+      "java_alloc_kib": 177031,
+      "java_size_kib": 275335,
+      "completed_cycles": 7
+    },
+    {
+      "monotonic": 417446.328,
+      "java_alloc_kib": 176738,
+      "java_size_kib": 275042,
+      "completed_cycles": 7
+    },
+    {
+      "monotonic": 417451.89,
+      "java_alloc_kib": 234518,
+      "java_size_kib": 332758,
+      "completed_cycles": 8
+    },
+    {
+      "monotonic": 417457.921,
+      "java_alloc_kib": 314470,
+      "java_size_kib": 412758,
+      "completed_cycles": 8
+    },
+    {
+      "monotonic": 417464.0,
+      "java_alloc_kib": 325274,
+      "java_size_kib": 423498,
+      "completed_cycles": 8
+    },
+    {
+      "monotonic": 417470.046,
+      "java_alloc_kib": 311671,
+      "java_size_kib": 409935,
+      "completed_cycles": 8
+    },
+    {
+      "monotonic": 417476.484,
+      "java_alloc_kib": 367716,
+      "java_size_kib": 466020,
+      "completed_cycles": 8
+    },
+    {
+      "monotonic": 417481.984,
+      "java_alloc_kib": 176977,
+      "java_size_kib": 275281,
+      "completed_cycles": 8
+    },
+    {
+      "monotonic": 417487.437,
+      "java_alloc_kib": 177183,
+      "java_size_kib": 275487,
+      "completed_cycles": 8
+    },
+    {
+      "monotonic": 417493.156,
+      "java_alloc_kib": 262838,
+      "java_size_kib": 361110,
+      "completed_cycles": 9
+    },
+    {
+      "monotonic": 417499.312,
+      "java_alloc_kib": 318081,
+      "java_size_kib": 416385,
+      "completed_cycles": 9
+    },
+    {
+      "monotonic": 417505.421,
+      "java_alloc_kib": 325941,
+      "java_size_kib": 424213,
+      "completed_cycles": 9
+    },
+    {
+      "monotonic": 417511.484,
+      "java_alloc_kib": 309567,
+      "java_size_kib": 407835,
+      "completed_cycles": 9
+    },
+    {
+      "monotonic": 417518.078,
+      "java_alloc_kib": 372109,
+      "java_size_kib": 470413,
+      "completed_cycles": 9
+    },
+    {
+      "monotonic": 417523.562,
+      "java_alloc_kib": 177053,
+      "java_size_kib": 275357,
+      "completed_cycles": 9
+    },
+    {
+      "monotonic": 417529.046,
+      "java_alloc_kib": 177261,
+      "java_size_kib": 275565,
+      "completed_cycles": 9
+    }
+  ],
+  "pids": [
+    3192
+  ],
+  "complete_marker": true,
+  "returned_cycles": 10,
+  "cycle_samples": [
+    {
+      "cycle": 1,
+      "java_used_bytes": 184081664,
+      "java_committed_bytes": 281823616,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 2,
+      "java_used_bytes": 181457496,
+      "java_committed_bytes": 281776728,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 3,
+      "java_used_bytes": 199169184,
+      "java_committed_bytes": 281771520,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 4,
+      "java_used_bytes": 189662360,
+      "java_committed_bytes": 281991128,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 5,
+      "java_used_bytes": 184187480,
+      "java_committed_bytes": 282014792,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 6,
+      "java_used_bytes": 183918432,
+      "java_committed_bytes": 281762752,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 7,
+      "java_used_bytes": 183483568,
+      "java_committed_bytes": 281278704,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 8,
+      "java_used_bytes": 184110304,
+      "java_committed_bytes": 281643328,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 9,
+      "java_used_bytes": 184321064,
+      "java_committed_bytes": 282099240,
+      "returned_to_menu": true
+    },
+    {
+      "cycle": 10,
+      "java_used_bytes": 184350736,
+      "java_committed_bytes": 282178640,
+      "returned_to_menu": true
+    }
+  ],
+  "single_process": true,
+  "cycle_milestone_complete": true,
+  "sampled_java_alloc_max_kib": 372416,
+  "note": "Sampled heap maxima, not exact peak; process/GPU/native memory separate. Cycles completion is not no-growth acceptance."
+}

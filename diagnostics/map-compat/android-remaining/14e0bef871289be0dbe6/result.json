@@ -1,0 +1,28 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/a/4V4无限人口大混战AI变态版.w3x",
+  "sha256": "ee8bf5443fe886a0f7a8c9f64482679a7fe75aa098d4ae481913dd92331380ea",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21093,
+    113460,
+    166301,
+    166460,
+    179211,
+    208849
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 31304,
+  "progress": {
+    "map": "Maps/Compat/14e0bef871289be0dbe6.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103242476,
+      "MAIN_INITIALIZED": 1796103260723
+    }
+  },
+  "observed_java_alloc_peak_kib": 208849,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

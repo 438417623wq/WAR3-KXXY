@@ -1,0 +1,36 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Campaign/Undead05.w3m",
+  "sha256": "6c676ce36a4644f9816b1e8eb96e36a03652434b4cd2de16713cb9ea4364c8b9",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21100,
+    74409,
+    157670,
+    166628,
+    174914,
+    184314,
+    184229,
+    189414,
+    210000,
+    212503,
+    206360,
+    206230
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 12484,
+  "progress": {
+    "map": "Maps/Compat/38322de75847ec1197b0.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796102675985,
+      "MAIN_INITIALIZED": 1796102705067,
+      "RUN_300_TICKS": 1796102720089
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 212503,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

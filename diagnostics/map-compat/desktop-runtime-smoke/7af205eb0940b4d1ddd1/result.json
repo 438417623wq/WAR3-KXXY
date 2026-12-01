@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)EchoIsles.w3x",
+  "sha256": "081cf08ec48ace39670cc786a896ee1ede6c5bab0bab3f9fe3232160d1b5bf9a",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)EchoIsles.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093262308,
+      "MAIN_INITIALIZED": 1796093273251,
+      "RUN_300_TICKS": 1796093288271
+    }
+  }
+}

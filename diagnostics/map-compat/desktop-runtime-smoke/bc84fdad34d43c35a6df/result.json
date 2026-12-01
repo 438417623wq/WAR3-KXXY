@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)TurtleRock.w3x",
+  "sha256": "6db605075c0db2cdc0505351aa3a898c1fd6b7e802db3ed23546287b75d3fe60",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)TurtleRock.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796098121927,
+      "MAIN_INITIALIZED": 1796098138487,
+      "RUN_300_TICKS": 1796098153528
+    }
+  }
+}

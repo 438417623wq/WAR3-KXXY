@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(4)Venetia.w3x",
+  "sha256": "4f7ea2308234abd96018d5ccda203a574c81f5e4ddffc8a7a8e3fb784ff09625",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20999,
+    89708,
+    140443,
+    154216,
+    151225,
+    179038,
+    193300,
+    167898,
+    168123,
+    167994
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 23956,
+  "progress": {
+    "map": "Maps/Compat/c5ebc9e25ebd33de653b.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094230844,
+      "MAIN_INITIALIZED": 1796094250012,
+      "RUN_300_TICKS": 1796094265029
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 193300,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

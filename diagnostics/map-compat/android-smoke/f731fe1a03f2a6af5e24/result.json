@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(4)TidewaterGlades.w3x",
+  "sha256": "0d2a8d4e558c55062340b410e1cea258a8b81792e1c214f2f9f069c51f968c8c",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20926,
+    91418,
+    159205,
+    167324,
+    180345,
+    195415,
+    191831,
+    225062,
+    249052,
+    216559,
+    216744,
+    216825
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 20423,
+  "progress": {
+    "map": "Maps/Compat/f731fe1a03f2a6af5e24.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094067834,
+      "MAIN_INITIALIZED": 1796094095248,
+      "RUN_300_TICKS": 1796094110329
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 249052,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

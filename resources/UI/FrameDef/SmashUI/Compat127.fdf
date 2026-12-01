@@ -1,0 +1,67 @@
+
+// Compatibility shim: frames referenced by Warsmash's UI code that do not exist in
+// Warcraft III 1.27 Frozen Throne FDF data (they were introduced in later patches).
+// Declared here as inert placeholders so the menu / console UI can initialise.
+
+Frame "FRAME" "ChangeEmailPanel" {
+	SetAllPoints,
+	Hide,
+}
+
+Frame "GLUEBUTTON" "ChangeEmailButton" {
+	Hide,
+}
+
+Frame "FRAME" "EmailBindPanel" {
+	SetAllPoints,
+	Hide,
+}
+
+Frame "FRAME" "NewAccountPanelNCS" {
+	SetAllPoints,
+	Hide,
+}
+
+Frame "FRAME" "PasswordRecoveryPanel" {
+	SetAllPoints,
+	Hide,
+}
+
+Frame "GLUEBUTTON" "PasswordRecoveryButton" {
+	Hide,
+}
+
+Frame "GLUEBUTTON" "QuickStandardGameButton" {
+	Hide,
+}
+
+Frame "GLUEBUTTON" "TournamentButton" {
+	Hide,
+}
+
+Frame "FRAME" "UpcomingTournamentPanel" {
+	SetAllPoints,
+	Hide,
+}
+
+Frame "FRAME" "AdFrame" {
+	Hide,
+}
+
+Frame "FRAME" "LogoFrame" {
+	Hide,
+}
+
+Frame "GLUEBUTTON" "CustomCampaignButton" {
+	Hide,
+}
+
+Frame "GLUEBUTTON" "EditionButton" {
+	Hide,
+}
+
+String "SimpleDestructableNameValue" {
+}
+
+String "TimeDialogValue" {
+}

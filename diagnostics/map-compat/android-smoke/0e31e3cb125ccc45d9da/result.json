@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(2)TirisfalGlades.w3x",
+  "sha256": "5c8104190ac5a1e80d28765cad6b25ed369028e5161fc1435f1ddc18448c25d6",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20917,
+    90730,
+    139289,
+    147088,
+    145051,
+    172532,
+    157163,
+    157130,
+    157115,
+    157388
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 14987,
+  "progress": {
+    "map": "Maps/Compat/0e31e3cb125ccc45d9da.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092475012,
+      "MAIN_INITIALIZED": 1796092493844,
+      "RUN_300_TICKS": 1796092508846
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 172532,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

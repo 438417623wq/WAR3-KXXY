@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(9)Riverrun.w3m",
+  "sha256": "b28d4eb67f85acff5b505339b43fb9946958c965700743fe7b443b3f7f35d247",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(9)Riverrun.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092966719,
+      "MAIN_INITIALIZED": 1796092983547,
+      "RUN_300_TICKS": 1796092998588
+    }
+  }
+}

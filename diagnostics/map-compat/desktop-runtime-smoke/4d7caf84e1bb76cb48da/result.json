@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)SecretValley.w3x",
+  "sha256": "121b9caa65d29e32d5d2463528e21a457772d1c7054eb4c057f392df52c30b6d",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)SecretValley.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093452753,
+      "MAIN_INITIALIZED": 1796093466571,
+      "RUN_300_TICKS": 1796093481628
+    }
+  }
+}

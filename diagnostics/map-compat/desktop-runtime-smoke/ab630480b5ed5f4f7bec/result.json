@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)ShrineOfTheAncients.w3x",
+  "sha256": "03a6e4004f617cf897e07dec82d1e86ca24536ce001990a431ad15977e335727",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)ShrineOfTheAncients.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093485790,
+      "MAIN_INITIALIZED": 1796093496449,
+      "RUN_300_TICKS": 1796093511483
+    }
+  }
+}

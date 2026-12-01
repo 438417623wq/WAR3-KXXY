@@ -1,0 +1,18 @@
+{
+  "map": "Maps/(6)Moonglade.w3m",
+  "sha256": "afde34f101f4b1a1d91720268501c0e53ff4146cdd23d276e42ffb86406afba1",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/(6)Moonglade.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092493495,
+      "MAIN_INITIALIZED": 1796092506066,
+      "RUN_300_TICKS": 1796092521116
+    }
+  }
+}

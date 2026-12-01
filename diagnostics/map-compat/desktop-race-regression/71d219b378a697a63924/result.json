@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)PhantomGrove.w3x",
+  "sha256": "b5b0a76c681034c4c7503da0776d093eacc78732efb73c62913f746f3d22c6c7",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)PhantomGrove.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796098738491,
+      "MAIN_INITIALIZED": 1796098757833,
+      "RUN_300_TICKS": 1796098772869
+    }
+  }
+}

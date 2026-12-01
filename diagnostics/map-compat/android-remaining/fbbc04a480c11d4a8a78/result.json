@@ -1,0 +1,31 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Campaign/Orc07.w3m",
+  "sha256": "bcd41efff124de21175713dd33f1748634578b6edaf07f16d21aec11cff9db72",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21081,
+    127176,
+    163788,
+    171341,
+    180408,
+    172480,
+    193386,
+    198277,
+    198135
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 13569,
+  "progress": {
+    "map": "Maps/Compat/fbbc04a480c11d4a8a78.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101674836,
+      "MAIN_INITIALIZED": 1796101692834
+    }
+  },
+  "observed_java_alloc_peak_kib": 198277,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

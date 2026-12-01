@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(4)BrokenShard.w3x",
+  "sha256": "df0381f5bdd2d639d591d783b8daff681de7e11f533f76bb9e6ebc92cf59f7e5",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20881,
+    78769,
+    159227,
+    165732,
+    173957,
+    186003,
+    183029,
+    219981,
+    207779,
+    202693,
+    202552,
+    202746
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 20741,
+  "progress": {
+    "map": "Maps/Compat/4750771cdbf1ac87e820.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796092729181,
+      "MAIN_INITIALIZED": 1796092756346,
+      "RUN_300_TICKS": 1796092771365
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 219981,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

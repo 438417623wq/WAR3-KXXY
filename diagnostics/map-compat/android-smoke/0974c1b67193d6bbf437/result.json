@@ -1,0 +1,34 @@
+{
+  "map": "Maps/FrozenThrone/(6)ScorchedBasin.w3x",
+  "sha256": "06afc69b7d1f963396cc12bd05d551081e78cb67c08ecadcda29048e4bd0e3e5",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20886,
+    80400,
+    157855,
+    165761,
+    178585,
+    176147,
+    214697,
+    195249,
+    193377,
+    193121,
+    193204
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 25912,
+  "progress": {
+    "map": "Maps/Compat/0974c1b67193d6bbf437.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796095668308,
+      "MAIN_INITIALIZED": 1796095690328,
+      "RUN_300_TICKS": 1796095705348
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 214697,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

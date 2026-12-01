@@ -1,0 +1,33 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Scenario/(1)TheDeathSheep.w3m",
+  "sha256": "e2caee092e9e43f45cf2c2bb40cc2aa3c41c4b7a8be96a8e4edbec8f0529e4d9",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    21088,
+    113219,
+    125931,
+    137956,
+    122921,
+    122831,
+    123011,
+    123436,
+    123504
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 26218,
+  "progress": {
+    "map": "Maps/Compat/5f9665f7f40b787dd3bd.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796100962351,
+      "MAIN_INITIALIZED": 1796100976267,
+      "RUN_300_TICKS": 1796100991278
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 137956,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

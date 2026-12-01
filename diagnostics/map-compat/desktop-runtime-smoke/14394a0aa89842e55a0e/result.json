@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)Circumvention.w3x",
+  "sha256": "59d522dcc2b21fc1d548a4cccd6cc804c5d1bf3af915ac60fbd8b3c83902eee3",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)Circumvention.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093167699,
+      "MAIN_INITIALIZED": 1796093178020,
+      "RUN_300_TICKS": 1796093193039
+    }
+  }
+}

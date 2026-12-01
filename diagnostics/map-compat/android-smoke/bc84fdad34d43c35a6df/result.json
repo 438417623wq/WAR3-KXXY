@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(4)TurtleRock.w3x",
+  "sha256": "6db605075c0db2cdc0505351aa3a898c1fd6b7e802db3ed23546287b75d3fe60",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20999,
+    52146,
+    158215,
+    170084,
+    179952,
+    197980,
+    224474,
+    199531,
+    199627,
+    199648
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 21677,
+  "progress": {
+    "map": "Maps/Compat/bc84fdad34d43c35a6df.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796094125796,
+      "MAIN_INITIALIZED": 1796094146896,
+      "RUN_300_TICKS": 1796094161926
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 224474,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

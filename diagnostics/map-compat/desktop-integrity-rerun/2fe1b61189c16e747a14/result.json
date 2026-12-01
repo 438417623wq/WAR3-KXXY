@@ -1,0 +1,19 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/Download/ZZQ/幻想模拟战.w3x",
+  "sha256": "afe9b3cfd9f60909ffee705224a24607b98b4dd827acc2ac841bae51c012e952",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/ZZQ/幻想模拟战.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796111439764,
+      "MPQ_OPEN": 1796111439771,
+      "W3I_PARSED": 1796111439772
+    }
+  }
+}

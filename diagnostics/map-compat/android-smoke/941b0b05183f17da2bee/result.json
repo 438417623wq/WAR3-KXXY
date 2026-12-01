@@ -1,0 +1,35 @@
+{
+  "map": "Maps/FrozenThrone/(4)FloodPlains1v1.w3x",
+  "sha256": "360362a2d77828b5987eb9f0bd90efbe278128517f7df24c379739cf711a5247",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20880,
+    58314,
+    179581,
+    188354,
+    197091,
+    217468,
+    214663,
+    250236,
+    235678,
+    231145,
+    231391,
+    231521
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 29805,
+  "progress": {
+    "map": "Maps/Compat/941b0b05183f17da2bee.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093180937,
+      "MAIN_INITIALIZED": 1796093208410,
+      "RUN_300_TICKS": 1796093223435
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 250236,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

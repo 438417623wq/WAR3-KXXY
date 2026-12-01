@@ -1,0 +1,31 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Scenario/(6)BlizzardTD.w3x",
+  "sha256": "7326c7ed58d333a62d6709da161a9270ae1208926d356dceee75a8c1b79c4eb4",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21203,
+    65936,
+    177710,
+    190800,
+    197208,
+    203304,
+    200852,
+    233646,
+    275760
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 28863,
+  "progress": {
+    "map": "Maps/Compat/1fb6b97fffcfd4231247.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796101044944,
+      "MAIN_INITIALIZED": 1796101073495
+    }
+  },
+  "observed_java_alloc_peak_kib": 275760,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

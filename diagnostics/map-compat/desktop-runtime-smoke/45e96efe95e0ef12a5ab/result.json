@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)Amazonia.w3x",
+  "sha256": "211c74b708f0caa9774741aab8f761de66fb9ea68271ff10cdef72b0da7adf60",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)Amazonia.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093072182,
+      "MAIN_INITIALIZED": 1796093083671,
+      "RUN_300_TICKS": 1796093098720
+    }
+  }
+}

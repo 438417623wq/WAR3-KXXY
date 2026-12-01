@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/(8)FullScaleAssault.w3x",
+  "sha256": "c13b1c44c6e4a8ccb48bada2d38a5044b7ce8c02702e349587947171d566f29f",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(8)FullScaleAssault.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796106103629,
+      "MPQ_OPEN": 1796106103640,
+      "W3I_PARSED": 1796106103641,
+      "CONFIG_ENTRY_RETURNED": 1796106104072,
+      "W3E_PARSED": 1796106105140,
+      "WPM_PARSED": 1796106105227,
+      "OBJECT_DATA_PARSED": 1796106106635,
+      "DOO_PARSED": 1796106107028,
+      "MAIN_INITIALIZED": 1796106126746,
+      "RUN_300_TICKS": 1796106141774
+    }
+  }
+}

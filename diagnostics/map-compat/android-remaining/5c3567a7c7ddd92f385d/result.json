@@ -1,0 +1,29 @@
+{
+  "build_id": "136987edfa3517bdbec277b6311ce8b81396f8ae3e99e34d0be5ab88a9d62b60",
+  "map": "Maps/Campaign/BonusCredits.w3m",
+  "sha256": "0ab5fe11a76f605b9db696cf4f33382a249abd1d89dea467ce814e7dda64c2e4",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21092,
+    51843,
+    208286,
+    212963,
+    228504,
+    246416,
+    267311
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 26482,
+  "progress": {
+    "map": "Maps/Compat/5c3567a7c7ddd92f385d.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796098927278,
+      "MAIN_INITIALIZED": 1796098944330
+    }
+  },
+  "observed_java_alloc_peak_kib": 267311,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

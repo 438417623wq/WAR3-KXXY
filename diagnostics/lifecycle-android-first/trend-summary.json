@@ -1,0 +1,16 @@
+{
+  "completed_result_available": true,
+  "cycle_samples": 10,
+  "requested_cycles": 10,
+  "one_pid": true,
+  "cycle_completion_marker": true,
+  "first_used_bytes": 184081664,
+  "last_used_bytes": 184350736,
+  "first_last_growth_bytes": 269072,
+  "sample_range_bytes": 17711688,
+  "sampled_java_alloc_max_kib": 372416,
+  "peak_measurement_exact": false,
+  "note": "Post-requested-GC cycle snapshots. Small range does not prove zero retention. Never substitute committed heap/PSS for used bytes or infer Android from desktop.",
+  "linear_slope_bytes_per_cycle": -434140.6060606061,
+  "last_three_mean_minus_first_three_bytes": -3975413.3333333135
+}

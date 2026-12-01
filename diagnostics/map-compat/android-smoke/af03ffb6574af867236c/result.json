@@ -1,0 +1,33 @@
+{
+  "map": "Maps/FrozenThrone/(4)Hellfire.w3x",
+  "sha256": "a18a16cd8ded8b36c8f5efb1151015be62020ffee2ce8b819c639e41b8f53b33",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    20924,
+    118963,
+    148842,
+    161663,
+    158880,
+    180829,
+    198921,
+    179303,
+    179396,
+    179284
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 5301,
+  "progress": {
+    "map": "Maps/Compat/af03ffb6574af867236c.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093435389,
+      "MAIN_INITIALIZED": 1796093454802,
+      "RUN_300_TICKS": 1796093469831
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 198921,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

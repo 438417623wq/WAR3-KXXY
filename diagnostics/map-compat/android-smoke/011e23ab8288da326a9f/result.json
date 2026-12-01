@@ -1,0 +1,22 @@
+{
+  "map": "Maps/FrozenThrone/Scenario/(6)BlizzardTD.w3x",
+  "sha256": "42dab2fe98b0f9e147b61e5fc5d12117d5bc27c1f31303cf26cd0462a9a8e9ee",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21143,
+    68115
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 16171,
+  "progress": {
+    "map": "Maps/Compat/011e23ab8288da326a9f.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796097956503
+    }
+  },
+  "observed_java_alloc_peak_kib": 68115,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(2)CrystalKingdom1.3.w3x",
+  "sha256": "2760ae02d62e91dacfa910dd3f335f3cb2643db406636921d3fec91e76fbbfbd",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(2)CrystalKingdom1.3.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093197451,
+      "MAIN_INITIALIZED": 1796093210961,
+      "RUN_300_TICKS": 1796093225987
+    }
+  }
+}

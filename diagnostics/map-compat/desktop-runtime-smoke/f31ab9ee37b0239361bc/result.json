@@ -1,0 +1,26 @@
+{
+  "build_id": "562c86fa6b2b5bb590ddb019878bc7f2f782d5f8bbce394760ab4dc96fdeaab3",
+  "map": "Maps/FrozenThrone/(6)Everfrost.w3x",
+  "sha256": "7ed8b540e423a40df0cf852dfb0336d189aef574b12a50e1a3466a62192bf14e",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)Everfrost.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796104862869,
+      "MPQ_OPEN": 1796104862902,
+      "W3I_PARSED": 1796104862903,
+      "CONFIG_ENTRY_RETURNED": 1796104863138,
+      "W3E_PARSED": 1796104864168,
+      "WPM_PARSED": 1796104864224,
+      "OBJECT_DATA_PARSED": 1796104865449,
+      "DOO_PARSED": 1796104865847,
+      "MAIN_INITIALIZED": 1796104881884,
+      "RUN_300_TICKS": 1796104896908
+    }
+  }
+}

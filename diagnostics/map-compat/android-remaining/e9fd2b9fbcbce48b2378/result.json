@@ -1,0 +1,28 @@
+{
+  "build_id": "136987edfa3517bdbec277b6311ce8b81396f8ae3e99e34d0be5ab88a9d62b60",
+  "map": "Maps/Campaign/Human05Interlude.w3m",
+  "sha256": "e49e000e9c330699602ec07e994e6440dacd8955e7ef8fd6dd51462b84e91248",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21006,
+    90172,
+    139670,
+    146028,
+    143645,
+    143385
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 7678,
+  "progress": {
+    "map": "Maps/Compat/e9fd2b9fbcbce48b2378.w3m",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796099247432,
+      "MAIN_INITIALIZED": 1796099266603
+    }
+  },
+  "observed_java_alloc_peak_kib": 146028,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

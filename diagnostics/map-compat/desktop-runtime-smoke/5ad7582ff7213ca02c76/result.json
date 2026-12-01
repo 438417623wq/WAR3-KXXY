@@ -1,0 +1,18 @@
+{
+  "map": "Maps/FrozenThrone/(4)Adrenaline.w3x",
+  "sha256": "3186d445f861d146a3215cd6f8ae9c36b4acf3a7e2f2f63f5def7fa487eb95c6",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 4294967295,
+  "progress": {
+    "map": "Maps/FrozenThrone/(4)Adrenaline.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796093639661,
+      "MAIN_INITIALIZED": 1796093649417,
+      "RUN_300_TICKS": 1796093664439
+    }
+  }
+}

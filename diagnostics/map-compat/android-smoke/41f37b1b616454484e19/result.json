@@ -1,0 +1,32 @@
+{
+  "map": "Maps/(2)PlunderIsle.w3m",
+  "sha256": "8849d88997ed41192079189a363053067c1c44881cf3ff3947fc847bbc5068a7",
+  "mode": "isolated_process",
+  "status": "RUN_300_TICKS",
+  "runtime_300_ticks": true,
+  "observed_java_alloc_kib": [
+    26624,
+    150620,
+    164819,
+    161753,
+    217321,
+    171392,
+    171547,
+    171483,
+    171484
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 9611,
+  "progress": {
+    "map": "Maps/Compat/41f37b1b616454484e19.w3m",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796089621096,
+      "MAIN_INITIALIZED": 1796089635890,
+      "RUN_300_TICKS": 1796089650902
+    }
+  },
+  "screenshot_captured": true,
+  "observed_java_alloc_peak_kib": 217321,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

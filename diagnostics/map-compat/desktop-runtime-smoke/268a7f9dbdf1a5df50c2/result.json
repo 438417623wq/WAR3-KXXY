@@ -1,0 +1,19 @@
+{
+  "build_id": "940dee683a40c5edb567b1f15c89271f20da16d83de02de615961676331b7667",
+  "map": "Maps/Download/AMAI3.5/(8)TwilightRuins.w3x",
+  "sha256": "2b79bcd00543be5fe7c8f5d42acc46f146c736ba462b86b24129b32ec57c5326",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": false,
+  "status": "EXIT_WITHOUT_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/Download/AMAI3.5/(8)TwilightRuins.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796104055590,
+      "MPQ_OPEN": 1796104055597,
+      "W3I_PARSED": 1796104055597
+    }
+  }
+}

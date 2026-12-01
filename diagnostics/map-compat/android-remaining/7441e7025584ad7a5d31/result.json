@@ -1,0 +1,30 @@
+{
+  "build_id": "5a0cc889fa32e17ea9bfc36f503e42063cc3299aff5041c359d04fe0eab0fb48",
+  "map": "Maps/Download/a/自定义三国生存.w3x",
+  "sha256": "fba5415038591ed04b239dbd664426474e22413446d90fdd3de1f116a5fd7fed",
+  "mode": "isolated_process",
+  "status": "PROCESS_EXITED",
+  "runtime_300_ticks": false,
+  "observed_java_alloc_kib": [
+    21830,
+    72039,
+    169751,
+    168031,
+    166786,
+    241345,
+    244896,
+    254458
+  ],
+  "note": "300ticks is simulation milestone, not full combat/AI/visual/audio acceptance.",
+  "pid": 9535,
+  "progress": {
+    "map": "Maps/Compat/7441e7025584ad7a5d31.w3x",
+    "runtime_300_ticks": false,
+    "stages": {
+      "REQUESTED": 1796103547470,
+      "MAIN_INITIALIZED": 1796103564563
+    }
+  },
+  "observed_java_alloc_peak_kib": 254458,
+  "memory_note": "Sampled maximum, not allocation-instrumented exact peak."
+}

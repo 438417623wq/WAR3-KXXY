@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(6)SavageStorm.w3x",
+  "sha256": "73d927825b23f4605ff7691da674aa0fbba124d21562ff70b839de8bf482a6d2",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)SavageStorm.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105348739,
+      "MPQ_OPEN": 1796105348783,
+      "W3I_PARSED": 1796105348784,
+      "CONFIG_ENTRY_RETURNED": 1796105349068,
+      "W3E_PARSED": 1796105350035,
+      "WPM_PARSED": 1796105350105,
+      "OBJECT_DATA_PARSED": 1796105351390,
+      "DOO_PARSED": 1796105351731,
+      "MAIN_INITIALIZED": 1796105366319,
+      "RUN_300_TICKS": 1796105381348
+    }
+  }
+}

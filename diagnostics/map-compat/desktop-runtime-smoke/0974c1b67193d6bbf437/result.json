@@ -1,0 +1,26 @@
+{
+  "build_id": "3a2770ca8284524eb9950ad91acf5f5500f7ce5618f61bcc442985667895f328",
+  "map": "Maps/FrozenThrone/(6)ScorchedBasin.w3x",
+  "sha256": "06afc69b7d1f963396cc12bd05d551081e78cb67c08ecadcda29048e4bd0e3e5",
+  "mode": "desktop_isolated_process",
+  "runtime_300_ticks": true,
+  "status": "RUN_300_TICKS",
+  "note": "Real GL/JASS300ticks milestone, not full game acceptance.",
+  "exit_code": 0,
+  "progress": {
+    "map": "Maps/FrozenThrone/(6)ScorchedBasin.w3x",
+    "runtime_300_ticks": true,
+    "stages": {
+      "REQUESTED": 1796105386765,
+      "MPQ_OPEN": 1796105386791,
+      "W3I_PARSED": 1796105386793,
+      "CONFIG_ENTRY_RETURNED": 1796105387073,
+      "W3E_PARSED": 1796105388036,
+      "WPM_PARSED": 1796105388080,
+      "OBJECT_DATA_PARSED": 1796105389368,
+      "DOO_PARSED": 1796105389660,
+      "MAIN_INITIALIZED": 1796105401213,
+      "RUN_300_TICKS": 1796105416265
+    }
+  }
+}
