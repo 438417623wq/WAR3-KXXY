@@ -111,3 +111,47 @@
 4. 实现 game cache 三件套，打通第 7/8 章内容。
 5. 补 `ShowDestructable`、夜精灵技能。
 6. 再跑一次全量 53 图与 707 图矩阵，出统一版本通过率。
+
+---
+
+## 0.3.1-dev 真机记录（2026-12-02 / R6 第二轮）
+
+本节只覆盖 `versionCode 10 / versionName 0.3.1-dev` 这一次构建，上文 0.2.x 的结论不因此作废，也不能被本节替代。
+
+- 构建：`:desktop:classes :android:assembleDebug` → `BUILD SUCCESSFUL`（71 tasks）
+- APK：`dist/war3-native-0.3.1-dev.apk`，19,090,519 B，
+  SHA-256 `4F1061BE4F82F5DE09229218B55DF7B6C0BD057945C55C4EBD0AA939D04E16BA`
+- 三点一致：构建产物 = `dist/` = 设备回拉的 `base.apk`（同一哈希）
+- APK 内 `assets/abilityBehaviors/*.json` = 15
+- 设备：Redmi K60 Pro（`ro.serialno=2d77a485`、型号 `22127RK46C`）/ Adreno 740 / Android 13 / 无线 `192.168.1.2:5555`
+
+真机实测（`am start -n com.war3.mobile/.AndroidLauncher --es map Maps/allunits.w3x`）：
+
+| 项目 | 结果 |
+|---|---|
+| 阶段 | `REQUESTED → MPQ_OPEN → W3I_PARSED → CONFIG_ENTRY_RETURNED → W3E_PARSED → WPM_PARSED → OBJECT_DATA_PARSED → DOO_PARSED → MAIN_INITIALIZED → RUN_300_TICKS → SNAPSHOT_300` |
+| `FATAL EXCEPTION` | 0 |
+| `Exception in thread` | 0 |
+| `OutOfMemoryError` | 0 |
+| `no native implementation` | 0 |
+| 画面 | 地形/水面、资源栏、命令栏、小地图、触控层均渲染，`FPS 49`（`diagnostics/r6/device/shot-allunits.png`） |
+
+本轮同时修掉的问题：技能配置改由 DataSource 枚举（`CONFIG_FILES 15/15`）、`(listfile)` 损坏扇区导致的加载中断、
+config 阶段 `CreateTimer`/`CreateGroup` 缺失。
+
+**未验收**：技能实际效果（缺失的 59 个技能代码仍无实现）、其余对战图与战役章节、存档、内存多轮、设置项。
+
+### 真机环境约束（新增，必须遵守）
+
+1. 重装 APK 后 `MANAGE_EXTERNAL_STORAGE` 退回 `default`，`/sdcard/War3` 直读会失败（`StormLib cannot open archive … error=13`）。
+   当前绕过方式：把地图放进应用私有目录 `files/War3/Maps/`（`adb shell run-as com.war3.mobile cp` 从 `/data/local/tmp` 复制）。
+2. `adb push` 到 `/data/local/tmp` 若报 `remote fchown failed`，改用「先 push 到 `/sdcard/Android/data/com.war3.mobile/files/`，
+   再由 shell 复制到 `/data/local/tmp`，最后 `run-as … cp`」的三段路径。
+3. Git Bash 会把 `--es map /sdcard/...` 改写成 Windows 路径，必须加 `MSYS_NO_PATHCONV=1` 或用 `//sdcard/...`。
+4. **`--es map` 传入不存在的路径会直接 `FATAL EXCEPTION` 崩进程**（R16），排查时容易被误判为渲染问题。
+
+### 本轮新增待办
+
+- R16：无效 `map` 参数应当降级为提示而非崩溃。
+- R01 剩余项：59 个技能缺 JASS 实现，需先让 `SmashJassParser` 支持隐式 this `.method()` 调用，
+  并让 `JassProgram.initialize(false)` 能只重放新增的 globals 段。
