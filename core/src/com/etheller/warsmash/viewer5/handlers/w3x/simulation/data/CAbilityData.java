@@ -97,13 +97,13 @@ public class CAbilityData {
 	private Map<War3ID, CAbilityType<?>> aliasToAbilityType = new HashMap<>();
 	private final Map<War3ID, CAbilityTypeDefinition> codeToAbilityTypeDefinition = new HashMap<>();
 
-	public CAbilityData(final ObjectData abilityData) {
+	public CAbilityData(final ObjectData abilityData, final com.etheller.warsmash.datasources.DataSource dataSource) {
 		this.abilityData = abilityData;
 		this.aliasToAbilityType = new HashMap<>();
-		registerCodes();
+		registerCodes(dataSource);
 	}
 
-	private void registerCodes() {
+	private void registerCodes(final com.etheller.warsmash.datasources.DataSource dataSource) {
 		// ----Human----
 		// Paladin:
 //		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHhb"),
@@ -283,7 +283,7 @@ public class CAbilityData {
 		System.err.println("========================================================================");
 
 		if (true) {
-			AbilityBuilderParserUtil.loadAbilityBuilderFiles(behavior -> {
+			AbilityBuilderParserUtil.loadAbilityBuilderFiles(dataSource, behavior -> {
 				if (behavior.getType().equals(AbilityBuilderType.TEMPLATE)) {
 					for (final AbilityBuilderDupe dupe : behavior.getIds()) {
 						this.codeToAbilityTypeDefinition.put(War3ID.fromString(dupe.getId()),

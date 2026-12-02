@@ -161,13 +161,13 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 			final ObjectData parsedAbilityData, final ObjectData parsedUpgradeData,
 			final DataTable standardUpgradeEffectMeta, final SimulationRenderController simulationRenderController,
 			final PathingGrid pathingGrid, final Rectangle entireMapBounds, final Random seededRandom,
-			final CommandErrorListener commandErrorListener) {
+			final CommandErrorListener commandErrorListener, final com.etheller.warsmash.datasources.DataSource dataSource) {
 		this.mapVersion = mapVersion;
 		this.gameplayConstants = new CGameplayConstants(miscData);
 		CFogModifier.setConstants(this.gameplayConstants);
 		this.simulationRenderController = simulationRenderController;
 		this.pathingGrid = pathingGrid;
-		this.abilityData = new CAbilityData(parsedAbilityData);
+		this.abilityData = new CAbilityData(parsedAbilityData, dataSource);
 		this.upgradeData = new CUpgradeData(this.gameplayConstants, parsedUpgradeData, standardUpgradeEffectMeta);
 		this.unitData = new CUnitData(this.gameplayConstants, parsedUnitData, this.abilityData, this.upgradeData,
 				this.simulationRenderController);

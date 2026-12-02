@@ -3642,7 +3642,7 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 
 							}
 						}, War3MapViewer.this.terrain.pathingGrid, War3MapViewer.this.terrain.getEntireMap(),
-						War3MapViewer.this.seededRandom, War3MapViewer.this.commandErrorListener);
+						War3MapViewer.this.seededRandom, War3MapViewer.this.commandErrorListener, War3MapViewer.this.mapMpq);
 			});
 
 			this.loadMapTasks.add(() -> {
