@@ -262,13 +262,37 @@ public class Jass2 {
 		return value < 0f ? 0f : (value > 1f ? 1f : value);
 	}
 
+	/**
+	 * Ability libraries are engine scripts, not map scripts. They are only parsed for the running
+	 * map: the config environment does not register the natives they declare. They also have to be
+	 * parsed before the map script, which is why they are spliced in rather than appended.
+	 * A trailing separator entry is a directory prefix and is expanded against the merged listfile.
+	 *
+	 * Gated off until the port parses cleanly; see R01 in diagnostics/r6/REPAIR_TRACKER.md.
+	 */
+	private static String[] withAbilityScripts(final String[] files) {
+		if (!Boolean.getBoolean("warsmash.jass.abilities") || (files.length == 0)) {
+			return files;
+		}
+		final List<String> ordered = new ArrayList<>();
+		for (int i = 0; i < (files.length - 1); i++) {
+			ordered.add(files[i]);
+		}
+		Collections.addAll(ordered, WarsmashConstants.COMMON_ENV_ABILITY_SCRIPTS);
+		ordered.add("Scripts\\Abilities\\");
+		ordered.add("Scripts\\abilitiesDefaults.j");
+		ordered.add(files[files.length - 1]);
+		return ordered.toArray(new String[0]);
+	}
+
 	public static CommonEnvironment loadCommon(final DataSource dataSource, final Viewport uiViewport,
 			final Scene uiScene, final War3MapViewer war3MapViewer, final WarsmashUI meleeUI, final String... files) {
 
+		final String[] effectiveFiles = withAbilityScripts(files);
 		final JassProgram jassProgramVisitor = new JassProgram();
 		final CommonEnvironment environment = new CommonEnvironment(jassProgramVisitor, dataSource, uiViewport, uiScene,
-				war3MapViewer, meleeUI, files);
-		for (final String file : files) {
+				war3MapViewer, meleeUI, effectiveFiles);
+		for (final String file : effectiveFiles) {
 			String jassFilePath = file;
 			if (!dataSource.has(jassFilePath)) {
 				jassFilePath = jassFilePath
@@ -9659,6 +9683,48 @@ public class Jass2 {
 			registerConfigNatives(jassProgramVisitor, mapConfig, startlocprioType, gametypeType, placementType,
 					gamespeedType, gamedifficultyType, mapdensityType, locationType, playerType, playercolorType,
 					mapcontrolType, playerslotstateType, mapConfig, new HandleIdAllocator());
+
+			// ============================================================================
+			// Config-phase timer and group handles
+			//
+			// config() runs before CSimulation exists. Maps do call CreateTimer/CreateGroup here, and
+			// without these natives the calls silently returned null and any later use of the handle
+			// blew up. These handles live in a config-local id space so they can never collide with
+			// the simulation's allocation. Nothing in this block schedules work on a clock: the clock
+			// does not exist yet, so TimerStart is reported instead of being dropped silently.
+			final HandleIdAllocator configHandleIds = new HandleIdAllocator();
+			final int[] configGroupHandleId = { 0x100000 };
+			final int[] unscheduledConfigTimers = { 0 };
+			jassProgramVisitor.getJassNativeManager().createNative("CreateTimer",
+					(arguments, globalScope, triggerScope) -> new HandleJassValue(timerType,
+							new CTimerJass(configHandleIds.createId())));
+			timerType.setConstructorNative(new HandleJassTypeConstructor("CreateTimer"));
+			jassProgramVisitor.getJassNativeManager().createNative("DestroyTimer",
+					(arguments, globalScope, triggerScope) -> null);
+			jassProgramVisitor.getJassNativeManager().createNative("PauseTimer",
+					(arguments, globalScope, triggerScope) -> null);
+			jassProgramVisitor.getJassNativeManager().createNative("ResumeTimer",
+					(arguments, globalScope, triggerScope) -> null);
+			jassProgramVisitor.getJassNativeManager().createNative("TimerGetElapsed",
+					(arguments, globalScope, triggerScope) -> RealJassValue.ZERO);
+			jassProgramVisitor.getJassNativeManager().createNative("TimerGetRemaining",
+					(arguments, globalScope, triggerScope) -> RealJassValue.ZERO);
+			jassProgramVisitor.getJassNativeManager().createNative("TimerGetTimeout",
+					(arguments, globalScope, triggerScope) -> RealJassValue.ZERO);
+			jassProgramVisitor.getJassNativeManager().createNative("TimerStart",
+					(arguments, globalScope, triggerScope) -> {
+						if (unscheduledConfigTimers[0]++ < 3) {
+							System.err.println("[War3Config] TimerStart during the config phase is not scheduled: "
+									+ "the simulation clock does not exist yet, so this timer never expires");
+						}
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("CreateGroup",
+					(arguments, globalScope, triggerScope) -> new HandleJassValue(groupType,
+							new UnitGroup(configGroupHandleId[0]++)));
+			groupType.setConstructorNative(new HandleJassTypeConstructor("CreateGroup"));
+			jassProgramVisitor.getJassNativeManager().createNative("DestroyGroup",
+					(arguments, globalScope, triggerScope) -> null);
 
 		}
 
