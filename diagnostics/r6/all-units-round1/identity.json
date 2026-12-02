@@ -1,0 +1,212 @@
+﻿{
+    "classpathFiles":  [
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-backend-lwjgl\\1.12.1\\82ef2637694ab920beeaa8e808e33dd3c360d80f\\gdx-backend-lwjgl-1.12.1.jar",
+                               "sha256":  "18218daded23fd217cbc90887c8aaf0e9a2077a4e271b3549f3797839dd804ec",
+                               "bytes":  147333
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-platform\\1.12.1\\5737be5ce3a4e8f9f77c2d9ab95ab479f9c3705f\\gdx-platform-1.12.1-natives-desktop.jar",
+                               "sha256":  "3febada94c22363610917b9fb8c24b0f9e61e3e6c69c73bd0d35038584c0e1ed",
+                               "bytes":  483136
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-box2d-platform\\1.12.1\\4e82228fcdd2e8a7673fe7952588acfdb33d7820\\gdx-box2d-platform-1.12.1-natives-desktop.jar",
+                               "sha256":  "9b42cc49af51194442bd3d056c2225f31137a7e37f1208f87dda0fdacaf2b3cb",
+                               "bytes":  825001
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-freetype-platform\\1.12.1\\a32f9ecca13ae01370d9649e48a30201080d4c18\\gdx-freetype-platform-1.12.1-natives-desktop.jar",
+                               "sha256":  "d60e59376d505a993ec8ba20a30477af06902b1e2927ff2e375effdbf425d941",
+                               "bytes":  2672720
+                           },
+                           {
+                               "path":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\core\\build\\libs\\core-1.0.jar",
+                               "sha256":  "f4b0b6164fad1d99aa70a9ae53aefd159b35a5d7a041d3389e95a6d467e7c2b1",
+                               "bytes":  4230233
+                           },
+                           {
+                               "path":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\jars\\blp-iio-plugin.jar",
+                               "sha256":  "958b03a2bcf4620c883415531c0fbec7427b559e0b28bc081704ad7ea29ef02d",
+                               "bytes":  64414
+                           },
+                           {
+                               "path":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\jars\\gson-2.10.jar",
+                               "sha256":  "0cdd163ce3598a20fc04eee71b140b24f6f2a3b35f0a499dbbdd9852e83fbfaf",
+                               "bytes":  286235
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.google.guava\\guava\\23.5-jre\\e9ce4989adf6092a3dab6152860e93d989e8cf88\\guava-23.5-jre.jar",
+                               "sha256":  "c9467788effbc7e6b0654a3fd7c7e0444d704664a322d218ea8c7276b16422bb",
+                               "bytes":  2658862
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-compress\\1.20\\b8df472b31e1f17c232d2ad78ceb1c84e00c641b\\commons-compress-1.20.jar",
+                               "sha256":  "0aeb625c948c697ea7b205156e112363b59ed5e2551212cd4e460bdb72c7c06e",
+                               "bytes":  632424
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.nikr\\dds\\1.0.0\\3501b2cab0803fa2d3a01f24382737cc7f8115e0\\dds-1.0.0.jar",
+                               "sha256":  "df7624ff876989d4c1b6fd5049ddada1aa252a7b0ab6adbf5a56f851c9e3c1d0",
+                               "bytes":  49313
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-box2d\\1.12.1\\6c37ed04f97d062f1bdc4afe1f583182e539a269\\gdx-box2d-1.12.1.jar",
+                               "sha256":  "73c68403fc5a1889d54698776c4b1142dde1d59b8f228ffbf6be7bc2af5763e7",
+                               "bytes":  70680
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-freetype\\1.12.1\\d5826997b0cfa595a72889610fadb18405056c1c\\gdx-freetype-1.12.1.jar",
+                               "sha256":  "adb8ec9006bb61dad6d2976c95a1de18de5e1a65142d18a5807d0e524c8bf165",
+                               "bytes":  37116
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx\\1.12.1\\a2d066c09329c457045c284c42d6f37122840aa\\gdx-1.12.1.jar",
+                               "sha256":  "8d3209e948211fde9cdacc2b01faced323e548aa52ef78e5c760845a88746970",
+                               "bytes":  2041345
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.lwjgl.lwjgl\\lwjgl\\2.9.3\\3df168ac74e4a8c96562cdff24ad352e255bf89c\\lwjgl-2.9.3.jar",
+                               "sha256":  "527d509f60132e5b2653c7fc0f8cf299d6f698f4a8013342bef47705dc57ed3f",
+                               "bytes":  1053471
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.jlayer\\jlayer\\1.0.1-gdx\\7cca83cec5c1b2f011362f4d85aabd71a73b049d\\jlayer-1.0.1-gdx.jar",
+                               "sha256":  "aabcdedc2e3fa41c4e138870523d743337f189931080630ba1a2285538cd00fb",
+                               "bytes":  89845
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.jcraft\\jorbis\\0.0.17\\8872d22b293e8f5d7d56ff92be966e6dc28ebdc6\\jorbis-0.0.17.jar",
+                               "sha256":  "e067f29a3701426b67ed973036949c6e58ca5bb53eef7240b2e71e286d252a9e",
+                               "bytes":  99701
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.google.code.findbugs\\jsr305\\1.3.9\\40719ea6961c0cb6afaeb6a921eaa1f6afd4cfdf\\jsr305-1.3.9.jar",
+                               "sha256":  "905721a0eea90a81534abb7ee6ef4ea2e5e645fa1def0a5cd88402df1b46c9ed",
+                               "bytes":  33015
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.checkerframework\\checker-qual\\2.0.0\\518929596ee3249127502a8573b2e008e2d51ed3\\checker-qual-2.0.0.jar",
+                               "sha256":  "fc8441632f5fa5537492c9f026d1c8b1adb6a7796f46031b04b4cc0622427995",
+                               "bytes":  343222
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.google.errorprone\\error_prone_annotations\\2.0.18\\5f65affce1684999e2f4024983835efc3504012e\\error_prone_annotations-2.0.18.jar",
+                               "sha256":  "cb4cfad870bf563a07199f3ebea5763f0dec440fcda0b318640b1feaa788656b",
+                               "bytes":  12078
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.google.j2objc\\j2objc-annotations\\1.1\\ed28ded51a8b1c6b112568def5f4b455e6809019\\j2objc-annotations-1.1.jar",
+                               "sha256":  "2994a7eb78f2710bd3d3bfb639b2c94e219cedac0d4d084d516e78c16dddecf6",
+                               "bytes":  8782
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.codehaus.mojo\\animal-sniffer-annotations\\1.14\\775b7e22fb10026eed3f86e8dc556dfafe35f2d5\\animal-sniffer-annotations-1.14.jar",
+                               "sha256":  "2068320bd6bad744c3673ab048f67e30bef8f518996fa380033556600669905d",
+                               "bytes":  3482
+                           },
+                           {
+                               "path":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\jassparser\\build\\libs\\jassparser-1.0.jar",
+                               "sha256":  "429189b4c3d14ae835fa27d90391eb15a09503a45d91a6654f69beb97a33d989",
+                               "bytes":  463662
+                           },
+                           {
+                               "path":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\shared\\build\\libs\\shared-1.0.jar",
+                               "sha256":  "43530c6f2ef29282eb22cfbbae6c43ccbb168770ddd67a3b75c72aeb25d0c5e8",
+                               "bytes":  113123
+                           },
+                           {
+                               "path":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\fdfparser\\build\\libs\\fdfparser-1.0.jar",
+                               "sha256":  "ec0053b8f93060dcdf98d3acf8307003c3fcb0869075ffacc32722a137aaafad",
+                               "bytes":  107870
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.badlogicgames.gdx\\gdx-jnigen-loader\\2.3.1\\2d472f69243631fbcb3d4c3f93dd2e137a6cb084\\gdx-jnigen-loader-2.3.1.jar",
+                               "sha256":  "6490dda225a61c7602c27bbec4e481137ff595f8ce0b2ddba414f0c3406aee60",
+                               "bytes":  6702
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.lwjgl.lwjgl\\lwjgl-platform\\2.9.3\\fbc2afb3e288578e9942578decb6291a490549a0\\lwjgl-platform-2.9.3-natives-windows.jar",
+                               "sha256":  "7d4dd95bee064d91e1110918b0a7f63a5294e2fd9a48833a13d37d68c9c06d23",
+                               "bytes":  613744
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.lwjgl.lwjgl\\lwjgl-platform\\2.9.3\\b1eafe80093381c56415731e1d64279e6140bcd0\\lwjgl-platform-2.9.3-natives-linux.jar",
+                               "sha256":  "bde1c15125d668f4a1a2be996c8e4cc1b299748803fe8fe9cd367d4dfa4c052a",
+                               "bytes":  578675
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.lwjgl.lwjgl\\lwjgl-platform\\2.9.3\\6686cf6ddaa20b4290aa6599a09bc0d17369be05\\lwjgl-platform-2.9.3-natives-osx.jar",
+                               "sha256":  "a7e07294da3eb6f6747c2edd4cc43f8936a0aa1b8c6be5652e8bec62045619ec",
+                               "bytes":  426817
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput\\2.0.5\\39c7796b469a600f72380316f6b1f11db6c2c7c4\\jinput-2.0.5.jar",
+                               "sha256":  "79b5a4f5829e1a49a415711f7fb8eb5b9ad22defa72929fda2da96ec30d3f018",
+                               "bytes":  208338
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.antlr\\antlr4\\4.7\\cd6df46532bccabd8127c18c9ca5ef481962e931\\antlr4-4.7.jar",
+                               "sha256":  "7867257028b3373af011dee7b6ce9b587a8fd5c7a0b25f68b2ff4cb90be8aa07",
+                               "bytes":  1192233
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.java.jutils\\jutils\\1.0.0\\e12fe1fda814bd348c1579329c86943d2cd3c6a6\\jutils-1.0.0.jar",
+                               "sha256":  "c3334ff39cf0ab3b54925619101054c90098b7c733b1e7834c7b75e4c41e84a5",
+                               "bytes":  7508
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput-platform\\2.0.5\\7ff832a6eb9ab6a767f1ade2b548092d0fa64795\\jinput-platform-2.0.5-natives-linux.jar",
+                               "sha256":  "1ab4d194277816b6105253d224c8c69f1b6d720690efe7c85f3ce884f0ea273d",
+                               "bytes":  10362
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput-platform\\2.0.5\\385ee093e01f587f30ee1c8a2ee7d408fd732e16\\jinput-platform-2.0.5-natives-windows.jar",
+                               "sha256":  "24afbd5e1fab17da57d16a4d3f19d53f36155ef46a9976484201a4bb9722287f",
+                               "bytes":  155179
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\net.java.jinput\\jinput-platform\\2.0.5\\53f9c919f34d2ca9de8c51fc4e1e8282029a9232\\jinput-platform-2.0.5-natives-osx.jar",
+                               "sha256":  "171024b00f9a743b92388b48733dc30fd3f6d3a7da4f66f9821531fbcf1aa074",
+                               "bytes":  12186
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.antlr\\antlr4-runtime\\4.7\\30b13b7efc55b7feea667691509cf59902375001\\antlr4-runtime-4.7.jar",
+                               "sha256":  "2a61943f803bbd1d0e02dffd19b92a418f83340c994346809e3b51e2231aa6c0",
+                               "bytes":  334662
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.antlr\\ST4\\4.0.8\\a1c55e974f8a94d78e2348fa6ff63f4fa1fae64\\ST4-4.0.8.jar",
+                               "sha256":  "58caabc40c9f74b0b5993fd868e0f64a50c0759094e6a251aaafad98edfc7a3b",
+                               "bytes":  239543
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.antlr\\antlr-runtime\\3.5.2\\cd9cd41361c155f3af0f653009dcecb08d8b4afd\\antlr-runtime-3.5.2.jar",
+                               "sha256":  "ce3fc8ecb10f39e9a3cddcbb2ce350d272d9cd3d0b1e18e6fe73c3b9389c8734",
+                               "bytes":  167761
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.abego.treelayout\\org.abego.treelayout.core\\1.0.3\\457216e8e6578099ae63667bb1e4439235892028\\org.abego.treelayout.core-1.0.3.jar",
+                               "sha256":  "fa5e31395c39c2e7d46aca0f81f72060931607b2fa41bd36038eb2cb6fb93326",
+                               "bytes":  26773
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\org.glassfish\\javax.json\\1.0.4\\3178f73569fd7a1e5ffc464e680f7a8cc784b85a\\javax.json-1.0.4.jar",
+                               "sha256":  "0e1dec40a1ede965941251eda968aeee052cc4f50378bc316cc48e8159bdbeb4",
+                               "bytes":  85147
+                           },
+                           {
+                               "path":  "C:\\Users\\Administrator\\.gradle\\caches\\modules-2\\files-2.1\\com.ibm.icu\\icu4j\\58.2\\db9fd4b4c189cf1518db14c67d14a2cfcfbe59f6\\icu4j-58.2.jar",
+                               "sha256":  "953e1e83b2be7c3ea2f88da86c13614f47e9e71d3578c8521d7f187756b63962",
+                               "bytes":  11667818
+                           }
+                       ],
+    "map":  "E:\\deepseek-harness\\WAR3\\_maps\\All-Units.w3x",
+    "java":  "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.13.9-hotspot\\bin\\java.exe",
+    "ticks":  400,
+    "properties":  [
+                       "warsmash.diag.startup=true"
+                   ],
+    "classpathCount":  41,
+    "startedAt":  "2026-12-02T19:52:26.1681544+08:00"
+}
