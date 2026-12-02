@@ -8,11 +8,11 @@ import com.badlogic.gdx.*;
 import com.etheller.warsmash.WarsmashGdxMenuScreen;
 
 /** App-native map browser; lists only deployed files and never implies compatibility. */
-final class MapPicker {
+public final class MapPicker {
  private final Activity activity;
  private final File game;
- MapPicker(Activity activity,File game){this.activity=activity;this.game=game;}
- void show(){
+ public MapPicker(Activity activity,File game){this.activity=activity;this.game=game;}
+ public void show(){
   if(!isMenu()){Toast.makeText(activity,"请先退出当前对局，再选择地图",Toast.LENGTH_LONG).show();return;}
   ArrayList<String> paths=new ArrayList<>();collect(new File(game,"Maps"),paths);Collections.sort(paths,String.CASE_INSENSITIVE_ORDER);
   if(paths.isEmpty()){new AlertDialog.Builder(activity).setTitle("暂无地图").setMessage("请使用部署脚本的 -Maps melee、all 或列表文件导入地图。仅显示已部署文件，未测试地图不保证兼容。").setPositiveButton("确定",null).show();return;}

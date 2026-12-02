@@ -12,19 +12,20 @@ import com.etheller.warsmash.units.*;
 import com.etheller.warsmash.util.*;
 import com.etheller.warsmash.viewer5.*;
 import com.etheller.warsmash.viewer5.gl.*;
+import com.war3.mobile.controls.ControlOverlayManager;
 
 public class AndroidLauncher extends AndroidApplication {
- private RtsControls controls;
- @Override public boolean dispatchTouchEvent(android.view.MotionEvent event){
-  if(controls!=null&&controls.intercept(event))return true;
-  return super.dispatchTouchEvent(event);
- }
+ private ControlOverlayManager controls;
  @Override public void onCreate(Bundle state){
   super.onCreate(state);
   try {
    File root=getFilesDir();if(root==null)throw new IOException("App data storage unavailable");
-   File game=new File(root,"War3");game.mkdirs();
-   for(String name:new String[]{"war3.mpq","War3x.mpq","War3xLocal.mpq","war3patch.mpq"}) if(!new File(game,name).isFile())throw new IOException("缺少游戏素材: "+new File(game,name));
+   if(!GameStorage.ready(GameStorage.preferredGameDir(this))){
+    android.content.Intent launcher=new android.content.Intent(this,LauncherActivity.class);
+    launcher.putExtra(LauncherActivity.EXTRA_STAY_IN_LAUNCHER,true);
+    startActivity(launcher);finish();return;
+   }
+   File game=GameStorage.resolve(this);
    File resources=new File(root,"engine");resources.mkdirs();copyAssets("",resources);
    StringBuilder ini=new StringBuilder("[DataSources]\nCount=6\n");int i=0;
    for(String name:new String[]{"war3.mpq","War3x.mpq","War3xLocal.mpq","war3patch.mpq"})ini.append(String.format(java.util.Locale.ROOT,"Type%02d=MPQ\nPath%02d=\"%s\"\n",i,i++,new File(game,name).getAbsolutePath()));
@@ -72,10 +73,17 @@ public class AndroidLauncher extends AndroidApplication {
     String map=getIntent().getStringExtra("map");
     if(map!=null&&!map.isEmpty()){menu.startMap(map);android.util.Log.i("War3Native","MAP_REQUESTED "+map);}
    }},options);
+   installNativeTextInput();
    getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
-   controls=new RtsControls(this,((AndroidGraphics)getGraphics()).getView());controls.attach();
+   controls=new ControlOverlayManager(this,((AndroidGraphics)getGraphics()).getView(),game);
+   controls.attach();
   }catch(Exception e){android.util.Log.e("War3Native","Startup failed",e);initialize(new ApplicationAdapter(){},new AndroidApplicationConfiguration());TextView error=new TextView(this);error.setText("原生引擎初始化失败\n"+e.toString()+"\n请部署 MPQ 到应用 War3 目录后重新启动。");error.setTextColor(0xffffffff);error.setPadding(32,32,32,32);setContentView(error);}
  }
+ @Override protected void onActivityResult(int requestCode,int resultCode,android.content.Intent data){
+  if(controls!=null)controls.onActivityResult(requestCode,resultCode,data);
+  super.onActivityResult(requestCode,resultCode,data);
+ }
+ @Override public void onDestroy(){if(controls!=null)controls.detach();super.onDestroy();}
  private void copyAssets(String path,File dest)throws IOException {
   String[] names=getAssets().list(path);if(names!=null&&names.length>0){dest.mkdirs();for(String name:names)copyAssets(path.isEmpty()?name:path+"/"+name,new File(dest,name));}
   else {if(dest.isFile())return;dest.getParentFile().mkdirs();try(InputStream in=getAssets().open(path);OutputStream out=new FileOutputStream(dest)){byte[] b=new byte[16384];int n;while((n=in.read(b))!=-1)out.write(b,0,n);}}
@@ -90,7 +98,27 @@ public class AndroidLauncher extends AndroidApplication {
   Extensions.dynamicShadowExtension=new DynamicShadowExtension(){public void glFramebufferTexture(int t,int a,int texture,int level){Gdx.gl30.glFramebufferTexture2D(t,a,GL20.GL_TEXTURE_2D,texture,level);}public void glDrawBuffer(int mode){java.nio.IntBuffer b=java.nio.ByteBuffer.allocateDirect(4).order(java.nio.ByteOrder.nativeOrder()).asIntBuffer();b.put(mode).flip();Gdx.gl30.glDrawBuffers(1,b);}};
   Extensions.audio=new AudioExtension(){public AudioContext createContext(boolean world){return new AudioContext(AudioContext.Listener.DO_NOTHING,new AudioDestination(){});}public float getDuration(Sound sound){return 1f;}public long play(Sound sound,float volume,float pitch,float x,float y,float z,boolean spatial,float max,float ref,boolean looping){
    final com.etheller.warsmash.util.GameSettings settings=com.etheller.warsmash.util.GameSettings.get();
-   final float effective=settings.enableSound?volume*settings.sfxVolume:0f;
+   final float effective=volume;
    return looping?sound.loop(effective,pitch,0):sound.play(effective,pitch,0);}};
+ }
+
+ /** Native single-line text prompt used by the save-game panel (Chinese IME friendly). */
+ private void installNativeTextInput(){
+  NativeTextInput.install(new NativeTextInput.Provider(){
+   @Override public void prompt(final String title,final String message,final String initialText,final java.util.function.Consumer<String> onText){
+    runOnUiThread(new Runnable(){@Override public void run(){
+     final android.widget.EditText input=new android.widget.EditText(AndroidLauncher.this);
+     input.setSingleLine(true);
+     input.setInputType(android.text.InputType.TYPE_CLASS_TEXT);
+     input.setText(initialText==null?"":initialText);
+     input.setSelection(input.getText().length());
+     new android.app.AlertDialog.Builder(AndroidLauncher.this).setTitle(title).setMessage(message).setView(input)
+      .setPositiveButton("确定",new android.content.DialogInterface.OnClickListener(){@Override public void onClick(android.content.DialogInterface dialog,int which){
+       final String value=input.getText().toString().trim();
+       if(!value.isEmpty())Gdx.app.postRunnable(new Runnable(){@Override public void run(){onText.accept(value);}});
+      }}).setNegativeButton("取消",null).show();
+    }});
+   }
+  });
  }
 }

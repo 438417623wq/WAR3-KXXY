@@ -1,4 +1,27 @@
-# 安卓原生开发版 0.2.3-dev：交付与真机验证
+# 安卓原生开发版交付记录：R3 / 0.3.0-dev 进行中
+
+2026-12-02 第二批：源码已冻结，`dist/war3-native-0.3.0-dev.apk`（19,144,644 B / SHA-256 `ef172a2dee60253e8180b66bc106771336b5e4358bcc15d4910c02563b2f4e4e`）
+与 `android-debug.apk`、真机 2d77a485 已装 base.apk **三处哈希一致**。该二进制上已完成：53 图 300 tick 回归 53/53、
+桌面与真机各一次 ≥6000 tick 非全黑、真机 5 图 300 tick、真机存档新档→冷启动→主菜单装载（含 `teamColor` 字段）、
+10 轮进出图、桌面 RenderDoc 抓帧（单帧 .rdc）。
+
+仍未通过：真机 RenderDoc 与同机位误差、任务闪烁复原/分页/失败态/F10 互斥、四项设置开关、
+真机 6 章从菜单点入、旧档与损坏档兼容、十轮内存增长（本版 271→455 MB，旧版 ~184 MB）。
+
+- 本轮全部观测与判据：`diagnostics/r3/RESULTS-20261202-02.md`。
+- 二进制与回归身份：`diagnostics/r3/F/artifact-20261202-02.json`。
+- 任务/存档范围与限制：`diagnostics/r3/D/PROGRESS-20261202-01.md`。
+- 渲染调查：`diagnostics/r3/B/INVESTIGATION-20261202-01.md`。
+- 诊断开关与复现：`diagnostics/DIAG_SWITCHES.md`。
+- 统一二进制 53 图批测：`diagnostics/r3/F/campaign-53-20261202-02/summary.json`（completed 53 / passed 53）。
+
+跨进程读档已恢复世界光照与队伍色；`JASS 运行句柄`（本轮实测 813 个未恢复，含 rect 310 / trigger 218 / sound 100）
+与脚本线程、计时器仍未恢复，UI 与日志均明确提示，不能称完整存档兼容。
+最终 APK 身份以 `artifact-20261202-02.json` 为准，旧 build-28 中间版已移入 `dist/superseded/`，未删除。
+
+---
+
+# 历史：安卓原生开发版 0.2.3-dev：交付与真机验证
 
 日期：2026-12-01。工程基于 Warsmash（Warcraft III 开源重实现），以 Android Java/ARM64 + LibGDX GLES3 运行，不执行 War3.exe，不依赖 Wine、Box64 或 Winlator。
 
