@@ -51,7 +51,7 @@ tasks.register('validateShaders') {
         def toolPath = System.getenv('GLSLANG_VALIDATOR')
         def tool = toolPath ? file(toolPath) : rootProject.file('.tools/glslang-16.6.0/bin/glslang.exe')
         if (!tool.isFile()) throw new GradleException('Install pinned validator with tests/install-glslang.ps1 or set GLSLANG_VALIDATOR')
-        def dir = rootProject.file('diagnostics/shader-inventory')
+        def dir = rootProject.file(project.findProperty('shaderEvidenceDir') ?: 'diagnostics/shader-inventory')
         def logs = new File(dir, 'logs'); logs.mkdirs()
         def rows = new File(dir, 'manifest.tsv').readLines('UTF-8').drop(1)
         def failures = []
@@ -72,7 +72,7 @@ tasks.register('exportShaders', JavaExec) {
     dependsOn classes
     classpath = sourceSets.main.runtimeClasspath
     mainClass = 'com.etheller.warsmash.desktop.ShaderInventory'
-    args rootProject.file('diagnostics/shader-inventory').absolutePath
+    args rootProject.file(project.findProperty('shaderEvidenceDir') ?: 'diagnostics/shader-inventory').absolutePath
 }
 
 tasks.register('textureReference', JavaExec) {

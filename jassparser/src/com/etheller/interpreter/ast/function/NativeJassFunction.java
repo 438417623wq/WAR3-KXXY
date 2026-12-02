@@ -63,6 +63,9 @@ public class NativeJassFunction {
 						null);
 			}
 		}
+		if (com.etheller.interpreter.ast.debug.JassDiagnostics.ENABLED) {
+			com.etheller.interpreter.ast.debug.JassDiagnostics.nativeCall(this.name, arguments, globalScope, triggerScope);
+		}
 		if (!checkNativeExists()) {
 			return this.returnType.getNullValue();
 		}

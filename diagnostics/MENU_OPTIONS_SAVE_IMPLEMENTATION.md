@@ -1,5 +1,9 @@
 # 菜单 / 选项 / 任务(F9) / 存档 实施方案执行记录
 
+> 2026-12-02 R3 更新：任务模型/21 native/F9、WSM1 容器、世界与 JASS 标量/数组快照、主菜单/局内存读面板、Android 命名键盘与设置播放/相机/触控接线已实现。桌面与 Android 多轮构建通过。真机局内 SAVE_OK/LOAD_OK 与中文 F9 已有截图；跨进程读档的光照缺口正在修正复测。部分运行句柄、活动线程和计时器尚未恢复，剧情续接可能不完整。
+>
+> 最新证据：`r3/D/PROGRESS-20261202-01.md`、`r3/F/DEVICE-20261202-01.md`、`r3/E/IMPLEMENTATION-20261202-01.md`。下文为原 0.2.3–0.2.6 的历史阶段记录，其“未开始”描述不代表 R3 当前代码状态，也不能用历史通过结果冒充 R3 验收。
+
 > 基线：`0.2.3-dev`（versionCode 5，战役 53/53 桌面通过）
 > 本文只记录**已跑通并留下证据**的部分；未做的项在第五节明确列出，不写"已支持"。
 
@@ -206,3 +210,43 @@ logcat：`FATAL` / `Exception in thread` 命中 **0**。
 `probe.ini` 的 4 个 MPQ 里，`war3patch.mpq` 的 `(listfile)` 用仓库自带的纯 Java MPQ 解析器会稳定抛 `DecompressionException: sector explode exception`（`PKExploder: distance pointing before output`），该异常发生在 `MenuUI` 构造 → `MapListContainer` → `CompoundDataSource.getMergedListfile`，导致**桌面主菜单整条链路无法启动**。隔离测试（`diagnostics/campaign-crash/desktop-run/ListProbe.java`）结果：war3 / War3x / War3xLocal 的 listfile 可读（10682 / 5841 / 1133 行），war3patch 必失败。
 
 Android 侧不受影响，因为 `AndroidLauncher` 强制 `warsmash.mpq.backend=storm`（StormLib 读 listfile 正常）。桌面改用 storm 后端时，同一位置会挂起（`war3mpq.dll` 加载成功、`getListfile` 不返回），尚未定位。**在修好之前，桌面无法作为主菜单/选项的验证环境，相关结论以真机为准。**
+
+## 七、阶段 3 状态补记（2026-12-02 第二批）
+
+本节的"通过"均以定版二进制 `ef172a2d…`（`r3/F/artifact-20261202-02.json`）为准，
+证据目录见每条末尾；判定标准与未取证原因详见 `r3/RESULTS-20261202-02.md`。
+
+### 7.1 任务（C）
+
+| 项 | 状态 | 证据 |
+|---|---|---|
+| F9 打开、4 条任务 | 通过 | `r3/C/ne1-quest-completed-20261202-06`（`QUEST_DIALOG_OPENED tick=2600 quests=4`） |
+| 完成态灰化（`[x]` + 灰色标题） | 通过 | 同上，配合 `QuestSetCompleted(true)` |
+| 未完成对照（`[ ]`） | 通过 | `r3/C/ne1-quest-baseline-20261202-07` |
+| F9 再按关闭 / ESC 关闭 | 通过 | `r3/C/ne1-quest-f9close-20261202-11`、`-esckey-20261202-12`（均 `keySent=true` 且快照随后到达） |
+| 面板期间暂停 | 通过 | `r3/C/ne1-quest-f10mutex-20261202-08`：2600 打开后 2620 在 480 s 内不可达 |
+| 闪烁 5 s 复原 | 部分 | native 调用 3 次可查；像素级振荡未取到（触发落在过场遮罩期，HUD 不绘制） |
+| 分页 | 未取证 | `PAGE_SIZE=3`，NE1 为 2 主 + 2 可选，无第二页可翻 |
+| 失败态 | 未取证 | 已抽取的 4 份 JASS 中 `QuestSetFailed` 为 0 次调用 |
+| F10 互斥 | 未取证 | 因暂停导致 `openEscMenuAtTick` 不可达，未产出对照截图；代码路径存在不等于观测 |
+
+### 7.2 存档（D）— 真机跨进程队伍色闭环
+
+- 新档：`SAVE_OK bytes=49744 units=272 items=40 quests=4 globals=1813`。
+- 字段核对：`units[].teamColor` 存在且分布 `{12:171, 3:83, 15:6, 1:6, 9:6}`；header `engineVersion=0.3.0-dev`、
+  `formatVersion=1`、`mapSha256` 与素材一致。
+- 跨进程：`force-stop` → 主菜单 → 单人 → 装载存档 → `RESTORE_COMPARE_OK` + `LOAD_OK`，
+  读档后截图地形/树木/迷雾/蓝色队伍色齐全。
+- `JASS_GLOBALS_RESTORED entries=1813 arrays=19 unsupportedHandles=813`，
+  类型分布 `rect=310, trigger=218, sound=100, camerasetup=56, group=42, location=39, force=18,
+  removed:unit=10, timer=9, filterfunc=7, fogmodifier=4`，`timersAndSleepingThreadsCleared=true`。
+- 未做：旧档（无 `teamColor`）默认值、损坏档提示、主菜单无档空态复测。
+
+### 7.3 设置（E）
+
+- `showTouchToolbar` 通过：主菜单选项→游戏性取消勾选 → `shared_prefs` 写 `false` → 强杀重启进图
+  悬浮圆钮全部消失、HUD 仍在；勾回后回到 `true`。证据 `r3/E/touch-toolbar-20261202-01/`。
+- 其余四项（单位语音、环境音、滚动倍率、热键模式）未取证。
+- **新缺陷**：局内 F10→选项→游戏性页在 2400×1080 上文字重叠、`确定/取消` 与内容行相压，
+  且"显示触控工具栏"被裁出可视区（`step9-ingame-gameplay.png`）；主菜单同名页面正常。
+  同一设置在两个入口的可达性不一致。

@@ -2,7 +2,9 @@ package com.etheller.warsmash.viewer5.handlers.w3x.ui;
 
 import com.badlogic.gdx.audio.Music;
 
-public interface MusicPlayer {
+public interface MusicPlayer extends com.badlogic.gdx.utils.Disposable {
+	@Override
+	default void dispose() { stopMusic(); }
 	public void update();
 
 	public void setMusicPosition(int positionMSecs);

@@ -266,7 +266,7 @@ public class OptionsPanelController {
 		if (!missing.isEmpty()) {
 			// Reported rather than silently ignored: a renamed/missing frame means a widget the
 			// schema expects to suppress may still be on screen.
-			com.badlogic.gdx.Gdx.app.log("War3Diag", "OPTIONS_HIDDEN_NOT_FOUND " + missing);
+			com.badlogic.gdx.Gdx.app.log("War3UI", "OPTIONS_HIDDEN_NOT_FOUND " + missing);
 		}
 		fillStaticValueLabels();
 
@@ -471,6 +471,24 @@ public class OptionsPanelController {
 		}
 	}
 
+	private CheckBoxFrame gridHotkeysCheckBox;
+	private CheckBoxFrame touchToolbarCheckBox;
+
+	private CheckBoxFrame addGameplayCheckBox(final UIFrame anchor, final String labelText, final float offsetY) {
+		final CheckBoxFrame checkbox = (CheckBoxFrame) this.rootFrame.createFrameScoped("EscMenuCheckBoxTemplate", this.gameplayPanel);
+		((AbstractUIFrame) this.gameplayPanel).add(checkbox);
+		checkbox.addSetPoint(new com.etheller.warsmash.parsers.fdf.frames.SetPoint(
+				com.etheller.warsmash.parsers.fdf.datamodel.FramePoint.TOPLEFT, anchor,
+				com.etheller.warsmash.parsers.fdf.datamodel.FramePoint.BOTTOMLEFT, 0, GameUI.convertY(this.uiViewport, offsetY)));
+		final StringFrame label = (StringFrame) this.rootFrame.createFrameScoped("EscMenuInfoTextTemplate", this.gameplayPanel);
+		((AbstractUIFrame) this.gameplayPanel).add(label);
+		label.addSetPoint(new com.etheller.warsmash.parsers.fdf.frames.SetPoint(
+				com.etheller.warsmash.parsers.fdf.datamodel.FramePoint.LEFT, checkbox,
+				com.etheller.warsmash.parsers.fdf.datamodel.FramePoint.RIGHT, GameUI.convertX(this.uiViewport, 0.01f), 0));
+		this.rootFrame.setText(label, labelText);
+		return checkbox;
+	}
+
 	private void bindGameplayPage() {
 		this.mouseScrollSlider = (ScrollBarFrame) find(this.schema.mouseScrollSliderName);
 		this.keyScrollSlider = (ScrollBarFrame) find(this.schema.keyScrollSliderName);
@@ -502,6 +520,19 @@ public class OptionsPanelController {
 								.isChecked();
 					}
 				}
+			});
+		}
+
+		final UIFrame extraAnchor = this.healthBarsCheckBox != null ? this.healthBarsCheckBox
+				: this.keyScrollSlider != null ? this.keyScrollSlider : this.gameplayPanel;
+		this.gridHotkeysCheckBox = addGameplayCheckBox(extraAnchor, "格状热键（QWER / ASDF / ZXCV）", -0.015f);
+		this.gridHotkeysCheckBox.setOnClick(() -> {
+			if (!this.syncing) GameSettings.get().hotkeyMode = this.gridHotkeysCheckBox.isChecked() ? 1 : 0;
+		});
+		if (com.badlogic.gdx.Gdx.app.getType() == com.badlogic.gdx.Application.ApplicationType.Android) {
+			this.touchToolbarCheckBox = addGameplayCheckBox(this.gridHotkeysCheckBox, "显示触控工具栏", -0.012f);
+			this.touchToolbarCheckBox.setOnClick(() -> {
+				if (!this.syncing) GameSettings.get().showTouchToolbar = this.touchToolbarCheckBox.isChecked();
 			});
 		}
 
@@ -686,6 +717,8 @@ public class OptionsPanelController {
 				this.musicVolumeSlider.setValue(this.rootFrame, this.uiViewport,
 						Math.round(settings.musicVolume * 100f));
 			}
+			if (this.gridHotkeysCheckBox != null) this.gridHotkeysCheckBox.setChecked(settings.hotkeyMode == 1);
+			if (this.touchToolbarCheckBox != null) this.touchToolbarCheckBox.setChecked(settings.showTouchToolbar);
 			final int scrollPercent = Math.round(((settings.cameraScrollSpeed - 0.25f) / 2.25f) * 100f);
 			if (this.mouseScrollSlider != null) {
 				this.mouseScrollSlider.setValue(this.rootFrame, this.uiViewport, scrollPercent);

@@ -55,6 +55,8 @@ import com.etheller.warsmash.parsers.w3x.War3Map;
 import com.etheller.warsmash.parsers.w3x.objectdata.Warcraft3MapObjectData;
 import com.etheller.warsmash.parsers.w3x.w3i.War3MapW3i;
 import com.etheller.warsmash.parsers.w3x.w3i.War3MapW3iFlags;
+import com.etheller.warsmash.save.SaveGameManager;
+import com.etheller.warsmash.save.SaveSnapshot;
 import com.etheller.warsmash.units.DataTable;
 import com.etheller.warsmash.units.Element;
 import com.etheller.warsmash.units.custom.WTS;
@@ -1054,6 +1056,7 @@ public class MenuUI {
 		this.profileButton = (GlueButtonFrame) this.rootFrame.getFrameByName("ProfileButton", 0);
 		this.campaignButton = (GlueTextButtonFrame) this.rootFrame.getFrameByName("CampaignButton", 0);
 		this.loadSavedButton = (GlueTextButtonFrame) this.rootFrame.getFrameByName("LoadSavedButton", 0);
+		this.loadSavedButton.setOnClick(this::openLoadSavedDialog);
 		this.viewReplayButton = (GlueTextButtonFrame) this.rootFrame.getFrameByName("ViewReplayButton", 0);
 		this.customCampaignButton = (GlueTextButtonFrame) this.rootFrame.getFrameByName("CustomCampaignButton", 0);
 		this.skirmishButton = (GlueTextButtonFrame) this.rootFrame.getFrameByName("SkirmishButton", 0);
@@ -1231,6 +1234,7 @@ public class MenuUI {
 						}
 					}
 					MenuUI.this.beginGameInformation.localPlayerIndex = localPlayerIndex;
+					MenuUI.this.lastGameMode = "skirmish";
 					MenuUI.this.menuState = MenuState.GOING_TO_MAP;
 				}
 
@@ -1373,6 +1377,7 @@ public class MenuUI {
 								MenuUI.this.beginGameInformation.gameMapLookup = new CurrentNetGameMapLookupPath(
 										mission.getMapFilename());
 								MenuUI.this.beginGameInformation.localPlayerIndex = localPlayerIndex;
+								MenuUI.this.lastGameMode = "campaign";
 							}
 						});
 					}
@@ -1669,6 +1674,9 @@ public class MenuUI {
 	}
 
 	private void internalStartMap(final String mapFilename, final int localPlayerIndex) {
+		// Every entry point (skirmish, campaign, -loadfile, load-game) funnels through here, so this is the
+		// one place that can reliably answer "which map is the in-game save/restart UI looking at?".
+		this.lastLoadedMapPath = mapFilename;
 		this.loadingFrame.setVisible(true);
 		this.loadingBar.setVisible(true);
 		this.loadingCustomPanel.setVisible(true);
@@ -1745,6 +1753,17 @@ public class MenuUI {
 	}
 
 	public void startMap(final String mapFilename) {
+		startMap(mapFilename, null);
+	}
+
+	/**
+	 * Starts a map, optionally re-applying a saved lobby configuration. Used by the load-game path so a save
+	 * taken in a skirmish keeps the same races, teams, colours and local slot instead of the map defaults.
+	 */
+	public void startMap(final String mapFilename, final SaveSnapshot.MapConfigState savedConfig) {
+		this.singlePlayerMenu.setVisible(false);
+		if(this.saveLoadDialog!=null)this.saveLoadDialog.hide();
+		if(this.loadSavedGameScreen!=null)this.loadSavedGameScreen.hide();
 		this.lastLoadedMapPath = mapFilename;
 		this.mainMenuFrame.setVisible(false);
 
@@ -1770,20 +1789,75 @@ public class MenuUI {
 		MenuUI.this.beginGameInformation = new BeginGameInformation();
 		MenuUI.this.beginGameInformation.gameMapLookup = new CurrentNetGameMapLookupPath(mapFilename);
 		int localPlayerIndex = -1;
-		for (int i = 0; i < WarsmashConstants.MAX_PLAYERS; i++) {
-			final CBasePlayer player = this.currentMapConfig.getPlayer(i);
-			if (player.getController() == CMapControl.USER) {
-				player.setSlotState(CPlayerSlotState.PLAYING);
+		if ((savedConfig != null) && savedConfig.valid) {
+			applySavedMapConfig(savedConfig);
+			localPlayerIndex = savedConfig.localPlayerIndex;
+			this.lastGameMode = savedConfig.gameMode;
+		}
+		else {
+			for (int i = 0; i < WarsmashConstants.MAX_PLAYERS; i++) {
+				final CBasePlayer player = this.currentMapConfig.getPlayer(i);
+				if (player.getController() == CMapControl.USER) {
+					player.setSlotState(CPlayerSlotState.PLAYING);
 //					player.setName(MenuUI.this.profileManager.getCurrentProfile());
 //					break;
-				if (localPlayerIndex == -1) {
-					localPlayerIndex = i;
+					if (localPlayerIndex == -1) {
+						localPlayerIndex = i;
+					}
 				}
 			}
+		}
+		if (localPlayerIndex < 0) {
+			localPlayerIndex = 0;
 		}
 		MenuUI.this.beginGameInformation.localPlayerIndex = localPlayerIndex;
 //		this.beginGameInformation.loadingStarted = true;
 		MenuUI.this.menuState = MenuState.GOING_TO_MAP;
+	}
+
+	/** Re-applies a snapshot's lobby setup onto the freshly parsed map configuration. */
+	private void applySavedMapConfig(final SaveSnapshot.MapConfigState saved) {
+		if (this.currentMapConfig == null) {
+			return;
+		}
+		final CMapControl[] controls = CMapControl.values();
+		final CPlayerSlotState[] slots = CPlayerSlotState.values();
+		final AIDifficulty[] difficulties = AIDifficulty.values();
+		for (int i = 0; i < WarsmashConstants.MAX_PLAYERS; i++) {
+			final CBasePlayer player = this.currentMapConfig.getPlayer(i);
+			if (player == null) {
+				continue;
+			}
+			if ((saved.controller != null) && (i < saved.controller.length)
+					&& (saved.controller[i] >= 0) && (saved.controller[i] < controls.length)) {
+				player.setController(controls[saved.controller[i]]);
+			}
+			if ((saved.slotState != null) && (i < saved.slotState.length)
+					&& (saved.slotState[i] >= 0) && (saved.slotState[i] < slots.length)) {
+				player.setSlotState(slots[saved.slotState[i]]);
+			}
+			if ((saved.color != null) && (i < saved.color.length)) {
+				player.setColor(saved.color[i]);
+			}
+			if ((saved.teamSlot != null) && (i < saved.teamSlot.length)) {
+				player.setTeam(saved.teamSlot[i]);
+			}
+			if ((saved.playerName != null) && (i < saved.playerName.length)
+					&& (saved.playerName[i] != null)) {
+				player.setName(saved.playerName[i]);
+			}
+			if ((saved.aiDifficulty != null) && (i < saved.aiDifficulty.length) && (saved.aiDifficulty[i] >= 0)
+					&& (saved.aiDifficulty[i] < difficulties.length)) {
+				player.setAIDifficulty(difficulties[saved.aiDifficulty[i]]);
+			}
+			if ((saved.racePref != null) && (i < saved.racePref.length) && (saved.racePref[i] > 0)) {
+				final CRacePreference preference = WarsmashConstants.RACE_MANAGER
+						.getRacePreferenceById(saved.racePref[i]);
+				if (preference != null) {
+					player.setRacePref(preference);
+				}
+			}
+		}
 	}
 
 	/**
@@ -1823,7 +1897,7 @@ public class MenuUI {
 	protected void setSinglePlayerButtonsEnabled(final boolean b) {
 		this.profileButton.setEnabled(b);
 		this.campaignButton.setEnabled(b);
-		this.loadSavedButton.setEnabled(b && ENABLE_NOT_YET_IMPLEMENTED_BUTTONS);
+		this.loadSavedButton.setEnabled(b);
 		this.viewReplayButton.setEnabled(b && ENABLE_NOT_YET_IMPLEMENTED_BUTTONS);
 		if (this.customCampaignButton != null) {
 			this.customCampaignButton.setEnabled(b && ENABLE_NOT_YET_IMPLEMENTED_BUTTONS);
@@ -1848,6 +1922,9 @@ public class MenuUI {
 	private void setMainMenuVisible(final boolean visible) {
 		this.mainMenuFrame.setVisible(visible);
 		this.warcraftIIILogo.setVisible(visible);
+		if (visible && !this.diagLoadScreenOpened && Boolean.getBoolean("warsmash.diag.openLoadSavedScreen")) {
+			diagOpenLoadSavedScreen();
+		}
 		if (visible && !this.diagOptionsOpened && Boolean.getBoolean("warsmash.diag.openMainMenuOptions")) {
 			this.diagOptionsOpened = true;
 			// Delay past the menu setup sequence, which toggles visibility more than once.
@@ -1866,7 +1943,7 @@ public class MenuUI {
 										com.badlogic.gdx.Gdx.graphics.getBackBufferHeight());
 						try {
 							com.badlogic.gdx.graphics.PixmapIO.writePNG(
-									com.badlogic.gdx.Gdx.files.local("diag/maps/menu-options.png"), image);
+									com.badlogic.gdx.Gdx.files.local("diag/maps/menu-options.png"), image, -1, true);
 						}
 						finally {
 							image.dispose();
@@ -1883,17 +1960,127 @@ public class MenuUI {
 	}
 
 	private boolean diagOptionsOpened;
+	private boolean diagLoadScreenOpened;
+
+	/** Diagnostic: open the full-screen load catalog, screenshot it and exit. */
+	private void diagOpenLoadSavedScreen() {
+		this.diagLoadScreenOpened = true;
+		Timer.schedule(new Task() {
+			@Override
+			public void run() {
+				MenuUI.this.openLoadSavedDialog();
+			}
+		}, 2f);
+		Timer.schedule(new Task() {
+			@Override
+			public void run() {
+				try {
+					final com.badlogic.gdx.graphics.Pixmap image = com.badlogic.gdx.utils.ScreenUtils
+							.getFrameBufferPixmap(0, 0, Gdx.graphics.getBackBufferWidth(),
+									Gdx.graphics.getBackBufferHeight());
+					try {
+						com.badlogic.gdx.graphics.PixmapIO.writePNG(Gdx.files.local("diag/maps/loadsaved.png"), image, -1, true);
+					}
+					finally {
+						image.dispose();
+					}
+					Gdx.app.log("War3Diag", "LOAD_SAVED_SCREENSHOT_SAVED");
+				}
+				catch (final Exception e) {
+					Gdx.app.error("War3Diag", "Load screen shot failed", e);
+				}
+				Gdx.app.exit();
+			}
+		}, 4f);
+	}
 
 	// ------------------------------------------------------------------
 	// Main-menu options (shared with the in-game F10 menu)
 	// ------------------------------------------------------------------
+
+	public boolean isMenuContrastOverlayVisible() {
+		return this.menuState == MenuState.MAIN_MENU || this.menuState == MenuState.OPTIONS
+				|| this.menuState == MenuState.SINGLE_PLAYER || this.menuState == MenuState.LOAD_SAVED_GAME;
+	}
+
+	private com.etheller.warsmash.save.SaveSnapshot pendingSave;
+	private SaveLoadDialogController saveLoadDialog;
+	private LoadSavedGameScreenController loadSavedGameScreen;
+	private String lastGameMode = "custom";
+	private String lastSaveError;
+
+	public com.etheller.warsmash.save.SaveSnapshot takePendingSave() {
+		final com.etheller.warsmash.save.SaveSnapshot snapshot=this.pendingSave;this.pendingSave=null;return snapshot;
+	}
+
+	/** Which mode the current/last game was started in; written into save headers for the catalog. */
+	public String getLastGameMode() {
+		return this.lastGameMode;
+	}
+
+	/** True only for a real network game; single-player maps still declare several USER slots. */
+	public boolean isMultiplayerSession() {
+		return (this.beginGameInformation != null)
+				&& ((this.beginGameInformation.sessionToken != 0) || (this.beginGameInformation.hostInetAddress != null));
+	}
+
+	public void setLastGameMode(final String gameMode) {
+		this.lastGameMode = gameMode == null ? "custom" : gameMode;
+	}
+
+	public String getLastSaveError() {
+		final String error = this.lastSaveError;
+		this.lastSaveError = null;
+		return error;
+	}
+
+	/** Saves live under Save/&lt;profile&gt; so two profiles never share a catalog. */
+	public SaveGameManager createSaveManager() {
+		return SaveGameManager.forProfile(Gdx.files.local("Save"), this.profileManager.getCurrentProfile());
+	}
+
+	public String getCurrentProfileName() {
+		return this.profileManager.getCurrentProfile();
+	}
+
+	public void loadSavedGame(String name) {
+		try {
+			final com.etheller.warsmash.save.SaveSnapshot snapshot = createSaveManager().load(name);
+			final String hash=com.etheller.warsmash.save.WorldSnapshotCapture.mapHash(this.dataSource,snapshot.header.mapPath);
+			if(!hash.equalsIgnoreCase(snapshot.header.mapSha256))throw new IllegalStateException("地图 SHA-256 与存档不一致");
+			snapshot.mapConfig.gameMode = snapshot.header.gameMode;
+			this.pendingSave=snapshot;
+			if(this.saveLoadDialog!=null)this.saveLoadDialog.hide();
+			if(this.loadSavedGameScreen!=null)this.loadSavedGameScreen.hide();
+			startMap(snapshot.header.mapPath, snapshot.mapConfig);
+		}catch(java.io.IOException failure){throw new IllegalStateException("读取失败："+failure.getMessage(),failure);}
+	}
+
+	private void openLoadSavedDialog() {
+		this.singlePlayerMenu.setVisible(false);
+		setMainMenuVisible(false);
+		this.menuState = MenuState.LOAD_SAVED_GAME;
+		if (this.loadSavedGameScreen == null) {
+			this.loadSavedGameScreen = new LoadSavedGameScreenController(this.rootFrame, this.uiViewport,
+					this.profileManager.getCurrentProfile(), this::loadSavedGame, this::closeLoadSavedScreen);
+		}
+		this.loadSavedGameScreen.show();
+	}
+
+	private void closeLoadSavedScreen() {
+		if (this.loadSavedGameScreen != null) {
+			this.loadSavedGameScreen.hide();
+		}
+		this.singlePlayerMenu.setVisible(true);
+		this.menuState = MenuState.SINGLE_PLAYER;
+	}
 
 	private OptionsPanelController optionsPanelController;
 	private boolean mainMenuVisibleBeforeOptions;
 
 	/** Opens the Sound/Video/Gameplay options panel from the main menu. */
 	public void openOptionsPanel() {
-		com.badlogic.gdx.Gdx.app.log("War3Diag", "MAIN_OPTIONS_OPEN_REQUESTED");
+		if (com.etheller.warsmash.util.StartupDiagnostics.ENABLED) com.badlogic.gdx.Gdx.app.log("War3Diag", "MAIN_OPTIONS_OPEN_REQUESTED");
 		if (this.optionsPanelController == null) {
 			// The main menu uses the Glue layout (UI\FrameDef\Glue\OptionsMenu.fdf): the tab
 			// buttons sit inside the right-hand panel and OK/Cancel in their own bottom-right
@@ -1911,7 +2098,7 @@ public class MenuUI {
 		this.menuState = MenuState.OPTIONS;
 		setMainMenuVisible(false);
 		this.optionsPanelController.onShow();
-		com.badlogic.gdx.Gdx.app.log("War3Diag", "MAIN_OPTIONS_OPENED state=" + this.menuState);
+		if (com.etheller.warsmash.util.StartupDiagnostics.ENABLED) com.badlogic.gdx.Gdx.app.log("War3Diag", "MAIN_OPTIONS_OPENED state=" + this.menuState);
 	}
 
 
@@ -2352,6 +2539,14 @@ public class MenuUI {
 	}
 
 	public boolean touchDown(final int screenX, final int screenY, final float worldScreenY, final int button) {
+		if((this.loadSavedGameScreen!=null)&&this.loadSavedGameScreen.isVisible()) {
+			screenCoordsVector.set(screenX,screenY);this.uiViewport.unproject(screenCoordsVector);
+			this.loadSavedGameScreen.touchDown(screenCoordsVector.x,screenCoordsVector.y,button);return true;
+		}
+		if(this.saveLoadDialog!=null&&this.saveLoadDialog.isVisible()) {
+			screenCoordsVector.set(screenX,screenY);this.uiViewport.unproject(screenCoordsVector);
+			this.saveLoadDialog.touchDown(screenCoordsVector.x,screenCoordsVector.y,button);return true;
+		}
 		screenCoordsVector.set(screenX, screenY);
 		this.uiViewport.unproject(screenCoordsVector);
 		final UIFrame clickedUIFrame = this.rootFrame.touchDown(screenCoordsVector.x, screenCoordsVector.y, button);
@@ -2396,6 +2591,14 @@ public class MenuUI {
 	}
 
 	public boolean touchUp(final int screenX, final int screenY, final float worldScreenY, final int button) {
+		if((this.loadSavedGameScreen!=null)&&this.loadSavedGameScreen.isVisible()) {
+			screenCoordsVector.set(screenX,screenY);this.uiViewport.unproject(screenCoordsVector);
+			this.loadSavedGameScreen.touchUp(screenCoordsVector.x,screenCoordsVector.y,button);return true;
+		}
+		if(this.saveLoadDialog!=null&&this.saveLoadDialog.isVisible()) {
+			screenCoordsVector.set(screenX,screenY);this.uiViewport.unproject(screenCoordsVector);
+			this.saveLoadDialog.touchUp(screenCoordsVector.x,screenCoordsVector.y,button);return true;
+		}
 		screenCoordsVector.set(screenX, screenY);
 		this.uiViewport.unproject(screenCoordsVector);
 		final UIFrame clickedUIFrame = this.rootFrame.touchUp(screenCoordsVector.x, screenCoordsVector.y, button);
@@ -2571,6 +2774,8 @@ public class MenuUI {
 		CAMPAIGN,
 		GOING_TO_SINGLE_PLAYER_PROFILE,
 		SINGLE_PLAYER_PROFILE,
+		/** Full-screen LoadSavedGameScreen is up over the single-player menu. */
+		LOAD_SAVED_GAME,
 		GOING_TO_LOADING_SCREEN,
 		QUITTING,
 		RESTARTING,
@@ -2593,6 +2798,8 @@ public class MenuUI {
 	}
 
 	public boolean keyDown(final int keycode) {
+		if((this.loadSavedGameScreen!=null)&&this.loadSavedGameScreen.isVisible())return this.loadSavedGameScreen.keyDown(keycode);
+		if(this.saveLoadDialog!=null&&this.saveLoadDialog.isVisible())return this.saveLoadDialog.keyDown(keycode);
 		if (this.focusUIFrame != null) {
 			this.focusUIFrame.keyDown(keycode);
 		}

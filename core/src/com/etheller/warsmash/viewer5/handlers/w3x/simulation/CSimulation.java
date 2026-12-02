@@ -136,6 +136,26 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 	private final List<Runnable> postUpdateCallbacks = new ArrayList<>();
 	private final List<Runnable> runningPostUpdateCallbacks = new ArrayList<>();
 
+	private final List<com.etheller.warsmash.viewer5.handlers.w3x.simulation.quests.CQuest> quests = new ArrayList<>();
+	private long questRevision;
+	private long questFlashRequest;
+
+	public List<com.etheller.warsmash.viewer5.handlers.w3x.simulation.quests.CQuest> getQuests() {
+		return java.util.Collections.unmodifiableList(this.quests);
+	}
+	public long getQuestRevision() { return this.questRevision; }
+	public long getQuestFlashRequest() { return this.questFlashRequest; }
+	public void questDialogChanged() { this.questRevision++; }
+	public void flashQuestDialogButton() { this.questFlashRequest++; }
+	public com.etheller.warsmash.viewer5.handlers.w3x.simulation.quests.CQuest createQuest() {
+		final com.etheller.warsmash.viewer5.handlers.w3x.simulation.quests.CQuest quest =
+				new com.etheller.warsmash.viewer5.handlers.w3x.simulation.quests.CQuest(this.handleIdAllocator.createId(), this::questDialogChanged);
+		this.quests.add(quest); questDialogChanged(); return quest;
+	}
+	public void destroyQuest(final com.etheller.warsmash.viewer5.handlers.w3x.simulation.quests.CQuest quest) {
+		if (quest != null && this.quests.remove(quest)) quest.destroy();
+	}
+
 	public CSimulation(final War3MapConfig config, final int mapVersion, final DataTable miscData,
 			final ObjectData parsedUnitData, final ObjectData parsedItemData, final ObjectData parsedDestructableData,
 			final ObjectData parsedAbilityData, final ObjectData parsedUpgradeData,
@@ -257,6 +277,40 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 		return this.units;
 	}
 
+	public void clearWorldForStateRestore() {
+		if (!this.globalScope.isStateRestoreInProgress()) throw new IllegalStateException("State restore guard required");
+		finishAddingNewUnits();
+		for (final CUnit unit : new ArrayList<>(this.units)) {
+			final com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.inventory.CAbilityInventory inventory=unit.getInventoryData();
+			if (inventory != null) for (int slot=0;slot<inventory.getItemCapacity();slot++)
+				if (inventory.getItemInSlot(slot)!=null) inventory.dropItem(this,unit,slot,unit.getX(),unit.getY(),false);
+			this.simulationRenderController.removeUnit(unit);
+			unit.onRemove(this);
+		}
+		for (final CDestructable destructable : new ArrayList<>(this.destructables)) {
+			this.simulationRenderController.removeDestructable(destructable);
+			destructable.onRemove(this);
+			this.worldCollision.removeDestructable(destructable);
+		}
+		for (final CItem item : this.items) {
+			item.setHidden(true);this.worldCollision.removeItem(item);
+		}
+		this.units.clear();this.newUnits.clear();this.removedUnits.clear();
+		this.destructables.clear();this.removedDestructables.clear();this.items.clear();
+		this.handleIdToUnit.clear();this.handleIdToDestructable.clear();this.handleIdToItem.clear();this.handleIdToAbility.clear();
+		this.projectiles.clear();this.newProjectiles.clear();this.activeTimers.clear();this.addedTimers.clear();this.removedTimers.clear();
+		this.postUpdateCallbacks.clear();this.runningPostUpdateCallbacks.clear();this.ownedTreeSet.clear();
+		for(final CPlayer player:this.players) player.getHeroes().clear();
+		for(final com.etheller.warsmash.viewer5.handlers.w3x.simulation.quests.CQuest quest:new ArrayList<>(this.quests)) destroyQuest(quest);
+		this.globalScope.clearExecutionForStateRestore();
+	}
+	public void finishWorldStateRestore(final int tick) {
+		if (!this.globalScope.isStateRestoreInProgress() || tick<0) throw new IllegalStateException("Invalid state restore");
+		finishAddingNewUnits();this.gameTurnTick=tick;
+	}
+
+	public List<CItem> getItems() { return java.util.Collections.unmodifiableList(this.items); }
+
 	public List<CDestructable> getDestructables() {
 		return this.destructables;
 	}
@@ -363,6 +417,25 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 		return newUnit;
 	}
 
+	/**
+	 * Creates a unit for a saved-game restore. Unlike {@link #createUnitSimple} this never nudges the unit off
+	 * its saved coordinates, never plays the birth animation and never touches the player's food or tech tree:
+	 * all of that is restored verbatim from the snapshot afterwards.
+	 */
+	public CUnit createUnitForRestore(final War3ID typeId, final int playerIndex, final float x, final float y,
+			final float facing) {
+		final CUnit createdUnit = this.simulationRenderController.createUnit(this, typeId, playerIndex, x, y, facing);
+		if (createdUnit != null) {
+			setupCreatedUnit(createdUnit);
+			if (createdUnit.getCollisionRectangle() == null) {
+				this.worldCollision.addUnit(createdUnit);
+			}
+			createdUnit.setFacing(facing);
+			createdUnit.performDefaultBehavior(this);
+		}
+		return createdUnit;
+	}
+
 	public CDestructable createDestructable(final War3ID typeId, final float x, final float y, final float facing,
 			final float scale, final int variation) {
 		return this.simulationRenderController.createDestructable(typeId, x, y, facing, scale, variation);
@@ -371,6 +444,10 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 	public CDestructable createDestructableZ(final War3ID typeId, final float x, final float y, final float z,
 			final float facing, final float scale, final int variation) {
 		return this.simulationRenderController.createDestructableZ(typeId, x, y, z, facing, scale, variation);
+	}
+
+	public boolean isUnitRegistered(final CUnit unit) {
+		return unit != null && this.handleIdToUnit.get(unit.getHandleId()) == unit && !this.removedUnits.contains(unit);
 	}
 
 	public CUnit getUnit(final int handleId) {
@@ -613,6 +690,20 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 		this.removedOnTickTriggers.clear();
 
 		this.globalScope.runThreads();
+		if (com.etheller.interpreter.ast.debug.JassDiagnostics.ENABLED && this.gameTurnTick % 100 == 0) {
+			System.out.println("[War3JassQueue] tick=" + this.gameTurnTick + " timers=" + this.activeTimers.size()
+					+ " " + this.globalScope.describeThreadQueueForDiagnostics());
+			for (final CTimer timer : this.activeTimers) {
+				if (timer instanceof com.etheller.warsmash.viewer5.handlers.w3x.simulation.timers.CTimerSleepAction) {
+					final com.etheller.interpreter.ast.execution.JassThread thread =
+							((com.etheller.warsmash.viewer5.handlers.w3x.simulation.timers.CTimerSleepAction) timer).getSleepingThreadForDiagnostics();
+					System.out.println("[War3JassQueue] WAIT tick=" + this.gameTurnTick + " remainingTicks="
+							+ (timer.getEngineFireTick() - this.gameTurnTick) + " thread="
+							+ com.etheller.interpreter.ast.debug.JassDiagnostics.threadId(thread) + " function="
+							+ com.etheller.interpreter.ast.debug.JassDiagnostics.function(thread));
+				}
+			}
+		}
 
 		this.runningPostUpdateCallbacks.clear();
 		this.runningPostUpdateCallbacks.addAll(this.postUpdateCallbacks);

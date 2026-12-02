@@ -27,4 +27,9 @@ public class CHashtable {
 		}
 		return null;
 	}
+
+	/** Read-only view used by the saved-game snapshot; do not mutate the returned maps. */
+	public Map<Integer, Map<Integer, Object>> getCells() {
+		return java.util.Collections.unmodifiableMap(this.parentKeyToChildTable);
+	}
 }

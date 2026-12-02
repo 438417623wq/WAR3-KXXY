@@ -233,6 +233,13 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 	public MdxComplexInstance dncTerrain;
 	public MdxComplexInstance dncTarget;
 	public CSimulation simulation;
+	private CTimer fogUpdateTimerForRestore, fogGpuUpdateTimerForRestore;
+	public void restartFogTimersAfterRestore() {
+		if(this.fogUpdateTimerForRestore!=null)this.fogUpdateTimerForRestore.start(this.simulation);
+		if(this.fogGpuUpdateTimerForRestore!=null)this.fogGpuUpdateTimerForRestore.start(this.simulation);
+	}
+	private final CineFilter cineFilter = new CineFilter();
+	public CineFilter getCineFilter() { return this.cineFilter; }
 	private float updateTime = 0;
 
 	/** Manual pause requested from the in-game menu ("Pause Game"). */
@@ -270,7 +277,7 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 
 	private final DynamicShadowManager dynamicShadowManager = new DynamicShadowManager();
 
-	private final Random seededRandom = new Random(1337L);
+	private final Random seededRandom = new com.etheller.warsmash.util.StatefulRandom(1337L);
 
 	private final Map<String, BufferedImage> filePathToPathingMap = new HashMap<>();
 
@@ -348,6 +355,7 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 	@Override public void dispose() {
 		if (this.mapDisposed) return;
 		this.mapDisposed = true;
+		this.cineFilter.dispose();
 		try {
 			if (this.terrain != null) this.terrain.dispose();
 			super.dispose();
@@ -811,6 +819,7 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 		fogGpuUpdateTimer.setTimeoutTime(0.03f);
 		fogGpuUpdateTimer.setRepeats(true);
 		fogGpuUpdateTimer.start(this.simulation);
+		this.fogUpdateTimerForRestore=fogUpdateTimer;this.fogGpuUpdateTimerForRestore=fogGpuUpdateTimer;
 	}
 
 	private void loadDoodadsAndDestructibles(final Warcraft3MapRuntimeObjectData modifications,
@@ -956,6 +965,7 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 		final float y = location[1];
 		final CDestructable simulationDestructable = this.simulation.internalCreateDestructable(
 				War3ID.fromString(row.getId()), x, y, destructablePathing, destructablePathingDeath);
+		simulationDestructable.setCreationMetadata(doodadId, location[2], (float) Math.toDegrees(facingRadians), scale[0], doodadVariation);
 		// Used to be this, but why: (float) Math.sqrt((scale[0]) * (scale[1]) *
 		// (scale[2]));
 		final float selectionScale = 1.0f;
@@ -1455,13 +1465,16 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 			final List<Scene> scenes = this.scenes;
 			for (final Scene scene : scenes) {
 				if (scene != worldScene) {
+					com.etheller.warsmash.util.FrameDiagnostics.scene("beforeSceneClear", scene);
 					scene.startFrame();
+					com.etheller.warsmash.util.FrameDiagnostics.scene("afterSceneClear", scene);
 					if (DEBUG_DEPTH > 8) {
 						scene.renderOpaque();
 					}
 					if (DEBUG_DEPTH > 9) {
 						scene.renderTranslucent();
 					}
+					com.etheller.warsmash.util.FrameDiagnostics.scene("afterSceneRender", scene);
 				}
 			}
 
@@ -1928,7 +1941,17 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 		}
 	}
 
+	public void clearItemRenderPeersForRestore() {
+		for(RenderItem item:new ArrayList<>(this.itemToRenderPeer.values())) {
+			this.widgets.remove(item);this.worldScene.removeInstance(item.instance);
+		}
+		this.itemToRenderPeer.clear();
+	}
+	private String terrainDncPath="", unitDncPath="";
+	public String getTerrainDncPath(){return terrainDncPath;}
+	public String getUnitDncPath(){return unitDncPath;}
 	public void setDayNightModels(final String terrainDNCFile, final String unitDNCFile) {
+		this.terrainDncPath=terrainDNCFile;this.unitDncPath=unitDNCFile;
 		final MdxModel terrainDNCModel = loadModelMdx(terrainDNCFile);
 		this.dncTerrain = (MdxComplexInstance) terrainDNCModel.addInstance();
 		this.dncTerrain.setSequenceLoopMode(SequenceLoopMode.ALWAYS_LOOP);
@@ -3053,6 +3076,9 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 							public void removeDestructable(final CDestructable dest) {
 								final RenderDestructable renderPeer = War3MapViewer.this.destructableToRenderPeer
 										.remove(dest);
+								if(renderPeer==null)return;
+								War3MapViewer.this.widgets.remove(renderPeer);War3MapViewer.this.decals.remove(renderPeer);
+								renderPeer.onRemove(War3MapViewer.this);
 								War3MapViewer.this.worldScene.removeInstance(renderPeer.instance);
 								if (renderPeer.walkableBounds != null) {
 									War3MapViewer.this.walkableObjectsTree.remove(

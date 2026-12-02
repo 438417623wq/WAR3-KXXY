@@ -69,6 +69,7 @@ import com.etheller.warsmash.util.GameSettings;
 import com.etheller.warsmash.util.ImageUtils;
 import com.etheller.warsmash.util.RenderMathUtils;
 import com.etheller.warsmash.util.StringBundle;
+import com.etheller.warsmash.util.VirtualPointer;
 import com.etheller.warsmash.util.War3ID;
 import com.etheller.warsmash.util.WarsmashConstants;
 import com.etheller.warsmash.viewer5.Bounds;
@@ -415,6 +416,7 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 	private float frontQueueIconWidth;
 	private int draggingMouseButton;
 	private MusicPlayer musicPlayer;
+	private final GameSettings.Listener audioSettingsListener = this::applyAudioSettings;
 	private final List<CTimerDialog> timerDialogs = new ArrayList<>();
 	private final AnyClickableUnitFilter anyClickableUnitFilter;
 	private final AnyTargetableUnitFilter anyTargetableUnitFilter;
@@ -464,6 +466,7 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 		this.restartMapRunnable = restartMapRunnable;
 
 		this.cameraManager = new GameCameraManager(cameraPresets, cameraRates);
+		GameCameraManager.setActiveCamera(this.cameraManager);
 
 		this.cameraManager.setupCamera(war3MapViewer.worldScene);
 		this.localPlayer = this.war3MapViewer.simulation.getPlayer(war3MapViewer.getLocalPlayerIndex());
@@ -503,12 +506,8 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 			this.musicPlayer = MusicPlayer.DO_NOTHING;
 		}
 		// Apply music volume / mute changes made in the options panel immediately.
-		GameSettings.get().addListener(new GameSettings.Listener() {
-			@Override
-			public void onSettingsApplied(final GameSettings settings) {
-				MeleeUI.this.applyAudioSettings(settings);
-			}
-		});
+		GameSettings.get().addListener(this.audioSettingsListener);
+		applyAudioSettings(GameSettings.get());
 	}
 
 	private MeleeUIMinimap createMinimap(final War3MapViewer war3MapViewer) {
@@ -615,7 +614,10 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 		this.upperButtonBar.addSetPoint(new SetPoint(FramePoint.TOPLEFT, this.consoleUI, FramePoint.TOPLEFT, 0, 0));
 
 		this.questsButton = (SimpleButtonFrame) this.rootFrame.getFrameByName("UpperButtonBarQuestsButton", 0);
-		this.questsButton.setEnabled(false);
+		this.questsButton.setEnabled(true);
+		this.questsButton.setOnClick(() -> {
+			if (isQuestDialogVisible()) closeQuestDialog(); else openQuestDialog();
+		});
 		this.menuButton = (SimpleButtonFrame) this.rootFrame.getFrameByName("UpperButtonBarMenuButton", 0);
 		this.alliesButton = (SimpleButtonFrame) this.rootFrame.getFrameByName("UpperButtonBarAlliesButton", 0);
 		this.alliesButton.setEnabled(false);
@@ -636,10 +638,12 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 		this.pauseButton = (GlueTextButtonFrame) this.rootFrame.getFrameByName("PauseButton", 0);
 		final GlueTextButtonFrame saveGameButton = (GlueTextButtonFrame) this.rootFrame.getFrameByName("SaveGameButton",
 				0);
-		saveGameButton.setEnabled(false);
+		saveGameButton.setEnabled(true);
+		saveGameButton.setOnClick(() -> openSaveLoadDialog(true));
 		final GlueTextButtonFrame loadGameButton = (GlueTextButtonFrame) this.rootFrame.getFrameByName("LoadGameButton",
 				0);
-		loadGameButton.setEnabled(false);
+		loadGameButton.setEnabled(true);
+		loadGameButton.setOnClick(() -> openSaveLoadDialog(false));
 		final GlueTextButtonFrame optionsButton = (GlueTextButtonFrame) this.rootFrame.getFrameByName("OptionsButton",
 				0);
 		optionsButton.setEnabled(true);
@@ -1467,7 +1471,7 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 		updateEscMenuCurrentPanel(this.escMenuBackdrop, this.escMenuMainPanel,
 				this.optionsPanelController.getPanel());
 		final UIFrame diagPanel = this.optionsPanelController.getPanel();
-		Gdx.app.log("War3Diag", "OPTIONS_PANEL size=" + diagPanel.getAssignedWidth() + "x"
+		if (com.etheller.warsmash.util.StartupDiagnostics.ENABLED) Gdx.app.log("War3Diag", "OPTIONS_PANEL size=" + diagPanel.getAssignedWidth() + "x"
 				+ diagPanel.getAssignedHeight() + " esc=" + this.smashEscMenu.getAssignedWidth() + "x"
 				+ this.smashEscMenu.getAssignedHeight() + " main=" + this.escMenuInnerMainPanel.getAssignedWidth()
 				+ "x" + this.escMenuInnerMainPanel.getAssignedHeight() + " vis=" + diagPanel.isVisible());
@@ -1481,8 +1485,83 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 		return this.smashEscMenu.isVisible();
 	}
 
+	private SaveLoadDialogController saveLoadDialog;
+	private java.util.function.Consumer<String> saveAction, loadAction;
+	private java.util.function.Supplier<com.etheller.warsmash.save.SaveGameManager> saveManagerSupplier;
+	private UIFrame quickSaveToast;
+	private float quickSaveToastSeconds;
+	public void setSaveActions(java.util.function.Consumer<String> save, java.util.function.Consumer<String> load,
+			java.util.function.Supplier<com.etheller.warsmash.save.SaveGameManager> manager) {
+		this.saveAction=save;this.loadAction=load;this.saveManagerSupplier=manager;
+	}
+	public boolean isCinematicActive() { return this.cinematicPanel != null && this.cinematicPanel.isVisible(); }
+	public boolean isSaveLoadDialogVisible() { return this.saveLoadDialog != null && this.saveLoadDialog.isVisible(); }
+	public void openSaveLoadDialog(boolean saving) {
+		if(isQuestDialogVisible())closeQuestDialog();closeEscMenu();
+		if(this.saveLoadDialog==null&&this.saveManagerSupplier!=null)this.saveLoadDialog=new SaveLoadDialogController(
+				this.rootFrame,this.uiViewport,this.saveManagerSupplier.get(),this.saveAction,this.loadAction,this::closeSaveLoadDialog);
+		if(this.saveLoadDialog==null){showQuickSaveToast("无法读取存档目录");return;}
+		this.saveLoadDialog.show(saving);this.war3MapViewer.setMenuAutoPaused(true);
+	}
+	public void closeSaveLoadDialog() {
+		if(this.saveLoadDialog!=null)this.saveLoadDialog.hide();this.war3MapViewer.setMenuAutoPaused(false);
+	}
+	public boolean saveLoadKeyTyped(char character) { return isSaveLoadDialogVisible() && this.saveLoadDialog.keyTyped(character); }
+
+	/** F6 / Android drawer: overwrite the reserved QuickSave slot and confirm on screen. */
+	public void quickSave() {
+		if(this.saveAction==null){showQuickSaveToast("当前无法保存");return;}
+		try {
+			this.saveAction.accept(com.etheller.warsmash.save.SaveGameManager.QUICK_SAVE_NAME);
+			showQuickSaveToast("游戏已保存");
+		}
+		catch(RuntimeException failure) {
+			com.badlogic.gdx.Gdx.app.error("War3Save","Quick save failed",failure);
+			showQuickSaveToast(failure.getMessage()==null?"保存失败":failure.getMessage());
+		}
+	}
+	private void showQuickSaveToast(String text) {
+		if(this.quickSaveToast==null){
+			this.quickSaveToast=this.rootFrame.createFrameScoped("GameSaveSplashDialog",this.rootFrame);
+			this.rootFrame.add(this.quickSaveToast);
+		}
+		final UIFrame label=QuestDialogController.find(this.quickSaveToast,"GameSaveSplashText");
+		if(label instanceof StringFrame)this.rootFrame.setText((StringFrame)label,text);
+		this.quickSaveToast.setVisible(true);
+		this.quickSaveToastSeconds=2.2f;
+	}
+	private void updateQuickSaveToast(float deltaTime) {
+		if(this.quickSaveToastSeconds<=0f)return;
+		this.quickSaveToastSeconds=Math.max(0f,this.quickSaveToastSeconds-deltaTime);
+		if(this.quickSaveToastSeconds==0f&&this.quickSaveToast!=null)this.quickSaveToast.setVisible(false);
+	}
+
+	private QuestDialogController questDialogController;
+	private long lastQuestFlashRequest;
+	private float questFlashSeconds;
+
+	public void openQuestDialog() {
+		closeEscMenu();
+		if (this.questDialogController == null) {
+			this.questDialogController = new QuestDialogController(this.rootFrame, this.uiViewport,
+					this.war3MapViewer.simulation, this::closeQuestDialog);
+		}
+		this.questDialogController.show();
+		this.questFlashSeconds = 0;
+		this.questsButton.setBackdropAlpha(1f);
+		this.war3MapViewer.setMenuAutoPaused(true);
+	}
+	public void closeQuestDialog() {
+		if (this.questDialogController != null) this.questDialogController.hide();
+		this.war3MapViewer.setMenuAutoPaused(isEscMenuVisible());
+	}
+	public boolean isQuestDialogVisible() {
+		return this.questDialogController != null && this.questDialogController.isVisible();
+	}
+
 	/** Opens the F10 menu at its main panel and auto-pauses the simulation. */
 	public void openEscMenu() {
+		if (isQuestDialogVisible()) closeQuestDialog();
 		this.escMenuBackdrop.setVisible(true);
 		this.escMenuMainPanel.setVisible(true);
 		this.smashEscMenu.setVisible(true);
@@ -1491,6 +1570,7 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 	}
 
 	public void closeEscMenu() {
+		if (isOptionsPanelVisible()) this.optionsPanelController.cancel();
 		this.smashEscMenu.setVisible(false);
 		this.escMenuBackdrop.setVisible(false);
 		this.escMenuMainPanel.setVisible(false);
@@ -1773,6 +1853,18 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 
 	@Override
 	public void update(final float deltaTime) {
+		updateQuickSaveToast(deltaTime);
+		if (this.questDialogController != null) this.questDialogController.update();
+		final long flashRequest = this.war3MapViewer.simulation.getQuestFlashRequest();
+		if (flashRequest != this.lastQuestFlashRequest) {
+			this.lastQuestFlashRequest = flashRequest;
+			this.questFlashSeconds = isQuestDialogVisible() ? 0f : 5f;
+		}
+		if (this.questFlashSeconds > 0f) {
+			this.questFlashSeconds = Math.max(0f, this.questFlashSeconds - deltaTime);
+			this.questsButton.setBackdropAlpha(this.questFlashSeconds == 0f ? 1f
+					: 0.55f + 0.45f * (float) Math.cos(this.questFlashSeconds * Math.PI * 4));
+		}
 		this.portrait.update(deltaTime);
 		if (this.portrait.isResetNeeded()) {
 			this.portrait.resetCinematicSequence();
@@ -1782,9 +1874,9 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 			this.cinematicPortrait.update(deltaTime);
 		}
 
-		final int baseMouseX = Gdx.input.getX();
+		final int baseMouseX = VirtualPointer.getX();
 		int mouseX = baseMouseX;
-		final int baseMouseY = Gdx.input.getY();
+		final int baseMouseY = VirtualPointer.getY();
 		int mouseY = baseMouseY;
 		final int minX = this.uiViewport.getScreenX();
 		final int maxX = minX + this.uiViewport.getScreenWidth();
@@ -3911,6 +4003,7 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 
 	@Override
 	public void resize(final int width, final int height) {
+		if (this.questDialogController != null) this.questDialogController.resize();
 		this.cameraManager.resize(setupWorldFrameViewport(width, height));
 		positionPortrait();
 		if (this.rootFrame.isAutoPosition()) {
@@ -4161,6 +4254,7 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 
 	@Override
 	public boolean keyDown(final int keycode) {
+		if (isSaveLoadDialogVisible()) return this.saveLoadDialog.keyDown(keycode);
 		if (WarsmashConstants.ENABLE_DEBUG) {
 			if (keycode == Input.Keys.Z) {
 				War3MapViewer.DEBUG_DEPTH++;
@@ -4171,6 +4265,18 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 			if (keycode == Input.Keys.W) {
 				Terrain.WIREFRAME_TERRAIN = !Terrain.WIREFRAME_TERRAIN;
 			}
+		}
+		if (keycode == Input.Keys.F9) {
+			if (isQuestDialogVisible()) closeQuestDialog(); else openQuestDialog();
+			return true;
+		}
+		if (isQuestDialogVisible() && keycode == Input.Keys.ESCAPE) {
+			closeQuestDialog();
+			return true;
+		}
+		if (keycode == Input.Keys.F6) {
+			if (!isSaveLoadDialogVisible() && !isCinematicActive()) quickSave();
+			return true;
 		}
 		if (keycode == Input.Keys.F10) {
 			toggleEscMenu();
@@ -4190,7 +4296,7 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 			toggleEscMenu();
 			return true;
 		}
-		if (isEscMenuVisible()) {
+		if (isEscMenuVisible() || isQuestDialogVisible()) {
 			// Swallow game hotkeys while a modal menu is up.
 			return true;
 		}
@@ -4253,6 +4359,18 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 
 	@Override
 	public boolean touchDown(final int screenX, final int screenY, final float worldScreenY, final int button) {
+		if (isSaveLoadDialogVisible()) {
+			screenCoordsVector.set(screenX,screenY);this.uiViewport.unproject(screenCoordsVector);
+			this.saveLoadDialog.touchDown(screenCoordsVector.x,screenCoordsVector.y,button);return true;
+		}
+		if (isQuestDialogVisible()) {
+			screenCoordsVector.set(screenX, screenY);
+			this.uiViewport.unproject(screenCoordsVector);
+			final UIFrame clicked = this.questDialogController.touchDown(screenCoordsVector.x, screenCoordsVector.y, button);
+			this.mouseDownUIFrame = clicked instanceof ClickableFrame ? (ClickableFrame) clicked : null;
+			if (this.mouseDownUIFrame != null) this.mouseDownUIFrame.mouseDown(this.rootFrame, this.uiViewport);
+			return true;
+		}
 		if (!this.userControlEnabled) {
 			return false;
 		}
@@ -4772,6 +4890,22 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 
 	@Override
 	public boolean touchUp(final int screenX, final int screenY, final float worldScreenY, final int button) {
+		if (isSaveLoadDialogVisible()) {
+			screenCoordsVector.set(screenX,screenY);this.uiViewport.unproject(screenCoordsVector);
+			this.saveLoadDialog.touchUp(screenCoordsVector.x,screenCoordsVector.y,button);return true;
+		}
+		if (isQuestDialogVisible()) {
+			screenCoordsVector.set(screenX, screenY);
+			this.uiViewport.unproject(screenCoordsVector);
+			final UIFrame clicked = this.questDialogController.touchUp(screenCoordsVector.x, screenCoordsVector.y, button);
+			final ClickableFrame pressed = this.mouseDownUIFrame;
+			this.mouseDownUIFrame = null;
+			if (pressed != null) {
+				if (clicked == pressed) pressed.onClick(button);
+				pressed.mouseUp(this.rootFrame, this.uiViewport);
+			}
+			return true;
+		}
 		if (button == Input.Buttons.FORWARD) {
 			return false;
 		}
@@ -4902,8 +5036,18 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 		return Gdx.input.isKeyPressed(Input.Keys.CONTROL_LEFT) || Gdx.input.isKeyPressed(Input.Keys.CONTROL_RIGHT);
 	}
 
+	public void cancelPointerInteraction() {
+		if (this.mouseDownUIFrame != null) this.mouseDownUIFrame.mouseUp(this.rootFrame, this.uiViewport);
+		this.mouseDownUIFrame = null;
+		this.draggingMouseButton = -1;
+		this.currentlyDraggingPointer = -1;
+		this.allowDrag = false;
+		this.dragSelectPreviewUnits.clear();
+	}
+
 	@Override
 	public boolean touchDragged(final int screenX, final int screenY, final float worldScreenY, final int pointer) {
+		if (isQuestDialogVisible()) return true;
 		if (!this.userControlEnabled) {
 			return false;
 		}
@@ -5100,6 +5244,10 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 
 	@Override
 	public void dispose() {
+		GameSettings.get().removeListener(this.audioSettingsListener);
+		if(this.musicPlayer!=null)this.musicPlayer.dispose();
+		if(this.saveLoadDialog!=null)this.saveLoadDialog.hide();
+		GameCameraManager.clearActiveCamera(this.cameraManager);
 		if (this.rootFrame != null) {
 			this.rootFrame.dispose();
 		}

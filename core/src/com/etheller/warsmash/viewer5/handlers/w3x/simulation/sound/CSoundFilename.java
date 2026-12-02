@@ -23,9 +23,11 @@ public class CSoundFilename implements CSound {
 	private final float distanceCutoff = 99999;
 	private final String eaxSetting;
 	private long lastStartTimestamp;
+	private final com.etheller.warsmash.util.AudioSettings.Category category;
 
 	public CSoundFilename(final Sound sound, final AudioContext audioContext, final boolean looping,
-			final boolean stopWhenOutOfRange, final int fadeInRate, final int fadeOutRate, final String eaxSetting) {
+			final boolean stopWhenOutOfRange, final int fadeInRate, final int fadeOutRate, final String eaxSetting, final String fileName) {
+		this.category = com.etheller.warsmash.util.AudioSettings.categoryForPath(fileName);
 		this.sound = sound;
 		this.audioContext = audioContext;
 		this.looping = looping;
@@ -49,6 +51,7 @@ public class CSoundFilename implements CSound {
 		}
 		final AudioPanner panner = this.audioContext.createPanner(this.stopWhenOutOfRange);
 		final AudioBufferSource source = this.audioContext.createBufferSource();
+		source.category = this.category;
 
 		// Panner settings
 		panner.setPosition(this.x, this.y, this.z);

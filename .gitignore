@@ -191,3 +191,14 @@ build/
 
 ## 诊断过程中导出的原始纹理转储（源数据为暴雪素材）
 diagnostics/**/*.rgba
+
+## 诊断过程中的设备抓取 / APK 解包产物
+## 含数千个 .class / .jar / .vert / .frag 与截图，单轮可达 GB 级，
+## 均由 tests/ 下的脚本可重跑重建，因此只保留同级的 .md 结论文件。
+/diagnostics/r3/A/*/
+/diagnostics/r3/B/
+/diagnostics/r3/C/
+/diagnostics/r3/D/
+/diagnostics/r3/E/
+/diagnostics/r3/F/
+/diagnostics/r5/

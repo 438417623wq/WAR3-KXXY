@@ -26,6 +26,20 @@ public class CDestructable extends CWidget {
 	private UnitAnimationListenerImpl unitAnimationListenerImpl;
 	private boolean invulnerable;
 	private boolean blighted;
+	private boolean hidden;
+	private com.etheller.warsmash.util.War3ID typeId;
+	private float savedZ, savedFacing, savedScale = 1;
+	private int savedVariation;
+	public void setCreationMetadata(com.etheller.warsmash.util.War3ID typeId, float z, float facing, float scale, int variation) {
+		this.typeId=typeId;this.savedZ=z;this.savedFacing=facing;this.savedScale=scale;this.savedVariation=variation;
+	}
+	public com.etheller.warsmash.util.War3ID getTypeId(){return typeId;}
+	public float getCreationZ(){return savedZ;}
+	public float getCreationFacing(){return savedFacing;}
+	public float getCreationScale(){return savedScale;}
+	public int getCreationVariation(){return savedVariation;}
+	public boolean isHidden() { return this.hidden; }
+	public void setHidden(final boolean hidden) { this.hidden = hidden; }
 	private Rectangle registeredEnumRectangle;
 
 	private List<CDestructableBuff> buffs;

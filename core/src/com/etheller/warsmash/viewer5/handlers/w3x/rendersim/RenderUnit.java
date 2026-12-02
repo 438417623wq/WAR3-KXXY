@@ -651,6 +651,7 @@ public class RenderUnit implements RenderWidget {
 		return this.simulationUnit.getUnitType() == selectedUnit.getSimulationUnit().getUnitType();
 	}
 
+	public int getPlayerColorForSave() { return this.playerIndex; }
 	public void setPlayerColor(final int ordinal) {
 		this.playerIndex = ordinal;
 		getInstance().setTeamColor(ordinal);

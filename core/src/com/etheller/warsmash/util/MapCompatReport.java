@@ -41,14 +41,16 @@ public final class MapCompatReport {
   final String snapshotStage="SNAPSHOT_"+snapshotTicks;
   if(elapsed>=snapshotTicks&&!stages.containsKey(snapshotStage)){
    stage(snapshotStage);
-   Gdx.app.log("War3RuntimeProbe","STATE "+RuntimeStateProbe.describe());
+   if(Boolean.getBoolean("warsmash.diag.probe") || System.getProperty("warsmash.probe.snapshotTicks") != null
+     || Boolean.getBoolean("warsmash.probe.exitAtSnapshot") || Boolean.getBoolean("warsmash.probe.exitAfter300"))
+    Gdx.app.log("War3RuntimeProbe","STATE "+RuntimeStateProbe.describe());
    final boolean desktop=Gdx.app.getType()==com.badlogic.gdx.Application.ApplicationType.Desktop;
    final boolean exitNow=desktop&&(Boolean.getBoolean("warsmash.probe.exitAtSnapshot")
      ||(Boolean.getBoolean("warsmash.probe.exitAfter300")&&snapshotTicks<=300));
    if(exitNow){
     try {
      com.badlogic.gdx.graphics.Pixmap image=com.badlogic.gdx.utils.ScreenUtils.getFrameBufferPixmap(0,0,Gdx.graphics.getBackBufferWidth(),Gdx.graphics.getBackBufferHeight());
-     try{com.badlogic.gdx.graphics.PixmapIO.writePNG(Gdx.files.local("diag/maps/probe.png"),image);}finally{image.dispose();}
+     try{com.badlogic.gdx.graphics.PixmapIO.writePNG(Gdx.files.local("diag/maps/probe.png"),image,-1,true);}finally{image.dispose();}
     }catch(Exception e){Gdx.app.error("MapCompat","Probe screenshot failed",e);}
     Gdx.app.exit();
    }

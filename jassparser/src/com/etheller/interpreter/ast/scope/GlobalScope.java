@@ -667,7 +667,7 @@ public final class GlobalScope {
 					break;
 				}
 				else {
-					this.instructions.get(thread.instructionPtr++).run(thread);
+					runNextInstruction(thread);
 				}
 			}
 		}
@@ -703,6 +703,15 @@ public final class GlobalScope {
 		return jassReturnValue;
 	}
 
+	private void runNextInstruction(final JassThread thread) {
+		final int instructionPtr = thread.instructionPtr++;
+		final JassInstruction instruction = this.instructions.get(instructionPtr);
+		if (com.etheller.interpreter.ast.debug.JassDiagnostics.STATEMENTS) {
+			com.etheller.interpreter.ast.debug.JassDiagnostics.instruction(thread, instructionPtr, instruction);
+		}
+		instruction.run(thread);
+	}
+
 	private void runOneThreadLooop() {
 		for (int threadIndex = this.threads.size() - 1; threadIndex >= 0; threadIndex--) {
 			final JassThread thread = this.threads.get(threadIndex);
@@ -715,7 +724,7 @@ public final class GlobalScope {
 						break;
 					}
 					else {
-						this.instructions.get(thread.instructionPtr++).run(thread);
+						runNextInstruction(thread);
 					}
 				}
 			}
@@ -742,6 +751,41 @@ public final class GlobalScope {
 			}
 		}
 		this.currentThread = null;
+	}
+
+	/** Diagnostic-only lookup; identity comparison avoids arbitrary handle toString implementations. */
+	public String describeHandleForDiagnostics(final Object handle) {
+		if (handle == null) return "null";
+		for (final Map.Entry<String, GlobalScopeAssignable> entry : this.fastGlobals.entrySet()) {
+			final JassValue value = entry.getValue().getValue();
+			if (value instanceof com.etheller.interpreter.ast.value.HandleJassValue
+					&& ((com.etheller.interpreter.ast.value.HandleJassValue) value).getJavaValue() == handle) {
+				return entry.getKey();
+			}
+		}
+		return handle instanceof com.etheller.interpreter.ast.util.CHandle
+				? handle.getClass().getSimpleName() + "#" + ((com.etheller.interpreter.ast.util.CHandle) handle).getHandleId()
+				: handle.getClass().getSimpleName();
+	}
+
+	public String describeThreadQueueForDiagnostics() {
+		final StringBuilder out = new StringBuilder("active=").append(this.threads.size())
+				.append(" pending=").append(this.newThreads.size()).append(" [");
+		for (final JassThread thread : this.threads) {
+			out.append(com.etheller.interpreter.ast.debug.JassDiagnostics.threadId(thread))
+					.append(':').append(com.etheller.interpreter.ast.debug.JassDiagnostics.function(thread))
+					.append(" sleeping=").append(thread.isSleeping()).append(" ip=").append(thread.instructionPtr).append(';');
+		}
+		return out.append(']').toString();
+	}
+
+	private boolean stateRestoreInProgress;
+	public boolean isStateRestoreInProgress() { return this.stateRestoreInProgress; }
+	public void setStateRestoreInProgress(boolean restoring) { this.stateRestoreInProgress = restoring; }
+	public Map<String, GlobalScopeAssignable> getGlobalsForSave() { return Collections.unmodifiableMap(this.fastGlobals); }
+	public void clearExecutionForStateRestore() {
+		if (this.currentThread != null) throw new IllegalStateException("Cannot restore during a running JASS thread");
+		this.threads.clear(); this.newThreads.clear(); this.triggerQueue.clear(); this.runningTriggerQueue.clear();
 	}
 
 	public JassThread getCurrentThread() {

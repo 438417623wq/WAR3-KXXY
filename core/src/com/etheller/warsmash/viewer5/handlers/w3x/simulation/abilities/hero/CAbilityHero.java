@@ -113,8 +113,10 @@ public class CAbilityHero extends AbstractCAbility {
 			}
 		}
 		else {
+			System.err.println("[War3Missing] SelectHeroSkill ability=" + skillId + " rawcode=" + skillId.getValue()
+					+ " unit=" + caster.getHandleId() + " type=" + caster.getUnitType().getTypeId());
 			game.getCommandErrorListener().showInterfaceError(caster.getPlayerIndex(),
-					"NOTEXTERN: Ability is not yet programmed, unable to learn!");
+					"NOTEXTERN: 未实现技能: " + skillId);
 		}
 	}
 

@@ -69,6 +69,7 @@ public class Trigger implements CHandle {
 	}
 
 	public boolean evaluate(final GlobalScope globalScope, final TriggerExecutionScope triggerScope) {
+		if (globalScope.isStateRestoreInProgress()) return false;
 		for (final TriggerBooleanExpression condition : this.conditions) {
 			if (!condition.evaluate(globalScope, triggerScope)) {
 				return false;
@@ -78,6 +79,7 @@ public class Trigger implements CHandle {
 	}
 
 	public void execute(final GlobalScope globalScope, final TriggerExecutionScope triggerScope) {
+		if (globalScope.isStateRestoreInProgress()) return;
 		for (final JassFunction action : this.actions) {
 			try {
 				action.call(Collections.emptyList(), globalScope, triggerScope);

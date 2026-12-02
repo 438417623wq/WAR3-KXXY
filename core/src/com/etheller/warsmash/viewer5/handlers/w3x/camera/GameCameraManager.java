@@ -11,6 +11,22 @@ public final class GameCameraManager extends CameraManager {
 	private static final CameraRates INFINITE_CAMERA_RATES = new CameraRates(Float.POSITIVE_INFINITY,
 			Float.POSITIVE_INFINITY, Float.POSITIVE_INFINITY, Float.POSITIVE_INFINITY, Float.POSITIVE_INFINITY,
 			Float.POSITIVE_INFINITY);
+
+	/**
+	 * Camera currently receiving touch input from the in-app control overlay. The
+	 * overlay lives on the Android UI thread while the camera is stepped on the GL
+	 * thread, so callers only ever enqueue deltas here; they are drained once per
+	 * {@link #updateCamera()} on the GL thread.
+	 */
+	private static volatile GameCameraManager activeCamera;
+
+	private float queuedPanX;
+	private float queuedPanY;
+	private int queuedZoomSteps;
+	/** Absolute view zoom multiplier: 1 = the preset distance, 2 = twice as close. */
+	private float zoomScale = 1f;
+	/** Pending zoom multiplier from the overlay; negative means "nothing queued". */
+	private float queuedZoomScale = -1f;
 	private final CameraPreset[] presets;
 	private final CameraSetup[] presetCameras;
 	private final CameraSetup[] presetCamerasInsert;
@@ -57,8 +73,147 @@ public final class GameCameraManager extends CameraManager {
 		this.cameraBounds = cameraBounds;
 	}
 
+	/** Registers the live game camera used by the mobile control overlay. */
+	public static void setActiveCamera(final GameCameraManager camera) {
+		activeCamera = camera;
+	}
+
+	/** Unregisters only if the caller still owns the slot, so a later camera is not clobbered. */
+	public static void clearActiveCamera(final GameCameraManager camera) {
+		if (activeCamera == camera) {
+			activeCamera = null;
+		}
+	}
+
+	public static GameCameraManager getActiveCamera() {
+		return activeCamera;
+	}
+
+	/**
+	 * Queues a camera pan expressed in screen pixels (x right, y down) for the
+	 * active camera. Safe to call from any thread; the delta is consumed by the
+	 * next camera update on the GL thread and clamped to the map bounds.
+	 */
+	public static void queueScreenPan(final float dx, final float dy) {
+		final GameCameraManager camera = activeCamera;
+		if (camera == null || !Float.isFinite(dx) || !Float.isFinite(dy)) {
+			return;
+		}
+		synchronized (camera) {
+			camera.queuedPanX += dx;
+			camera.queuedPanY += dy;
+		}
+	}
+
+	/** Queues a discrete zoom step (positive = closer) for the active camera. */
+	public static void queueZoom(final int steps) {
+		final GameCameraManager camera = activeCamera;
+		if (camera == null || steps == 0) {
+			return;
+		}
+		synchronized (camera) {
+			camera.queuedZoomSteps += steps;
+		}
+	}
+
+	/**
+	 * Queues an absolute zoom multiplier for the active camera. 1 keeps the preset
+	 * distance, 2 halves it (twice as close), 0.5 doubles it. The distance is
+	 * re-derived every frame and eased by {@link CameraRates#distance}, so dragging
+	 * a slider produces a smooth dolly instead of a jump.
+	 */
+	public static void queueZoomScale(final float scale) {
+		final GameCameraManager camera = activeCamera;
+		if ((camera == null) || !Float.isFinite(scale) || (scale <= 0f)) {
+			return;
+		}
+		synchronized (camera) {
+			camera.queuedZoomScale = Math.max(0.35f, Math.min(3f, scale));
+		}
+	}
+
+	/** Current effective zoom multiplier, for UI read-back. */
+	public static float getZoomScale() {
+		final GameCameraManager camera = activeCamera;
+		return camera == null ? 1f : camera.zoomScale;
+	}
+
+	/**
+	 * Converts a screen-pixel drag into a world-space camera target movement.
+	 * Screen up always moves the camera up the map, screen right always moves it
+	 * right, independent of the current camera rotation.
+	 */
+	private void applyQueuedCameraInput() {
+		final float dx;
+		final float dy;
+		final int zoom;
+		final float zoomScale;
+		synchronized (this) {
+			dx = this.queuedPanX;
+			dy = this.queuedPanY;
+			zoom = this.queuedZoomSteps;
+			zoomScale = this.queuedZoomScale;
+			this.queuedPanX = 0;
+			this.queuedPanY = 0;
+			this.queuedZoomSteps = 0;
+			this.queuedZoomScale = -1f;
+		}
+		if (zoomScale > 0f) {
+			this.zoomScale = zoomScale;
+		}
+		if (zoom != 0) {
+			scrolled(zoom);
+		}
+		if ((dx == 0) && (dy == 0)) {
+			return;
+		}
+		// A camera locked to a unit is re-derived from that unit every frame, so a
+		// pan would be discarded; ignore it instead of fighting the lock.
+		if (this.targetControllerUnit != null) {
+			return;
+		}
+		final float scale = getWorldUnitsPerPixel();
+		final float cos = (float) Math.cos(this.horizontalAngle);
+		final float sin = (float) Math.sin(this.horizontalAngle);
+		this.target.x += ((dx * cos) + (dy * sin)) * scale;
+		this.target.y += ((dx * sin) - (dy * cos)) * scale;
+		clampTargetToBounds();
+		clearPan();
+	}
+
+	/** Vertical world span of the viewport divided by its pixel height. */
+	private float getWorldUnitsPerPixel() {
+		final int height = Math.max(1, Gdx.graphics.getHeight());
+		final float halfFov = Math.max(0.08f, Math.min(1.2f, this.fov * 0.5f));
+		final float worldHeight = 2f * Math.max(1f, this.distance) * (float) Math.tan(halfFov);
+		final float scale = worldHeight / height;
+		if (!Float.isFinite(scale)) {
+			return 1f;
+		}
+		return Math.max(0.2f, Math.min(4f, scale));
+	}
+
+	private void clampTargetToBounds() {
+		if (this.cameraBounds == null) {
+			return;
+		}
+		if (this.target.x < this.cameraBounds.x) {
+			this.target.x = this.cameraBounds.x;
+		}
+		if (this.target.y < this.cameraBounds.y) {
+			this.target.y = this.cameraBounds.y;
+		}
+		if (this.target.x > (this.cameraBounds.x + this.cameraBounds.width)) {
+			this.target.x = this.cameraBounds.x + this.cameraBounds.width;
+		}
+		if (this.target.y > (this.cameraBounds.y + this.cameraBounds.height)) {
+			this.target.y = this.cameraBounds.y + this.cameraBounds.height;
+		}
+	}
+
 	@Override
 	public void updateCamera() {
+		applyQueuedCameraInput();
 		final CameraSetup setup = getCurrentSetup();
 		final CameraRates cameraRate = getCurrentRates();
 		updateCamera(setup, cameraRate);
@@ -105,7 +260,8 @@ public final class GameCameraManager extends CameraManager {
 		this.horizontalAngle = applyAtRateAngle(this.horizontalAngle, newHorizontalAngle,
 				(float) Math.toRadians(cameraRate.rotation));
 		this.quatHeap.setFromAxisRad(0, 0, 1, this.horizontalAngle);
-		this.distance = applyAtRate(this.distance, cameraPreset.getDistance(), cameraRate.distance);
+		this.distance = applyAtRate(this.distance, cameraPreset.getDistance() / Math.max(0.2f, this.zoomScale),
+				cameraRate.distance);
 		this.verticalAngle = applyAtRateAngle(this.verticalAngle, (float) Math.toRadians(cameraPreset.getAoa() - 270),
 				(float) Math.toRadians(cameraRate.aoa));
 		this.quatHeap2.setFromAxisRad(1, 0, 0, this.verticalAngle);
@@ -148,6 +304,19 @@ public final class GameCameraManager extends CameraManager {
 			}
 			return (oldValue + (signum * rate)) % TWO_PI;
 		}
+	}
+
+	public void restoreSnapshot(final float[] state) {
+		if(state==null||state.length!=6)throw new IllegalArgumentException("Invalid camera snapshot");
+		clearPan();this.targetControllerUnit=null;this.targetControllerInheritOrientation=false;
+		final CameraSetup previous=getCurrentSetup();
+		this.customSetup=new CustomCameraSetup((float)Math.toDegrees(state[4])+270, previous.getFov(),
+				(float)Math.toDegrees(state[3])+90, 0, state[5], previous.getFarZ(), previous.getNearZ(), previous.getHeight());
+		this.customCameraRates=CameraRates.INFINITY;
+		this.target.set(state[0],state[1],state[2]);this.horizontalAngle=state[3];this.verticalAngle=state[4];this.distance=state[5];
+		// The snapshot already carries an absolute distance; do not scale it again.
+		this.zoomScale = 1f;
+		updateCamera();
 	}
 
 	public void resize(final Rectangle viewport) {
@@ -198,23 +367,11 @@ public final class GameCameraManager extends CameraManager {
 			else {
 				velocityX = 0;
 			}
-			this.target.add(velocityX * deltaTime, velocityY * deltaTime, 0);
+			final float configuredSpeed = com.etheller.warsmash.util.GameSettings.get().cameraScrollSpeed;
+			final float speed = Float.isFinite(configuredSpeed) ? Math.max(0.25f, Math.min(2.5f, configuredSpeed)) : 1f;
+			this.target.add(velocityX * deltaTime * speed, velocityY * deltaTime * speed, 0);
 		}
-		if (this.cameraBounds != null) {
-			if (this.target.x < this.cameraBounds.x) {
-				this.target.x = this.cameraBounds.x;
-			}
-			if (this.target.y < this.cameraBounds.y) {
-				this.target.y = this.cameraBounds.y;
-			}
-			if (this.target.x > (this.cameraBounds.x + this.cameraBounds.width)) {
-				this.target.x = this.cameraBounds.x + this.cameraBounds.width;
-			}
-			if (this.target.y > (this.cameraBounds.y + this.cameraBounds.height)) {
-				this.target.y = this.cameraBounds.y + this.cameraBounds.height;
-			}
-		}
-
+		clampTargetToBounds();
 	}
 
 	private void clearPan() {

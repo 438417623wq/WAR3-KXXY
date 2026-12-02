@@ -2346,7 +2346,7 @@ public class CUnit extends CWidget {
 	}
 
 	private void popoutWorker(final CSimulation game) {
-		if ((this.worker != null) && this.workerInside) {
+		if (this.workerInside && game.isUnitRegistered(this.worker)) {
 			this.worker.setInvulnerable(false);
 			this.worker.setHidden(false);
 			this.worker.setPaused(false);
@@ -2357,6 +2357,7 @@ public class CUnit extends CWidget {
 			}
 		}
 		this.worker = null;
+		this.workerInside = false;
 	}
 
 	public boolean autoAcquireTargets(final CSimulation game, final boolean disableMove) {
@@ -5520,6 +5521,52 @@ public class CUnit extends CWidget {
 					this.invisLevels);
 		}
 		return toPlayer.getFogOfWar().isVisible(simulation, simulation.getPathingGrid(), getX(), getY());
+	}
+
+	// ------------------------------------------------------------------
+	// Saved-game support: reproduce state without replaying the gameplay
+	// pipeline (no death events, no birth animations, no stuck-check nudges).
+	// ------------------------------------------------------------------
+
+	/** Sets life directly. {@link #setLife} would run kill() for 0 HP and fire death effects. */
+	public void restoreLifeForSave(final CSimulation simulation, final float life) {
+		super.setLife(simulation, life);
+		this.stateNotifier.lifeChanged();
+	}
+
+	public void restoreDeathStateForSave(final boolean corpseState, final boolean boneCorpseState,
+			final int deathTurnTickValue) {
+		this.corpse = corpseState;
+		this.boneCorpse = boneCorpseState;
+		this.deathTurnTick = deathTurnTickValue;
+	}
+
+	public int getDeathTurnTickForSave() {
+		return this.deathTurnTick;
+	}
+
+	public void restoreConstructionForSave(final boolean constructingValue, final War3ID upgradeType,
+			final float progress, final boolean pausedValue) {
+		this.constructing = constructingValue;
+		this.upgradeIdType = upgradeType;
+		this.constructionProgress = progress;
+		this.constructingPaused = pausedValue;
+	}
+
+	public void restoreCooldownForSave(final War3ID abilityId, final int startTick, final int expireTick) {
+		if ((expireTick <= startTick) || (abilityId == null)) {
+			return;
+		}
+		this.rawcodeToCooldownExpireTime.put(abilityId.getValue(), expireTick);
+		this.rawcodeToCooldownStartTime.put(abilityId.getValue(), startTick);
+	}
+
+	public int getCooldownStartTickForSave(final War3ID abilityId) {
+		return this.rawcodeToCooldownStartTime.get(abilityId.getValue(), -1);
+	}
+
+	public int getCooldownExpireTickForSave(final War3ID abilityId) {
+		return this.rawcodeToCooldownExpireTime.get(abilityId.getValue(), -1);
 	}
 
 	private final class CTimerUnitFade extends CTimer {

@@ -66,6 +66,8 @@ public class WarsmashGdxMenuScreen implements InputProcessor, Screen, SingleMode
 	// libGDX stuff
 	private OrthographicCamera uiCamera;
 	private SpriteBatch batch;
+	private com.badlogic.gdx.graphics.Texture menuContrastPixel;
+	private final com.badlogic.gdx.math.Matrix4 menuContrastProjection = new com.badlogic.gdx.math.Matrix4();
 	private Viewport uiViewport;
 	private GlyphLayout glyphLayout;
 
@@ -585,6 +587,7 @@ public class WarsmashGdxMenuScreen implements InputProcessor, Screen, SingleMode
 
 	@Override
 	public void dispose() {
+		if (this.menuContrastPixel != null) this.menuContrastPixel.dispose();
 		this.menuUI.dispose();
 	}
 
@@ -807,6 +810,21 @@ public class WarsmashGdxMenuScreen implements InputProcessor, Screen, SingleMode
 
 		Gdx.gl30.glActiveTexture(GL30.GL_TEXTURE0);
 
+		if (this.menuUI.isMenuContrastOverlayVisible()) {
+			if (this.menuContrastPixel == null) {
+				final com.badlogic.gdx.graphics.Pixmap pixel = new com.badlogic.gdx.graphics.Pixmap(1, 1, com.badlogic.gdx.graphics.Pixmap.Format.RGBA8888);
+				try { pixel.setColor(0, 0, 0, 1); pixel.fill(); this.menuContrastPixel = new com.badlogic.gdx.graphics.Texture(pixel); }
+				finally { pixel.dispose(); }
+			}
+			Gdx.gl30.glViewport(0, 0, Gdx.graphics.getBackBufferWidth(), Gdx.graphics.getBackBufferHeight());
+			this.menuContrastProjection.setToOrtho2D(0, 0, Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+			this.batch.setProjectionMatrix(this.menuContrastProjection);
+			this.batch.setColor(1, 1, 1, 0.45f);
+			this.batch.begin();
+			this.batch.draw(this.menuContrastPixel, 0, 0, Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+			this.batch.end();
+			this.batch.setColor(1, 1, 1, 1);
+		}
 		this.uiViewport.apply();
 		this.batch.setProjectionMatrix(this.uiCamera.combined);
 		this.batch.begin();
@@ -931,7 +949,22 @@ public class WarsmashGdxMenuScreen implements InputProcessor, Screen, SingleMode
 	}
 
 	/** Path of the most recently started map, used by the in-game restart action. */
+	public void loadSavedGame(String name) { this.menuUI.loadSavedGame(name); }
+	public com.etheller.warsmash.save.SaveSnapshot takePendingSave() { return this.menuUI.takePendingSave(); }
+
 	public String getLastLoadedMapPath() {
 		return this.menuUI.getLastLoadedMapPath();
+	}
+
+	public String getLastGameMode() {
+		return this.menuUI.getLastGameMode();
+	}
+
+	public boolean isMultiplayerSession() {
+		return this.menuUI.isMultiplayerSession();
+	}
+
+	public com.etheller.warsmash.save.SaveGameManager createSaveManager() {
+		return this.menuUI.createSaveManager();
 	}
 }

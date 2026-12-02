@@ -1,6 +1,7 @@
 package com.etheller.warsmash.viewer5.handlers.w3x.simulation.players;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.EnumMap;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -750,6 +751,14 @@ public class CPlayer extends CBasePlayer {
 		}
 	}
 
+	public List<CFogModifier> getFogModifiersForSave(boolean afterUnits) {
+		return java.util.Collections.unmodifiableList(afterUnits?this.fogModifiersAfterUnits:this.fogModifiers);
+	}
+	public void clearFogModifiersForRestore(CSimulation game) {
+		for(CFogModifier modifier:new java.util.ArrayList<>(this.fogModifiers))removeFogModifer(game,modifier);
+		for(CFogModifier modifier:new java.util.ArrayList<>(this.fogModifiersAfterUnits))removeFogModifer(game,modifier);
+	}
+
 	public void addFogModifer(final CSimulation game, final CFogModifier fogModifier, boolean afterUnits) {
 		if (afterUnits) {
 			this.fogModifiersAfterUnits.add(fogModifier);
@@ -807,5 +816,55 @@ public class CPlayer extends CBasePlayer {
 
 	public void fireRequirementUpdateForAbilities(final CSimulation simulation, final boolean disable) {
 		simulation.fireRequirementUpdateForAbilities(this, disable);
+	}
+
+	// ------------------------------------------------------------------
+	// Saved-game support. These accessors deliberately avoid the gameplay
+	// side effects of addTechtreeUnlocked/removeTechtreeUnlocked so a restore
+	// reproduces the exact counts instead of doubling them.
+	// ------------------------------------------------------------------
+
+	public Map<War3ID, Integer> getTechtreeUnlockedForSave() {
+		return Collections.unmodifiableMap(this.rawcodeToTechtreeUnlocked);
+	}
+
+	public Map<War3ID, Integer> getTechtreeInProgressForSave() {
+		return Collections.unmodifiableMap(this.rawcodeToTechtreeInProgress);
+	}
+
+	public Map<War3ID, Integer> getTechtreeMaxAllowedForSave() {
+		return Collections.unmodifiableMap(this.rawcodeToTechtreeMaxAllowed);
+	}
+
+	public Set<War3ID> getDisabledAbilitiesForSave() {
+		return Collections.unmodifiableSet(this.disabledAbilities);
+	}
+
+	public void setTechtreeInProgressForSave(final War3ID rawcode, final int level) {
+		if (level <= 0) {
+			this.rawcodeToTechtreeInProgress.remove(rawcode);
+		}
+		else {
+			this.rawcodeToTechtreeInProgress.put(rawcode, level);
+		}
+	}
+
+	public void clearTechtreeForSaveRestore() {
+		this.rawcodeToTechtreeUnlocked.clear();
+		this.rawcodeToTechtreeInProgress.clear();
+		this.rawcodeToTechtreeMaxAllowed.clear();
+	}
+
+	public void setAbilityDisabledForSaveRestore(final War3ID ability, final boolean disabled) {
+		if (disabled) {
+			this.disabledAbilities.add(ability);
+		}
+		else {
+			this.disabledAbilities.remove(ability);
+		}
+	}
+
+	public void clearDisabledAbilitiesForSaveRestore() {
+		this.disabledAbilities.clear();
 	}
 }

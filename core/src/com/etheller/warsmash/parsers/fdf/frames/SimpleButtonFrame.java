@@ -30,6 +30,11 @@ public class SimpleButtonFrame extends AbstractRenderableFrame implements Clicka
 	private UIFrame pushedHighlightText;
 
 	private Runnable onClick;
+	private float backdropAlpha = 1f;
+
+	public void setBackdropAlpha(final float alpha) {
+		this.backdropAlpha = Math.max(0f, Math.min(1f, alpha));
+	}
 
 	public SimpleButtonFrame(final String name, final UIFrame parent) {
 		super(name, parent);
@@ -117,7 +122,13 @@ public class SimpleButtonFrame extends AbstractRenderableFrame implements Clicka
 	@Override
 	protected void internalRender(final SpriteBatch batch, final BitmapFont baseFont, final GlyphLayout glyphLayout) {
 		if (this.activeChild != null) {
+			final float previousColor = batch.getPackedColor();
+			if (this.backdropAlpha != 1f) {
+				final com.badlogic.gdx.graphics.Color color = batch.getColor();
+				batch.setColor(color.r, color.g, color.b, color.a * this.backdropAlpha);
+			}
 			this.activeChild.render(batch, baseFont, glyphLayout);
+			batch.setPackedColor(previousColor);
 		}
 		if (this.activeTextChild != null) {
 			this.activeTextChild.render(batch, baseFont, glyphLayout);

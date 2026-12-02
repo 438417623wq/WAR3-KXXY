@@ -29,6 +29,7 @@ public final class UnitSound {
 	private final boolean looping;
 
 	private Sound lastPlayedSound;
+	private com.etheller.warsmash.util.AudioSettings.Category category = com.etheller.warsmash.util.AudioSettings.Category.EFFECT;
 
 	public static UnitSound create(final DataSource dataSource, final DataTable unitAckSounds, final String soundName,
 			final String soundType) {
@@ -59,6 +60,12 @@ public final class UnitSound {
 		}
 		final UnitSound sound = new UnitSound(volume, pitch, pitchVariance, minDistance, maxDistance, distanceCutoff,
 				looping);
+		if (java.util.Arrays.asList("What", "Pissed", "YesAttack", "Yes", "Ready", "Warcry").contains(soundType)) {
+			sound.category = com.etheller.warsmash.util.AudioSettings.Category.SPEECH;
+		}
+		else {
+			sound.category = com.etheller.warsmash.util.AudioSettings.categoryForPath(directoryBase);
+		}
 		for (final String fileName : fileNames.split(",")) {
 			final String filePath = directoryBase + fileName;
 			final Sound newSound = createSound(dataSource, filePath);
@@ -110,6 +117,7 @@ public final class UnitSound {
 	}
 
 	public boolean playUnitResponse(final AudioContext audioContext, final RenderUnit unit, final int index) {
+		if (!com.etheller.warsmash.util.AudioSettings.speechEnabled()) return false;
 		final long millisTime = TimeUtils.millis();
 		if (millisTime < unit.lastUnitResponseEndTimeMillis) {
 			return false;
@@ -137,6 +145,8 @@ public final class UnitSound {
 
 	public long play(final AudioContext audioContext, final float x, final float y, final float z, final int index,
 			final Boolean loopOverride) {
+		if (this.category == com.etheller.warsmash.util.AudioSettings.Category.SPEECH
+				&& !com.etheller.warsmash.util.AudioSettings.speechEnabled()) return -1;
 		if (this.sounds.isEmpty()) {
 			return -1;
 		}
@@ -146,6 +156,7 @@ public final class UnitSound {
 		}
 		final AudioPanner panner = audioContext.createPanner();
 		final AudioBufferSource source = audioContext.createBufferSource();
+		source.category = this.category;
 
 		// Panner settings
 		panner.setPosition(x, y, z);
@@ -180,6 +191,7 @@ public final class UnitSound {
 
 	public void stop() {
 		for (final Sound sound : this.sounds) {
+			com.etheller.warsmash.util.AudioSettings.forget(sound);
 			sound.stop();
 		}
 	}
@@ -189,6 +201,7 @@ public final class UnitSound {
 		// index used when starting?
 		// Not sure if IDs are unique per source
 		for (final Sound sound : this.sounds) {
+			com.etheller.warsmash.util.AudioSettings.forget(sound, soundId);
 			sound.stop(soundId);
 		}
 	}

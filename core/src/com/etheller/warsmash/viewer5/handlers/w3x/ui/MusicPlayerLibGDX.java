@@ -28,6 +28,15 @@ public class MusicPlayerLibGDX implements MusicPlayer {
 	}
 
 	@Override
+	public void dispose() {
+		this.currentMusicActive=false;
+		if(this.currentMusics!=null) {
+			for(final Music music:this.currentMusics)if(music!=null){music.stop();music.dispose();}
+			this.currentMusics=null;
+		}
+	}
+
+	@Override
 	public void update() {
 		if (this.currentMusicActive) {
 			if (this.currentMusics == null) {

@@ -121,7 +121,7 @@ public class RenderDoodad {
 		return PrimaryTag.STAND;
 	}
 
-	private byte lastFogStateColor = 0;
+	private byte lastFogStateColor = (byte) 255;
 
 	public void updateFog(final War3MapViewer war3MapViewer) {
 		final CPlayerFogOfWar fogOfWar = war3MapViewer.getFogOfWar();

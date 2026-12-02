@@ -16,6 +16,10 @@ public class CRectFogModifier extends CFogModifier {
 		this.area = area;
 	}
 
+	public CFogState getState(){return state;}
+	public boolean isEnabled(){return enabled;}
+	public Rectangle getArea(){return new Rectangle(area);}
+
 	@Override
 	public void setEnabled(final boolean enabled) {
 		this.enabled = enabled;

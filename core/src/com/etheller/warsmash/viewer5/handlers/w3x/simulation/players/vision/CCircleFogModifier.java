@@ -19,6 +19,12 @@ public class CCircleFogModifier extends CFogModifier {
 		this.myY = y;
 	}
 
+	public CFogState getState(){return state;}
+	public boolean isEnabled(){return enabled;}
+	public float getX(){return myX;}
+	public float getY(){return myY;}
+	public float getRadius(){return radius;}
+
 	@Override
 	public void setEnabled(final boolean enabled) {
 		this.enabled = enabled;

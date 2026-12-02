@@ -803,6 +803,8 @@ public class Jass2 {
 						return whichWidget == null ? JassType.STRING.getNullValue()
 								: new StringJassValue(whichWidget.getUnitType().getName());
 					});
+			QuestNatives.register(jassProgramVisitor.getJassNativeManager(), this.simulation, questType, questitemType);
+			CineFilterNatives.register(jassProgramVisitor.getJassNativeManager(), war3MapViewer);
 			registerConversionAndStringNatives(jassProgramVisitor, war3MapViewer.getGameUI());
 			final War3MapConfig mapConfig = war3MapViewer.getMapConfig();
 			registerConfigNatives(jassProgramVisitor, mapConfig, startlocprioType, gametypeType, placementType,
@@ -3108,6 +3110,15 @@ public class Jass2 {
 						}
 						return null;
 					});
+			jassProgramVisitor.getJassNativeManager().createNative("ShowDestructable", (arguments, globalScope, triggerScope) -> {
+				final CDestructable destructable = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+				if (destructable != null) destructable.setHidden(!arguments.get(1).visit(BooleanJassValueVisitor.getInstance()));
+				return null;
+			});
+			jassProgramVisitor.getJassNativeManager().createNative("IsDestructableVisible", (arguments, globalScope, triggerScope) -> {
+				final CDestructable destructable = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+				return BooleanJassValue.of(destructable != null && !destructable.isHidden());
+			});
 			jassProgramVisitor.getJassNativeManager().createNative("ShowUnit",
 					(arguments, globalScope, triggerScope) -> {
 						final CUnit whichUnit = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
@@ -4222,7 +4233,7 @@ public class Jass2 {
 								new CSoundFilename(newSound,
 										is3D ? war3MapViewer.worldScene.audioContext
 												: meleeUI.getUiScene().audioContext,
-										looping, stopWhenOutOfRange, fadeInRate, fadeOutRate, eaxSetting));
+										looping, stopWhenOutOfRange, fadeInRate, fadeOutRate, eaxSetting, fileName));
 					});
 			jassProgramVisitor.getJassNativeManager().createNative("SetSoundParamsFromLabel",
 					(arguments, globalScope, triggerScope) -> {

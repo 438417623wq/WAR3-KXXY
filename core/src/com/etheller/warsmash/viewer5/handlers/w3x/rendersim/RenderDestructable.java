@@ -34,6 +34,7 @@ public class RenderDestructable extends RenderDoodad implements RenderWidget {
 	private BuildingShadow destructableShadow;
 	private final boolean selectable;
 	private boolean blighted = false;
+	private boolean scriptHidden;
 	private final int replaceableTextureId;
 	private String replaceableTextureFile;
 
@@ -92,6 +93,14 @@ public class RenderDestructable extends RenderDoodad implements RenderWidget {
 
 	@Override
 	public void updateAnimations(final War3MapViewer war3MapViewer) {
+		if (this.scriptHidden != this.simulationDestructable.isHidden()) {
+			this.scriptHidden = this.simulationDestructable.isHidden();
+			if (this.scriptHidden) this.instance.hide(); else this.instance.show();
+		}
+		if (this.simulationDestructable.isHidden()) {
+			if (this.selectionCircle != null) this.selectionCircle.hide();
+			if (this.selectionPreviewHighlight != null) this.selectionPreviewHighlight.hide();
+		}
 		// TODO maybe move getAnimation behaviors to here and make this thing not a
 		// doodad
 
@@ -187,7 +196,7 @@ public class RenderDestructable extends RenderDoodad implements RenderWidget {
 
 	@Override
 	public boolean isSelectable(final CSimulation simulation, final int byPlayer) {
-		return this.selectable;
+		return this.selectable && !this.simulationDestructable.isHidden();
 	}
 
 	@Override
@@ -198,6 +207,12 @@ public class RenderDestructable extends RenderDoodad implements RenderWidget {
 	@Override
 	public SplatMover getSelectionCircle() {
 		return this.selectionCircle;
+	}
+
+	public void onRemove(final War3MapViewer viewer) {
+		if(this.destructableShadow!=null){this.destructableShadow.remove();this.destructableShadow=null;}
+		if(this.selectionCircle!=null){this.selectionCircle.destroy(Gdx.gl30,viewer.terrain.centerOffset);this.selectionCircle=null;}
+		if(this.selectionPreviewHighlight!=null){this.selectionPreviewHighlight.destroy(Gdx.gl30,viewer.terrain.centerOffset);this.selectionPreviewHighlight=null;}
 	}
 
 	public CDestructable getSimulationDestructable() {

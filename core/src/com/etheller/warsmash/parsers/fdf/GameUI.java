@@ -93,7 +93,7 @@ public final class GameUI extends AbstractUIFrame implements UIFrame {
 	private boolean autoPosition = true;
 	private final FontGeneratorHolder fontGenerator;
 	private final FreeTypeFontParameter fontParam;
-	private final Map<String, UIFrame> nameToFrame = new HashMap<>();
+	private Map<String, UIFrame> nameToFrame = new HashMap<>();
 	private final Viewport fdfCoordinateResolutionDummyViewport;
 	private final DataTable skinData;
 	private final Element errorStrings;
@@ -289,6 +289,24 @@ public final class GameUI extends AbstractUIFrame implements UIFrame {
 			add(inflatedFrame);
 		}
 		return inflatedFrame;
+	}
+
+	/**
+	 * Inflates a private template instance. SetPoint and Control* names resolve inside
+	 * a temporary namespace; the caller owns the returned subtree, and repeated
+	 * template names never enter or overwrite the public name registry.
+	 */
+	public UIFrame createFrameScoped(final String name, final UIFrame owner) {
+		final Map<String, UIFrame> globalNames = this.nameToFrame;
+		this.nameToFrame = new HashMap<>(globalNames);
+		try {
+			final FrameDefinition definition = this.templates.getFrame(name);
+			if (definition == null) throw new IllegalArgumentException("Missing FDF template: " + name);
+			return inflate(definition, owner, null, definition.has("DecorateFileNames"));
+		}
+		finally {
+			this.nameToFrame = globalNames;
+		}
 	}
 
 	public UIFrame createSimpleFrame(final String name, final UIFrame owner, final int createContext) {

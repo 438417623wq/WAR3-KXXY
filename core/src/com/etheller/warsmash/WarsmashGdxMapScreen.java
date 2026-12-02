@@ -81,6 +81,14 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 	private MeleeUI meleeUIBase;
 	private boolean diagEscMenuOpened;
 	private int diagFramesSinceEscMenu;
+	private boolean diagQuestOpened;
+	private boolean diagDestructableDestroyed;
+	private boolean diagSaveRoundTrip;
+	private boolean diagSavePanel;
+	private static final int DIAG_SAVE_PANEL_TICK=Integer.getInteger("warsmash.diag.openSavePanelAtTick",-1);
+	private static final int DIAG_SAVE_TICK=Integer.getInteger("warsmash.diag.saveRoundTripAtTick",-1);
+	private static final int DIAG_DESTROY_TICK = Integer.getInteger("warsmash.diag.destroyAtTick", -1);
+	private static final int DIAG_QUEST_TICK = Integer.getInteger("warsmash.diag.openQuestDialogAtTick", -1);
 	private static final int DIAG_ESC_MENU_TICK = Integer.getInteger("warsmash.diag.openEscMenuAtTick", -1);
 
 	private Music currentMusic;
@@ -214,6 +222,7 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 		final MeleeToggleUI toggleUI = new MeleeToggleUI(baseMeleeUI, Arrays.asList(baseMeleeUI));
 		this.meleeUI = toggleUI;
 		this.meleeUIBase = baseMeleeUI;
+		baseMeleeUI.setSaveActions(this::saveGame, this::loadGame, this::createSaveManager);
 		this.viewer.getCommandErrorListener().setDelegate(this.meleeUI);
 		final ModelInstance libgdxContentInstance = new LibGDXContentLayerModel(null, this.viewer, "",
 				this.viewer.mapPathSolver, "").addInstance();
@@ -239,6 +248,15 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 		// reference those variables everywhere, so without this they are all null and the first cinematic crashes.
 		this.viewer.bindPreplacedObjectGlobals(this.commonEnv.getGlobalScope());
 		this.commonEnv.main();
+		this.mapInitialized = true;
+		final com.etheller.warsmash.save.SaveSnapshot pendingSave=this.menuScreen.takePendingSave();
+		if(pendingSave!=null) {
+			// main() only queues its threads; the script has not created the world yet. Restoring right
+			// here would clear those threads before they ever ran, which silently drops every trigger
+			// registration the map performs during setup and leaves a loaded game inert. Park the
+			// snapshot and apply it after the first simulation tick instead.
+			this.pendingSaveRestore=pendingSave;
+		}
 		com.etheller.warsmash.util.MapCompatReport.stage("MAIN_INITIALIZED");
 		Gdx.app.log("War3Native", "MAP_READY");
 		if (Gdx.app.getType() == com.badlogic.gdx.Application.ApplicationType.Android
@@ -310,10 +328,12 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 		this.uiScene.camera.ortho(uiSceneX, uiSceneWidth + uiSceneX, uiSceneY, uiSceneHeight + uiSceneY, -1024f, 1024);
 	}
 
+	private final com.etheller.warsmash.util.FrameDiagnostics frameDiagnostics = new com.etheller.warsmash.util.FrameDiagnostics();
 	private int androidFrameCount;
 
 	@Override
 	public void render(final float delta) {
+		this.frameDiagnostics.begin(this.viewer.simulation.getGameTurnTick());
 		this.uiCamera.update();
 		Gdx.gl30.glEnable(GL30.GL_SCISSOR_TEST);
 		final float deltaTime = Gdx.graphics.getDeltaTime();
@@ -328,7 +348,42 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 			}
 			Gdx.app.log("War3Diag", "ESC_MENU_OPENED tick=" + this.viewer.simulation.getGameTurnTick());
 		}
+		if(DIAG_SAVE_PANEL_TICK>=0&&!this.diagSavePanel&&this.viewer.simulation.getGameTurnTick()>=DIAG_SAVE_PANEL_TICK) {
+			this.diagSavePanel=true;this.diagEscMenuOpened=true;this.meleeUIBase.openSaveLoadDialog(true);
+		}
+		if(DIAG_SAVE_TICK>=0&&!this.diagSaveRoundTrip&&this.viewer.simulation.getGameTurnTick()>=DIAG_SAVE_TICK) {
+			this.diagSaveRoundTrip=true;
+			saveGame("r3-diagnostic");
+			if(Boolean.getBoolean("warsmash.diag.saveReloadViaMenu")) {
+				System.clearProperty("warsmash.diag.saveRoundTripAtTick");
+				Gdx.app.postRunnable(()->{this.menuScreen.onReturnFromGame();this.screenManager.setScreen(this.menuScreen);dispose();this.menuScreen.loadSavedGame("r3-diagnostic");});
+			}else loadGame("r3-diagnostic");
+			Gdx.app.log("War3Diag","SAVE_ROUNDTRIP_RETURNED tick="+this.viewer.simulation.getGameTurnTick());
+		}
+		if (DIAG_DESTROY_TICK >= 0 && !this.diagDestructableDestroyed
+				&& this.viewer.simulation.getGameTurnTick() >= DIAG_DESTROY_TICK) {
+			this.diagDestructableDestroyed = true;
+			final String globalName = System.getProperty("warsmash.diag.destroyGlobal", "");
+			final com.etheller.interpreter.ast.value.JassValue handle = this.commonEnv.getGlobalScope().getGlobal(globalName);
+			final com.etheller.warsmash.viewer5.handlers.w3x.simulation.CDestructable destructable = handle.visit(
+					com.etheller.interpreter.ast.value.visitor.ObjectJassValueVisitor.<com.etheller.warsmash.viewer5.handlers.w3x.simulation.CDestructable>getInstance());
+			if (destructable == null) throw new IllegalArgumentException("Diagnostic destructable global is null: " + globalName);
+			destructable.setLife(this.viewer.simulation, 0);
+			Gdx.app.log("War3Diag", "DESTRUCTABLE_KILLED tick=" + this.viewer.simulation.getGameTurnTick()
+					+ " global=" + globalName + " handle=" + destructable.getHandleId());
+		}
+		if (DIAG_QUEST_TICK >= 0 && !this.diagQuestOpened
+				&& this.viewer.simulation.getGameTurnTick() >= DIAG_QUEST_TICK) {
+			this.diagQuestOpened = true;
+			this.meleeUIBase.openQuestDialog();
+			Gdx.app.log("War3Diag", "QUEST_DIALOG_OPENED tick=" + this.viewer.simulation.getGameTurnTick()
+					+ " quests=" + this.viewer.simulation.getQuests().size());
+		}
 		this.viewer.updateAndRender();
+		// One tick has now run, so main() has registered its triggers and created the starting world;
+		// only here is it safe to replace that world with the saved one.
+		applyPendingSaveRestore();
+		this.frameDiagnostics.end(this.viewer);
 		com.etheller.warsmash.util.MapCompatReport.tick(this.viewer.simulation.getGameTurnTick());
 		if (Gdx.app.getType() == com.badlogic.gdx.Application.ApplicationType.Android && ++this.androidFrameCount % 600 == 0) {
 			Gdx.app.log("War3Native", "MAP_RUNNING frames=" + this.androidFrameCount
@@ -358,7 +413,8 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 		// Diagnostic: capture the esc menu after it has been laid out for a few frames,
 		// then exit. Tick-based snapshots cannot be used because the menu pauses the
 		// simulation, which freezes the tick counter.
-		if (this.diagEscMenuOpened && Boolean.getBoolean("warsmash.diag.escMenuScreenshot")) {
+		if ((this.diagEscMenuOpened && Boolean.getBoolean("warsmash.diag.escMenuScreenshot"))
+				|| (this.diagQuestOpened && Boolean.getBoolean("warsmash.diag.questScreenshot"))) {
 			this.diagFramesSinceEscMenu++;
 			if (this.diagFramesSinceEscMenu == 4) {
 				try {
@@ -366,12 +422,17 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 							.getFrameBufferPixmap(0, 0, Gdx.graphics.getBackBufferWidth(),
 									Gdx.graphics.getBackBufferHeight());
 					try {
-						com.badlogic.gdx.graphics.PixmapIO.writePNG(Gdx.files.local("diag/maps/escmenu.png"), image);
+						com.badlogic.gdx.graphics.PixmapIO.writePNG(Gdx.files.local(this.diagQuestOpened ? "diag/maps/quests.png" : "diag/maps/escmenu.png"), image, -1, true);
+						boolean allBlack=true;
+						for(int y=0;y<image.getHeight()&&allBlack;y++)for(int x=0;x<image.getWidth();x++) {
+							if((image.getPixel(x,y)>>>8)!=0){allBlack=false;break;}
+						}
+						if(allBlack)Gdx.app.error("War3Diag","SCREENSHOT_ALL_BLACK");
 					}
 					finally {
 						image.dispose();
 					}
-					Gdx.app.log("War3Diag", "ESC_MENU_SCREENSHOT_SAVED");
+					Gdx.app.log("War3Diag", this.diagQuestOpened ? "QUEST_DIALOG_SCREENSHOT_SAVED" : "ESC_MENU_SCREENSHOT_SAVED");
 				}
 				catch (final Exception e) {
 					Gdx.app.error("War3Diag", "Esc menu screenshot failed", e);
@@ -382,6 +443,7 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 	}
 
 	private void renderLibGDXContent() {
+		this.frameDiagnostics.mark("beforeUI");
 
 		Gdx.gl30.glClear(GL30.GL_DEPTH_BUFFER_BIT);
 		Gdx.gl30.glDisable(GL30.GL_SCISSOR_TEST);
@@ -392,15 +454,96 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 
 		Gdx.gl30.glActiveTexture(GL30.GL_TEXTURE0);
 
+		this.viewer.getCineFilter().render(this.batch, this.viewer.mapMpq, this.viewer.simulation.getGameTurnTick());
+		this.frameDiagnostics.mark("afterCineFilter");
 		this.uiViewport.apply();
 		this.batch.setColor(1, 1, 1, 1);
 		this.batch.setProjectionMatrix(this.uiCamera.combined);
 		this.batch.begin();
 		this.meleeUI.render(this.batch, this.glyphLayout);
 		this.batch.end();
+		this.frameDiagnostics.mark("afterUI");
 
 		Gdx.gl30.glEnable(GL30.GL_SCISSOR_TEST);
 		Gdx.gl30.glBindVertexArray(WarsmashGdxGame.VAO);
+	}
+
+	private boolean mapInitialized;
+	private String saveMapHash;
+	private com.etheller.warsmash.save.SaveSnapshot pendingSaveRestore;
+
+	/**
+	 * Applies a snapshot that was waiting for the map script to finish its setup pass.
+	 *
+	 * <p>{@code main()} only queues threads, so the world a save replaces does not exist until the
+	 * simulation has ticked once. Running the restore after that tick keeps everything {@code main()}
+	 * registered -- trigger events above all -- while still replacing units, timers and quests with
+	 * the saved ones.</p>
+	 */
+	private void applyPendingSaveRestore() {
+		final com.etheller.warsmash.save.SaveSnapshot pendingSave = this.pendingSaveRestore;
+		if (pendingSave == null) {
+			return;
+		}
+		this.pendingSaveRestore = null;
+		this.diagSaveRoundTrip = true;
+		// preRestoreUnits proves main() actually ran: a non-zero count means its setup pass created the
+		// starting world (and registered triggers) before the snapshot replaced it.
+		Gdx.app.log("War3Save", "LOAD_SEQUENCE preRestoreUnits=" + this.viewer.simulation.getUnits().size()
+				+ " preRestoreQuests=" + this.viewer.simulation.getQuests().size()
+				+ " tick=" + this.viewer.simulation.getGameTurnTick());
+		com.etheller.warsmash.save.WorldSnapshotRestore.restore(pendingSave, this.viewer,
+				this.meleeUI.getCameraManager());
+		this.meleeUIBase.endCinematicScene();
+		this.meleeUIBase.showInterface(true, 0);
+		this.meleeUIBase.enableUserControl(true);
+		this.viewer.getCineFilter().display(false, this.viewer.simulation.getGameTurnTick());
+		Gdx.app.log("War3Save", "LOAD_OK units=" + pendingSave.units.size() + " items=" + pendingSave.items.size()
+				+ " quests=" + pendingSave.quests.size() + " warning=" + pendingSave.header.warning);
+	}
+
+	public void saveGame(final String name) {
+		if(!this.mapInitialized)throw new IllegalStateException("地图尚未初始化完成，无法保存");
+		if(this.meleeUIBase.isCinematicActive() || this.viewer.getCineFilter().isDisplaying()
+				&& this.viewer.getCineFilter().colorAt(this.viewer.simulation.getGameTurnTick())[3]>0f)
+			throw new IllegalStateException("过场动画中无法保存");
+		// A map always declares several USER slots even for single player, so the slot controllers say
+		// nothing about multiplayer. Only a real network session (session token / remote host) blocks saves.
+		if(this.menuScreen.isMultiplayerSession())throw new IllegalStateException("多人模式无法保存");
+		try {
+			final String path=this.menuScreen.getLastLoadedMapPath();
+			if(path==null)throw new IllegalStateException("无法确定当前地图路径");
+			if(this.saveMapHash==null)this.saveMapHash=com.etheller.warsmash.save.WorldSnapshotCapture.mapHash(this.viewer.dataSource,path);
+			final com.etheller.warsmash.save.SaveSnapshot snapshot=com.etheller.warsmash.save.WorldSnapshotCapture.capture(this.viewer,this.meleeUI.getCameraManager(),path,this.saveMapHash);
+			snapshot.header.gameMode=this.menuScreen.getLastGameMode();
+			final long bytes=this.menuScreen.createSaveManager().save(name,snapshot);
+			Gdx.app.log("War3Save","SAVE_OK name="+name+" bytes="+bytes+" units="+snapshot.units.size()+" items="+snapshot.items.size()+" quests="+snapshot.quests.size()+" globals="+snapshot.globals.size());
+		}catch(java.io.IOException failure){throw new IllegalStateException("保存失败："+failure.getMessage(),failure);}
+	}
+	/**
+	 * In-game load. Validates the save first, then rebuilds the map through the same clean pipeline the
+	 * restart button uses, which also makes loading a save from a different map work in-game.
+	 */
+	public void loadGame(final String name) {
+		final com.etheller.warsmash.save.SaveSnapshot snapshot;
+		try {
+			snapshot=this.menuScreen.createSaveManager().load(name);
+			final String hash=com.etheller.warsmash.save.WorldSnapshotCapture.mapHash(this.viewer.dataSource,snapshot.header.mapPath);
+			if(!hash.equalsIgnoreCase(snapshot.header.mapSha256))throw new IllegalStateException("地图 SHA-256 与存档不一致");
+		}catch(java.io.IOException failure){throw new IllegalStateException("读取失败："+failure.getMessage(),failure);}
+		this.meleeUIBase.closeSaveLoadDialog();
+		Gdx.app.postRunnable(() -> {
+			if(this.disposed)return;
+			this.menuScreen.onReturnFromGame();
+			this.screenManager.setScreen(this.menuScreen);
+			dispose();
+			Gdx.app.log("War3Save","LOAD_REBUILD name="+name+" map="+snapshot.header.mapPath);
+			this.menuScreen.loadSavedGame(name);
+		});
+	}
+
+	public com.etheller.warsmash.save.SaveGameManager createSaveManager() {
+		return this.menuScreen.createSaveManager();
 	}
 
 	public void returnToMenu() {
@@ -439,6 +582,7 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 	public void dispose() {
 		if (this.disposed) return;
 		this.disposed = true;
+		this.frameDiagnostics.dispose();
 		this.meleeUI.dispose(); // Owns the GameUI; do not release shared font pool twice.
 		this.batch.dispose();
 		this.viewer.dispose();
@@ -479,7 +623,7 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 
 	@Override
 	public boolean keyTyped(final char character) {
-		return false;
+		return this.meleeUIBase.saveLoadKeyTyped(character);
 	}
 
 	@Override
@@ -528,7 +672,8 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 
 	@Override
 	public boolean touchCancelled(final int screenX, final int screenY, final int pointer, final int button) {
-		return false;
+		this.meleeUIBase.cancelPointerInteraction();
+		return true;
 	}
 
 	private static class Message {
