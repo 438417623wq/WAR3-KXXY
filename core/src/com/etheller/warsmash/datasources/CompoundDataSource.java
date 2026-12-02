@@ -24,6 +24,7 @@ public class CompoundDataSource implements DataSource {
 	}
 
 	Map<String, File> cache = new HashMap<>();
+	private Set<String> mergedListfileCache;
 
 	@Override
 	public File getFile(final String filepath) {
@@ -128,6 +129,7 @@ public class CompoundDataSource implements DataSource {
 			}
 		}
 		this.cache.clear();
+		this.mergedListfileCache = null;
 		this.mpqList.clear();
 		if (dataSourceDescriptors != null) {
 			for (final DataSourceDescriptor descriptor : dataSourceDescriptors) {
@@ -145,6 +147,12 @@ public class CompoundDataSource implements DataSource {
 	}
 
 	public Set<String> getMergedListfile() {
+		// The merged inventory is read by Jass ForFiles, map enumeration and ability config
+		// loading. Rebuilding it on every call re-reads every archive; the children are
+		// immutable until refresh(), so cache the result.
+		if (this.mergedListfileCache != null) {
+			return this.mergedListfileCache;
+		}
 		final long started = com.etheller.warsmash.util.StartupDiagnostics.begin("CompoundDataSource.listfile");
 		final Set<String> listfile = new HashSet<>();
 		int sourceIndex = 0;
@@ -161,6 +169,7 @@ public class CompoundDataSource implements DataSource {
 			}
 		}
 		com.etheller.warsmash.util.StartupDiagnostics.end("CompoundDataSource.listfile", started, listfile.size());
+		this.mergedListfileCache = listfile;
 		return listfile;
 	}
 

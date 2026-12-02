@@ -26,6 +26,8 @@ public class MpqDataSource implements DataSource {
 	private final SeekableByteChannel inputChannel;
 	private final ArchivedFileExtractor extractor = new ArchivedFileExtractor();
 	private final String archiveName;
+	private volatile Collection<String> cachedListfile;
+	private volatile boolean listfileResolved;
 
 	public MpqDataSource(final MPQArchive archive, final SeekableByteChannel inputChannel) {
 		this(archive, inputChannel, inputChannel.toString());
@@ -141,6 +143,22 @@ public class MpqDataSource implements DataSource {
 
 	@Override
 	public Collection<String> getListfile() {
+		// (listfile) may be stored in a sector the java backend cannot inflate; re-reading it
+		// both wastes time and can surface a RuntimeException from the exploder on later calls.
+		// Resolve it once per archive and reuse the outcome.
+		if (this.listfileResolved) {
+			return this.cachedListfile;
+		}
+		synchronized (this) {
+			if (!this.listfileResolved) {
+				this.cachedListfile = readListfile();
+				this.listfileResolved = true;
+			}
+			return this.cachedListfile;
+		}
+	}
+
+	private Collection<String> readListfile() {
 		try {
 			final Set<String> listfile = new HashSet<>();
 			ArchivedFile listfileContents;
@@ -170,7 +188,12 @@ public class MpqDataSource implements DataSource {
 				throw new RuntimeException(exc);
 			}
 		}
+		catch (final RuntimeException exc) {
+			// The PKWARE exploder reports corrupt sectors as IndexOutOfBounds/BufferOverflow.
+			return unavailableListfile(exc);
+		}
 	}
+
 
 	private Collection<String> unavailableListfile(final Exception failure) {
 		System.err.println("[War3Missing] listfile unavailable archive=" + this.archiveName
