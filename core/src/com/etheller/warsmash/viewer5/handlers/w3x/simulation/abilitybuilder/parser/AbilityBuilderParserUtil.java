@@ -31,6 +31,7 @@ public class AbilityBuilderParserUtil {
 			}
 		}
 		int loaded = 0;
+		int failed = 0;
 		for (final String path : paths.values()) {
 			try (InputStream input = dataSource.getResourceAsStream(path)) {
 				if (input == null) throw new IOException("Resource not found: " + path);
@@ -40,11 +41,18 @@ public class AbilityBuilderParserUtil {
 				loaded++;
 			}
 			catch (final IOException | JsonParseException | IllegalArgumentException e) {
+				failed++;
 				System.err.println("Failed to load Ability Builder config: " + path);
 				e.printStackTrace();
 			}
 		}
-		System.out.println("[War3Abilities] CONFIG_FILES loaded=" + loaded + " discovered=" + paths.size());
+		System.out.println("[War3Abilities] CONFIG_FILES loaded=" + loaded + " discovered=" + paths.size()
+				+ " failed=" + failed);
+		if (paths.isEmpty()) {
+			System.err.println("[War3Abilities] No abilityBehaviors/*.json was enumerated from "
+					+ dataSource.getClass().getSimpleName()
+					+ "; ability registration will fall back to hardcoded codes only");
+		}
 	}
 
 	/** File-based entry point retained for the standalone configuration tools. */

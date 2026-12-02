@@ -65,7 +65,20 @@ public class WarsmashConstants {
 
 	public static CRaceManager RACE_MANAGER;
 
+	/**
+	 * Scripts parsed by both the config environment and the running map. Config parsing only needs
+	 * the map's declarations, so ability libraries must not live here: they declare natives the
+	 * config environment does not register. See {@link #COMMON_ENV_ABILITY_SCRIPTS}.
+	 */
 	public static String[] JASS_FILE_LIST = { "Scripts\\common.j", "Scripts\\Blizzard.j", "Scripts\\war3map.j" };
+
+	/**
+	 * Additional scripts parsed only by the running map environment, in order. The ability
+	 * libraries declare the warsmash native signatures (AddUnitAbility and friends) that the
+	 * ability implementations call, so they must be parsed before the map script.
+	 */
+	public static final String[] COMMON_ENV_ABILITY_SCRIPTS = { "Scripts\\abilitiesCommon.j",
+			"Scripts\\abilitiesCommon2.j", "Scripts\\abilitiesCommon3.j", "Scripts\\abilitiesUtils.j" };
 	public static final float GAME_SPEED_TIME_FACTOR = 0.5f;
 
 	public static boolean SHOW_FPS = true;
