@@ -28,12 +28,25 @@ public class War3MapConfig implements CPlayerAPI {
 	private CMapDensity creatureDensity;
 	private CGameType gameTypeSelected;
 
+	/**
+	 * Player slots allocated past the ones this port simulates.
+	 *
+	 * <p>
+	 * Custom maps routinely poke at slots that do not exist: the 1.27 {@code Blizzard.j}
+	 * {@code InitGenericPlayerSlots} reaches {@code Player(27)} on some maps. Retail JASS answers
+	 * with an invalid handle, while this port used to throw {@code ArrayIndexOutOfBoundsException}
+	 * out of {@code war3map.j} and take the whole process down the moment the map was selected in
+	 * the custom game screen. The extra entries are neutral players that nothing else reads.
+	 */
+	private static final int EXTRA_PLAYER_SLOTS = 12;
+
 	public War3MapConfig(final int maxPlayers) {
 		// TODO should this be WarsmashConstants.MAX_PLAYERS instead of local
 		// constructor arg?
-		this.startLocations = new War3MapConfigStartLoc[maxPlayers];
-		this.players = new CBasePlayer[maxPlayers];
-		for (int i = 0; i < maxPlayers; i++) {
+		final int capacity = maxPlayers + EXTRA_PLAYER_SLOTS;
+		this.startLocations = new War3MapConfigStartLoc[capacity];
+		this.players = new CBasePlayer[capacity];
+		for (int i = 0; i < capacity; i++) {
 			this.startLocations[i] = new War3MapConfigStartLoc();
 			this.players[i] = new War3MapConfigPlayer(i);
 			if (i >= (maxPlayers - 4)) {
@@ -156,6 +169,10 @@ public class War3MapConfig implements CPlayerAPI {
 
 	@Override
 	public CBasePlayer getPlayer(final int index) {
+		if ((index < 0) || (index >= this.players.length)) {
+			// Retail returns an invalid handle rather than failing; callers already tolerate it.
+			return null;
+		}
 		return this.players[index];
 	}
 

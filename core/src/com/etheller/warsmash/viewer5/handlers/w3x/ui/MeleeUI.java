@@ -222,6 +222,8 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 	private static final int INVENTORY_HEIGHT = 3;
 
 	private static final Vector2 screenCoordsVector = new Vector2();
+	private static final Vector2 touchTestVector = new Vector2();
+	private boolean viewportLogged;
 	private static final Vector3 clickLocationTemp = new Vector3();
 	private static final AbilityPointTarget clickLocationTemp2 = new AbilityPointTarget();
 	private static final int BUFF_DISPLAY_MAX = 10;
@@ -1497,6 +1499,12 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 	public boolean isCinematicActive() { return this.cinematicPanel != null && this.cinematicPanel.isVisible(); }
 	public boolean isSaveLoadDialogVisible() { return this.saveLoadDialog != null && this.saveLoadDialog.isVisible(); }
 	public void openSaveLoadDialog(boolean saving) {
+		// A snapshot taken mid-cinematic records half-played dialogue and a camera the player does
+		// not control; the original game blocks saving there. Loading is still allowed.
+		if (saving && isCinematicActive()) {
+			showQuickSaveToast("过场动画期间无法保存游戏");
+			return;
+		}
 		if(isQuestDialogVisible())closeQuestDialog();closeEscMenu();
 		if(this.saveLoadDialog==null&&this.saveManagerSupplier!=null)this.saveLoadDialog=new SaveLoadDialogController(
 				this.rootFrame,this.uiViewport,this.saveManagerSupplier.get(),this.saveAction,this.loadAction,this::closeSaveLoadDialog);
@@ -1966,6 +1974,33 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 			final Set<RenderUnit> temp = this.dragSelectPreviewUnits;
 			this.dragSelectPreviewUnits = this.dragSelectPreviewUnitsUpcoming;
 			this.dragSelectPreviewUnitsUpcoming = temp;
+		}
+		// "始终显示生命值条": draw a bar over every living unit the local player can currently see,
+		// not just the one under the cursor. Bounded so a packed 8-player fight cannot allocate
+		// thousands of frames; the hover bar below is drawn after this and reuses the same pool.
+		if (WarsmashConstants.ALWAYS_SHOW_HEALTH_BARS && (this.selectedUnits != null)) {
+			final int localPlayerIndex = this.war3MapViewer.getLocalPlayerIndex();
+			int drawn = 0;
+			for (final RenderWidget widget : this.war3MapViewer.widgets) {
+				if (drawn >= 200) {
+					break;
+				}
+				if (!(widget instanceof RenderUnit)) {
+					continue;
+				}
+				final RenderUnit renderUnit = (RenderUnit) widget;
+				final CUnit unit = renderUnit.getSimulationUnit();
+				if (unit.isDead() || !unit.isVisible(this.war3MapViewer.simulation, localPlayerIndex)) {
+					continue;
+				}
+				final MdxComplexInstance unitInstance = renderUnit.getInstance();
+				if (!unitInstance.shown() || !unitInstance.isVisible(this.war3MapViewer.worldScene.camera)) {
+					continue;
+				}
+				final SimpleStatusBarFrame simpleStatusBarFrame = getHpBar();
+				positionHealthBar(simpleStatusBarFrame, renderUnit, 1.0f);
+				drawn++;
+			}
 		}
 		if ((this.selectedUnits != null) && false) {
 			for (final RenderUnit unit : this.selectedUnits) {
@@ -4357,8 +4392,42 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 		return false;
 	}
 
+	/**
+	 * Whether a button or another clickable frame is under the screen point. The touch scheme asks this to tell a drag
+	 * on the interface (a slider, the minimap, the command card) from a drag over the world, which sweeps the camera.
+	 */
+	public boolean isOverClickableUi(final int screenX, final int screenY) {
+		if (this.rootFrame == null) {
+			return false;
+		}
+		touchTestVector.set(screenX, screenY);
+		this.uiViewport.unproject(touchTestVector);
+		final UIFrame frame = this.rootFrame.getFrameChildUnderMouse(touchTestVector.x, touchTestVector.y);
+		return frame instanceof ClickableFrame;
+	}
+
+	/** @return whether a command is waiting for a target, so a drag aims it instead of moving the camera */
+	public boolean hasActiveCommand() {
+		return this.activeCommand != null;
+	}
+
 	@Override
 	public boolean touchDown(final int screenX, final int screenY, final float worldScreenY, final int button) {
+		if (System.getProperty("warsmash.diag.touch") != null && !this.viewportLogged) {
+			this.viewportLogged = true;
+			com.badlogic.gdx.Gdx.app.log("War3RtsOverlay",
+					"VIEWPORT screen=" + this.uiViewport.getScreenX() + "," + this.uiViewport.getScreenY() + " "
+							+ this.uiViewport.getScreenWidth() + "x" + this.uiViewport.getScreenHeight() + " world="
+							+ this.uiViewport.getWorldWidth() + "x" + this.uiViewport.getWorldHeight() 							+ " gfx="
+							+ (com.badlogic.gdx.Gdx.graphics == null ? "null"
+									: com.badlogic.gdx.Gdx.graphics.getWidth() + "x"
+											+ com.badlogic.gdx.Gdx.graphics.getHeight())
+							+ " cam=" + this.uiViewport.getCamera().position.x + ","
+							+ this.uiViewport.getCamera().position.y + " zoom="
+							+ ((com.badlogic.gdx.graphics.OrthographicCamera) this.uiViewport.getCamera()).zoom
+							+ " camVp=" + this.uiViewport.getCamera().viewportWidth + "x"
+							+ this.uiViewport.getCamera().viewportHeight);
+		}
 		if (isSaveLoadDialogVisible()) {
 			screenCoordsVector.set(screenX,screenY);this.uiViewport.unproject(screenCoordsVector);
 			this.saveLoadDialog.touchDown(screenCoordsVector.x,screenCoordsVector.y,button);return true;
@@ -4367,6 +4436,11 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 			screenCoordsVector.set(screenX, screenY);
 			this.uiViewport.unproject(screenCoordsVector);
 			final UIFrame clicked = this.questDialogController.touchDown(screenCoordsVector.x, screenCoordsVector.y, button);
+			if (System.getProperty("warsmash.diag.touch") != null) {
+				com.badlogic.gdx.Gdx.app.log("War3RtsOverlay", "QUEST down in=" + screenX + "," + screenY + " ui="
+						+ (int) screenCoordsVector.x + "," + (int) screenCoordsVector.y + " frame=" + clicked + " "
+						+ this.questDialogController.debugBounds());
+			}
 			this.mouseDownUIFrame = clicked instanceof ClickableFrame ? (ClickableFrame) clicked : null;
 			if (this.mouseDownUIFrame != null) this.mouseDownUIFrame.mouseDown(this.rootFrame, this.uiViewport);
 			return true;
@@ -4398,9 +4472,20 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 					screenCoordsVector.y);
 			this.cameraManager.target.x = worldPoint.x;
 			this.cameraManager.target.y = worldPoint.y;
+			if (System.getProperty("warsmash.diag.touch") != null) {
+				com.badlogic.gdx.Gdx.app.log("War3RtsOverlay",
+						"MINIMAP in=" + screenX + "," + screenY + " ui=" + (int) screenCoordsVector.x + ","
+								+ (int) screenCoordsVector.y + " world=" + (int) worldPoint.x + ","
+								+ (int) worldPoint.y);
+			}
 			return true;
 		}
 		final UIFrame clickedUIFrame = this.rootFrame.touchDown(screenCoordsVector.x, screenCoordsVector.y, button);
+		if (System.getProperty("warsmash.diag.touch") != null) {
+			com.badlogic.gdx.Gdx.app.log("War3RtsOverlay", "MELEE down ui=" + (int) screenCoordsVector.x + ","
+					+ (int) screenCoordsVector.y + " btn=" + button + " frame=" + clickedUIFrame + " cmd="
+					+ this.activeCommand);
+		}
 		if (clickedUIFrame == null) {
 			// try to interact with world
 			if (this.activeCommand != null) {
@@ -4919,6 +5004,11 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 		screenCoordsVector.set(screenX, screenY);
 		this.uiViewport.unproject(screenCoordsVector);
 		final UIFrame clickedUIFrame = this.rootFrame.touchUp(screenCoordsVector.x, screenCoordsVector.y, button);
+		if (System.getProperty("warsmash.diag.touch") != null) {
+			com.badlogic.gdx.Gdx.app.log("War3RtsOverlay", "MELEE up ui=" + (int) screenCoordsVector.x + ","
+					+ (int) screenCoordsVector.y + " pressed=" + this.mouseDownUIFrame + " clicked=" + clickedUIFrame
+					+ " dragBtn=" + this.draggingMouseButton + " preview=" + this.dragSelectPreviewUnits.size());
+		}
 		if (this.mouseDownUIFrame != null) {
 			if (clickedUIFrame == this.mouseDownUIFrame) {
 				this.mouseDownUIFrame.onClick(button);

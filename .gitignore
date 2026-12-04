@@ -203,3 +203,18 @@ diagnostics/**/*.rgba
 /diagnostics/r3/F/
 /diagnostics/r5/
 /diagnostics/r6/device/*.txt
+
+## 0.4.x–0.5.x 期间的本机实验产物（每轮数百 MB，均可由 tests/ 脚本重跑）
+/diagnostics/r7/
+/diagnostics/r8/
+/diagnostics/r9/
+/diagnostics/r10/
+/diagnostics/r11/
+/diagnostics/compat-127-*/
+/diagnostics/all-units-*/
+/diagnostics/r6/all-units-round7/
+
+## 误创建的空文件与 Python 缓存
+/$null
+__pycache__/
+*.pyc

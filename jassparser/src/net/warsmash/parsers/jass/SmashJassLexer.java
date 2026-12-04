@@ -535,6 +535,47 @@ class SmashJassLexer {
 
   /* user code: */
 
+	private String unescapeStringLiteral(final String content) {
+		if (content.indexOf('\\') == -1) {
+			return content;
+		}
+		final StringBuilder result = new StringBuilder(content.length());
+		for (int i = 0; i < content.length(); i++) {
+			final char c = content.charAt(i);
+			if ((c != '\\') || (i + 1 == content.length())) {
+				result.append(c);
+				continue;
+			}
+			final char escaped = content.charAt(++i);
+			switch (escaped) {
+			case 'n':
+				result.append('\n');
+				break;
+			case 't':
+				result.append('\t');
+				break;
+			case 'r':
+				result.append('\r');
+				break;
+			case 'b':
+				result.append('\b');
+				break;
+			case 'f':
+				result.append('\f');
+				break;
+			case '"':
+			case '\'':
+			case '\\':
+				result.append(escaped);
+				break;
+			default:
+				throw new IllegalStateException((getLine() + 1) + ":" + getColumn() + ": Invalid string escape "
+						+ c + escaped);
+			}
+		}
+		return result.toString();
+	}
+
 	private Object yylval;
 	public Object getLVal() {
 		return yylval;
@@ -1068,7 +1109,7 @@ class SmashJassLexer {
           case 111: break;
           case 27: 
             { final String stringLiteralText = yytext();
-	final String parsedString = stringLiteralText.substring(1, stringLiteralText.length() - 1).replace("\\\\", "\\");
+	final String parsedString = unescapeStringLiteral(stringLiteralText.substring(1, stringLiteralText.length() - 1));
 	yylval = parsedString;
 	return SmashJassParser.Lexer.STRING_LITERAL;
             } 

@@ -32,6 +32,12 @@ public class ListBoxFrame extends ControlFrame implements ScrollBarFrame.ScrollB
 	private float listBoxBorder;
 	private int selectedIndex = -1;
 	private int mouseOverIndex = -1;
+	/**
+	 * Scroll offset the current list of item frames was built with. Hit testing must use the same
+	 * value the frames were laid out with; recomputing it from a different frame count made a tap
+	 * select a different row than the one under the finger.
+	 */
+	private int scrollOffset;
 
 	private final TextureFrame selectionFrame;
 	private final TextureFrame mouseHighlightFrame;
@@ -190,6 +196,7 @@ public class ListBoxFrame extends ControlFrame implements ScrollBarFrame.ScrollB
 				(Math.floor((this.renderBounds.height - (this.listBoxBorder * 2)) / itemSize)));
 
 		final int scrollOffset = computeScrollOffset(numStringFrames);
+		this.scrollOffset = scrollOffset;
 		if (numStringFrames != this.listFrames.size()) {
 			for (int i = 0; i < this.listFrames.size(); i++) {
 				this.listFrames.get(i).remove(gameUI);
@@ -313,15 +320,22 @@ public class ListBoxFrame extends ControlFrame implements ScrollBarFrame.ScrollB
 				}
 			}
 			int index = 0;
+			int hitIndex = -1;
 			for (final AbstractListItemDisplay listFrame : this.listFrames) {
 				if (listFrame.getParentFrame().getRenderBounds().contains(screenX, screenY)) {
-					this.selectedIndex = index + computeScrollOffset(this.listFrames.size());
+					hitIndex = index + this.scrollOffset;
 					break;
 				}
 				index++;
 			}
+			if (hitIndex >= 0) {
+				// A tap on empty space below the last row must not silently select row 0.
+				this.selectedIndex = hitIndex;
+			}
 			updateUI(this.gameUI, this.viewport);
-			this.selectionListener.onSelectionChanged(this.selectedIndex, getSelectedItem());
+			if (hitIndex >= 0) {
+				this.selectionListener.onSelectionChanged(this.selectedIndex, getSelectedItem());
+			}
 			return this;
 		}
 		return super.touchDown(screenX, screenY, button);
@@ -359,8 +373,11 @@ public class ListBoxFrame extends ControlFrame implements ScrollBarFrame.ScrollB
 				}
 				index++;
 			}
-			if (this.mouseOverIndex != mouseOverIndex) {
-				this.mouseOverIndex = mouseOverIndex + computeScrollOffset(this.listFrames.size());
+			final int resolvedMouseOver = mouseOverIndex >= 0 ? mouseOverIndex + this.scrollOffset : -1;
+			if (this.mouseOverIndex != resolvedMouseOver) {
+				// Leaving the list has to clear the highlight. Adding the offset to -1 used to
+				// highlight the row above the first one instead.
+				this.mouseOverIndex = resolvedMouseOver;
 				updateUI(this.gameUI, this.viewport);
 			}
 		}

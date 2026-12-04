@@ -44,7 +44,7 @@ public final class JassGlobalSnapshot {
             JassValue value=global.getValue().getValue();
             if(value instanceof ArrayJassValue) {
                 snapshot.globalArrays.add(global.getKey());ArrayJassValue array=(ArrayJassValue)value;
-                for(int i=0;i<JassSettings.MAX_ARRAY_SIZE;i++) {
+                for(int i=0;i<array.storedLength();i++) {
                     JassValue entry=array.get(i);if(isDefault(entry))continue;
                     snapshot.globals.add(capture(global.getKey(),i,entry,unsupported,snapshot,aggregateIds,nextSynthetic,simulation));
                 }
@@ -157,8 +157,7 @@ public final class JassGlobalSnapshot {
         for(String name:snapshot.globalArrays) {
             GlobalScopeAssignable global=scope.getAssignableGlobal(name);
             if(global==null||!(global.getValue() instanceof ArrayJassValue))throw new IllegalArgumentException("JASS array missing: "+name);
-            ArrayJassValue array=(ArrayJassValue)global.getValue();JassValue empty=array.getType().getPrimitiveType().getNullValue();
-            for(int i=0;i<JassSettings.MAX_ARRAY_SIZE;i++)array.set(scope,i,empty);
+            ((ArrayJassValue)global.getValue()).clear();
         }
         for(SaveSnapshot.GlobalState state:snapshot.globals) {
             GlobalScopeAssignable global=scope.getAssignableGlobal(state.name);

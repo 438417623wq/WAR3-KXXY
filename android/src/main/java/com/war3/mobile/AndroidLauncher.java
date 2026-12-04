@@ -12,15 +12,23 @@ import com.etheller.warsmash.units.*;
 import com.etheller.warsmash.util.*;
 import com.etheller.warsmash.viewer5.*;
 import com.etheller.warsmash.viewer5.gl.*;
-import com.war3.mobile.controls.ControlOverlayManager;
+import com.etheller.warsmash.android.RtsOverlayHost;
 
 public class AndroidLauncher extends AndroidApplication {
- private ControlOverlayManager controls;
+ private RtsOverlayHost rtsOverlay;
  @Override public void onCreate(Bundle state){
   super.onCreate(state);
+  // Read before the layer is built: the touch router takes its logging flag at construction.
+  if(BuildConfig.DEBUG&&getIntent().getBooleanExtra("touchDebug",false))System.setProperty("warsmash.diag.touch","true");
   try {
    File root=getFilesDir();if(root==null)throw new IOException("App data storage unavailable");
-   if(!GameStorage.ready(GameStorage.preferredGameDir(this))){
+   File preferred=GameStorage.preferredGameDir(this);
+   if(!GameStorage.ready(preferred)){
+    // Say why instead of silently bouncing to the launcher: an unreadable directory here looks
+    // exactly like a crash from the outside, and the old build shipped no log at all.
+    android.util.Log.w("War3Native","GAME_DATA_NOT_READY dir="+preferred
+     +" external="+GameStorage.external(this)+"(ready="+GameStorage.ready(GameStorage.external(this))+")"
+     +" legacy="+GameStorage.legacy(this)+"(ready="+GameStorage.ready(GameStorage.legacy(this))+")");
     android.content.Intent launcher=new android.content.Intent(this,LauncherActivity.class);
     launcher.putExtra(LauncherActivity.EXTRA_STAY_IN_LAUNCHER,true);
     startActivity(launcher);finish();return;
@@ -53,6 +61,26 @@ public class AndroidLauncher extends AndroidApplication {
      }catch(Exception e){android.util.Log.e("War3Native","STORM_PROBE_FAILED",e);}
     }
     if(BuildConfig.DEBUG && getIntent().getBooleanExtra("heapDump",false))System.setProperty("warsmash.diag.heap","true");
+    // Debug-only bridge from `am start -e <key> ...` to the engine's existing diag system properties.
+    // The glue/menu UI is drawn with GL, so adb `input tap` cannot address its widgets reliably; these
+    // switches let the acceptance runs drive the real code paths and screenshot the result.
+    if(BuildConfig.DEBUG){
+     String optionsPage=getIntent().getStringExtra("diagOptionsPage");
+     if(optionsPage!=null&&!optionsPage.isEmpty())System.setProperty("warsmash.diag.optionsPage",optionsPage);
+     if(getIntent().getBooleanExtra("openMainMenuOptions",false))System.setProperty("warsmash.diag.openMainMenuOptions","true");
+     if(getIntent().getBooleanExtra("openLoadSavedScreen",false))System.setProperty("warsmash.diag.openLoadSavedScreen","true");
+     if(getIntent().getBooleanExtra("dumpOptionsFrames",false))System.setProperty("warsmash.diag.dumpOptionsFrames","true");
+     String toggleOption=getIntent().getStringExtra("toggleOption");
+     if(toggleOption!=null&&!toggleOption.isEmpty())System.setProperty("warsmash.diag.toggleOption",toggleOption);
+     if(getIntent().getBooleanExtra("commitOptions",false))System.setProperty("warsmash.diag.commitOptions","true");
+     if(getIntent().getBooleanExtra("holdOptions",false))System.setProperty("warsmash.diag.holdOptions","true");
+     String loadSaveName=getIntent().getStringExtra("loadSaveName");
+     if(loadSaveName!=null&&!loadSaveName.isEmpty())System.setProperty("warsmash.diag.loadSaveName",loadSaveName);
+     if(getIntent().getBooleanExtra("holdLoadScreen",false))System.setProperty("warsmash.diag.holdLoadScreen","true");
+     String openEscMenuAt=getIntent().getStringExtra("openEscMenuAtTick");
+     if(openEscMenuAt!=null&&!openEscMenuAt.isEmpty())System.setProperty("warsmash.diag.openEscMenuAtTick",openEscMenuAt);
+     if(getIntent().getBooleanExtra("touchDebug",false))System.setProperty("warsmash.diag.touch","true");
+    }
     int lifecycleCycles=BuildConfig.DEBUG?getIntent().getIntExtra("lifecycleCycles",0):0;
     if(lifecycleCycles<0||lifecycleCycles>10)throw new IllegalArgumentException("lifecycleCycles must be 0..10");
     if(lifecycleCycles>0){
@@ -67,23 +95,39 @@ public class AndroidLauncher extends AndroidApplication {
     }
     System.setProperty("warsmash.mpq.backend","storm");
     installExtensions();
+    MemoryState.note(AndroidLauncher.this,"engine start");
     WarsmashGdxMenuScreen menu=new WarsmashGdxMenuScreen(config,this);
     setScreen(menu);
     android.util.Log.i("War3Native","MENU_READY renderer="+Gdx.gl.glGetString(GL20.GL_RENDERER));
+    MemoryState.note(AndroidLauncher.this,"menu ready");
     String map=getIntent().getStringExtra("map");
-    if(map!=null&&!map.isEmpty()){menu.startMap(map);android.util.Log.i("War3Native","MAP_REQUESTED "+map);}
+    if(map!=null&&!map.isEmpty()){
+     MemoryState.resetPeak();
+     MemoryState.note(AndroidLauncher.this,"map load start "+map);
+     menu.startMap(map);
+     android.util.Log.i("War3Native","MAP_REQUESTED "+map);
+    }
    }},options);
    installNativeTextInput();
    getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
-   controls=new ControlOverlayManager(this,((AndroidGraphics)getGraphics()).getView(),game);
-   controls.attach();
+   rtsOverlay=new RtsOverlayHost(this);
+   rtsOverlay.install();
   }catch(Exception e){android.util.Log.e("War3Native","Startup failed",e);initialize(new ApplicationAdapter(){},new AndroidApplicationConfiguration());TextView error=new TextView(this);error.setText("原生引擎初始化失败\n"+e.toString()+"\n请部署 MPQ 到应用 War3 目录后重新启动。");error.setTextColor(0xffffffff);error.setPadding(32,32,32,32);setContentView(error);}
  }
+ /** The floating layer decides which finger is its own; every other one is handed to the game. */
+ @Override public boolean dispatchTouchEvent(android.view.MotionEvent event){
+  if(System.getProperty("warsmash.diag.touch")!=null&&event.getActionMasked()!=android.view.MotionEvent.ACTION_MOVE)
+   android.util.Log.i("War3RtsOverlay","DISPATCH action="+event.getActionMasked()+" tool="+event.getToolType(0));
+  if(rtsOverlay!=null&&rtsOverlay.handleTouch(event))return true;
+  return super.dispatchTouchEvent(event);
+ }
  @Override protected void onActivityResult(int requestCode,int resultCode,android.content.Intent data){
-  if(controls!=null)controls.onActivityResult(requestCode,resultCode,data);
+  if(rtsOverlay!=null)rtsOverlay.onActivityResult(requestCode,resultCode,data);
   super.onActivityResult(requestCode,resultCode,data);
  }
- @Override public void onDestroy(){if(controls!=null)controls.detach();super.onDestroy();}
+ @Override public void onDestroy(){if(rtsOverlay!=null)rtsOverlay.detach();MemoryState.note(this,"engine destroy");super.onDestroy();}
+ @Override protected void onPause(){MemoryState.note(this,"activity paused");super.onPause();}
+ @Override protected void onResume(){super.onResume();MemoryState.note(this,"activity resumed");}
  private void copyAssets(String path,File dest)throws IOException {
   String[] names=getAssets().list(path);if(names!=null&&names.length>0){dest.mkdirs();for(String name:names)copyAssets(path.isEmpty()?name:path+"/"+name,new File(dest,name));}
   else {if(dest.isFile())return;dest.getParentFile().mkdirs();try(InputStream in=getAssets().open(path);OutputStream out=new FileOutputStream(dest)){byte[] b=new byte[16384];int n;while((n=in.read(b))!=-1)out.write(b,0,n);}}

@@ -23,8 +23,17 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.neutral.C
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.nightelf.eattree.CAbilityEatTree;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.nightelf.moonwell.CAbilityMoonWell;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.nightelf.root.CAbilityEntangleGoldMine;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.archmage.CAbilityBlizzard;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.archmage.CAbilityBrilliance;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.archmage.CAbilityMassTeleport;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.archmage.CAbilitySummonWaterElemental;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.bloodmage.phoenix.CAbilitySummonPhoenix;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.mountainking.CAbilityAvatar;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.mountainking.CAbilityThunderBolt;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.mountainking.CAbilityThunderClap;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.paladin.CAbilityDivineShield;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.paladin.CAbilityHolyLight;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.paladin.CAbilityResurrect;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.beastmaster.CAbilitySummonGrizzly;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.beastmaster.CAbilitySummonHawk;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.beastmaster.CAbilitySummonQuilbeast;
@@ -96,6 +105,8 @@ public class CAbilityData {
 	private final ObjectData abilityData;
 	private Map<War3ID, CAbilityType<?>> aliasToAbilityType = new HashMap<>();
 	private final Map<War3ID, CAbilityTypeDefinition> codeToAbilityTypeDefinition = new HashMap<>();
+	/** Codes already reported as having no behavior, so a busy map does not flood logcat. */
+	private final java.util.Set<War3ID> reportedMissingCodes = new java.util.HashSet<>();
 
 	public CAbilityData(final ObjectData abilityData, final com.etheller.warsmash.datasources.DataSource dataSource) {
 		this.abilityData = abilityData;
@@ -106,30 +117,32 @@ public class CAbilityData {
 	private void registerCodes(final com.etheller.warsmash.datasources.DataSource dataSource) {
 		// ----Human----
 		// Paladin:
-//		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHhb"),
-//				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityHolyLight(handleId, alias)));
-//		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHds"),
-//				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityDivineShield(handleId, alias)));
-//		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHre"),
-//				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityResurrect(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHhb"),
+				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityHolyLight(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHds"),
+				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityDivineShield(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHre"),
+				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityResurrect(handleId, alias)));
 		// Archmage
-//		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHwe"), new CAbilityTypeDefinitionSpellBase(
-//				(handleId, alias) -> new CAbilitySummonWaterElemental(handleId, alias)));
-//		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHbz"),
-//				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityBlizzard(handleId, alias)));
-//		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHab"), new CAbilityTypeDefinitionSpellBase(
-//				(handleId, alias) -> new CAbilityBrilliance(handleId, alias, alias)));
-//		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHmt"),
-//				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityMassTeleport(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHwe"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilitySummonWaterElemental(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHbz"),
+				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityBlizzard(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHab"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilityBrilliance(handleId, alias, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHmt"),
+				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityMassTeleport(handleId, alias)));
 		// Mountain King:
-//		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHtb"),
-//				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityThunderBolt(handleId, alias)));
-//		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHtc"),
-//				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityThunderClap(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHtb"),
+				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityThunderBolt(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHtc"),
+				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityThunderClap(handleId, alias)));
+		// Fire Bolt. The code is "ANfb" (alias ANfb / Awfb / ACfb all share it); it is easy to
+		// misread as the Brewmaster's ANbf, which is a different ability and is still unhandled.
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("ANfb"),
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityThunderBolt(handleId, alias)));
-//		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHav"),
-//				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityAvatar(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHav"),
+				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityAvatar(handleId, alias)));
 
 		// Blood Mage:
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("Apxf"), new CAbilityTypeDefinitionPhoenixFire());
@@ -326,6 +339,12 @@ public class CAbilityData {
 			if (abilityTypeDefinition != null) {
 				abilityType = abilityTypeDefinition.createAbilityType(alias, gameObject);
 				this.aliasToAbilityType.put(alias, abilityType);
+			}
+			else if (this.reportedMissingCodes.add(code)) {
+				// Unknown codes silently became CAbilityGenericDoNothing, which is why a missing
+				// ability looked like "the button is there but clicking it does nothing". Name the
+				// code once so the gap is measurable from logcat instead of guessed at.
+				System.err.println("MISSING_ABILITY code=" + code + " alias=" + alias);
 			}
 		}
 		return abilityType;

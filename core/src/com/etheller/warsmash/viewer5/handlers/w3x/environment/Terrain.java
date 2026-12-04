@@ -1269,6 +1269,19 @@ public class Terrain implements com.badlogic.gdx.utils.Disposable {
 	}
 
 	public BuildingShadow addShadow(final String file, final float shadowX, final float shadowY) {
+		// Building shadows are baked into a ground shadow texture; with the option off we must not
+		// write into it at all, otherwise the shadow stays visible for the rest of the session.
+		if (!com.etheller.warsmash.util.WarsmashConstants.ENABLE_DYNAMIC_SHADOWS) {
+			return new BuildingShadow() {
+				@Override
+				public void remove() {
+				}
+
+				@Override
+				public void move(final float x, final float y) {
+				}
+			};
+		}
 		if (!this.shadows.containsKey(file)) {
 			final String path = "ReplaceableTextures\\Shadows\\" + file + ".blp";
 			this.shadows.put(file, new ArrayList<>());

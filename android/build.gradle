@@ -5,7 +5,7 @@ android {
  compileSdk 35
  ndkVersion '27.2.12479018'
  externalNativeBuild { cmake { path file('../native/CMakeLists.txt'); version '3.31.6' } }
- defaultConfig { applicationId 'com.war3.mobile'; minSdk 26; targetSdk 33; versionCode 10; versionName '0.3.1-dev'; ndk {abiFilters 'arm64-v8a'} }
+ defaultConfig { applicationId 'com.war3.mobile'; minSdk 26; targetSdk 33; versionCode 16; versionName '0.5.0-rts-dev'; ndk {abiFilters 'arm64-v8a'} }
  compileOptions {sourceCompatibility JavaVersion.VERSION_17;targetCompatibility JavaVersion.VERSION_17}
  sourceSets.main { assets.srcDirs=['../core/assets','../resources']; jniLibs.srcDirs=['build/native-libs'] }
  packaging { resources { excludes += ['META-INF/DEPENDENCIES','META-INF/INDEX.LIST']; pickFirsts += ['META-INF/LICENSE*','META-INF/NOTICE*'] } }

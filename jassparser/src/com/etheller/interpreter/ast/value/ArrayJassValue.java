@@ -8,29 +8,27 @@ import com.etheller.interpreter.ast.util.JassSettings;
 import com.etheller.interpreter.ast.value.visitor.JassTypeGettingValueVisitor;
 
 public class ArrayJassValue implements JassValue {
-	private final JassValue[] data = new JassValue[JassSettings.MAX_ARRAY_SIZE];
+	private static final JassValue[] EMPTY = new JassValue[0];
+	private JassValue[] data = EMPTY;
+	private final JassValue defaultValue;
 	private final ArrayJassType type;
 
 	public ArrayJassValue(final ArrayJassType type) {
 		this.type = type;
 		final JassType primitiveType = this.type.getPrimitiveType();
 
-		// Some default values for primitives... in general seems like the user script
-		// should already do this, so maybe we could take it out for performance later,
-		// but at the moment it's only a cost when we create a new array (local array)
-		// which is rare. Anyway, preallocating arrays to size 8192 is very stupid.
+		// Keep the 1.27 branch's typed null defaults without allocating every slot.
 		if (primitiveType == JassType.INTEGER) {
-			Arrays.fill(this.data, IntegerJassValue.ZERO);
+			this.defaultValue = IntegerJassValue.ZERO;
 		}
 		else if (primitiveType == JassType.REAL) {
-			Arrays.fill(this.data, RealJassValue.ZERO);
-		}
-		else if (primitiveType.isNullable()) {
-			// JASS default array entries are typed null values, never Java null.
-			Arrays.fill(this.data, primitiveType.getNullValue());
+			this.defaultValue = RealJassValue.ZERO;
 		}
 		else if (primitiveType == JassType.BOOLEAN) {
-			Arrays.fill(this.data, BooleanJassValue.FALSE);
+			this.defaultValue = BooleanJassValue.FALSE;
+		}
+		else {
+			this.defaultValue = primitiveType.getNullValue();
 		}
 	}
 
@@ -55,15 +53,37 @@ public class ArrayJassValue implements JassValue {
 			throw new IllegalStateException("Illegal type for assignment to " + primitiveType.getName() + " array: "
 					+ (valueType == null ? "null" : valueType.getName()));
 		}
-		if (index >= this.data.length) {
+		if ((index < 0) || (index >= JassSettings.MAX_ARRAY_SIZE)) {
 			throw new JassException(globalScope, "Max jass array size exceeded",
 					new ArrayIndexOutOfBoundsException(index));
+		}
+		if (index >= this.data.length) {
+			final int oldLength = this.data.length;
+			int newLength = Math.max(16, oldLength);
+			while (newLength <= index) {
+				newLength *= 2;
+			}
+			this.data = Arrays.copyOf(this.data, Math.min(newLength, JassSettings.MAX_ARRAY_SIZE));
+			Arrays.fill(this.data, oldLength, this.data.length, this.defaultValue);
 		}
 		this.data[index] = value;
 	}
 
 	public JassValue get(final int index) {
-		return this.data[index];
+		if ((index < 0) || (index >= JassSettings.MAX_ARRAY_SIZE)) {
+			throw new ArrayIndexOutOfBoundsException(index);
+		}
+		return index < this.data.length ? this.data[index] : this.defaultValue;
+	}
+
+	/** Slots that may contain values; higher legal indices still read as defaults. */
+	public int storedLength() {
+		return this.data.length;
+	}
+
+	/** Release stored values when restoring a snapshot, including handle references. */
+	public void clear() {
+		this.data = EMPTY;
 	}
 
 	public ArrayJassType getType() {

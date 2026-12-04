@@ -58,6 +58,11 @@ public class W3xSceneWorldLightManager implements SceneLightManager, W3xSceneLig
 			this.terrainLightsTexture.reserve(4, numberOfLights);
 		}
 
+		// "光照" option: when off, keep only the map's directional (day/night) light and drop every
+		// local light source a model contributes. Zeroing all lights would remove the ambient term
+		// too and turn lit surfaces black, which is the historical full-black-screen failure mode.
+		final boolean includeSceneLights = com.etheller.warsmash.util.WarsmashConstants.ENABLE_LIGHTING;
+
 		this.unitLightCount = 0;
 		this.lightDataCopyHeap.clear();
 		int offset = 0;
@@ -68,13 +73,15 @@ public class W3xSceneWorldLightManager implements SceneLightManager, W3xSceneLig
 				this.unitLightCount++;
 			}
 		}
-		for (final LightInstance light : this.lights) {
-			light.bind(offset, this.lightDataCopyHeap);
-			offset += 16;
-			this.unitLightCount++;
+		if (includeSceneLights) {
+			for (final LightInstance light : this.lights) {
+				light.bind(offset, this.lightDataCopyHeap);
+				offset += 16;
+				this.unitLightCount++;
+			}
 		}
-		this.lightDataCopyHeap.limit(offset);
-		this.unitLightsTexture.bindAndUpdate(this.lightDataCopyHeap, 4, this.unitLightCount);
+		this.lightDataCopyHeap.limit(Math.max(16, offset));
+		this.unitLightsTexture.bindAndUpdate(this.lightDataCopyHeap, 4, Math.max(1, this.unitLightCount));
 
 		this.terrainLightCount = 0;
 		this.lightDataCopyHeap.clear();
@@ -86,13 +93,15 @@ public class W3xSceneWorldLightManager implements SceneLightManager, W3xSceneLig
 				this.terrainLightCount++;
 			}
 		}
-		for (final LightInstance light : this.lights) {
-			light.bind(offset, this.lightDataCopyHeap);
-			offset += 16;
-			this.terrainLightCount++;
+		if (includeSceneLights) {
+			for (final LightInstance light : this.lights) {
+				light.bind(offset, this.lightDataCopyHeap);
+				offset += 16;
+				this.terrainLightCount++;
+			}
 		}
-		this.lightDataCopyHeap.limit(offset);
-		this.terrainLightsTexture.bindAndUpdate(this.lightDataCopyHeap, 4, this.terrainLightCount);
+		this.lightDataCopyHeap.limit(Math.max(16, offset));
+		this.terrainLightsTexture.bindAndUpdate(this.lightDataCopyHeap, 4, Math.max(1, this.terrainLightCount));
 	}
 
 	@Override

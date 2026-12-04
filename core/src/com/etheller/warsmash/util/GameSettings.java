@@ -35,6 +35,7 @@ public class GameSettings {
 	private static final String KEY_HOTKEY_MODE = "hotkeyMode";
 	private static final String KEY_CAMERA_SCROLL_SPEED = "cameraScrollSpeed";
 	private static final String KEY_ENABLE_LIGHTING = "enableLighting";
+	private static final String KEY_LIGHT_QUALITY = "lightQuality";
 	private static final String KEY_ENABLE_DYNAMIC_SHADOWS = "enableDynamicShadows";
 	private static final String KEY_PARTICLE_DETAIL = "particleDetail";
 	private static final String KEY_SHOW_TOUCH_TOOLBAR = "showTouchToolbar";
@@ -64,6 +65,8 @@ public class GameSettings {
 	// --- video ---
 	public boolean showFps = true;
 	public boolean enableLighting = true;
+	/** 0 = low (off), 1 = medium, 2 = high. Mirrors the three-item 光线 popup. */
+	public int lightQuality = 2;
 	public boolean enableDynamicShadows = true;
 	/** 0 = low, 1 = medium, 2 = high. Maps to the model particle detail factor. */
 	public int particleDetail = 2;
@@ -114,6 +117,7 @@ public class GameSettings {
 		this.hotkeyMode = prefs.getInteger(KEY_HOTKEY_MODE, this.hotkeyMode);
 		this.cameraScrollSpeed = prefs.getFloat(KEY_CAMERA_SCROLL_SPEED, this.cameraScrollSpeed);
 		this.enableLighting = prefs.getBoolean(KEY_ENABLE_LIGHTING, this.enableLighting);
+		this.lightQuality = prefs.getInteger(KEY_LIGHT_QUALITY, this.enableLighting ? 2 : 0);
 		this.enableDynamicShadows = prefs.getBoolean(KEY_ENABLE_DYNAMIC_SHADOWS, this.enableDynamicShadows);
 		this.particleDetail = prefs.getInteger(KEY_PARTICLE_DETAIL, this.particleDetail);
 		this.showTouchToolbar = prefs.getBoolean(KEY_SHOW_TOUCH_TOOLBAR, this.showTouchToolbar);
@@ -135,6 +139,7 @@ public class GameSettings {
 		prefs.putInteger(KEY_HOTKEY_MODE, this.hotkeyMode);
 		prefs.putFloat(KEY_CAMERA_SCROLL_SPEED, this.cameraScrollSpeed);
 		prefs.putBoolean(KEY_ENABLE_LIGHTING, this.enableLighting);
+		prefs.putInteger(KEY_LIGHT_QUALITY, this.lightQuality);
 		prefs.putBoolean(KEY_ENABLE_DYNAMIC_SHADOWS, this.enableDynamicShadows);
 		prefs.putInteger(KEY_PARTICLE_DETAIL, this.particleDetail);
 		prefs.putBoolean(KEY_SHOW_TOUCH_TOOLBAR, this.showTouchToolbar);
@@ -158,6 +163,7 @@ public class GameSettings {
 		private final int hotkeyMode;
 		private final float cameraScrollSpeed;
 		private final boolean enableLighting;
+		private final int lightQuality;
 		private final boolean enableDynamicShadows;
 		private final int particleDetail;
 		private final boolean showTouchToolbar;
@@ -174,6 +180,7 @@ public class GameSettings {
 			this.hotkeyMode = s.hotkeyMode;
 			this.cameraScrollSpeed = s.cameraScrollSpeed;
 			this.enableLighting = s.enableLighting;
+			this.lightQuality = s.lightQuality;
 			this.enableDynamicShadows = s.enableDynamicShadows;
 			this.particleDetail = s.particleDetail;
 			this.showTouchToolbar = s.showTouchToolbar;
@@ -200,6 +207,7 @@ public class GameSettings {
 		this.hotkeyMode = snapshot.hotkeyMode;
 		this.cameraScrollSpeed = snapshot.cameraScrollSpeed;
 		this.enableLighting = snapshot.enableLighting;
+		this.lightQuality = snapshot.lightQuality;
 		this.enableDynamicShadows = snapshot.enableDynamicShadows;
 		this.particleDetail = snapshot.particleDetail;
 		this.showTouchToolbar = snapshot.showTouchToolbar;
@@ -231,6 +239,7 @@ public class GameSettings {
 		this.hotkeyMode = 1;
 		this.cameraScrollSpeed = 1.0f;
 		this.enableLighting = true;
+		this.lightQuality = 2;
 		this.enableDynamicShadows = true;
 		this.particleDetail = 2;
 		this.showTouchToolbar = true;

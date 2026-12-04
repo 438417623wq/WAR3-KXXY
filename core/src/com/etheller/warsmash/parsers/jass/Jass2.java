@@ -4253,11 +4253,16 @@ public class Jass2 {
 						final int fadeOutRate = arguments.get(5).visit(IntegerJassValueVisitor.getInstance());
 						final String eaxSetting = arguments.get(6).visit(StringJassValueVisitor.getInstance());
 						final Sound newSound = UnitSound.createSound(war3MapViewer.mapMpq, fileName);
+						// Read the real length now: scripts wait on it, and this build's audio backend
+						// reported a flat 1f. A missing/unreadable file yields 0 and falls back below.
+						final float fileDuration = com.etheller.warsmash.viewer5.handlers.w3x.simulation.sound.SoundFileDuration
+								.read(war3MapViewer.mapMpq, UnitSound.resolveSoundPath(war3MapViewer.mapMpq, fileName));
 						return new HandleJassValue(soundType,
 								new CSoundFilename(newSound,
 										is3D ? war3MapViewer.worldScene.audioContext
 												: meleeUI.getUiScene().audioContext,
-										looping, stopWhenOutOfRange, fadeInRate, fadeOutRate, eaxSetting, fileName));
+										looping, stopWhenOutOfRange, fadeInRate, fadeOutRate, eaxSetting, fileName,
+										fileDuration));
 					});
 			jassProgramVisitor.getJassNativeManager().createNative("SetSoundParamsFromLabel",
 					(arguments, globalScope, triggerScope) -> {
@@ -4325,8 +4330,12 @@ public class Jass2 {
 									war3MapViewer.solverParams);
 						}
 						catch (final Exception exc) {
-							System.err.println("Preload(\"" + filename + "\") failed!");
-							exc.printStackTrace();
+							// Preload is a warming hint, never a correctness requirement. Recording a
+							// deduplicated entry keeps the gap auditable (and the count visible in
+							// diag/resources/missing.json) without 30+ stack traces per map burying
+							// real failures; failing loudly here used to cost minutes of log reading.
+							com.etheller.warsmash.util.MissingResourceReport.record(filename.trim(),
+									"preload:" + exc.getClass().getSimpleName());
 						}
 					}
 					return null;
@@ -10412,7 +10421,8 @@ public class Jass2 {
 				(arguments, globalScope, triggerScope) -> {
 					final CPlayerJass player = arguments.get(0)
 							.visit(ObjectJassValueVisitor.<CPlayerJass>getInstance());
-					return new StringJassValue(player.getName());
+					// Out-of-range slots come back as an invalid handle; retail returns "" there.
+					return new StringJassValue(player == null ? "" : player.getName());
 				});
 
 		jassProgramVisitor.getJassNativeManager().createNative("Player", (arguments, globalScope, triggerScope) -> {

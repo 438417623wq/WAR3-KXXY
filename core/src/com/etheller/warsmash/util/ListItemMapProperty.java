@@ -36,6 +36,26 @@ public class ListItemMapProperty extends AbstractListItemProperty {
 		}
 	}
 
+	/**
+	 * Builds an entry from an already-parsed {@code HM3W} header.
+	 *
+	 * <p>
+	 * Opening every archive to read its {@code war3map.w3i} costs a full MPQ open per map, which is
+	 * several seconds once a user has a few hundred maps in their Maps folder. The custom game
+	 * list therefore reads the 512-byte header instead and falls back to this constructor.
+	 */
+	public static ListItemMapProperty fromHeader(final String rawValue, final String mapName, final int playerCount) {
+		return new ListItemMapProperty(ListItemEnum.ITEM_MAP, rawValue, mapName, playerCount);
+	}
+
+	private ListItemMapProperty(final ListItemEnum dataType, final String rawValue, final String mapName,
+			final int playerCount) {
+		super(dataType, rawValue);
+		this.mapName = mapName;
+		this.playerCount = playerCount;
+		this.mapType = MapType.CUSTOM_MAP;
+	}
+
 	@Override
 	public int compare(AbstractListItemProperty itemProperty) {
 		if (getItemType() != itemProperty.getItemType()) {

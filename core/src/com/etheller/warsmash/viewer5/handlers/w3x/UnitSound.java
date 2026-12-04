@@ -76,6 +76,29 @@ public final class UnitSound {
 		return sound;
 	}
 
+	/**
+	 * The actual data-source path that {@link #createSound} would open for {@code filePath}, or
+	 * {@code null} when the sound is missing. Maps reference sounds with an arbitrary extension (or
+	 * none), so callers that need to read the file for its own metadata must resolve it the same way.
+	 */
+	public static String resolveSoundPath(final DataSource dataSource, final String filePath) {
+		if ((dataSource == null) || (filePath == null)) {
+			return null;
+		}
+		final int lastDotIndex = filePath.lastIndexOf('.');
+		final String base = lastDotIndex != -1 ? filePath.substring(0, lastDotIndex) : filePath;
+		if (dataSource.has(base + ".wav")) {
+			return base + ".wav";
+		}
+		if (dataSource.has(base + ".flac")) {
+			return base + ".flac";
+		}
+		if (dataSource.has(base + ".mp3")) {
+			return base + ".mp3";
+		}
+		return dataSource.has(filePath) ? filePath : null;
+	}
+
 	public static Sound createSound(final DataSource dataSource, String filePath) {
 		final int lastDotIndex = filePath.lastIndexOf('.');
 		if (lastDotIndex != -1) {

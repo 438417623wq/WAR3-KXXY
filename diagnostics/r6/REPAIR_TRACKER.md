@@ -6,7 +6,7 @@
 
 | ID | 分类 | 缺陷 / 必验内容 | 状态与验收标准 |
 |---|---|---|---|
-| R01 | 地图加载/运行 | 大量英雄技能未注册 | **部分完成**：配置侧已通（`CONFIG_FILES 15/15`，桌面+真机取数），缺失代码 88→59，修复 29 个；剩余 59 个全部缺 JASS 实现，卡在 `SmashJassParser` 不支持隐式 this `.method()`，见 `RESULTS-20261202-R6B.md` §3/§4 |
+| R01 | 地图加载/运行 | 大量英雄技能未注册 | **部分完成（0.4.3-dev 推进）**：① 人类四英雄 10 条注册原先被整段注释，实现类都在 `skills/human/**`，已放开并补 import；真机 `Maps/allunits.w3x` 不再报 `AHbz/AHhb/AHds/AHre/AHwe/AHmt/AHtb/AHtc/AHav` + `ANfb`（Fire Bolt，含 `ACfb`/`Awfb`）缺失。② 新增 `MISSING_ABILITY code=… alias=…` 运行期诊断（每代码一次），缺失量从"靠静态脚本猜"变成可数。③ 同图实测仍有 **101 个代码**无行为，清单见 `all-units-round7/missing-codes-runtime.txt`。④ JASS 路线（`warsmash.jass.abilities`）仍关闭：`OnAbility` 等函数在官方脚本与本项目 native 中都不存在，是第三方 vJass 库依赖，未实现。 |
 | R02 | 地图加载/运行 | config 阶段 CreateGroup/CreateTimer 未注册 | **已修**：配置阶段用私有句柄空间提供 timer/group，`no native implementation` 7→0（全英雄图）；桌面+真机均 0 条 |
 | R03 | 地图加载/运行 | 对战/Scenario 批测 | 未完成：本轮只跑通 `(2)Harrow` 单张（`MAP_READY`+300 tick），未做 ≥95% 批测 |
 | R04 | 地图加载/运行 | 战役主要章节与菜单 | 旧53/53；四大战役首章与恐怖之潮前两章真机菜单进入、F9和非黑屏复验 |

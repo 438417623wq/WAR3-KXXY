@@ -26,6 +26,7 @@ public final class QuestDialogController {
     private int mainPage, optionalPage;
     private CQuest selected;
     private static final int PAGE_SIZE = 3;
+    private UIFrame acceptButton;
 
     public QuestDialogController(GameUI root, Viewport viewport, CSimulation simulation, Runnable close) {
         this.root=root; this.viewport=viewport; this.simulation=simulation;
@@ -39,6 +40,7 @@ public final class QuestDialogController {
         detailsTitle=(StringFrame)find(dialog,"QuestDetailsTitle");
         description=(TextAreaFrame)find(dialog,"QuestDisplay");
         ((GlueTextButtonFrame)find(dialog,"QuestAcceptButton")).setOnClick(close);
+        acceptButton=find(dialog,"QuestAcceptButton");
         for(int i=0;i<PAGE_SIZE;i++) { mainRows.add(new Row(mainContainer,i)); optionalRows.add(new Row(optionalContainer,i)); }
         mainPrevious=pageButton(mainContainer,"<",0,()->{mainPage=Math.max(0,mainPage-1);refresh();});
         mainNext=pageButton(mainContainer,">",0.175f,()->{mainPage++;refresh();});
@@ -65,6 +67,19 @@ public final class QuestDialogController {
     }
     public UIFrame touchDown(float x,float y,int button){return dialog.touchDown(x,y,button);}
     public UIFrame touchUp(float x,float y,int button){return dialog.touchUp(x,y,button);}
+    /** Diagnostic: where the dialog and the accept button actually sit, in the same space the touch handler uses. */
+    public String debugBounds() {
+        return "dlgCenter=" + (int) dialog.getFramePointX(FramePoint.CENTER) + ","
+                + (int) dialog.getFramePointY(FramePoint.CENTER)
+                + " dlgW=" + (int) dialog.getAssignedWidth() + " dlgH=" + (int) dialog.getAssignedHeight()
+                + " rootCenter=" + (int) root.getFramePointX(FramePoint.CENTER) + ","
+                + (int) root.getFramePointY(FramePoint.CENTER) + " visible=" + dialog.isVisible()
+                + (acceptButton == null ? " accept=null"
+                        : " accept=" + (int) acceptButton.getFramePointX(FramePoint.CENTER) + ","
+                                + (int) acceptButton.getFramePointY(FramePoint.CENTER) + " "
+                                + (int) acceptButton.getAssignedWidth() + "x"
+                                + (int) acceptButton.getAssignedHeight());
+    }
     public boolean isVisible(){return dialog.isVisible();}
     public void show(){setVisible(dialog,true);revision=-1;refresh();}
     public void hide(){setVisible(dialog,false);}

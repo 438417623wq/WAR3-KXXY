@@ -2,6 +2,8 @@ package com.etheller.warsmash.viewer5.handlers.w3x.ui;
 
 import com.badlogic.gdx.utils.viewport.Viewport;
 import com.etheller.warsmash.parsers.fdf.GameUI;
+import com.etheller.warsmash.parsers.fdf.datamodel.FramePoint;
+import com.etheller.warsmash.parsers.fdf.frames.AbstractRenderableFrame;
 import com.etheller.warsmash.parsers.fdf.frames.AbstractUIFrame;
 import com.etheller.warsmash.parsers.fdf.frames.CheckBoxFrame;
 import com.etheller.warsmash.parsers.fdf.frames.GlueTextButtonFrame;
@@ -9,6 +11,7 @@ import com.etheller.warsmash.parsers.fdf.frames.MenuFrame.MenuClickListener;
 import com.etheller.warsmash.parsers.fdf.frames.PopupMenuFrame;
 import com.etheller.warsmash.parsers.fdf.frames.ScrollBarFrame;
 import com.etheller.warsmash.parsers.fdf.frames.ScrollBarFrame.ScrollBarChangeListener;
+import com.etheller.warsmash.parsers.fdf.frames.SetPoint;
 import com.etheller.warsmash.parsers.fdf.frames.StringFrame;
 import com.etheller.warsmash.parsers.fdf.frames.UIFrame;
 import com.etheller.warsmash.util.GameSettings;
@@ -41,6 +44,8 @@ import com.etheller.warsmash.util.GameSettings;
 public class OptionsPanelController {
 	/** Plain-text labels for the quality popup menus. */
 	private static final String[] QUALITY_LABELS = { "低", "中", "高" };
+	private static final String ON_LABEL = "开";
+	private static final String OFF_LABEL = "关";
 
 	/**
 	 * Describes one concrete options panel layout: which FDF frame to inflate and the names
@@ -130,8 +135,6 @@ public class OptionsPanelController {
 		esc.hiddenFrameNames = new String[] {
 				// Multiplayer-only panel the 1.27 patch adds; it overlaps every page.
 				"NetworkPanel", "NetworkLabel", "LatencyInfo1", "LatencyInfo2",
-				// Renderer always applies lighting/shadows/occlusion: controls would be lies.
-				"EscOptionsLightsMenu", "LightsLabel", "EscOptionsShadowsMenu", "ShadowsLabel",
 				"EscOptionsOcclusionMenu", "OcclusionLabel",
 				// No engine backing yet.
 				"MovementCheckBox", "MovementLabel", "SubtitlesCheckBox", "SubtitlesLabel", "PositionalCheckBox",
@@ -150,15 +153,18 @@ public class OptionsPanelController {
 				"KeyScrollSlider");
 		glue.particlesMenuName = "ParticlesMenu";
 		glue.particlesValueName = null;
+		// The glue video page has the same popup rows as the esc page but different frame names.
+		// Leaving these null is what made 光线 / 单位阴影 render the template name instead of 开/关.
+		glue.lightsMenuName = "LightsMenu";
+		glue.shadowsMenuName = "ShadowsMenu";
 		glue.hiddenFrameNames = new String[] {
 				// Read-outs the renderer does not implement; their rows are hidden as a whole so
 				// no label is left dangling next to a missing control. The 1.27 patch adds the
 				// SpellFilter (魔法效果) row on top of what the extracted FDF contained.
 				"ResolutionBackdrop", "ResolutionLabel", "ModelDetailBackdrop", "ModelDetailLabel",
 				"AnimQualityBackdrop", "AnimQualityLabel", "TextureQualityBackdrop", "TextureQualityLabel",
-				"LightsBackdrop", "LightsLabel", "ShadowsBackdrop", "ShadowsLabel", "OcclusionBackdrop",
-				"OcclusionLabel", "SpellFilterBackdrop", "SpellFilterLabel", "GammaSlider", "GammaDarkLabel",
-				"GammaBrightLabel", "GammaNotch", "GammaNotchLabel", "GammaLabel",
+				"OcclusionBackdrop", "OcclusionLabel", "SpellFilterBackdrop", "SpellFilterLabel", "GammaSlider",
+				"GammaDarkLabel", "GammaBrightLabel", "GammaNotch", "GammaNotchLabel", "GammaLabel",
 				// No engine backing yet.
 				"MouseScrollDisableCheckBox", "MouseScrollDisableLabel", "TooltipsCheckBox", "TooltipsLabel",
 				"GamePortLabel", "AutosaveReplayLabel", "AutosaveReplayCheckBox", "CustomKeysLabel",
@@ -198,8 +204,36 @@ public class OptionsPanelController {
 	private ScrollBarFrame mouseScrollSlider;
 	private ScrollBarFrame keyScrollSlider;
 	private PopupMenuFrame particlesMenu;
+	private PopupMenuFrame lightsMenu;
+	private PopupMenuFrame shadowsMenu;
 
 	private StringFrame particlesValue;
+	private StringFrame lightsValue;
+	private StringFrame shadowsValue;
+
+	// Row labels/accessories the deterministic layout needs by name. Resolved lazily
+	// because the two FDF layouts name some of them differently.
+	private StringFrame particlesLabel;
+	private StringFrame lightsLabel;
+	private StringFrame shadowsLabel;
+	private StringFrame healthBarsLabel;
+	private StringFrame mouseScrollLabel;
+	private StringFrame mouseScrollSlowLabel;
+	private StringFrame mouseScrollFastLabel;
+	private StringFrame keyScrollLabel;
+	private StringFrame keyScrollSlowLabel;
+	private StringFrame keyScrollFastLabel;
+	private StringFrame soundVolumeLabel;
+	private StringFrame soundVolumeLowLabel;
+	private StringFrame soundVolumeHighLabel;
+	private StringFrame musicVolumeLabel;
+	private StringFrame musicVolumeLowLabel;
+	private StringFrame musicVolumeHighLabel;
+	private StringFrame ambientLabel;
+	private StringFrame unitLabel;
+	private StringFrame gridHotkeysLabel;
+	private StringFrame touchToolbarLabel;
+	private StringFrame showFpsLabel;
 
 	private GameSettings.Snapshot editSnapshot;
 	/** Frames explicitly hidden by the schema; never shown again. */
@@ -269,6 +303,7 @@ public class OptionsPanelController {
 			com.badlogic.gdx.Gdx.app.log("War3UI", "OPTIONS_HIDDEN_NOT_FOUND " + missing);
 		}
 		fillStaticValueLabels();
+		composePages();
 
 		this.created = true;
 	}
@@ -388,6 +423,14 @@ public class OptionsPanelController {
 		this.unitCheckBox = (CheckBoxFrame) find(this.schema.unitSpeechCheckBoxName);
 		this.soundVolumeSlider = (ScrollBarFrame) find(this.schema.soundVolumeSliderName);
 		this.musicVolumeSlider = (ScrollBarFrame) find(this.schema.musicVolumeSliderName);
+		this.soundVolumeLabel = stringFrame("SoundVolumeLabel");
+		this.soundVolumeLowLabel = stringFrame("SoundVolumeLowLabel");
+		this.soundVolumeHighLabel = stringFrame("SoundVolumeHighLabel");
+		this.musicVolumeLabel = stringFrame("MusicVolumeLabel");
+		this.musicVolumeLowLabel = stringFrame("MusicVolumeLowLabel");
+		this.musicVolumeHighLabel = stringFrame("MusicVolumeHighLabel");
+		this.ambientLabel = stringFrame("AmbientLabel");
+		this.unitLabel = stringFrame("UnitLabel");
 
 		if (this.soundCheckBox != null) {
 			this.soundCheckBox.setOnClick(new Runnable() {
@@ -456,6 +499,13 @@ public class OptionsPanelController {
 	private void bindVideoPage() {
 		this.particlesMenu = (PopupMenuFrame) find(this.schema.particlesMenuName);
 		this.particlesValue = (StringFrame) find(this.schema.particlesValueName);
+		this.lightsMenu = (PopupMenuFrame) find(this.schema.lightsMenuName);
+		this.shadowsMenu = (PopupMenuFrame) find(this.schema.shadowsMenuName);
+		this.lightsValue = (StringFrame) find(this.schema.lightsValueName);
+		this.shadowsValue = (StringFrame) find(this.schema.shadowsValueName);
+		this.particlesLabel = stringFrame("ParticlesLabel");
+		this.lightsLabel = stringFrame("LightsLabel");
+		this.shadowsLabel = stringFrame("ShadowsLabel");
 
 		if (this.particlesMenu != null) {
 			this.particlesMenu.setMenuClickListener(new MenuClickListener() {
@@ -469,29 +519,106 @@ public class OptionsPanelController {
 				}
 			});
 		}
+		// 光线 is a three-item list in both FDFs (LOW/MEDIUM/HIGH). It used to be read as a
+		// two-state switch, so picking 低 switched lighting on and picking 中/高 switched it
+		// off: the popup and the engine disagreed with each other.
+		if (this.lightsMenu != null) {
+			this.lightsMenu.setMenuClickListener(new MenuClickListener() {
+				@Override
+				public void onClick(final int button, final int menuItemIndex) {
+					if (OptionsPanelController.this.syncing) {
+						return;
+					}
+					final GameSettings settings = GameSettings.get();
+					settings.lightQuality = Math.max(0, Math.min(2, menuItemIndex));
+					settings.enableLighting = settings.lightQuality > 0;
+					refreshQualityLabels();
+				}
+			});
+		}
+		// 单位阴影 is OFF/ON in that order, so item 1 means on. The old mapping was inverted.
+		if (this.shadowsMenu != null) {
+			this.shadowsMenu.setMenuClickListener(new MenuClickListener() {
+				@Override
+				public void onClick(final int button, final int menuItemIndex) {
+					if (OptionsPanelController.this.syncing) {
+						return;
+					}
+					GameSettings.get().enableDynamicShadows = menuItemIndex == 1;
+					refreshQualityLabels();
+				}
+			});
+		}
+		// "显示 FPS": the 1.27 video page has no such row, so one is built from the page's own
+		// checkbox template. The deterministic layout places it, so no anchor is needed here.
+		this.showFpsRow = addPanelCheckBox(this.videoPanel, "显示 FPS（帧率）");
+		this.showFpsRow.checkBox.setOnClick(() -> {
+			if (!this.syncing) {
+				GameSettings.get().showFps = this.showFpsRow.checkBox.isChecked();
+			}
+		});
 	}
 
-	private CheckBoxFrame gridHotkeysCheckBox;
-	private CheckBoxFrame touchToolbarCheckBox;
+	private CustomRow gridHotkeysRow;
+	private CustomRow touchToolbarRow;
+	private CustomRow showFpsRow;
 
-	private CheckBoxFrame addGameplayCheckBox(final UIFrame anchor, final String labelText, final float offsetY) {
-		final CheckBoxFrame checkbox = (CheckBoxFrame) this.rootFrame.createFrameScoped("EscMenuCheckBoxTemplate", this.gameplayPanel);
-		((AbstractUIFrame) this.gameplayPanel).add(checkbox);
-		checkbox.addSetPoint(new com.etheller.warsmash.parsers.fdf.frames.SetPoint(
-				com.etheller.warsmash.parsers.fdf.datamodel.FramePoint.TOPLEFT, anchor,
-				com.etheller.warsmash.parsers.fdf.datamodel.FramePoint.BOTTOMLEFT, 0, GameUI.convertY(this.uiViewport, offsetY)));
-		final StringFrame label = (StringFrame) this.rootFrame.createFrameScoped("EscMenuInfoTextTemplate", this.gameplayPanel);
-		((AbstractUIFrame) this.gameplayPanel).add(label);
-		label.addSetPoint(new com.etheller.warsmash.parsers.fdf.frames.SetPoint(
-				com.etheller.warsmash.parsers.fdf.datamodel.FramePoint.LEFT, checkbox,
-				com.etheller.warsmash.parsers.fdf.datamodel.FramePoint.RIGHT, GameUI.convertX(this.uiViewport, 0.01f), 0));
+	/** A checkbox row this class creates itself, with the label that belongs to it. */
+	private static final class CustomRow {
+		final CheckBoxFrame checkBox;
+		final StringFrame label;
+
+		CustomRow(final CheckBoxFrame checkBox, final StringFrame label) {
+			this.checkBox = checkBox;
+			this.label = label;
+		}
+	}
+
+	private CustomRow addGameplayCheckBox(final String labelText) {
+		return addPanelCheckBox(this.gameplayPanel, labelText);
+	}
+
+	/**
+	 * Adds a checkbox row to one of the three pages.
+	 *
+	 * <p>
+	 * The 1.27 FDFs do not contain a row for every option the engine can honour (FPS overlay and
+	 * the touch toolbar are the examples), so the extra rows are built from the template the
+	 * current layout already uses. Position is assigned by {@link #layoutPageRows()}, never from
+	 * the FDF anchor chain, so a hidden neighbour cannot drag the row out of place.
+	 */
+	private CustomRow addPanelCheckBox(final UIFrame page, final String labelText) {
+		final CheckBoxFrame checkbox = (CheckBoxFrame) this.rootFrame.createFrameScoped(checkBoxTemplate(), page);
+		((AbstractUIFrame) page).add(checkbox);
+		final StringFrame label = (StringFrame) this.rootFrame.createFrameScoped(infoTextTemplate(), page);
+		((AbstractUIFrame) page).add(label);
 		this.rootFrame.setText(label, labelText);
-		return checkbox;
+		return new CustomRow(checkbox, label);
+	}
+
+	private String checkBoxTemplate() {
+		return this.schema == ESC ? "EscMenuCheckBoxTemplate" : "StandardCheckBoxTemplate";
+	}
+
+	private String infoTextTemplate() {
+		return this.schema == ESC ? "EscMenuInfoTextTemplate" : "StandardInfoTextTemplate";
+	}
+
+	private StringFrame stringFrame(final String name) {
+		final UIFrame frame = find(name);
+		return frame instanceof StringFrame ? (StringFrame) frame : null;
 	}
 
 	private void bindGameplayPage() {
 		this.mouseScrollSlider = (ScrollBarFrame) find(this.schema.mouseScrollSliderName);
 		this.keyScrollSlider = (ScrollBarFrame) find(this.schema.keyScrollSliderName);
+		this.mouseScrollLabel = stringFrame("MouseScrollLabel");
+		this.mouseScrollSlowLabel = stringFrame("MouseScrollSlowLabel");
+		this.mouseScrollFastLabel = stringFrame("MouseScrollFastLabel");
+		this.keyScrollLabel = stringFrame("KeyScrollLabel");
+		this.keyScrollSlowLabel = stringFrame("KeyScrollSlowLabel");
+		this.keyScrollFastLabel = stringFrame("KeyScrollFastLabel");
+		this.healthBarsLabel = stringFrame("HealthBarsLabel");
 
 		final ScrollBarChangeListener scrollListener = new ScrollBarChangeListener() {
 			@Override
@@ -523,16 +650,18 @@ public class OptionsPanelController {
 			});
 		}
 
-		final UIFrame extraAnchor = this.healthBarsCheckBox != null ? this.healthBarsCheckBox
-				: this.keyScrollSlider != null ? this.keyScrollSlider : this.gameplayPanel;
-		this.gridHotkeysCheckBox = addGameplayCheckBox(extraAnchor, "格状热键（QWER / ASDF / ZXCV）", -0.015f);
-		this.gridHotkeysCheckBox.setOnClick(() -> {
-			if (!this.syncing) GameSettings.get().hotkeyMode = this.gridHotkeysCheckBox.isChecked() ? 1 : 0;
+		this.gridHotkeysRow = addGameplayCheckBox("格状热键（QWER / ASDF / ZXCV）");
+		this.gridHotkeysRow.checkBox.setOnClick(() -> {
+			if (!this.syncing) {
+				GameSettings.get().hotkeyMode = this.gridHotkeysRow.checkBox.isChecked() ? 1 : 0;
+			}
 		});
 		if (com.badlogic.gdx.Gdx.app.getType() == com.badlogic.gdx.Application.ApplicationType.Android) {
-			this.touchToolbarCheckBox = addGameplayCheckBox(this.gridHotkeysCheckBox, "显示触控工具栏", -0.012f);
-			this.touchToolbarCheckBox.setOnClick(() -> {
-				if (!this.syncing) GameSettings.get().showTouchToolbar = this.touchToolbarCheckBox.isChecked();
+			this.touchToolbarRow = addGameplayCheckBox("显示触控工具栏");
+			this.touchToolbarRow.checkBox.setOnClick(() -> {
+				if (!this.syncing) {
+					GameSettings.get().showTouchToolbar = this.touchToolbarRow.checkBox.isChecked();
+				}
 			});
 		}
 
@@ -541,6 +670,327 @@ public class OptionsPanelController {
 			dumpChildren(this.schema.soundPageName, this.soundPanel);
 			dumpChildren(this.schema.videoPageName, this.videoPanel);
 		}
+	}
+
+	// ------------------------------------------------------------------
+	// deterministic page layout
+	// ------------------------------------------------------------------
+
+	/**
+	 * Composes and lays out all three pages.
+	 *
+	 * <p>
+	 * The 1.27 FDFs chain every row to the row above it. Rows this port cannot honour (read-only
+	 * values, the multiplayer panel, toggles without an engine backing) are hidden — and a hidden
+	 * row leaves its gap behind, so the remaining controls drift apart and the page looks broken.
+	 * Instead of patching each layout, every visible row is re-anchored to the panel's top-left at
+	 * an explicit offset computed here. Sizes are derived from the panel so the same code works
+	 * for the small in-game esc panel and the full-screen main-menu panel.
+	 */
+	private void layoutPageRows() {
+		if (this.optionsPanel == null) {
+			return;
+		}
+		layoutGameplayRows();
+		layoutVideoRows();
+		layoutSoundRows();
+	}
+
+	private float panelLeft() {
+		return this.optionsPanel.getFramePointX(FramePoint.LEFT);
+	}
+
+	private float panelTop() {
+		return this.optionsPanel.getFramePointY(FramePoint.TOP);
+	}
+
+	private float panelWidth() {
+		return this.optionsPanel.getFramePointX(FramePoint.RIGHT) - panelLeft();
+	}
+
+	private float panelHeight() {
+		return panelTop() - this.optionsPanel.getFramePointY(FramePoint.BOTTOM);
+	}
+
+	private float contentLeft() {
+		// The 1.27 FDFs indent page rows by 0.025-0.035 (normalised to the 1440x1080 viewport),
+		// which lands right on the backdrop's border and clips the first glyph. 0.045 of the
+		// panel width clears the art in both layouts.
+		return panelWidth() * 0.045f;
+	}
+
+	/**
+	 * First row's offset below the panel top: measured from the page title, so the two layouts
+	 * (title at 0.03 in the esc menu, 0.085 in the main menu) both get their own correct start.
+	 */
+	private float contentTop(final UIFrame title) {
+		if (title instanceof AbstractRenderableFrame) {
+			final com.badlogic.gdx.math.Rectangle bounds = ((AbstractRenderableFrame) title).getRenderBounds();
+			if (bounds.height > 0) {
+				return (panelTop() - bounds.y) + (panelHeight() * 0.045f);
+			}
+		}
+		return panelHeight() * 0.14f;
+	}
+
+	private float rowGap() {
+		return panelHeight() * 0.028f;
+	}
+
+	private float labelGap() {
+		return panelHeight() * 0.007f;
+	}
+
+	/** Places a frame's top-left at an offset from the panel's top-left; returns its height. */
+	private float place(final UIFrame frame, final float x, final float y) {
+		if (frame == null) {
+			return 0;
+		}
+		final AbstractRenderableFrame renderable = (AbstractRenderableFrame) frame;
+		renderable.clearFramePointAssignments();
+		renderable.addSetPoint(new SetPoint(FramePoint.TOPLEFT, this.optionsPanel, FramePoint.TOPLEFT, x, -y));
+		renderable.positionBounds(this.rootFrame, this.uiViewport);
+		return renderable.getRenderBounds().height;
+	}
+
+	private float frameWidth(final UIFrame frame) {
+		return frame == null ? 0 : ((AbstractRenderableFrame) frame).getRenderBounds().width;
+	}
+
+	private float frameHeight(final UIFrame frame) {
+		return frame == null ? 0 : ((AbstractRenderableFrame) frame).getRenderBounds().height;
+	}
+
+	/** Walks up until the frame is a direct child of {@code page}, so wrappers move with the row. */
+	private UIFrame rowContainer(final UIFrame page, final UIFrame frame) {
+		if ((page == null) || (frame == null)) {
+			return frame;
+		}
+		UIFrame current = frame;
+		while ((current.getParent() != null) && (current.getParent() != page)) {
+			current = current.getParent();
+		}
+		return current;
+	}
+
+	/**
+	 * Hides every direct child of the page that is not part of the composed layout. Kept frames are
+	 * the row controls plus their labels and the page title.
+	 */
+	private void composePage(final UIFrame page, final UIFrame... keep) {
+		if (page == null) {
+			return;
+		}
+		final java.util.Set<UIFrame> keepSet = new java.util.HashSet<>();
+		for (final UIFrame frame : keep) {
+			if (frame != null) {
+				// Rows are sometimes wrapped in a backdrop container in the glue layout; hiding
+				// the wrapper would hide the row we just kept.
+				keepSet.add(rowContainer(page, frame));
+			}
+		}
+		final java.util.ListIterator<UIFrame> iterator = ((AbstractUIFrame) page).getChildIterator();
+		while (iterator.hasPrevious()) {
+			final UIFrame child = iterator.previous();
+			if (!keepSet.contains(child)) {
+				this.forceHidden.add(child);
+			}
+		}
+	}
+
+	private float maxWidth(final UIFrame... frames) {
+		float max = 0;
+		for (final UIFrame frame : frames) {
+			max = Math.max(max, frameWidth(frame));
+		}
+		return max;
+	}
+
+	/**
+	 * Sets a row control's width, clamped to the space the panel actually has.
+	 *
+	 * <p>
+	 * The FDF gives each backdrop of the same column a slightly different width (the three
+	 * dropdowns on the video page differ by up to 0.02), so a page looks ragged when every row
+	 * keeps its own size. Every control in a column is widened to the widest one instead.
+	 */
+	private float setControlWidth(final UIFrame frame, final float width) {
+		if ((frame == null) || (width <= 0)) {
+			return 0;
+		}
+		final float clamped = Math.min(width, panelWidth() - contentLeft() - (panelWidth() * 0.06f));
+		frame.setWidth(clamped);
+		return clamped;
+	}
+
+	/** 标签 + 滑条：标签一行，滑条与“慢/快”端点一行。 */
+	private float rowSlider(final float x, final float y, final float sliderLeft, final float sliderWidth,
+			final StringFrame label, final ScrollBarFrame slider, final StringFrame low, final StringFrame high) {
+		float cursor = y;
+		if (label != null) {
+			cursor += place(label, x, cursor) + labelGap();
+		}
+		if (slider == null) {
+			return cursor + rowGap();
+		}
+		setControlWidth(slider, sliderWidth);
+		final float lowHeight = place(low, x, cursor);
+		final float sliderHeight = place(slider, x + sliderLeft, cursor);
+		if (low != null) {
+			place(low, x, cursor + Math.max(0f, (sliderHeight - lowHeight) * 0.5f));
+		}
+		if (high != null) {
+			final float highHeight = frameHeight(high);
+			place(high, x + sliderLeft + frameWidth(slider) + labelGap(),
+					cursor + Math.max(0f, (sliderHeight - highHeight) * 0.5f));
+		}
+		return cursor + sliderHeight + rowGap();
+	}
+
+	/** 勾选框 + 右侧标签，二者垂直居中对齐。 */
+	private float rowCheckBox(final float x, final float y, final CheckBoxFrame box, final StringFrame label) {
+		if (box == null) {
+			return y;
+		}
+		final float boxHeight = place(box, x, y);
+		if (label != null) {
+			final float labelHeight = place(label, x + frameWidth(box) + labelGap() * 1.5f, y);
+			place(label, x + frameWidth(box) + labelGap() * 1.5f,
+					y + Math.max(0f, (boxHeight - labelHeight) * 0.5f));
+		}
+		return y + Math.max(boxHeight, 26f) + rowGap() * 0.7f;
+	}
+
+	/**
+	 * 标签 + 下拉框。下拉框在 Glue 版里包在 backdrop 里，所以移动的是整行容器。
+	 *
+	 * <p>
+	 * {@code labelColumn}/{@code controlWidth} come from the page-wide column measurement, so all
+	 * dropdowns on a page share one left edge and one width.
+	 */
+	private float rowPopup(final float x, final float y, final float labelColumn, final float controlWidth,
+			final StringFrame label, final UIFrame container) {
+		float controlHeight = frameHeight(container);
+		if (container != null) {
+			setControlWidth(container, controlWidth);
+			controlHeight = place(container, x + labelColumn, y);
+		}
+		float labelHeight = 0;
+		if (label != null) {
+			labelHeight = place(label, x, y + Math.max(0f, (controlHeight - frameHeight(label)) * 0.5f));
+		}
+		return y + Math.max(controlHeight, labelHeight) + rowGap();
+	}
+
+	private void layoutGameplayRows() {
+		final float x = contentLeft();
+		float y = contentTop(pageTitle("GameplayOptionsTitle", "GameplayTitleText"));
+		final float labelColumn = Math.max(frameWidth(this.mouseScrollSlowLabel), frameWidth(this.keyScrollSlowLabel))
+				+ labelGap();
+		final float sliderWidth = maxWidth(this.mouseScrollSlider, this.keyScrollSlider);
+		y = rowSlider(x, y, labelColumn, sliderWidth, this.mouseScrollLabel, this.mouseScrollSlider,
+				this.mouseScrollSlowLabel, this.mouseScrollFastLabel);
+		y = rowSlider(x, y, labelColumn, sliderWidth, this.keyScrollLabel, this.keyScrollSlider,
+				this.keyScrollSlowLabel, this.keyScrollFastLabel);
+		y = rowCheckBox(x, y, this.healthBarsCheckBox, this.healthBarsLabel);
+		if (this.gridHotkeysRow != null) {
+			y = rowCheckBox(x, y, this.gridHotkeysRow.checkBox, this.gridHotkeysRow.label);
+		}
+		if (this.touchToolbarRow != null) {
+			rowCheckBox(x, y, this.touchToolbarRow.checkBox, this.touchToolbarRow.label);
+		}
+	}
+
+	private void layoutVideoRows() {
+		final float x = contentLeft();
+		float y = contentTop(pageTitle("VideoOptionsTitle", "VideoTitleText"));
+		final UIFrame particlesBox = rowContainer(this.videoPanel, this.particlesMenu);
+		final UIFrame lightsBox = rowContainer(this.videoPanel, this.lightsMenu);
+		final UIFrame shadowsBox = rowContainer(this.videoPanel, this.shadowsMenu);
+		final float labelColumn = maxWidth(this.particlesLabel, this.lightsLabel, this.shadowsLabel)
+				+ (labelGap() * 2f);
+		final float controlWidth = maxWidth(particlesBox, lightsBox, shadowsBox);
+		y = rowPopup(x, y, labelColumn, controlWidth, this.particlesLabel, particlesBox);
+		y = rowPopup(x, y, labelColumn, controlWidth, this.lightsLabel, lightsBox);
+		y = rowPopup(x, y, labelColumn, controlWidth, this.shadowsLabel, shadowsBox);
+		if (this.showFpsRow != null) {
+			rowCheckBox(x, y, this.showFpsRow.checkBox, this.showFpsRow.label);
+		}
+	}
+
+	private void layoutSoundRows() {
+		final float x = contentLeft();
+		float y = contentTop(pageTitle("SoundOptionsTitle", "SoundTitleText"));
+		final float labelColumn = Math.max(frameWidth(this.soundVolumeLowLabel),
+				frameWidth(this.musicVolumeLowLabel)) + labelGap();
+		final float sliderWidth = maxWidth(this.soundVolumeSlider, this.musicVolumeSlider);
+		y = rowCheckSlider(x, y, labelColumn, sliderWidth, this.soundCheckBox, this.soundVolumeLabel,
+				this.soundVolumeSlider, this.soundVolumeLowLabel, this.soundVolumeHighLabel);
+		y = rowCheckSlider(x, y, labelColumn, sliderWidth, this.musicCheckBox, this.musicVolumeLabel,
+				this.musicVolumeSlider, this.musicVolumeLowLabel, this.musicVolumeHighLabel);
+		y = rowCheckBox(x, y, this.ambientCheckBox, this.ambientLabel);
+		rowCheckBox(x, y, this.unitCheckBox, this.unitLabel);
+	}
+
+	/** 声音页的一行：勾选框 + 标签，下一行是滑条与端点。 */
+	private float rowCheckSlider(final float x, final float y, final float sliderLeft, final float sliderWidth,
+			final CheckBoxFrame box, final StringFrame label, final ScrollBarFrame slider, final StringFrame low,
+			final StringFrame high) {
+		if (box == null) {
+			return y;
+		}
+		float cursor = y;
+		final float boxHeight = place(box, x, cursor);
+		if (label != null) {
+			final float labelHeight = place(label, x + frameWidth(box) + labelGap() * 1.5f, cursor);
+			place(label, x + frameWidth(box) + labelGap() * 1.5f,
+					cursor + Math.max(0f, (boxHeight - labelHeight) * 0.5f));
+		}
+		cursor += Math.max(boxHeight, 26f) + labelGap();
+		if (slider != null) {
+			setControlWidth(slider, sliderWidth);
+			final float lowHeight = place(low, x, cursor);
+			final float sliderHeight = place(slider, x + sliderLeft, cursor);
+			if (low != null) {
+				place(low, x, cursor + Math.max(0f, (sliderHeight - lowHeight) * 0.5f));
+			}
+			if (high != null) {
+				final float highHeight = frameHeight(high);
+				place(high, x + sliderLeft + frameWidth(slider) + labelGap(),
+						cursor + Math.max(0f, (sliderHeight - highHeight) * 0.5f));
+			}
+			cursor += sliderHeight;
+		}
+		return cursor + rowGap();
+	}
+
+	/** Picks the page title from whichever layout is active. */
+	private UIFrame pageTitle(final String glueName, final String escName) {
+		final UIFrame glue = find(glueName);
+		return glue != null ? glue : find(escName);
+	}
+
+	/** Composes pages once, after every row has been bound. */
+	private void composePages() {
+		composePage(this.gameplayPanel, pageTitle("GameplayOptionsTitle", "GameplayTitleText"), this.mouseScrollLabel,
+				this.mouseScrollSlider, this.mouseScrollSlowLabel, this.mouseScrollFastLabel, this.keyScrollLabel,
+				this.keyScrollSlider, this.keyScrollSlowLabel, this.keyScrollFastLabel, this.healthBarsCheckBox,
+				this.healthBarsLabel, this.gridHotkeysRow == null ? null : this.gridHotkeysRow.checkBox,
+				this.gridHotkeysRow == null ? null : this.gridHotkeysRow.label,
+				this.touchToolbarRow == null ? null : this.touchToolbarRow.checkBox,
+				this.touchToolbarRow == null ? null : this.touchToolbarRow.label);
+
+		composePage(this.videoPanel, pageTitle("VideoOptionsTitle", "VideoTitleText"), this.particlesLabel,
+				rowContainer(this.videoPanel, this.particlesMenu), this.lightsLabel,
+				rowContainer(this.videoPanel, this.lightsMenu), this.shadowsLabel,
+				rowContainer(this.videoPanel, this.shadowsMenu),
+				this.showFpsRow == null ? null : this.showFpsRow.checkBox,
+				this.showFpsRow == null ? null : this.showFpsRow.label);
+
+		composePage(this.soundPanel, pageTitle("SoundOptionsTitle", "SoundTitleText"), this.soundCheckBox,
+				this.soundVolumeLabel, this.soundVolumeSlider, this.soundVolumeLowLabel, this.soundVolumeHighLabel,
+				this.musicCheckBox, this.musicVolumeLabel, this.musicVolumeSlider, this.musicVolumeLowLabel,
+				this.musicVolumeHighLabel, this.ambientCheckBox, this.ambientLabel, this.unitCheckBox, this.unitLabel);
 	}
 
 	/**
@@ -567,7 +1017,16 @@ public class OptionsPanelController {
 		final java.util.ListIterator<UIFrame> it = ((AbstractUIFrame) panel).getChildIterator();
 		while (it.hasPrevious()) {
 			final UIFrame child = it.previous();
-			sb.append(child.getName()).append('(').append(child.getClass().getSimpleName()).append(") ");
+			sb.append(child.getName()).append('(').append(child.getClass().getSimpleName()).append(')');
+			// Bounds are what the hit test uses, so printing them is the only way to tell a
+			// correctly-rendered-but-unaddressable widget from a layout bug.
+			if (child instanceof com.etheller.warsmash.parsers.fdf.frames.AbstractRenderableFrame) {
+				final com.badlogic.gdx.math.Rectangle bounds = ((com.etheller.warsmash.parsers.fdf.frames.AbstractRenderableFrame) child)
+						.getRenderBounds();
+				sb.append('@').append(Math.round(bounds.x)).append(',').append(Math.round(bounds.y))
+						.append(' ').append(Math.round(bounds.width)).append('x').append(Math.round(bounds.height));
+			}
+			sb.append(" vis=").append(child.isVisible()).append(' ');
 		}
 		com.badlogic.gdx.Gdx.app.log("War3Diag", sb.toString());
 	}
@@ -631,7 +1090,51 @@ public class OptionsPanelController {
 		setVisibleRecursive(this.videoPanel, page == Page.VIDEO);
 		setVisibleRecursive(this.soundPanel, page == Page.SOUND);
 		relayout();
+		if (Boolean.getBoolean("warsmash.diag.dumpOptionsFrames")) {
+			// Bounds are only meaningful once the page is visible and laid out, so the dump has to
+			// happen here rather than in ensureCreated(); that is what makes it answer "where do I
+			// tap" and "did this row actually get a size".
+			dumpPageChildren();
+		}
+		applyDiagToggle();
 	}
+
+	/**
+	 * Diagnostic hook for scripted acceptance: fires the same click handler a user tap would, for
+	 * the frame named by {@code -Dwarsmash.diag.toggleOption}. This exercises the real
+	 * control -> GameSettings wiring; only the hit test is bypassed.
+	 *
+	 * <p>
+	 * Applied at most once per panel instance: {@link #showPage} runs several times while the panel
+	 * is being opened (tab list, then the requested page), and toggling on every pass would flip the
+	 * value back to where it started.
+	 */
+	private void applyDiagToggle() {
+		if (this.diagToggleApplied) {
+			return;
+		}
+		final String target = System.getProperty("warsmash.diag.toggleOption", "");
+		if (target.isEmpty()) {
+			return;
+		}
+		this.diagToggleApplied = true;
+		final UIFrame frame = find(target);
+		if (frame instanceof CheckBoxFrame) {
+			final CheckBoxFrame checkBox = (CheckBoxFrame) frame;
+			// Same entry point a real tap uses: onClick flips the box and then runs the wired
+			// listener that writes GameSettings.
+			checkBox.onClick(0);
+			com.badlogic.gdx.Gdx.app.log("War3Diag", "TOGGLE_OPTION frame=" + target + " checked="
+					+ checkBox.isChecked() + " enableMusic=" + GameSettings.get().enableMusic + " enableSound="
+					+ GameSettings.get().enableSound + " showFps=" + GameSettings.get().showFps
+					+ " healthBars=" + GameSettings.get().alwaysShowHealthBars);
+		}
+		else {
+			com.badlogic.gdx.Gdx.app.log("War3Diag", "TOGGLE_OPTION_NOT_A_CHECKBOX frame=" + target);
+		}
+	}
+
+	private boolean diagToggleApplied;
 
 	/** ESC inside the options panel steps from a page back to the tab list. */
 	public boolean backToTabList() {
@@ -717,8 +1220,9 @@ public class OptionsPanelController {
 				this.musicVolumeSlider.setValue(this.rootFrame, this.uiViewport,
 						Math.round(settings.musicVolume * 100f));
 			}
-			if (this.gridHotkeysCheckBox != null) this.gridHotkeysCheckBox.setChecked(settings.hotkeyMode == 1);
-			if (this.touchToolbarCheckBox != null) this.touchToolbarCheckBox.setChecked(settings.showTouchToolbar);
+			if (this.gridHotkeysRow != null) this.gridHotkeysRow.checkBox.setChecked(settings.hotkeyMode == 1);
+			if (this.touchToolbarRow != null) this.touchToolbarRow.checkBox.setChecked(settings.showTouchToolbar);
+			if (this.showFpsRow != null) this.showFpsRow.checkBox.setChecked(settings.showFps);
 			final int scrollPercent = Math.round(((settings.cameraScrollSpeed - 0.25f) / 2.25f) * 100f);
 			if (this.mouseScrollSlider != null) {
 				this.mouseScrollSlider.setValue(this.rootFrame, this.uiViewport, scrollPercent);
@@ -734,9 +1238,14 @@ public class OptionsPanelController {
 	}
 
 	private void refreshQualityLabels() {
-		final int particleIndex = Math.max(0, Math.min(2, GameSettings.get().particleDetail));
+		final GameSettings settings = GameSettings.get();
+		final int particleIndex = Math.max(0, Math.min(2, settings.particleDetail));
 		setPopupTitle(this.particlesMenu, QUALITY_LABELS[particleIndex]);
 		setLabel(this.particlesValue, QUALITY_LABELS[particleIndex]);
+		setPopupTitle(this.lightsMenu, settings.enableLighting ? ON_LABEL : OFF_LABEL);
+		setPopupTitle(this.shadowsMenu, settings.enableDynamicShadows ? ON_LABEL : OFF_LABEL);
+		setLabel(this.lightsValue, settings.enableLighting ? ON_LABEL : OFF_LABEL);
+		setLabel(this.shadowsValue, settings.enableDynamicShadows ? ON_LABEL : OFF_LABEL);
 	}
 
 	/** Popup menus show a frame/template name until we push a real label into their title. */
@@ -792,5 +1301,6 @@ public class OptionsPanelController {
 			this.optionsPanel.setHeight(this.sizeReference.getAssignedHeight());
 		}
 		this.optionsPanel.positionBounds(this.rootFrame, this.uiViewport);
+		layoutPageRows();
 	}
 }

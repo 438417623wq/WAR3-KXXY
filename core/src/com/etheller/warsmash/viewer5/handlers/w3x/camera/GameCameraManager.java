@@ -4,6 +4,7 @@ import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Input;
 import com.badlogic.gdx.math.Rectangle;
 import com.badlogic.gdx.math.Vector2;
+import com.etheller.warsmash.input.touch.RtsOverlayState;
 import com.etheller.warsmash.viewer5.handlers.w3x.rendersim.RenderUnit;
 
 public final class GameCameraManager extends CameraManager {
@@ -27,6 +28,12 @@ public final class GameCameraManager extends CameraManager {
 	private float zoomScale = 1f;
 	/** Pending zoom multiplier from the overlay; negative means "nothing queued". */
 	private float queuedZoomScale = -1f;
+	/**
+	 * How far the eye sits from the map's own distance, from the RTS overlay's pinch and its panel slider. 1 is the
+	 * map's view, below it the eye is pulled back to show more, above it the eye moves in. Smoothed so a pinch does
+	 * not jump the picture.
+	 */
+	private float liveViewZoom = 1f;
 	private final CameraPreset[] presets;
 	private final CameraSetup[] presetCameras;
 	private final CameraSetup[] presetCamerasInsert;
@@ -267,20 +274,43 @@ public final class GameCameraManager extends CameraManager {
 		this.quatHeap2.setFromAxisRad(1, 0, 0, this.verticalAngle);
 		this.quatHeap.mul(this.quatHeap2);
 
+		// The overlay's zoom pulls the eye back along its own line of sight, so the target stays put and the player
+		// sees more of the map instead of stepping through the presets the map happens to define. The distance field
+		// itself is left alone, because scripts read it as the camera's field.
+		final float viewZoom = updateViewZoom();
+		final float eyeDistance = this.distance * viewZoom;
 		this.position.set(0, 0, 1);
 		this.quatHeap.transform(this.position);
 		this.position.nor();
-		this.position.scl(this.distance);
+		this.position.scl(eyeDistance);
 		this.position = this.position.add(this.target);
 		this.fov = applyAtRate(this.fov, (float) Math.toRadians(cameraPreset.getFov() / 2),
 				(float) Math.toRadians(cameraRate.fov));
-		this.camera.perspective(this.fov, this.camera.getAspect(), cameraPreset.getNearZ(), cameraPreset.getFarZ());
+		// Pulling the eye back would put the far edge of the map past the preset's far plane, so the plane follows.
+		this.camera.perspective(this.fov, this.camera.getAspect(), cameraPreset.getNearZ(),
+				cameraPreset.getFarZ() * Math.max(1f, viewZoom));
 
 		this.camera.moveToAndFace(this.position, this.target, this.worldUp);
 	}
 
-	public static float applyAtRate(final float oldValue, final float newValue, float rate) {
-		rate *= Gdx.graphics.getDeltaTime();
+	/**
+	 * Moves the eye's distance towards the one the overlay asks for. A fixed share per second rather than a rate in
+	 * units: a big pull and a small one settle in the same time, which is what makes a pinch feel attached to the
+	 * fingers.
+	 */
+	private float updateViewZoom() {
+		final float target = RtsOverlayState.get().viewZoom();
+		final float deltaTime = Gdx.graphics == null ? 0.016f : Math.min(0.1f, Gdx.graphics.getDeltaTime());
+		if (Math.abs(target - this.liveViewZoom) > 0.0005f) {
+			this.liveViewZoom += (target - this.liveViewZoom) * Math.min(1f, deltaTime * 14f);
+		}
+		else {
+			this.liveViewZoom = target;
+		}
+		return this.liveViewZoom;
+	}
+
+	public static float applyAtRate(final float oldValue, final float newValue, float rate) {		rate *= Gdx.graphics.getDeltaTime();
 		final float deltaDistance = newValue - oldValue;
 		if (Math.abs(deltaDistance) < rate) {
 			return newValue;

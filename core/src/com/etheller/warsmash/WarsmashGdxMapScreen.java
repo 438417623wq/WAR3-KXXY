@@ -57,11 +57,15 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayerUnit
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.MeleeUI;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.WarsmashUI;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.toggle.MeleeToggleUI;
+import com.etheller.warsmash.input.touch.TouchTarget;
 
-public class WarsmashGdxMapScreen implements InputProcessor, Screen {
+public class WarsmashGdxMapScreen implements InputProcessor, Screen, TouchTarget {
 	public static final boolean ENABLE_AUDIO = true;
 	private final War3MapViewer viewer;
 	private final Rectangle tempRect = new Rectangle();
+	/** Scratch for the touch scheme's world/screen conversions, which never run inside another conversion. */
+	private final com.badlogic.gdx.math.Vector3 tempWorld = new com.badlogic.gdx.math.Vector3();
+	private final com.badlogic.gdx.math.Vector2 tempScreen = new com.badlogic.gdx.math.Vector2();
 
 	// libGDX stuff
 	private OrthographicCamera uiCamera;
@@ -629,6 +633,12 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 	@Override
 	public boolean touchDown(final int screenX, final int screenY, final int pointer, final int button) {
 		final float worldScreenY = this.viewer.canvas.getHeight() - screenY;
+		if (System.getProperty("warsmash.diag.touch") != null) {
+			com.badlogic.gdx.Gdx.app.log("War3RtsOverlay", "ENGINE down " + screenX + "," + screenY + " button="
+					+ button + " ui=" + this.uiViewport.getWorldWidth() + "x" + this.uiViewport.getWorldHeight()
+					+ " screen=" + this.uiViewport.getScreenWidth() + "x" + this.uiViewport.getScreenHeight()
+					+ " at " + this.uiViewport.getScreenX() + "," + this.uiViewport.getScreenY());
+		}
 
 		if (this.meleeUI.touchDown(screenX, screenY, worldScreenY, button)) {
 			return false;
@@ -674,6 +684,83 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen {
 	public boolean touchCancelled(final int screenX, final int screenY, final int pointer, final int button) {
 		this.meleeUIBase.cancelPointerInteraction();
 		return true;
+	}
+
+	// ------------------------------------------------------------------
+	// TouchTarget: what the RTS touch scheme asks about this screen
+	// ------------------------------------------------------------------
+
+	@Override
+	public boolean isOverClickableUi(final int screenX, final int screenY) {
+		return this.meleeUI.isOverClickableUi(screenX, screenY);
+	}
+
+	@Override
+	public boolean isOverInventorySlot(final int screenX, final int screenY) {
+		// The inventory is handled by its own frames; the touch scheme has nothing extra to do over them.
+		return false;
+	}
+
+	@Override
+	public boolean isOverAutocastButton(final int screenX, final int screenY) {
+		return false;
+	}
+
+	@Override
+	public boolean hasActiveCommand() {
+		return this.meleeUI.hasActiveCommand();
+	}
+
+	@Override
+	public boolean isPlacingBuilding() {
+		// The building ghost belongs to the interface's own click handling, so a tap is left to place it as before.
+		return false;
+	}
+
+	@Override
+	public void screenToWorld(final int screenX, final int screenY, final float[] out) {
+		final float worldScreenY = this.viewer.canvas.getHeight() - screenY;
+		this.viewer.getClickLocation(this.tempWorld, screenX, (int) worldScreenY, false, true);
+		out[0] = this.tempWorld.x;
+		out[1] = this.tempWorld.y;
+		out[2] = this.tempWorld.z;
+	}
+
+	@Override
+	public void worldToScreen(final float[] world, final float[] out) {
+		this.tempWorld.set(world[0], world[1], world[2]);
+		final com.badlogic.gdx.math.Vector2 point = this.viewer.worldScene.camera.worldToScreen(
+				this.tempScreen, this.tempWorld);
+		out[0] = point.x;
+		out[1] = point.y;
+	}
+
+	@Override
+	public int touchOverlaySlotAt(final int screenX, final int screenY) {
+		// This port has no native control group bar to hand a slot to.
+		return -1;
+	}
+
+	@Override
+	public void selectControlGroupSlot(final int slot) {
+	}
+
+	@Override
+	public void assignControlGroupSlot(final int slot, final boolean add) {
+	}
+
+	@Override
+	public void cancelPointerDrag() {
+		this.meleeUIBase.cancelPointerInteraction();
+	}
+
+	@Override
+	public void endTouchHover() {
+	}
+
+	@Override
+	public boolean skipCinematic() {
+		return false;
 	}
 
 	private static class Message {

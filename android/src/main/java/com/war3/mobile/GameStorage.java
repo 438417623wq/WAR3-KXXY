@@ -93,7 +93,15 @@ public final class GameStorage {
         return new File(context.getFilesDir(), "control_profiles");
     }
 
-    /** Returns the active War3 data directory, preferring whichever already contains valid data. */
+    /**
+     * Returns the active War3 data directory, preferring whichever already contains valid data.
+     *
+     * <p>
+     * A deployment done over adb can leave {@code Android/data/<pkg>/files/War3} owned by the shell
+     * user. That directory still exists, so tests that only ask "is there a directory here" pick it and
+     * then fail every read. Only a directory that actually passes {@link #ready(File)} may be returned
+     * as ready; an unreadable one is skipped in favour of the private copy.
+     */
     public static File preferredGameDir(final Context context) {
         final File ext = external(context);
         final File leg = legacy(context);

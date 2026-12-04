@@ -8,7 +8,7 @@ struct AbilitySpellBase extends ability
 
 	static method create takes integer alias returns AbilitySpellBase
 		AbilitySpellBase this = .allocate(alias)
-		call OnAbility
+		call OnAbility()
 		return this
 	endmethod
 	
@@ -30,7 +30,6 @@ struct BuffTimed extends Buff
     real duration
     integer expireTick
         
-    method endmethod 
 endstruct
 
 struct BuffStun extends BuffTimed

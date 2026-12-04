@@ -6,6 +6,7 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
+import java.io.StringReader;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashSet;
@@ -152,7 +153,23 @@ public class DataTable implements ObjectData {
 		if (txt == null) {
 			return;
 		}
-		final BufferedReader reader = new BufferedReader(new InputStreamReader(txt, "utf-8"));
+		final StringBuilder content = new StringBuilder();
+		try (BufferedReader in = new BufferedReader(new InputStreamReader(txt, "utf-8"))) {
+			final char[] buffer = new char[8192];
+			int read;
+			while ((read = in.read(buffer)) != -1) {
+				content.append(buffer, 0, read);
+			}
+		}
+		final String text = content.toString().replaceFirst("^\\uFEFF", "");
+		if (text.trim().isEmpty()) {
+			return;
+		}
+		if (hasRowsStartingAfterTheKey(text)) {
+			readSLKCells(text);
+			return;
+		}
+		final BufferedReader reader = new BufferedReader(new StringReader(text));
 
 		String input = "";
 		Element currentUnit = null;
@@ -161,8 +178,11 @@ public class DataTable implements ObjectData {
 			System.err.println("Formatting of SLK is unusual.");
 		}
 		input = reader.readLine();
-		while (input.startsWith("P;") || input.startsWith("F;")) {
+		while ((input != null) && (input.startsWith("P;") || input.startsWith("F;"))) {
 			input = reader.readLine();
+		}
+		if (input == null) {
+			throw new IOException("SLK dimensions are missing");
 		}
 		final int yIndex = input.indexOf("Y") + 1;
 		final int xIndex = input.indexOf("X") + 1;
@@ -182,6 +202,7 @@ public class DataTable implements ObjectData {
 		String[] dataNames = new String[colCount];
 		int col = 0;
 		int lastFieldId = 0;
+		int lastColumn = 0;
 		while ((input = reader.readLine()) != null) {
 			if (DEBUG) {
 				System.out.println(input);
@@ -281,7 +302,16 @@ public class DataTable implements ObjectData {
 					continue;
 				}
 			}
-			if (input.contains("X1;") || ((input != kInput) && input.endsWith("X1"))) {
+			// A cell without X stays in the previous cell's column (3.0 DialogueHumanBase.slk starts rows so).
+			final boolean keyCell = input.contains("X1;") || ((input != kInput) && input.endsWith("X1"))
+					|| (input.startsWith("C;Y") && (slkColumn(input) == -1) && (lastColumn == 1));
+			if (input.startsWith("C;")) {
+				final int column = slkColumn(input);
+				if (column != -1) {
+					lastColumn = column;
+				}
+			}
+			if (keyCell) {
 				final int start = kInput.indexOf("\"") + 1;
 				final int end = kInput.lastIndexOf("\"");
 				if ((start - 1) != end) {
@@ -295,20 +325,32 @@ public class DataTable implements ObjectData {
 			}
 			else if (kInput.contains("K")) {
 				final int subXIndex = input.indexOf("X");
-				int eIndex = kInput.indexOf("K");
+				final int eIndex = kInput.indexOf("K");
+				int eIndexCutoff = eIndex;
 				if (flipMode && kInput.contains("Y")) {
-					eIndex = Math.min(kInput.indexOf("Y"), eIndex);
+					eIndexCutoff = Math.min(kInput.indexOf("Y"), eIndexCutoff);
 				}
 				final int nIndex = kInput.indexOf("N");
-				final int eIndexCutoff = ((nIndex != -1) && (nIndex < eIndex)) ? nIndex : eIndex;
-				final int fieldIdEndIndex = kInput != input ? input.length() : eIndexCutoff - 1;
-				final int fieldId = (subXIndex == -1) || (subXIndex > fieldIdEndIndex) ? 1
-						: Integer.parseInt(input.substring(subXIndex + 1, fieldIdEndIndex));
-				String fieldValue = kInput.substring(eIndex + 1);
-				if (dataNames[fieldId - 1] != null) {
-					if ((fieldValue.length() > 1) && fieldValue.startsWith("\"") && fieldValue.endsWith("\"")) {
-						fieldValue = fieldValue.substring(1, fieldValue.length() - 1);
+				eIndexCutoff = ((nIndex != -1) && (nIndex < eIndexCutoff)) ? nIndex : eIndexCutoff;
+				int fieldIdEndIndex = kInput != input ? input.length() : eIndexCutoff - 1;
+				if (subXIndex != -1) {
+					// "C;X4;Y2060;K..." (X before Y) must not feed the Y field into the column number.
+					final int fieldIdSemicolon = input.indexOf(';', subXIndex + 1);
+					if ((fieldIdSemicolon != -1) && (fieldIdSemicolon < fieldIdEndIndex)) {
+						fieldIdEndIndex = fieldIdSemicolon;
 					}
+				}
+				final int fieldId = (subXIndex == -1) || (subXIndex > fieldIdEndIndex) ? 1
+						: parseInt(input, subXIndex + 1, fieldIdEndIndex);
+				if (dataNames[fieldId - 1] != null) {
+					int valueStart = eIndex + 1;
+					int valueEnd = kInput.length();
+					if (((valueEnd - valueStart) > 1) && (kInput.charAt(valueStart) == '"')
+							&& (kInput.charAt(valueEnd - 1) == '"')) {
+						valueStart++;
+						valueEnd--;
+					}
+					final String fieldValue = kInput.substring(valueStart, valueEnd);
 					final int indexOfComma = fieldValue.indexOf(",");
 					if (indexOfComma != -1) {
 						final String[] splitLine = fieldValue.split(",");
@@ -324,6 +366,208 @@ public class DataTable implements ObjectData {
 		}
 
 		reader.close();
+	}
+
+	/**
+	 * Map optimizers write SLK rows in either direction, so a row may end with its key cell; every cell then has to be
+	 * placed by its own coordinates.
+	 */
+	static boolean hasRowsStartingAfterTheKey(final String text) {
+		final int[] position = { 1, 1 };
+		int row = 1;
+		boolean rowStartedOffKey = false;
+		final int length = text.length();
+		int start = 0;
+		// the lines as BufferedReader.readLine splits them, without making them
+		while (start < length) {
+			int end = start;
+			char c = 0;
+			while ((end < length) && ((c = text.charAt(end)) != '\n') && (c != '\r')) {
+				end++;
+			}
+			if ((end > start) && (text.charAt(start) == 'E')) {
+				break;
+			}
+			if (((end - start) >= 2) && ((text.charAt(start) == 'C') || (text.charAt(start) == 'F'))
+					&& (text.charAt(start + 1) == ';') && slkPosition(text, start, end, position)) {
+				if (position[1] != row) {
+					row = position[1];
+					rowStartedOffKey = (row > 1) && (position[0] != 1);
+				}
+				else if (rowStartedOffKey && (position[0] == 1)) {
+					return true;
+				}
+			}
+			start = end + 1;
+			if ((c == '\r') && (start < length) && (text.charAt(start) == '\n')) {
+				start++;
+			}
+		}
+		return false;
+	}
+
+	/** Moves position (x, y) by the record's X and Y fields; returns whether the record holds a value. */
+	static boolean slkPosition(final String record, final int[] position) {
+		return slkPosition(record, 0, record.length(), position);
+	}
+
+	/**
+	 * {@link #slkPosition(String, int[])} for the record text.substring(start, end): the fields are read in place, as
+	 * every record of a table is looked at for this.
+	 */
+	private static boolean slkPosition(final String text, final int start, final int end, final int[] position) {
+		final int valueIndex = indexOfValue(text, start, end);
+		final int fieldsEnd = valueIndex == -1 ? end : valueIndex;
+		// the first field, the record type, is not a coordinate
+		int fieldStart = indexOf(text, ';', start, fieldsEnd);
+		while (fieldStart != -1) {
+			fieldStart++;
+			int fieldEnd = indexOf(text, ';', fieldStart, fieldsEnd);
+			if (fieldEnd == -1) {
+				fieldEnd = fieldsEnd;
+			}
+			if ((fieldEnd - fieldStart) > 1) {
+				final char name = text.charAt(fieldStart);
+				if ((name == 'X') || (name == 'Y')) {
+					try {
+						position[name == 'X' ? 0 : 1] = parseInt(text, fieldStart + 1, fieldEnd);
+					}
+					catch (final NumberFormatException e) {
+						// not a coordinate
+					}
+				}
+			}
+			fieldStart = fieldEnd == fieldsEnd ? -1 : fieldEnd;
+		}
+		return (valueIndex != -1) && ((end - start) >= 2) && (text.charAt(start) == 'C')
+				&& (text.charAt(start + 1) == ';');
+	}
+
+	/** The first c in text from from to end, or -1. */
+	private static int indexOf(final String text, final char c, final int from, final int end) {
+		for (int i = from; i < end; i++) {
+			if (text.charAt(i) == c) {
+				return i;
+			}
+		}
+		return -1;
+	}
+
+	/** The first ";K" that ends by end, or -1. */
+	private static int indexOfValue(final String text, final int from, final int end) {
+		for (int i = from; i < (end - 1); i++) {
+			if ((text.charAt(i) == ';') && (text.charAt(i + 1) == 'K')) {
+				return i;
+			}
+		}
+		return -1;
+	}
+
+	/** Integer.parseInt(text.substring(start, end)), without the substring for plain numbers. */
+	private static int parseInt(final String text, final int start, final int end) {
+		if (((end - start) > 0) && ((end - start) <= 9)) {
+			int value = 0;
+			int k = start;
+			for (; k < end; k++) {
+				final char c = text.charAt(k);
+				if ((c < '0') || (c > '9')) {
+					break;
+				}
+				value = (value * 10) + (c - '0');
+			}
+			if (k == end) {
+				return value;
+			}
+		}
+		return Integer.parseInt(text.substring(start, end));
+	}
+
+	private void readSLKCells(final String text) throws IOException {
+		final Map<Integer, String> columnNames = new LinkedHashMap<>();
+		final Map<Integer, Map<Integer, String>> rows = new LinkedHashMap<>();
+		final int[] position = { 1, 1 };
+		final BufferedReader reader = new BufferedReader(new StringReader(text));
+		String record;
+		while ((record = reader.readLine()) != null) {
+			if (record.startsWith("E")) {
+				break;
+			}
+			if (!record.startsWith("C;") && !record.startsWith("F;")) {
+				continue;
+			}
+			if (!slkPosition(record, position)) {
+				continue;
+			}
+			final String value = record.substring(record.indexOf(";K") + 2);
+			if (position[1] == 1) {
+				columnNames.put(position[0], unquote(value));
+			}
+			else {
+				Map<Integer, String> cells = rows.get(position[1]);
+				if (cells == null) {
+					cells = new LinkedHashMap<>();
+					rows.put(position[1], cells);
+				}
+				cells.put(position[0], value);
+			}
+		}
+		for (final Map<Integer, String> cells : rows.values()) {
+			final String key = cells.containsKey(1) ? unquote(cells.get(1)) : "";
+			if (key.isEmpty()) {
+				continue;
+			}
+			Element element = this.dataTable.get(new StringKey(key));
+			if (element == null) {
+				element = new Element(key, this);
+				this.dataTable.put(new StringKey(key), element);
+			}
+			for (final Map.Entry<Integer, String> cell : cells.entrySet()) {
+				final String name = columnNames.get(cell.getKey());
+				if ((cell.getKey() == 1) || (name == null)) {
+					continue;
+				}
+				final String fieldValue = unquote(cell.getValue());
+				if (fieldValue.indexOf(',') != -1) {
+					final String[] chunks = fieldValue.split(",");
+					for (int i = 0; i < chunks.length; i++) {
+						element.setField(name, chunks[i], i);
+					}
+				}
+				else {
+					element.setField(name, fieldValue);
+				}
+			}
+		}
+	}
+
+	private static String unquote(final String value) {
+		if ((value.length() > 1) && value.startsWith("\"") && value.endsWith("\"")) {
+			return value.substring(1, value.length() - 1);
+		}
+		return value;
+	}
+
+	static int slkColumn(final String record) {
+		final int length = record.length();
+		final int valueIndex = indexOfValue(record, 0, length);
+		final int fieldsEnd = valueIndex == -1 ? length : valueIndex;
+		int fieldStart = 0;
+		while (fieldStart < fieldsEnd) {
+			int fieldEnd = indexOf(record, ';', fieldStart, fieldsEnd);
+			if (fieldEnd == -1) {
+				fieldEnd = fieldsEnd;
+			}
+			if ((fieldEnd > fieldStart) && (record.charAt(fieldStart) == 'X')) {
+				try {
+					return parseInt(record, fieldStart + 1, fieldEnd);
+				}
+				catch (final NumberFormatException e) {
+					return -1;
+				}
+			}
+			fieldStart = fieldEnd + 1;
+		}
+		return -1;
 	}
 
 	@Override

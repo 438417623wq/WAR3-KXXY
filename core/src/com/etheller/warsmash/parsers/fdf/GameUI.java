@@ -1413,7 +1413,12 @@ public final class GameUI extends AbstractUIFrame implements UIFrame {
 				if (decorateFileNames && (edgeFileString != null)) {
 					edgeFileString = trySkinField(edgeFileString);
 				}
-				if (decorateFileNames && (edgeFileString != null)) {
+				// This used to test edgeFileString as well, so any backdrop that had a background
+				// but no edge file kept its undecorated FDF name. The checkbox template is exactly
+				// that shape: its background stayed "EscMenuCheckBoxBackground", the texture loader
+				// appended ".blp" and reported a missing texture, and an unchecked checkbox rendered
+				// as an invisible box.
+				if (decorateFileNames && (backgroundString != null)) {
 					backgroundString = trySkinField(backgroundString);
 				}
 				final Texture background = backgroundString == null ? null : loadTexture(backgroundString);

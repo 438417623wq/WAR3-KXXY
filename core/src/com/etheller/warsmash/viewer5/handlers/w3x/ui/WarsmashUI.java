@@ -64,4 +64,17 @@ public interface WarsmashUI extends CommandErrorListener, WarsmashBaseUI {
 
 	void forceCinematicSubtitles(boolean value);
 
+	/**
+	 * Whether a button or another clickable frame is under the screen point. The RTS touch scheme asks this to tell a
+	 * drag on the interface from a drag over the world, which sweeps the camera.
+	 */
+	default boolean isOverClickableUi(final int screenX, final int screenY) {
+		return false;
+	}
+
+	/** @return whether a command is waiting for a target, so a drag aims it instead of moving the camera */
+	default boolean hasActiveCommand() {
+		return false;
+	}
+
 }

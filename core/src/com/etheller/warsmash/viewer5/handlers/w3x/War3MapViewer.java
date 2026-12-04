@@ -1298,6 +1298,11 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 	}
 
 	private SplatMover createUnitShadow(RenderShadowType renderShadowType, float unitX, float unitY) {
+		// "动态阴影" option: the ground shadows a unit casts are the only dynamic shadow pass this
+		// renderer actually draws (the depth-map pass is wired but renders no instances).
+		if (!com.etheller.warsmash.util.WarsmashConstants.ENABLE_DYNAMIC_SHADOWS) {
+			return null;
+		}
 		if (renderShadowType != null) {
 			final float x = unitX - renderShadowType.getX();
 			final float y = unitY - renderShadowType.getY();

@@ -39,7 +39,9 @@ import com.etheller.warsmash.parsers.fdf.GameUI;
 import com.etheller.warsmash.parsers.fdf.datamodel.AnchorDefinition;
 import com.etheller.warsmash.parsers.fdf.datamodel.FramePoint;
 import com.etheller.warsmash.parsers.fdf.datamodel.TextJustify;
+import com.etheller.warsmash.parsers.fdf.frames.CheckBoxFrame;
 import com.etheller.warsmash.parsers.fdf.frames.EditBoxFrame;
+import com.etheller.warsmash.parsers.fdf.frames.PopupMenuFrame;
 import com.etheller.warsmash.parsers.fdf.frames.GlueButtonFrame;
 import com.etheller.warsmash.parsers.fdf.frames.GlueTextButtonFrame;
 import com.etheller.warsmash.parsers.fdf.frames.ListBoxFrame;
@@ -76,6 +78,8 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.ai.AIDifficulty;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.config.CBasePlayer;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.config.War3MapConfig;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CMapControl;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CMapFlag;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CMapPlacement;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayerUnitOrderExecutor;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayerUnitOrderListener;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayerUnitOrderListenerDelaying;
@@ -176,6 +180,17 @@ public class MenuUI {
 	private GlueTextButtonFrame mapInfoButton;
 	private GlueTextButtonFrame advancedOptionsButton;
 	private UIFrame skirmishAdvancedOptionsPane;
+
+	// Advanced options pane controls (lock teams, random races, observers, ...)
+	private CheckBoxFrame advLockTeamsCheckBox;
+	private CheckBoxFrame advTeamsTogetherCheckBox;
+	private CheckBoxFrame advSharedControlCheckBox;
+	private CheckBoxFrame advRandomRacesCheckBox;
+	private CheckBoxFrame advRandomHeroCheckBox;
+	private com.etheller.warsmash.parsers.fdf.frames.PopupMenuFrame advObserversMenu;
+	private com.etheller.warsmash.parsers.fdf.frames.PopupMenuFrame advMapVisibilityMenu;
+	/** Guards the control callbacks while the pane is being filled from the map config. */
+	private boolean advSyncing;
 
 	private UIFrame profilePanel;
 	private EditBoxFrame newProfileEditBox;
@@ -1131,6 +1146,8 @@ public class MenuUI {
 		this.skirmishAdvancedOptionsPane.setSetAllPoints(true);
 		advancedOptionsPaneContainer.add(this.skirmishAdvancedOptionsPane);
 		this.skirmishMapInfoPane = new MapInfoPane(this.rootFrame, this.uiViewport, mapInfoPaneContainer);
+		bindSkirmishPanes();
+		bindAdvancedOptionsPane();
 
 		final SimpleFrame teamSetupContainer = (SimpleFrame) this.rootFrame.getFrameByName("TeamSetupContainer", 0);
 		final TeamSetupPane teamSetupPane = new TeamSetupPane(this.rootFrame, this.uiViewport, teamSetupContainer);
@@ -1200,9 +1217,17 @@ public class MenuUI {
 								new PlayerSlotPaneListenerImplementation(teamSetupPane, war3MapConfig, mapInfo,
 										MenuUI.this.rootFrame, MenuUI.this.uiViewport));
 						MenuUI.this.currentMapConfig = war3MapConfig;
+						MenuUI.this.syncAdvancedOptions();
 					}
 					catch (final IOException e) {
 						e.printStackTrace();
+					}
+					catch (final RuntimeException e) {
+						// One unusable map must not take the whole menu down: a single bad archive
+						// used to kill the process from inside war3map.j config, which read as "the
+						// map list does nothing" from the outside.
+						com.badlogic.gdx.Gdx.app.error("War3UI", "MAP_SELECT_FAILED " + newSelectedItem, e);
+						MenuUI.this.currentMapConfig = null;
 					}
 				}
 			}
@@ -1761,6 +1786,12 @@ public class MenuUI {
 	 * taken in a skirmish keeps the same races, teams, colours and local slot instead of the map defaults.
 	 */
 	public void startMap(final String mapFilename, final SaveSnapshot.MapConfigState savedConfig) {
+		// A bad -es map path used to reach War3MapViewer.beginLoadingMap on the render thread and kill
+		// the process with IllegalArgumentException. Reject it here while the menu is still intact.
+		if (!isMapPathResolvable(mapFilename)) {
+			reportMapLoadFailure(mapFilename, "找不到地图文件");
+			return;
+		}
 		this.singlePlayerMenu.setVisible(false);
 		if(this.saveLoadDialog!=null)this.saveLoadDialog.hide();
 		if(this.loadSavedGameScreen!=null)this.loadSavedGameScreen.hide();
@@ -1815,8 +1846,64 @@ public class MenuUI {
 		MenuUI.this.menuState = MenuState.GOING_TO_MAP;
 	}
 
-	/** Re-applies a snapshot's lobby setup onto the freshly parsed map configuration. */
-	private void applySavedMapConfig(final SaveSnapshot.MapConfigState saved) {
+	/**
+	 * True when {@code mapFilename} names something the map loader can actually open: either a file
+	 * inside the merged data sources or an existing file on disk (the loader tries both, see
+	 * {@code War3MapViewer.beginLoadingMap}).
+	 */
+	private boolean isMapPathResolvable(final String mapFilename) {
+		if ((mapFilename == null) || mapFilename.trim().isEmpty()) {
+			return false;
+		}
+		try {
+			if (this.dataSource != null && this.dataSource.has(mapFilename)) {
+				return true;
+			}
+		}
+		catch (final RuntimeException ignored) {
+			// A broken data source must not turn a readable "map missing" message into a crash.
+		}
+		return new java.io.File(mapFilename).isFile();
+	}
+
+	/**
+	 * Reports a map that cannot be loaded without tearing down the process. Called both for a path
+	 * rejected up front and for a load that failed on the render thread; in the latter case the menu
+	 * is restored first so the user is left in a usable state.
+	 */
+	private void reportMapLoadFailure(final String mapFilename, final String reason) {
+		final String message = "无法打开地图：\n" + (mapFilename == null ? "(空路径)" : mapFilename) + "\n" + reason;
+		this.lastSaveError = message;
+		System.out.println("[War3MapLoad] MAP_LOAD_REJECTED path=" + mapFilename + " reason=" + reason);
+		com.badlogic.gdx.Gdx.app.error("War3MapLoad", "MAP_LOAD_REJECTED path=" + mapFilename + " reason=" + reason);
+		hideLoadingUi();
+		if (this.dialog != null) {
+			this.dialog.showError(message, null);
+		}
+		if (this.beginGameInformation != null) {
+			this.beginGameInformation = null;
+		}
+		this.loadingMap = null;
+		this.menuState = MenuState.GOING_TO_MAIN_MENU;
+	}
+
+	/** Hides every frame that belongs to the map-loading splash so the glue menu can come back. */
+	private void hideLoadingUi() {
+		if (this.loadingFrame != null) {
+			this.loadingFrame.setVisible(false);
+		}
+		if (this.loadingBar != null) {
+			this.loadingBar.setVisible(false);
+		}
+		if (this.loadingCustomPanel != null) {
+			this.loadingCustomPanel.setVisible(false);
+		}
+		if (this.loadingMeleePanel != null) {
+			this.loadingMeleePanel.setVisible(false);
+		}
+	}
+
+	/** Re-applies a snapshot's lobby setup onto the freshly parsed map configuration. */	private void applySavedMapConfig(final SaveSnapshot.MapConfigState saved) {
 		if (this.currentMapConfig == null) {
 			return;
 		}
@@ -1925,6 +2012,13 @@ public class MenuUI {
 		if (visible && !this.diagLoadScreenOpened && Boolean.getBoolean("warsmash.diag.openLoadSavedScreen")) {
 			diagOpenLoadSavedScreen();
 		}
+		if (visible && !this.diagLoadSaveRequested) {
+			final String diagSave = System.getProperty("warsmash.diag.loadSaveName", "");
+			if (!diagSave.isEmpty()) {
+				this.diagLoadSaveRequested = true;
+				diagLoadSave(diagSave);
+			}
+		}
 		if (visible && !this.diagOptionsOpened && Boolean.getBoolean("warsmash.diag.openMainMenuOptions")) {
 			this.diagOptionsOpened = true;
 			// Delay past the menu setup sequence, which toggles visibility more than once.
@@ -1932,8 +2026,25 @@ public class MenuUI {
 				@Override
 				public void run() {
 					MenuUI.this.openOptionsPanel();
+					// Commit straight away when asked so a storage re-read can prove the values
+					// reached SharedPreferences, not just the in-memory singleton.
+					if (Boolean.getBoolean("warsmash.diag.commitOptions")
+							&& (MenuUI.this.optionsPanelController != null)) {
+						MenuUI.this.optionsPanelController.commit();
+						com.badlogic.gdx.Gdx.app.log("War3Diag", "OPTIONS_COMMITTED");
+					}
 				}
 			}, 2f);
+			com.badlogic.gdx.utils.Timer.schedule(new com.badlogic.gdx.utils.Timer.Task() {
+				@Override
+				public void run() {
+					// Only capture-and-exit for headless probes; on device we stay on the screen so an
+					// external screencap sees the finished frame instead of a half-flushed one.
+					if (!Boolean.getBoolean("warsmash.diag.holdOptions")) {
+						com.badlogic.gdx.Gdx.app.exit();
+					}
+				}
+			}, 8f);
 			com.badlogic.gdx.utils.Timer.schedule(new com.badlogic.gdx.utils.Timer.Task() {
 				@Override
 				public void run() {
@@ -1953,14 +2064,273 @@ public class MenuUI {
 					catch (final Exception e) {
 						com.badlogic.gdx.Gdx.app.error("War3Diag", "Main menu options shot failed", e);
 					}
-					com.badlogic.gdx.Gdx.app.exit();
+					// The framebuffer grab happens before the UI batch is flushed, so it can come out
+					// text-less. Staying on the screen lets an external `screencap` capture the real
+					// frame; the exit is only wanted for the headless desktop probe.
+					if (Boolean.getBoolean("warsmash.diag.exitAfterOptionsShot")) {
+						com.badlogic.gdx.Gdx.app.exit();
+					}
 				}
 			}, 5f);
 		}
 	}
 
+	// ------------------------------------------------------------------
+	// custom game: map info <-> advanced options
+	// ------------------------------------------------------------------
+
+	/**
+	 * Wires the one button slot that switches the right-hand pane of the custom game screen.
+	 *
+	 * <p>
+	 * The 1.27 FDF names the two frames the wrong way round: the frame called
+	 * {@code MapInfoButton} carries the "advanced options" caption and sits inside the map-info
+	 * panel, while {@code AdvancedOptionsButton} carries the "map info" caption. Both panels are
+	 * anchored to the same spot and are meant to be shown one at a time, so the button inside
+	 * whichever panel is showing is the way to the other one.
+	 */
+	private void bindSkirmishPanes() {
+		if (this.mapInfoButton != null) {
+			this.mapInfoButton.setOnClick(new Runnable() {
+				@Override
+				public void run() {
+					showSkirmishPane(false);
+				}
+			});
+		}
+		if (this.advancedOptionsButton != null) {
+			this.advancedOptionsButton.setOnClick(new Runnable() {
+				@Override
+				public void run() {
+					showSkirmishPane(true);
+				}
+			});
+		}
+	}
+
+	private void showSkirmishPane(final boolean showMapInfo) {
+		if (this.mapInfoPanel != null) {
+			this.mapInfoPanel.setVisible(showMapInfo);
+		}
+		if (this.advancedOptionsPanel != null) {
+			this.advancedOptionsPanel.setVisible(!showMapInfo);
+		}
+		if (!showMapInfo) {
+			syncAdvancedOptions();
+		}
+	}
+
+	/*
+	 * Captions for the two dropdowns. The 1.27 archive ships a four-item observers menu and a
+	 * four-item visibility menu, while the extracted FDF used during development only had three
+	 * observers entries - so the display text is read from the menu itself and these are only the
+	 * fallback (the menus are built from raw MenuItem keys that the FDF loader does not decorate,
+	 * which is what made the titles read "NO_OBSERVERS"/"DEFAULT" on screen).
+	 */
+	private static final String[] OBSERVER_LABELS = { "观察者人数已满", "观察者", "裁判", "没有观察者" };
+	private static final String[] VISIBILITY_LABELS = { "默认的", "隐藏地形", "探测过的地图", "总是可见的" };
+
+	/**
+	 * Binds the advanced options pane to the map config.
+	 *
+	 * <p>
+	 * The pane used to be created and never touched, so every checkbox and dropdown in it was
+	 * inert. Each control now writes the {@link CMapFlag}/{@link CMapPlacement} the engine reads
+	 * when the game starts.
+	 */
+	private void bindAdvancedOptionsPane() {
+		this.advLockTeamsCheckBox = checkBoxFrame("LockTeamsCheckBox");
+		this.advTeamsTogetherCheckBox = checkBoxFrame("TeamsTogetherCheckBox");
+		this.advSharedControlCheckBox = checkBoxFrame("AdvSharedControlCheckBox");
+		this.advRandomRacesCheckBox = checkBoxFrame("RandomRacesCheckBox");
+		this.advRandomHeroCheckBox = checkBoxFrame("RandomHeroCheckBox");
+		this.advObserversMenu = popupMenuFrame("ObserversMenu");
+		this.advMapVisibilityMenu = popupMenuFrame("MapVisibilityMenu");
+
+		wireFlagCheckBox(this.advLockTeamsCheckBox, CMapFlag.MAP_LOCK_ALLIANCE_CHANGES);
+		wireFlagCheckBox(this.advSharedControlCheckBox, CMapFlag.MAP_SHARED_ADVANCED_CONTROL);
+		wireFlagCheckBox(this.advRandomRacesCheckBox, CMapFlag.MAP_RANDOM_RACES);
+		wireFlagCheckBox(this.advRandomHeroCheckBox, CMapFlag.MAP_RANDOM_HERO);
+
+		wireTeamsTogether(this.advTeamsTogetherCheckBox);
+
+		wirePopup(this.advObserversMenu, OBSERVER_LABELS, new PopupApplier() {
+			@Override
+			public void apply(final War3MapConfig config, final int index) {
+				// 0 full observers, 1 observers after defeat, 2 referees, 3 no observers.
+				config.setMapFlag(CMapFlag.MAP_OBSERVERS, index != 3);
+				config.setMapFlag(CMapFlag.MAP_OBSERVERS_ON_DEATH, index == 1);
+			}
+		});
+		wirePopup(this.advMapVisibilityMenu, VISIBILITY_LABELS, new PopupApplier() {
+			@Override
+			public void apply(final War3MapConfig config, final int index) {
+				config.setMapFlag(CMapFlag.MAP_FOG_HIDE_TERRAIN, index == 1);
+				config.setMapFlag(CMapFlag.MAP_FOG_MAP_EXPLORED, index == 2);
+				config.setMapFlag(CMapFlag.MAP_FOG_ALWAYS_VISIBLE, index == 3);
+			}
+		});
+	}
+
+	private interface PopupApplier {
+		void apply(War3MapConfig config, int index);
+	}
+
+	private void wireFlagCheckBox(final CheckBoxFrame box, final CMapFlag flag) {
+		if (box == null) {
+			return;
+		}
+		box.setOnClick(new Runnable() {
+			@Override
+			public void run() {
+				if (MenuUI.this.advSyncing || (MenuUI.this.currentMapConfig == null)) {
+					return;
+				}
+				MenuUI.this.currentMapConfig.setMapFlag(flag, box.isChecked());
+			}
+		});
+	}
+
+	/**
+	 * "Teams together" is a placement, not a flag: checking it overrides the map's own start
+	 * locations, unchecking it hands control back to the map settings.
+	 */
+	private void wireTeamsTogether(final CheckBoxFrame box) {
+		if (box == null) {
+			return;
+		}
+		box.setOnClick(new Runnable() {
+			@Override
+			public void run() {
+				if (MenuUI.this.advSyncing || (MenuUI.this.currentMapConfig == null)) {
+					return;
+				}
+				MenuUI.this.currentMapConfig
+						.setPlacement(box.isChecked() ? CMapPlacement.TEAMS_TOGETHER : CMapPlacement.USE_MAP_SETTINGS);
+			}
+		});
+	}
+
+	private void wirePopup(final com.etheller.warsmash.parsers.fdf.frames.PopupMenuFrame menu,
+			final String[] labels, final PopupApplier applier) {
+		if (menu == null) {
+			return;
+		}
+		menu.setMenuClickListener(
+				new com.etheller.warsmash.parsers.fdf.frames.MenuFrame.MenuClickListener() {
+					@Override
+					public void onClick(final int button, final int menuItemIndex) {
+						if (MenuUI.this.advSyncing) {
+							return;
+						}
+						final int index = Math.max(0, Math.min(labels.length - 1, menuItemIndex));
+						setPopupTitle(menu, index, labels);
+						if (MenuUI.this.currentMapConfig != null) {
+							applier.apply(MenuUI.this.currentMapConfig, index);
+						}
+					}
+				});
+	}
+
+	/** Fills the pane from the selected map's config; call after every map selection. */
+	private void syncAdvancedOptions() {
+		final War3MapConfig config = this.currentMapConfig;
+		if (config == null) {
+			return;
+		}
+		this.advSyncing = true;
+		try {
+			setChecked(this.advLockTeamsCheckBox, config.isMapFlagSet(CMapFlag.MAP_LOCK_ALLIANCE_CHANGES));
+			setChecked(this.advTeamsTogetherCheckBox, config.getPlacement() == CMapPlacement.TEAMS_TOGETHER);
+			setChecked(this.advSharedControlCheckBox, config.isMapFlagSet(CMapFlag.MAP_SHARED_ADVANCED_CONTROL));
+			setChecked(this.advRandomRacesCheckBox, config.isMapFlagSet(CMapFlag.MAP_RANDOM_RACES));
+			setChecked(this.advRandomHeroCheckBox, config.isMapFlagSet(CMapFlag.MAP_RANDOM_HERO));
+
+			final int observer = config.isMapFlagSet(CMapFlag.MAP_OBSERVERS)
+					? (config.isMapFlagSet(CMapFlag.MAP_OBSERVERS_ON_DEATH) ? 1 : 0)
+					: 3;
+			setPopupTitle(this.advObserversMenu, observer, OBSERVER_LABELS);
+
+			final int visibility = config.isMapFlagSet(CMapFlag.MAP_FOG_ALWAYS_VISIBLE) ? 3
+					: config.isMapFlagSet(CMapFlag.MAP_FOG_MAP_EXPLORED) ? 2
+							: config.isMapFlagSet(CMapFlag.MAP_FOG_HIDE_TERRAIN) ? 1 : 0;
+			setPopupTitle(this.advMapVisibilityMenu, visibility, VISIBILITY_LABELS);
+		}
+		finally {
+			this.advSyncing = false;
+		}
+	}
+
+	private void setChecked(final CheckBoxFrame box, final boolean checked) {
+		if (box != null) {
+			box.setChecked(checked);
+		}
+	}
+
+	/**
+	 * Pushes the caption of item {@code index} into a popup's title button.
+	 *
+	 * <p>
+	 * The caption is taken from the menu itself so it matches whatever the archive ships (1.27 has
+	 * four observers entries, the extracted development FDF had three); {@code labels} is only the
+	 * fallback for when the menu is not readable.
+	 */
+	private void setPopupTitle(final com.etheller.warsmash.parsers.fdf.frames.PopupMenuFrame menu,
+			final int index, final String[] labels) {
+		if (menu == null) {
+			return;
+		}
+		String resolved = null;
+		final UIFrame items = menu.getPopupMenuFrame();
+		if (items instanceof com.etheller.warsmash.parsers.fdf.frames.MenuFrame) {
+			final com.etheller.warsmash.parsers.fdf.frames.MenuFrame itemMenu = (com.etheller.warsmash.parsers.fdf.frames.MenuFrame) items;
+			if ((index >= 0) && (index < itemMenu.getMenuItemCount())) {
+				final String raw = itemMenu.getMenuItem(index).getText();
+				final String decorated = this.rootFrame.getTrigStr(raw);
+				resolved = ((decorated == null) || decorated.equalsIgnoreCase(raw)) ? null : decorated;
+				if (resolved == null) {
+					resolved = isStringKey(raw) ? null : raw;
+				}
+			}
+		}
+		if ((resolved == null) && (labels != null) && (index >= 0) && (index < labels.length)) {
+			resolved = labels[index];
+		}
+		if (resolved == null) {
+			return;
+		}
+		final UIFrame title = menu.getPopupTitleFrame();
+		if (title instanceof StringFrame) {
+			this.rootFrame.setText((StringFrame) title, resolved);
+		}
+		else if (title instanceof GlueTextButtonFrame) {
+			final UIFrame inner = ((GlueTextButtonFrame) title).getButtonText();
+			if (inner instanceof StringFrame) {
+				this.rootFrame.setText((StringFrame) inner, resolved);
+			}
+		}
+	}
+
+	/** True for an undecorated string-table key such as {@code FULL_OBSERVERS}. */
+	private static boolean isStringKey(final String text) {
+		return (text != null) && text.matches("[A-Z][A-Z0-9_]*");
+	}
+
+	private CheckBoxFrame checkBoxFrame(final String name) {
+		final UIFrame frame = this.rootFrame.getFrameByName(name, 0);
+		return frame instanceof CheckBoxFrame ? (CheckBoxFrame) frame : null;
+	}
+
+	private com.etheller.warsmash.parsers.fdf.frames.PopupMenuFrame popupMenuFrame(final String name) {
+		final UIFrame frame = this.rootFrame.getFrameByName(name, 0);
+		return frame instanceof com.etheller.warsmash.parsers.fdf.frames.PopupMenuFrame
+				? (com.etheller.warsmash.parsers.fdf.frames.PopupMenuFrame) frame
+				: null;
+	}
+
 	private boolean diagOptionsOpened;
 	private boolean diagLoadScreenOpened;
+	private boolean diagLoadSaveRequested;
 
 	/** Diagnostic: open the full-screen load catalog, screenshot it and exit. */
 	private void diagOpenLoadSavedScreen() {
@@ -1989,9 +2359,31 @@ public class MenuUI {
 				catch (final Exception e) {
 					Gdx.app.error("War3Diag", "Load screen shot failed", e);
 				}
-				Gdx.app.exit();
+				if (!Boolean.getBoolean("warsmash.diag.holdLoadScreen")) {
+					Gdx.app.exit();
+				}
 			}
 		}, 4f);
+	}
+
+	/**
+	 * Diagnostic: load a named save through the exact same path the main-menu catalog uses
+	 * ({@link #loadSavedGame}), so a scripted run proves the real restore pipeline rather than a
+	 * hand-built snapshot.
+	 */
+	private void diagLoadSave(final String saveName) {
+		Timer.schedule(new Task() {
+			@Override
+			public void run() {
+				try {
+					MenuUI.this.loadSavedGame(saveName);
+					Gdx.app.log("War3Diag", "DIAG_LOAD_REQUESTED name=" + saveName);
+				}
+				catch (final RuntimeException failure) {
+					Gdx.app.error("War3Diag", "DIAG_LOAD_FAILED name=" + saveName, failure);
+				}
+			}
+		}, 2f);
 	}
 
 	// ------------------------------------------------------------------
@@ -2151,16 +2543,27 @@ public class MenuUI {
 		if ((this.beginGameInformation != null) && (this.menuState != MenuState.GOING_TO_MAP)) {
 			this.campaignFade.setVisible(false);
 			if (!this.beginGameInformation.loadingStarted) {
-				if (this.beginGameInformation.gameMapLookup instanceof CurrentNetGameMapLookupFile) {
-					internalStartMap(((CurrentNetGameMapLookupFile) this.beginGameInformation.gameMapLookup).getFile()
-							.getAbsolutePath(), this.beginGameInformation.localPlayerIndex);
+				String requestedMapPath = null;
+				try {
+					if (this.beginGameInformation.gameMapLookup instanceof CurrentNetGameMapLookupFile) {
+						requestedMapPath = ((CurrentNetGameMapLookupFile) this.beginGameInformation.gameMapLookup)
+								.getFile().getAbsolutePath();
+						internalStartMap(requestedMapPath, this.beginGameInformation.localPlayerIndex);
+					}
+					else if (this.beginGameInformation.gameMapLookup instanceof CurrentNetGameMapLookupPath) {
+						requestedMapPath = ((CurrentNetGameMapLookupPath) this.beginGameInformation.gameMapLookup)
+								.getPath();
+						internalStartMap(requestedMapPath, this.beginGameInformation.localPlayerIndex);
+					}
+					else {
+						throw new RuntimeException("Begin game information failed");
+					}
 				}
-				else if (this.beginGameInformation.gameMapLookup instanceof CurrentNetGameMapLookupPath) {
-					internalStartMap(((CurrentNetGameMapLookupPath) this.beginGameInformation.gameMapLookup).getPath(),
-							this.beginGameInformation.localPlayerIndex);
-				}
-				else {
-					throw new RuntimeException("Begin game information failed");
+				catch (final RuntimeException e) {
+					// An unreadable/corrupt map is a user-facing error, not a reason to kill the GL thread.
+					e.printStackTrace();
+					reportMapLoadFailure(requestedMapPath, "地图加载失败：" + e.getMessage());
+					return;
 				}
 				this.beginGameInformation.loadingStarted = true;
 				return;
@@ -2441,12 +2844,13 @@ public class MenuUI {
 			case GOING_TO_SINGLE_PLAYER_SKIRMISH:
 				this.glueSpriteLayerTopLeft.setSequence("SinglePlayerSkirmish Birth");
 				this.glueSpriteLayerTopRight.setSequence("SinglePlayerSkirmish Birth");
+				// Reset the right-hand pane here, on entry. Doing it in the steady-state case
+				// below reverted the map info / advanced options toggle on the very next frame.
+				showSkirmishPane(true);
 				this.menuState = MenuState.SINGLE_PLAYER_SKIRMISH;
 				break;
 			case SINGLE_PLAYER_SKIRMISH:
 				this.skirmish.setVisible(true);
-				this.mapInfoPanel.setVisible(true);
-				this.advancedOptionsPanel.setVisible(false);
 				this.glueSpriteLayerTopLeft.setSequence("SinglePlayerSkirmish Stand");
 				this.glueSpriteLayerTopRight.setSequence("SinglePlayerSkirmish Stand");
 				break;

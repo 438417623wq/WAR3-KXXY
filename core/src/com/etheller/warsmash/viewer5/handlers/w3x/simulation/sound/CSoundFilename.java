@@ -24,9 +24,20 @@ public class CSoundFilename implements CSound {
 	private final String eaxSetting;
 	private long lastStartTimestamp;
 	private final com.etheller.warsmash.util.AudioSettings.Category category;
+	/**
+	 * The length of the file in seconds, read from its headers when the sound was created (0 when the
+	 * file is missing or unreadable). Cached here because scripts ask for it on every wait.
+	 */
+	private final float fileDuration;
 
 	public CSoundFilename(final Sound sound, final AudioContext audioContext, final boolean looping,
 			final boolean stopWhenOutOfRange, final int fadeInRate, final int fadeOutRate, final String eaxSetting, final String fileName) {
+		this(sound, audioContext, looping, stopWhenOutOfRange, fadeInRate, fadeOutRate, eaxSetting, fileName, -1f);
+	}
+
+	public CSoundFilename(final Sound sound, final AudioContext audioContext, final boolean looping,
+			final boolean stopWhenOutOfRange, final int fadeInRate, final int fadeOutRate, final String eaxSetting,
+			final String fileName, final float fileDuration) {
 		this.category = com.etheller.warsmash.util.AudioSettings.categoryForPath(fileName);
 		this.sound = sound;
 		this.audioContext = audioContext;
@@ -35,6 +46,7 @@ public class CSoundFilename implements CSound {
 		this.fadeInRate = fadeInRate;
 		this.fadeOutRate = fadeOutRate;
 		this.eaxSetting = eaxSetting;
+		this.fileDuration = fileDuration;
 	}
 
 	public void setPosition(final float x, final float y, final float z) {
@@ -70,6 +82,11 @@ public class CSoundFilename implements CSound {
 
 	@Override
 	public float getPredictedDuration() {
+		// Prefer the length parsed from the file's own headers: it is the true length of the audio, while
+		// the backend only knows what it has buffered (and this build's backend reported a flat 1f).
+		if (this.fileDuration > 0) {
+			return this.fileDuration;
+		}
 		return Extensions.audio.getDuration(this.sound);
 	}
 
