@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "warchasers-gameplay",
+  "exitWhenDone": true,
+  "actions": [
+    {"tick": 40, "id": "local-slot", "type": "player", "player": 0, "expect": {"slotState": "PLAYING", "controller": "USER"}},
+    {"tick": 40, "id": "unused-human", "type": "player", "player": 1, "expect": {"slotState": "EMPTY"}},
+    {"tick": 40, "id": "wisp", "type": "unit", "unit": "udg_Player1", "expect": {"exists": true, "type": "ewsp", "owner": 0}},
+    {"tick": 50, "id": "choose-hero", "type": "order", "unit": "udg_Player1", "order": "move", "x": -7296, "y": -8480},
+    {"tick": 180, "id": "hero-created", "type": "unit", "unit": "udg_Player1", "expect": {"alive": true, "type": "UC09", "owner": 0, "x": {"approx": -4096, "tolerance": 256}, "y": {"approx": -8896, "tolerance": 256}}, "screenshot": true},
+    {"tick": 200, "id": "enter-first-room", "type": "order", "unit": "udg_Player1", "order": "attack", "x": -4112, "y": -7648},
+    {"tick": 400, "id": "first-room-spawner", "type": "assert", "global": "udg_EnableSpawners", "index": 0, "expect": true},
+    {"tick": 400, "id": "hero-in-room", "type": "unit", "unit": "udg_Player1", "expect": {"alive": true, "y": {"min": -8400}}, "screenshot": true},
+    {"tick": 420, "id": "advance-to-first-spawner", "type": "order", "unit": "udg_Player1", "order": "attack", "x": -2976, "y": -7264},
+    {"tick": 600, "id": "combat-running", "type": "unit", "unit": "udg_Player1", "expect": {"exists": true, "alive": true, "life": {"min": 1}}, "screenshot": true},
+    {"tick": 1000, "id": "kills-recorded", "type": "assert", "global": "udg_Kills", "index": 1, "expect": {"min": 1}},
+    {"tick": 1000, "id": "kill-scoreboard", "type": "assert", "global": "udg_TheLeaderBoard", "expect": {"displayed": true, "count": 1, "items": [{"value": {"min": 1}}]}, "screenshot": true}
+  ]
+}

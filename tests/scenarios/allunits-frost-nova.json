@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "name": "allunits-frost-nova",
+  "map": "All-Units.w3x",
+  "exitWhenDone": false,
+  "actions": [
+    {"id":"rescue-caster","type":"call","tick":10,"controlled":true,"reason":"Transfer the existing Lich to player zero as the Frost Nova caster","function":"RescueUnitBJ","args":[{"unit":{"type":"Ulic"}},{"player":0},true]},
+    {"id":"owner-confirmed","type":"unit","tick":14,"unit":{"type":"Ulic"},"expect":{"exists":true,"alive":true,"owner":0}},
+    {"id":"fill-caster-mana","type":"call","tick":16,"controlled":true,"reason":"Ensure the existing Lich can cast Frost Nova","function":"SetUnitManaPercentBJ","args":[{"unit":{"type":"Ulic"}},100]},
+    {"id":"set-target-life","type":"call","tick":18,"controlled":true,"reason":"Set known target life for damage observation","function":"SetUnitLifeBJ","args":[{"unit":{"type":"Udre"}},800]},
+    {"id":"make-lich-hostile","type":"call","tick":20,"controlled":true,"reason":"Player zero becomes unallied with neutral passive so Frost Nova can target the neutral hero","function":"SetPlayerAllianceStateBJ","args":[{"player":0},{"player":15},0]},
+    {"id":"target-ready","type":"unit","tick":24,"unit":{"type":"Udre"},"expect":{"alive":true,"life":{"approx":800,"tolerance":2}}},
+    {"id":"cast-frost-nova","type":"order","tick":30,"unit":{"type":"Ulic"},"orderId":852226,"targetUnit":{"type":"Udre"}},
+    {"id":"obs-50-caster","type":"unit","tick":50,"unit":{"type":"Ulic"}},
+    {"id":"obs-40-target","type":"unit","tick":40,"unit":{"type":"Udre"}},
+    {"id":"nova-damage","type":"unit","tick":52,"unit":{"type":"Udre"},"expect":{"alive":true,"life":{"lt":650}},"screenshot":true},
+    {"id":"obs-100-target","type":"unit","tick":100,"unit":{"type":"Udre"}},
+    {"id":"survivors-caster","type":"unit","tick":100,"unit":{"type":"Ulic"},"expect":{"alive":true}}
+  ]
+}

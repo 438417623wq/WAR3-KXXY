@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "name": "worm-gameplay",
+  "exitWhenDone": true,
+  "actions": [
+    {"tick": 40, "id": "local-slot", "type": "player", "player": 0, "expect": {"slotState": "PLAYING", "controller": "USER"}},
+    {"tick": 40, "id": "unused-slot", "type": "player", "player": 1, "expect": {"slotState": "EMPTY"}},
+    {"tick": 40, "id": "worm-created", "type": "unit", "unit": "udg_WormHead[0]", "expect": {"exists": true, "alive": true, "owner": 0, "type": "U000"}},
+    {"tick": 40, "id": "initial-length", "type": "assert", "global": "udg_WormLength", "index": 0, "expect": 0},
+    {"tick": 40, "id": "scoreboard-created", "type": "assert", "global": "udg_Scoreboard", "expect": {"displayed": true, "count": 1}},
+    {"tick": 60, "id": "food-fixture", "type": "teleport", "unit": {"type": "n009", "index": 0}, "x": 1100, "y": 1824, "controlled": true, "reason": "Place one original food unit on a reproducible path; eating must still happen through normal damage and death events."},
+    {"tick": 70, "id": "move-head", "type": "order", "unit": "udg_WormHead[0]", "order": "move", "x": -500, "y": 1824},
+    {"tick": 100, "id": "head-moved", "type": "unit", "unit": "udg_WormHead[0]", "expect": {"alive": true, "x": {"max": 1300}}},
+    {"tick": 150, "id": "food-increased-length", "type": "assert", "global": "udg_WormLength", "index": 0, "expect": {"min": 1}},
+    {"tick": 150, "id": "segment-created", "type": "unit", "unit": "udg_WormSegments[0]", "expect": {"exists": true, "alive": true, "owner": 0, "type": "e000"}},
+    {"tick": 150, "id": "score-updated", "type": "assert", "global": "udg_Scoreboard", "expect": {"displayed": true, "count": 1, "items": [{"value": {"min": 1}}]}, "screenshot": true},
+    {"tick": 180, "id": "death-event", "type": "call", "controlled": true, "reason": "Exercise the original collision death and respawn routine after natural eating succeeds.", "function": "KillWorm", "args": [0, 0, {"global": "udg_KILLSTYLE_SELF"}]},
+    {"tick": 260, "id": "respawned", "type": "unit", "unit": "udg_WormHead[0]", "expect": {"exists": true, "alive": true, "owner": 0}},
+    {"tick": 260, "id": "death-resets-length", "type": "assert", "global": "udg_WormLength", "index": 0, "expect": 0},
+    {"tick": 260, "id": "death-resets-score", "type": "assert", "global": "udg_Scoreboard", "expect": {"items": [{"value": 0}]}, "screenshot": true},
+    {"tick": 300, "id": "victory-routine", "type": "call", "controlled": true, "reason": "Exercise the original victory branch separately from natural full-match completion.", "function": "Victory", "args": [0]},
+    {"tick": 340, "id": "victory-state", "type": "assert", "global": "udg_GameOver", "expect": true, "screenshot": true}
+  ]
+}

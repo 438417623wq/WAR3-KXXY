@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "blizzardtd-gameplay",
+  "exitWhenDone": true,
+  "actions": [
+    {"tick": 40, "id": "local-slot", "type": "player", "player": 0, "expect": {"slotState": "PLAYING", "controller": "USER"}},
+    {"tick": 40, "id": "unused-human", "type": "player", "player": 1, "expect": {"slotState": "EMPTY"}},
+    {"tick": 450, "id": "builder-ready", "type": "unit", "unit": {"owner": 0, "type": "hC06", "index": 0}, "expect": {"exists": true, "alive": true}},
+    {"tick": 450, "id": "scoreboard-ready", "type": "assert", "global": "udg_ScoreBoard", "expect": {"displayed": true, "count": 1, "items": [{"value": 100}]}},
+    {"tick": 450, "id": "countdown-visible", "type": "assert", "global": "bj_lastCreatedTimerDialog", "expect": {"displayed": true, "destroyed": false}, "screenshot": true},
+    {"tick": 450, "id": "preplaced-tower-count", "type": "count", "filter": {"owner": 0, "type": "h005", "alive": true}, "expect": 1},
+    {"tick": 460, "id": "build-moon-tower", "type": "order", "unit": {"owner": 0, "type": "hC06", "index": 0}, "order": "build", "buildType": "h005", "x": -9888, "y": -640},
+    {"tick": 700, "id": "tower-built", "type": "count", "filter": {"owner": 0, "type": "h005", "alive": true}, "expect": 2},
+    {"tick": 700, "id": "tower-construction-finished", "type": "unit", "unit": {"owner": 0, "type": "h005", "index": 1}, "expect": {"alive": true, "constructing": false, "x": {"approx": -9888, "tolerance": 64}, "y": {"approx": -640, "tolerance": 64}}, "screenshot": true},
+    {"tick": 900, "id": "first-wave", "type": "assert", "global": "udg_CurrentWave", "expect": {"min": 1}},
+    {"tick": 1200, "id": "life-counter", "type": "assert", "global": "udg_CountLeakedUnitsTL", "expect": {"min": 1, "max": 100}},
+    {"tick": 1500, "id": "wave-running", "type": "assert", "global": "udg_CurrentWave", "expect": {"min": 1}},
+    {"tick": 1500, "id": "tower-survives", "type": "unit", "unit": {"owner": 0, "type": "h005", "index": 0}, "expect": {"alive": true}, "screenshot": true},
+    {"tick": 1500, "id": "scoreboard-updated", "type": "assert", "global": "udg_ScoreBoard", "expect": {"displayed": true, "count": 1, "items": [{"value": {"min": 1, "max": 100}}]}},
+    {"tick": 3600, "id": "next-wave-started", "type": "assert", "global": "udg_CurrentWave", "expect": {"min": 2}},
+    {"tick": 3600, "id": "lives-after-wave", "type": "assert", "global": "udg_CountLeakedUnitsTL", "expect": {"min": 1, "max": 100}, "screenshot": true}
+  ]
+}

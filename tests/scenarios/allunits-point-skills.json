@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "name": "allunits-point-skills",
+  "map": "All-Units.w3x",
+  "exitWhenDone": false,
+  "actions": [
+    {"id":"seer-present","type":"unit","tick":10,"unit":{"type":"Ofar"},"expect":{"exists":true,"alive":true}},
+    {"id":"brewmaster-present","type":"unit","tick":10,"unit":{"type":"Npbm"},"expect":{"exists":true,"alive":true}},
+    {"id":"tinker-present","type":"unit","tick":10,"unit":{"type":"Ntin"},"expect":{"exists":true,"alive":true}},
+    {"id":"seer-mana","type":"call","tick":12,"controlled":true,"reason":"Fill existing Far Seer mana for Earthquake","function":"SetUnitManaPercentBJ","args":[{"unit":{"type":"Ofar"}},100]},
+    {"id":"brewmaster-mana","type":"call","tick":13,"controlled":true,"reason":"Fill existing Brewmaster mana for Breath of Fire and Drunken Haze","function":"SetUnitManaPercentBJ","args":[{"unit":{"type":"Npbm"}},100]},
+    {"id":"tinker-mana","type":"call","tick":14,"controlled":true,"reason":"Fill existing Tinker mana for Cluster Rockets","function":"SetUnitManaPercentBJ","args":[{"unit":{"type":"Ntin"}},100]},
+    {"id":"cast-earthquake","type":"order","tick":20,"unit":{"type":"Ofar"},"orderId":852121,"x":-1983.8,"y":1879.8},
+    {"id":"cast-breath-of-fire","type":"order","tick":20,"unit":{"type":"Npbm"},"orderId":852580,"x":-1790.6,"y":1106.5},
+    {"id":"cast-cluster-rockets","type":"order","tick":20,"unit":{"type":"Ntin"},"orderId":852652,"x":-5372.4,"y":1109.1},
+    {"id":"obs-40-brewmaster","type":"unit","tick":40,"unit":{"type":"Npbm"}},
+    {"id":"obs-60-seer","type":"unit","tick":60,"unit":{"type":"Ofar"}},
+    {"id":"obs-60-brewmaster","type":"unit","tick":60,"unit":{"type":"Npbm"}},
+    {"id":"obs-60-tinker","type":"unit","tick":60,"unit":{"type":"Ntin"}},
+    {"id":"cast-drunken-haze","type":"order","tick":70,"unit":{"type":"Npbm"},"orderId":852585,"x":-1790.6,"y":1106.5},
+    {"id":"obs-74-brewmaster","type":"unit","tick":74,"unit":{"type":"Npbm"}},
+    {"id":"obs-130-seer","type":"unit","tick":130,"unit":{"type":"Ofar"},"expect":{"alive":true,"orderId":{"eq":852121}},"screenshot":true},
+    {"id":"survivors-brewmaster","type":"unit","tick":130,"unit":{"type":"Npbm"},"expect":{"alive":true}},
+    {"id":"survivors-tinker","type":"unit","tick":130,"unit":{"type":"Ntin"},"expect":{"alive":true}}
+  ]
+}
