@@ -936,12 +936,15 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 		final MdxModel model = getDoodadModel(doodadVariation, row);
 
 		final String portraitModelPath = row.readSLKTag("portraitmodel");
-		final MdxModel portraitModel = loadModelMdx(portraitModelPath);
+		final MdxModel portraitModel = portraitModelPath == null || portraitModelPath.isEmpty()
+				|| "_".equals(portraitModelPath) || "none".equalsIgnoreCase(portraitModelPath)
+				? model : loadModelMdx(portraitModelPath);
 
 		final float maxPitch = row.readSLKTagFloat("maxPitch");
 		final float maxRoll = row.readSLKTagFloat("maxRoll");
 		final String shadowString = row.readSLKTag("shadow");
-		if ((shadowString != null) && (shadowString.length() > 0) && !"_".equals(shadowString)) {
+		if ((shadowString != null) && (shadowString.length() > 0) && !"_".equals(shadowString)
+				&& !"none".equalsIgnoreCase(shadowString)) {
 			destructableShadow = this.terrain.addShadow(shadowString, location[0], location[1]);
 		}
 
@@ -1381,6 +1384,9 @@ public class War3MapViewer extends AbstractMdxModelViewer implements MdxAssetLoa
 				}
 			}
 			for (final RenderDoodad item : this.doodads) {
+				if (item.hasScriptAnimation()) {
+					continue;
+				}
 				final ModelInstance instance = item.instance;
 				if (instance instanceof MdxComplexInstance) {
 					final MdxComplexInstance mdxComplexInstance = (MdxComplexInstance) instance;

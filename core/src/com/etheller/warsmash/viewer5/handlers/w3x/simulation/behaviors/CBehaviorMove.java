@@ -2,6 +2,7 @@ package com.etheller.warsmash.viewer5.handlers.w3x.simulation.behaviors;
 
 import java.awt.geom.Point2D;
 import java.awt.geom.Point2D.Float;
+import java.util.ArrayList;
 import java.util.List;
 
 import com.badlogic.gdx.math.Rectangle;
@@ -103,6 +104,17 @@ public class CBehaviorMove implements CBehavior {
 		if ((this.rangedBehavior != null) && this.rangedBehavior.isWithinRange(simulation)) {
 			return this.unit.finishMoveBehavior(simulation, this.rangedBehavior);
 		}
+		if (this.unit.isMovementDisabled()) {
+			// Snared or uprooted: keep the order and wait in place until the unit can move again.
+			return this;
+		}
+		if (this.unit.getCollisionRectangle() == null) {
+			// CWorldCollision.removeUnit() nulls the rectangle, so a unit can spend a tick outside the
+			// collision world (a corpse that a script revived, an ancient mid root, a unit being
+			// re-registered). Moving it would hand a null rectangle to Rectangle.set and crash the
+			// whole game, so the order is kept and the unit waits one tick instead.
+			return this;
+		}
 		if (this.firstUpdate) {
 			// when units start moving, if they're on top of other units, maybe push them to
 			// the side
@@ -117,7 +129,7 @@ public class CBehaviorMove implements CBehavior {
 		final float prevY = this.unit.getY();
 
 		MovementType movementType = this.unit.getMovementType();
-		if (movementType == null) {
+		if ((movementType == null) || !this.unit.isPathing()) {
 			movementType = MovementType.DISABLED;
 		}
 		else if ((movementType == MovementType.FOOT) && this.disableCollision) {
@@ -128,6 +140,10 @@ public class CBehaviorMove implements CBehavior {
 		final float collisionSize = this.unit.getUnitType().getCollisionSize();
 		final float startFloatingX = prevX;
 		final float startFloatingY = prevY;
+		if (!this.unit.isPathing() && (this.path == null)) {
+			// An unpathed unit moves straight to the target, including over blocked terrain.
+			this.path = new ArrayList<>();
+		}
 		if (this.path == null) {
 			if (!this.pathfindingActive) {
 				if (this.followUnit != null) {
@@ -403,6 +419,18 @@ public class CBehaviorMove implements CBehavior {
 		}
 	}
 
+	public void pathingChanged(final CSimulation simulation) {
+		if (this.pathfindingActive) {
+			simulation.removeFromPathfindingQueue(this);
+		}
+		this.pathfindingActive = false;
+		this.path = null;
+		this.pathfindingFailedGiveUp = false;
+		this.giveUpUntilTurnTick = 0;
+		this.searchCycles = 0;
+		this.firstUpdate = true;
+	}
+
 	public CUnit getUnit() {
 		return this.unit;
 	}
@@ -414,7 +442,7 @@ public class CBehaviorMove implements CBehavior {
 		final float prevY = this.unit.getY();
 
 		MovementType movementType = this.unit.getMovementType();
-		if (movementType == null) {
+		if ((movementType == null) || !this.unit.isPathing()) {
 			movementType = MovementType.DISABLED;
 		}
 		else if ((movementType == MovementType.FOOT) && this.disableCollision) {

@@ -1,6 +1,10 @@
 package com.etheller.warsmash.viewer5.handlers.w3x.rendersim;
 
 import com.badlogic.gdx.math.Quaternion;
+import com.badlogic.gdx.math.Rectangle;
+import com.etheller.warsmash.util.War3ID;
+import com.etheller.warsmash.viewer5.handlers.w3x.IndexedSequence;
+import com.etheller.warsmash.viewer5.handlers.w3x.SequenceUtils;
 import com.etheller.warsmash.units.GameObject;
 import com.etheller.warsmash.util.RenderMathUtils;
 import com.etheller.warsmash.viewer5.ModelInstance;
@@ -31,6 +35,7 @@ public class RenderDoodad {
 	private static final String DOODAD_COLOR_BLUE = "vertB"; // replaced from 'dvb1'
 
 	private CFogState fogState;
+	private boolean scriptAnimation;
 	private final float[] vertexColorBase;
 	private final float[] vertexColorFogged;
 
@@ -115,6 +120,42 @@ public class RenderDoodad {
 		final int vertG = row.getFieldValue(DOODAD_COLOR_GREEN + variationString);
 		final int vertB = row.getFieldValue(DOODAD_COLOR_BLUE + variationString);
 		((MdxComplexInstance) instance).setVertexColor(new float[] { vertR / 255f, vertG / 255f, vertB / 255f });
+	}
+
+	public boolean matches(final int typeId, final Rectangle area) {
+		return hasType(typeId) && area.contains(this.x, this.y);
+	}
+
+	public boolean hasType(final int typeId) {
+		return War3ID.fromString(this.row.getId()).getValue() == typeId;
+	}
+
+	public double distanceSquared(final float x, final float y) {
+		final double dx = this.x - x;
+		final double dy = this.y - y;
+		return dx * dx + dy * dy;
+	}
+
+	public boolean hasScriptAnimation() {
+		return this.scriptAnimation;
+	}
+
+	public void playAnimation(final String name, final boolean random) {
+		if (!(this.instance instanceof MdxComplexInstance) || name == null) {
+			return;
+		}
+		final MdxComplexInstance mdx = (MdxComplexInstance) this.instance;
+		final MdxModel model = (MdxModel) mdx.model;
+		final String normalized = name.toLowerCase(java.util.Locale.ROOT).trim();
+		final java.util.List<IndexedSequence> sequences = SequenceUtils.filterSequences(normalized, model.sequences);
+		if (sequences.isEmpty()) {
+			return;
+		}
+		final IndexedSequence sequence = random ? SequenceUtils.selectSequence(normalized, model.sequences)
+				: sequences.get(0);
+		this.scriptAnimation = true;
+		mdx.setSequenceLoopMode(SequenceLoopMode.MODEL_LOOP);
+		mdx.setSequence(sequence.index);
 	}
 
 	public PrimaryTag getAnimation() {

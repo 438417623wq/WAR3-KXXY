@@ -24,14 +24,20 @@ public class CAbilityThunderBolt extends CAbilityTargetSpellBase {
 	private float projectileSpeed;
 	private boolean projectileHomingEnabled;
 	private War3ID buffId;
+	private final int baseOrderId;
 
 	public CAbilityThunderBolt(final int handleId, final War3ID alias) {
+		this(handleId, alias, OrderIds.thunderbolt);
+	}
+
+	public CAbilityThunderBolt(final int handleId, final War3ID alias, final int baseOrderId) {
 		super(handleId, alias);
+		this.baseOrderId = baseOrderId;
 	}
 
 	@Override
 	public int getBaseOrderId() {
-		return OrderIds.thunderbolt;
+		return this.baseOrderId;
 	}
 
 	@Override

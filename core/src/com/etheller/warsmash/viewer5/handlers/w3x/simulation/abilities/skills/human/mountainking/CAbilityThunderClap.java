@@ -22,14 +22,20 @@ public class CAbilityThunderClap extends CAbilityNoTargetSpellBase {
 	private War3ID buffId;
 	private float attackSpeedReductionPercent;
 	private float movementSpeedReductionPercent;
+	private final int baseOrderId;
 
 	public CAbilityThunderClap(final int handleId, final War3ID alias) {
+		this(handleId, alias, OrderIds.thunderclap);
+	}
+
+	public CAbilityThunderClap(final int handleId, final War3ID alias, final int baseOrderId) {
 		super(handleId, alias);
+		this.baseOrderId = baseOrderId;
 	}
 
 	@Override
 	public int getBaseOrderId() {
-		return OrderIds.thunderclap;
+		return this.baseOrderId;
 	}
 
 	@Override

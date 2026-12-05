@@ -162,17 +162,13 @@ public class MapInfoPane {
 			minimapTexture = rootFrame.loadTexture("ui\\widgets\\glues\\minimap-unknown.blp");
 		}
 		else {
-			try {
-				minimapTexture = ImageUtils.getAnyExtensionTexture(map, "war3mapPreview.blp");
-				if (minimapTexture != null) {
-					this.lastUnmanagedTexture = minimapTexture;
-				}
+			final ImageUtils.AnyExtensionImage preview = MapPreviewLoader.loadImage(map);
+			if (preview != null) {
+				minimapTexture = ImageUtils.getTexture(preview.getImageData(), preview.isNeedsSRGBFix());
+				this.lastUnmanagedTexture = minimapTexture;
 			}
-			catch (final Exception exc) {
-				minimapTexture = ImageUtils.getAnyExtensionTexture(map, "war3mapMap.blp");
-				if (minimapTexture != null) {
-					this.lastUnmanagedTexture = minimapTexture;
-				}
+			else {
+				minimapTexture = rootFrame.loadTexture("ui\\widgets\\glues\\minimap-unknown.blp");
 			}
 		}
 		this.minimapImageTextureFrame.setTexture(minimapTexture);

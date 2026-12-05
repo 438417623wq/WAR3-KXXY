@@ -36,7 +36,10 @@ public class Quadtree<T> {
 		final Node<T> node = remove(object, prevBoundsToUpdate, null);
 		prevBoundsToUpdate.x += xShift;
 		prevBoundsToUpdate.y += yShift;
-		add(node, 0);
+		if (node != null) {
+			add(node, 0);
+		}
+		// else the object is not indexed in this tree, so there is nothing to move
 	}
 
 	public boolean intersect(final Rectangle bounds, final QuadtreeIntersector<T> intersector) {
@@ -174,17 +177,31 @@ public class Quadtree<T> {
 			}
 		}
 		else {
+			// An entry straddling a split is indexed in several children: remove every copy,
+			// and never let a child without one overwrite the copy that was found.
 			if (this.northeast.bounds.overlaps(bounds)) {
-				returnValue = this.northeast.remove(object, bounds, this);
+				final Node<T> found = this.northeast.remove(object, bounds, this);
+				if (found != null) {
+					returnValue = found;
+				}
 			}
 			if (this.northwest.bounds.overlaps(bounds)) {
-				returnValue = this.northwest.remove(object, bounds, this);
+				final Node<T> found = this.northwest.remove(object, bounds, this);
+				if (found != null) {
+					returnValue = found;
+				}
 			}
 			if (this.southwest.bounds.overlaps(bounds)) {
-				returnValue = this.southwest.remove(object, bounds, this);
+				final Node<T> found = this.southwest.remove(object, bounds, this);
+				if (found != null) {
+					returnValue = found;
+				}
 			}
 			if (this.southeast.bounds.overlaps(bounds)) {
-				returnValue = this.southeast.remove(object, bounds, this);
+				final Node<T> found = this.southeast.remove(object, bounds, this);
+				if (found != null) {
+					returnValue = found;
+				}
 			}
 			mergeIfNecessary();
 		}

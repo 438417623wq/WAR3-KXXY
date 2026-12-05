@@ -1253,7 +1253,7 @@ public class SmashJassParser
   if (yyn == 44)
     /* "SmashJassParser.y":338  */
         {
-		yyval = new LiteralJassExpression(StringJassValue.of(((String)(yystack.valueAt (0)))));
+		yyval = new LiteralJassExpression(StringJassValue.of(jassProgram.resolveStringLiteral(((String)(yystack.valueAt (0))))));
 	};
   break;
 

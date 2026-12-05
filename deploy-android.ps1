@@ -57,7 +57,8 @@ foreach($asset in $assets){
  if($LASTEXITCODE -ne 0){throw "Cannot create map parent: $parent"}
  & $adb -s $Serial push $source $remote
  if($LASTEXITCODE -ne 0){throw "Asset push failed: $source"}
- & $adb -s $Serial shell "run-as com.war3.mobile cp '$remote' '$target'"
+ # Read-only sources keep mode 444 after push, so an existing target needs to be replaced rather than rewritten.
+ & $adb -s $Serial shell "run-as com.war3.mobile cp -f '$remote' '$target'"
  if($LASTEXITCODE -ne 0){throw "Private copy failed: $source"}
  $deviceHash=& $adb -s $Serial shell "run-as com.war3.mobile sha256sum '$target'"
  if($LASTEXITCODE -ne 0 -or !$deviceHash -or ($deviceHash -split '\s+')[0] -ne $expected){throw "SHA256 mismatch: $source"}

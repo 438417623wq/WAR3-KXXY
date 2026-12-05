@@ -203,6 +203,12 @@ public class CUnit extends CWidget {
 	private boolean corpse;
 	private boolean boneCorpse;
 	private boolean falseDeath;
+	/**
+	 * A corpse temporarily raised by Animate Dead was already unregistered from the
+	 * techtree limit when it first died. Its scripted expiry death must not decrement
+	 * the same limit a second time.
+	 */
+	private boolean animatedDead;
 
 	private transient CUnitAnimationListener unitAnimationListener;
 
@@ -242,6 +248,8 @@ public class CUnit extends CWidget {
 	private boolean moveDisabled = false;
 	private boolean noUnitCollision = false;
 	private boolean noBuildingCollision = false;
+	private boolean pathingDisabled;
+	private boolean removed;
 	private CBehavior defaultBehavior;
 	private CBehavior interruptedDefaultBehavior;
 	private CBehavior interruptedBehavior;
@@ -334,7 +342,13 @@ public class CUnit extends CWidget {
 					? this.currentBehavior.getHighlightOrderId()
 					: -1;
 			if (this.currentBehavior != null) {
-				this.currentBehavior.end(game, false);
+				final CBehavior previousBehavior = this.currentBehavior;
+				previousBehavior.end(game, false);
+				// Spell end triggers can synchronously issue an order or kill the unit.
+				// Preserve the behavior installed by that callback.
+				if (this.currentBehavior != previousBehavior) {
+					return;
+				}
 			}
 
 			fireBehaviorChangeEvent(game, behavior, false);
@@ -344,7 +358,8 @@ public class CUnit extends CWidget {
 			if (this.currentBehavior != null) {
 				this.currentBehavior.begin(game);
 
-				if (this.currentBehavior.getHighlightOrderId() != lastBehaviorHighlightOrderId) {
+				if ((this.currentBehavior != null)
+						&& (this.currentBehavior.getHighlightOrderId() != lastBehaviorHighlightOrderId)) {
 					this.stateNotifier.ordersChanged();
 				}
 			}
@@ -352,8 +367,12 @@ public class CUnit extends CWidget {
 	}
 
 	public CBehavior finishMoveBehavior(final CSimulation game, final CBehavior behavior) {
-		fireBehaviorChangeEvent(game, behavior, false);
-
+		// Install the ranged behavior before its first update. Spell callbacks must
+		// end the cast, rather than the move that just brought it into range.
+		beginBehavior(game, behavior);
+		if (this.currentBehavior != behavior) {
+			return this.currentBehavior;
+		}
 		return behavior.update(game);
 	}
 
@@ -380,6 +399,9 @@ public class CUnit extends CWidget {
 		}
 		this.pathingInstance = game.getPathingGrid().blitRemovablePathingOverlayTexture(unitX, unitY,
 				270 /* no rotation, face forward */, buildingPathingPixelMap);
+		if (this.pathingDisabled) {
+			this.pathingInstance.remove();
+		}
 		setX(unitX);
 		setY(unitY);
 	}
@@ -2690,8 +2712,12 @@ public class CUnit extends CWidget {
 
 	public void setPointAndCheckUnstuck(final float newX, final float newY, final CSimulation game) {
 		final CWorldCollision collision = game.getWorldCollision();
+		if (this.pathingDisabled) {
+			setPoint(newX, newY, collision, game.getRegionManager());
+			game.unitRepositioned(this);
+			return;
+		}
 		final PathingGrid pathingGrid = game.getPathingGrid();
-		;
 		float outputX = newX, outputY = newY;
 		int checkX = 0;
 		int checkY = 0;
@@ -2943,6 +2969,8 @@ public class CUnit extends CWidget {
 		else {
 			if ((this.currentBehavior == null)
 					|| ((this.currentBehavior == this.defaultBehavior) && this.currentBehavior.interruptable())) {
+				// A unit holding position returns fire without leaving its spot and never flees.
+				final boolean holdingPosition = this.currentBehavior == this.holdPositionBehavior;
 				boolean foundMatchingReturnFireAttack = false;
 				if (!simulation.getPlayer(getPlayerIndex()).hasAlliance(source.getPlayerIndex(), CAllianceType.PASSIVE)
 						&& !this.classifications.contains(CUnitClassification.PEON)) {
@@ -2951,15 +2979,16 @@ public class CUnit extends CWidget {
 							final CBehaviorAttack attackBehaviorForAtk = getAttackBehavior();
 							if (attackBehaviorForAtk != null) {
 								beginBehavior(simulation, attackBehaviorForAtk.reset(simulation, OrderIds.attack,
-										attack, source, false, CBehaviorAttackListener.DO_NOTHING));
+										attack, source, holdingPosition, CBehaviorAttackListener.DO_NOTHING));
 								foundMatchingReturnFireAttack = true;
 								break;
 							}
 						}
 					}
 				}
-				if (!foundMatchingReturnFireAttack && this.unitType.isCanFlee() && !isMovementDisabled()
-						&& (this.moveBehavior != null) && (this.playerIndex != source.getPlayerIndex())) {
+				if (!foundMatchingReturnFireAttack && !holdingPosition && this.unitType.isCanFlee()
+						&& !isMovementDisabled() && (this.moveBehavior != null)
+						&& (this.playerIndex != source.getPlayerIndex())) {
 					final double angleTo = source.angleTo(this);
 					final int distanceToFlee = getSpeed();
 					beginBehavior(simulation,
@@ -3032,7 +3061,7 @@ public class CUnit extends CWidget {
 			if (this.constructing) {
 				player.removeTechtreeInProgress(this.unitType.getTypeId());
 			}
-			else {
+			else if (!this.animatedDead) {
 				player.removeTechtreeUnlocked(simulation, this.unitType.getTypeId());
 			}
 		}
@@ -3089,7 +3118,8 @@ public class CUnit extends CWidget {
 								public boolean call(final CUnit unit) {
 									if ((unit.distance(killedUnit) <= heroExpRange)
 											&& sourcePlayer.hasAlliance(unit.getPlayerIndex(), CAllianceType.SHARED_XP)
-											&& unit.isHero() && !unit.isDead()) {
+											&& unit.isHero() && !unit.isDead()
+											&& !unit.getHeroData().isXpSuspended()) {
 										xpReceivingHeroes.add(unit);
 									}
 									return false;
@@ -3099,17 +3129,20 @@ public class CUnit extends CWidget {
 						if (gameplayConstants.isGlobalExperience()) {
 							for (int i = 0; i < WarsmashConstants.MAX_PLAYERS; i++) {
 								if (sourcePlayer.hasAlliance(i, CAllianceType.SHARED_XP)) {
-									xpReceivingHeroes.addAll(simulation.getPlayerHeroes(i));
+									for (final CUnit hero : simulation.getPlayerHeroes(i)) {
+										if (!hero.isDead() && !hero.isRemoved() && !hero.getHeroData().isXpSuspended()) {
+											xpReceivingHeroes.add(hero);
+										}
+									}
 								}
 							}
 						}
 					}
 					for (final CUnit receivingHero : xpReceivingHeroes) {
 						final CAbilityHero heroData = receivingHero.getHeroData();
-						heroData.addXp(simulation, receivingHero,
+						heroData.addXpFromKill(simulation, receivingHero,
 								(int) (availableAwardXp * (1f / xpReceivingHeroes.size())
-										* gameplayConstants.getHeroFactorXp(heroData.getHeroLevel())),
-								true);
+										* gameplayConstants.getHeroFactorXp(heroData.getHeroLevel())));
 					}
 				}
 			}
@@ -3298,12 +3331,18 @@ public class CUnit extends CWidget {
 				&& !targetsAllowed.contains(CTargetType.STRUCTURE) && !targetsAllowed.contains(CTargetType.AIR))) {
 			final int sourcePlayerIndex = source.getPlayerIndex();
 			final CPlayer sourcePlayer = simulation.getPlayer(sourcePlayerIndex);
-			if (!targetsAllowed.contains(CTargetType.ENEMIES)
-					|| !sourcePlayer.hasAlliance(this.playerIndex, CAllianceType.PASSIVE)
-					|| targetsAllowed.contains(CTargetType.FRIEND)) {
-				if (!targetsAllowed.contains(CTargetType.FRIEND)
-						|| sourcePlayer.hasAlliance(this.playerIndex, CAllianceType.PASSIVE)
-						|| targetsAllowed.contains(CTargetType.ENEMIES)) {
+			final boolean allied = sourcePlayer.hasAlliance(this.playerIndex, CAllianceType.PASSIVE);
+			// Neutral passive units are allied for attack acquisition, but "neutral" in
+			// targetsAllowed is an additional relation accepted alongside "enemy".
+			final boolean neutralAllowed = targetsAllowed.contains(CTargetType.NEUTRAL) && allied
+					&& (this.playerIndex != sourcePlayerIndex)
+					&& (this.playerIndex >= (WarsmashConstants.MAX_PLAYERS - 4))
+					&& (this.playerIndex < WarsmashConstants.MAX_PLAYERS);
+			if ((!targetsAllowed.contains(CTargetType.ENEMIES) && !targetsAllowed.contains(CTargetType.NEUTRAL))
+					|| (targetsAllowed.contains(CTargetType.ENEMIES) && !allied)
+					|| neutralAllowed || targetsAllowed.contains(CTargetType.FRIEND)) {
+				if (!targetsAllowed.contains(CTargetType.FRIEND) || allied
+						|| targetsAllowed.contains(CTargetType.ENEMIES) || neutralAllowed) {
 					if (!targetsAllowed.contains(CTargetType.MECHANICAL)
 							|| this.classifications.contains(CUnitClassification.MECHANICAL)) {
 						if (!targetsAllowed.contains(CTargetType.ORGANIC)
@@ -3444,6 +3483,30 @@ public class CUnit extends CWidget {
 																										// windwalk, so
 																										// this
 		// wrapper exists to later mod
+	}
+
+	public boolean isPathing() {
+		return !this.pathingDisabled;
+	}
+
+	public void setPathing(final CSimulation simulation, final boolean enabled) {
+		if (this.removed || (enabled == isPathing())) {
+			return;
+		}
+		this.pathingDisabled = !enabled;
+		// Keep the unit in every enumeration index and preserve its movement type.
+		// Only the terrain footprint and movement collision checks change.
+		if (this.pathingInstance != null) {
+			if (enabled) {
+				this.pathingInstance.add();
+			}
+			else {
+				this.pathingInstance.remove();
+			}
+		}
+		if (this.moveBehavior != null) {
+			this.moveBehavior.pathingChanged(simulation);
+		}
 	}
 
 	public void setNoCollisionMovementType(final boolean active) {
@@ -3898,7 +3961,31 @@ public class CUnit extends CWidget {
 		if (isDead() && !wasDead) {
 			kill(simulation, null);
 		}
+		else if (wasDead && !isDead()) {
+			reviveAfterScriptedLifeChange(simulation);
+		}
 		this.stateNotifier.lifeChanged();
+	}
+
+	/**
+	 * A script that raises a dead unit's life back above zero (SetUnitLife and the BJ wrappers around
+	 * it) revives the unit, exactly like the original game. The dead branch of update() pulls a corpse
+	 * out of the collision world and never puts it back, so the revived unit has to be registered
+	 * again here. Without this the unit walks around with a null collision rectangle, which used to
+	 * crash CBehaviorMove with a NullPointerException and take the whole game down.
+	 */
+	private void reviveAfterScriptedLifeChange(final CSimulation simulation) {
+		this.corpse = false;
+		this.boneCorpse = false;
+		this.deathTurnTick = 0;
+		this.falseDeath = false;
+		setHidden(false);
+		if (this.collisionRectangle == null) {
+			simulation.getWorldCollision().addUnit(this);
+		}
+		for (int i = this.abilities.size() - 1; i >= 0; i--) {
+			this.abilities.get(i).onRevive(simulation, this);
+		}
 	}
 
 	private boolean queue(final CSimulation game, final War3ID rawcode, final QueueItemType queueItemType) {
@@ -4430,7 +4517,19 @@ public class CUnit extends CWidget {
 		this.structure = flag;
 	}
 
+	public boolean isRemoved() {
+		return this.removed;
+	}
+
+	void markRemoved(final CSimulation simulation) {
+		if (!this.removed) {
+			this.removed = true;
+			simulation.onUnitRemovedFromRanges(this);
+		}
+	}
+
 	public void onRemove(final CSimulation simulation) {
+		markRemoved(simulation);
 		final CPlayer player = simulation.getPlayer(this.playerIndex);
 		if (WarsmashConstants.FIRE_DEATH_EVENTS_ON_REMOVEUNIT) {
 			// Firing userspace triggers here causes items to appear around the player bases
@@ -5468,6 +5567,14 @@ public class CUnit extends CWidget {
 
 	public boolean isDecays() {
 		return this.decays;
+	}
+
+	public boolean isAnimatedDead() {
+		return this.animatedDead;
+	}
+
+	public void setAnimatedDead(final boolean animatedDead) {
+		this.animatedDead = animatedDead;
 	}
 
 	public boolean isNoUnitCollision() {

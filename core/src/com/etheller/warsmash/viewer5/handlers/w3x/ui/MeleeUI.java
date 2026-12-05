@@ -202,6 +202,9 @@ import com.etheller.warsmash.viewer5.handlers.w3x.ui.command.CommandCardCommandL
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.command.CommandErrorListener;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.command.MultiSelectionIconListener;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.command.QueueIconListener;
+import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CLeaderboard;
+import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CLeaderboardManager;
+import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.LeaderboardFrame;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CScriptDialog;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CScriptDialogButton;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CTimerDialog;
@@ -420,6 +423,8 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 	private MusicPlayer musicPlayer;
 	private final GameSettings.Listener audioSettingsListener = this::applyAudioSettings;
 	private final List<CTimerDialog> timerDialogs = new ArrayList<>();
+	private final CLeaderboardManager leaderboardManager = new CLeaderboardManager();
+	private LeaderboardFrame leaderboardFrame;
 	private final AnyClickableUnitFilter anyClickableUnitFilter;
 	private final AnyTargetableUnitFilter anyTargetableUnitFilter;
 	private final DataTable musicSLK;
@@ -1496,7 +1501,18 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 			java.util.function.Supplier<com.etheller.warsmash.save.SaveGameManager> manager) {
 		this.saveAction=save;this.loadAction=load;this.saveManagerSupplier=manager;
 	}
-	public boolean isCinematicActive() { return this.cinematicPanel != null && this.cinematicPanel.isVisible(); }
+	public boolean isCinematicActive() {
+		return !this.userControlEnabled || ((this.cinematicPanel != null) && this.cinematicPanel.isVisible());
+	}
+
+	public boolean skipCinematic() {
+		if (!isCinematicActive() || isEscMenuVisible() || isQuestDialogVisible() || isSaveLoadDialogVisible()) {
+			return false;
+		}
+		// Scripts may lock player control before hiding the interface, or leave it visible during a scene.
+		this.unitOrderListener.issueGuiPlayerEvent(JassGameEventsWar3.EVENT_PLAYER_END_CINEMATIC.getEventId());
+		return true;
+	}
 	public boolean isSaveLoadDialogVisible() { return this.saveLoadDialog != null && this.saveLoadDialog.isVisible(); }
 	public void openSaveLoadDialog(boolean saving) {
 		// A snapshot taken mid-cinematic records half-played dialogue and a camera the player does
@@ -2136,8 +2152,37 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 			}
 		}
 		this.musicPlayer.update();
+		updateLeaderboard();
 		for (final CTimerDialog timerDialog : this.timerDialogs) {
 			timerDialog.update(this.rootFrame, this.war3MapViewer.simulation);
+		}
+		positionTimerDialogs();
+	}
+
+	private void updateLeaderboard() {
+		final CLeaderboard board = this.leaderboardManager.getPlayerLeaderboard(this.war3MapViewer.getLocalPlayerIndex());
+		if (this.leaderboardFrame == null && board != null && board.isVisible()) {
+			this.leaderboardFrame = new LeaderboardFrame(this.rootFrame, this.uiViewport,
+					playerIndex -> this.war3MapViewer.simulation.getPlayer(playerIndex).getColor());
+		}
+		if (this.leaderboardFrame != null) {
+			this.leaderboardFrame.update(board, this.consoleUI.isVisible()
+					&& !this.escMenuBackdrop.isVisible());
+		}
+	}
+
+	private void positionTimerDialogs() {
+		UIFrame previous = this.leaderboardFrame != null && this.leaderboardFrame.getFrame().isVisible()
+				? this.leaderboardFrame.getFrame() : null;
+		for (final CTimerDialog dialog : this.timerDialogs) {
+			if (dialog.isDestroyed() || !dialog.isVisible()) continue;
+			final UIFrame frame = dialog.getFrame();
+			frame.addSetPoint(new SetPoint(FramePoint.TOPRIGHT, previous == null ? this.rootFrame : previous,
+					previous == null ? FramePoint.TOPRIGHT : FramePoint.BOTTOMRIGHT,
+					previous == null ? -GameUI.convertX(this.uiViewport, LeaderboardFrame.RIGHT_MARGIN) : 0,
+					-GameUI.convertY(this.uiViewport, previous == null ? LeaderboardFrame.TOP_MARGIN : 0.004f)));
+			frame.positionBounds(this.rootFrame, this.uiViewport);
+			previous = frame;
 		}
 	}
 
@@ -2300,7 +2345,8 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 		if (this.hpBarFrameIndex >= this.hpBarFrames.size()) {
 			simpleStatusBarFrame = new SimpleStatusBarFrame("SmashHpBar" + this.hpBarFrameIndex, this.rootFrame, true,
 					true, 3.0f);
-			this.rootFrame.add(simpleStatusBarFrame);
+			// Late-created world health/mana bars must stay behind menus and the HUD.
+			this.rootFrame.add(0, simpleStatusBarFrame);
 			this.hpBarFrames.add(simpleStatusBarFrame);
 		}
 		else {
@@ -4321,9 +4367,7 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 			if (isEscMenuVisible()) {
 				return backEscMenu();
 			}
-			if ((this.cinematicPanel != null) && this.cinematicPanel.isVisible()) {
-				// While a cinematic scene is on screen ESC skips it, as in the original game.
-				this.unitOrderListener.issueGuiPlayerEvent(JassGameEventsWar3.EVENT_PLAYER_END_CINEMATIC.getEventId());
+			if (skipCinematic()) {
 				return true;
 			}
 			// Otherwise ESC opens the game menu. This is also the only way in on a phone: the
@@ -4892,6 +4936,29 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 		this.rootFrame.setText(this.simpleDestructableNameValue, name);
 	}
 
+	@Override
+	public void selectUnitFromScript(final CUnit unit, final boolean select) {
+		if (unit == null) return;
+		final RenderUnit renderUnit = this.war3MapViewer.getRenderPeer(unit);
+		if (renderUnit == null) return;
+		final List<RenderUnit> selection = new ArrayList<>(this.selectedUnits);
+		if (select) {
+			if (selection.contains(renderUnit)) return;
+			selection.add(renderUnit);
+		}
+		else if (!selection.remove(renderUnit)) {
+			return;
+		}
+		this.war3MapViewer.doSelectUnit(new ArrayList<RenderWidget>(selection));
+		selectUnits(selection);
+	}
+
+	@Override
+	public void clearSelection() {
+		this.war3MapViewer.doSelectUnit(new ArrayList<RenderWidget>());
+		selectUnits(new ArrayList<RenderUnit>());
+	}
+
 	private void selectUnits(final List<RenderUnit> selectedUnits) {
 		final List<RenderUnit> prevSelectedUnits = this.selectedUnits;
 		this.selectedUnits = selectedUnits;
@@ -4969,6 +5036,10 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 			}
 		}
 		else {
+			for (final MultiSelectUnitStateListener listener : this.multiSelectUnitStateListeners) {
+				listener.dispose();
+			}
+			this.multiSelectUnitStateListeners.clear();
 			selectUnit(null);
 		}
 	}
@@ -5338,6 +5409,12 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 		if(this.musicPlayer!=null)this.musicPlayer.dispose();
 		if(this.saveLoadDialog!=null)this.saveLoadDialog.hide();
 		GameCameraManager.clearActiveCamera(this.cameraManager);
+		this.leaderboardManager.clear();
+		if (this.leaderboardFrame != null) {
+			this.leaderboardFrame.dispose();
+			this.leaderboardFrame = null;
+		}
+		for (final CTimerDialog dialog : new ArrayList<>(this.timerDialogs)) destroyTimerDialog(dialog);
 		if (this.rootFrame != null) {
 			this.rootFrame.dispose();
 		}
@@ -5600,11 +5677,48 @@ public class MeleeUI implements CUnitStateListener, CommandButtonListener, Comma
 	}
 
 	@Override
+	public CLeaderboardManager getLeaderboardManager() {
+		return this.leaderboardManager;
+	}
+
+	@Override
 	public CTimerDialog createTimerDialog(final CTimer timer) {
-		final UIFrame timerDialog = this.rootFrame.createFrame("TimerDialog", this.rootFrame, 0, 0);
-		final StringFrame valueFrame = (StringFrame) this.rootFrame.getFrameByName("TimeDialogValue", 0);
-		final StringFrame titleFrame = (StringFrame) this.rootFrame.getFrameByName("TimerDialogTitle", 0);
-		return new CTimerDialog(timer, timerDialog, valueFrame, titleFrame);
+		final UIFrame timerDialog = this.rootFrame.createFrameScoped("TimerDialog", this.rootFrame);
+		final StringFrame valueFrame = (StringFrame) findDialogFrame(timerDialog, "TimerDialogValue");
+		final StringFrame titleFrame = (StringFrame) findDialogFrame(timerDialog, "TimerDialogTitle");
+		if (valueFrame == null || titleFrame == null) {
+			throw new IllegalStateException("TimerDialog FDF requires TimerDialogValue and TimerDialogTitle");
+		}
+		timerDialog.setVisible(false);
+		timerDialog.addSetPoint(new SetPoint(FramePoint.TOPRIGHT, this.rootFrame, FramePoint.TOPRIGHT,
+				-GameUI.convertX(this.uiViewport, LeaderboardFrame.RIGHT_MARGIN),
+				-GameUI.convertY(this.uiViewport, LeaderboardFrame.TOP_MARGIN)));
+		timerDialog.positionBounds(this.rootFrame, this.uiViewport);
+		this.rootFrame.add(timerDialog);
+		final CTimerDialog dialog = new CTimerDialog(timer, timerDialog, valueFrame, titleFrame);
+		this.timerDialogs.add(dialog);
+		return dialog;
+	}
+
+	@Override
+	public void destroyTimerDialog(final CTimerDialog dialog) {
+		if (dialog == null) return;
+		this.timerDialogs.remove(dialog);
+		dialog.destroy();
+		this.rootFrame.remove(dialog.getFrame());
+	}
+
+	private static UIFrame findDialogFrame(final UIFrame frame, final String name) {
+		if (name.equals(frame.getName())) return frame;
+		if (frame instanceof com.etheller.warsmash.parsers.fdf.frames.AbstractUIFrame) {
+			final java.util.ListIterator<UIFrame> children =
+					((com.etheller.warsmash.parsers.fdf.frames.AbstractUIFrame) frame).getChildIterator();
+			while (children.hasPrevious()) {
+				final UIFrame found = findDialogFrame(children.previous(), name);
+				if (found != null) return found;
+			}
+		}
+		return null;
 	}
 
 	@Override

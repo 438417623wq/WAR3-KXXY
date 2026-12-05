@@ -1,6 +1,7 @@
 package com.etheller.warsmash.parsers.jass;
 
 import java.io.IOException;
+import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.util.ArrayList;
 import java.util.Collection;
@@ -251,6 +252,7 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.util.TextTagConfigT
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.WarsmashUI;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CScriptDialog;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CScriptDialogButton;
+import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CTimerDialog;
 
 import net.warsmash.parsers.jass.SmashJassParser;
 
@@ -290,6 +292,10 @@ public class Jass2 {
 
 		final String[] effectiveFiles = withAbilityScripts(files);
 		final JassProgram jassProgramVisitor = new JassProgram();
+		final com.etheller.warsmash.units.custom.WTS mapStrings = war3MapViewer.getAllObjectData().getWts();
+		if (mapStrings != null) {
+			jassProgramVisitor.setMapStringResolver(mapStrings::get);
+		}
 		final CommonEnvironment environment = new CommonEnvironment(jassProgramVisitor, dataSource, uiViewport, uiScene,
 				war3MapViewer, meleeUI, effectiveFiles);
 		for (final String file : effectiveFiles) {
@@ -356,6 +362,16 @@ public class Jass2 {
 			final Scene uiScene, final GameUI gameUI, final War3MapConfig mapConfig, final String... files) {
 
 		final JassProgram jassProgramVisitor = new JassProgram();
+		if (dataSource.has("war3map.wts")) {
+			try (InputStream stream = dataSource.getResourceAsStream("war3map.wts")) {
+				final com.etheller.warsmash.units.custom.WTS mapStrings =
+						new com.etheller.warsmash.units.custom.WTSFile(stream);
+				jassProgramVisitor.setMapStringResolver(mapStrings::get);
+			}
+			catch (final IOException e) {
+				JassLog.report(e);
+			}
+		}
 		final ConfigEnvironment environment = new ConfigEnvironment(jassProgramVisitor, dataSource, uiViewport, uiScene,
 				gameUI, mapConfig);
 		for (final String file : files) {
@@ -592,6 +608,133 @@ public class Jass2 {
 			setupTriggerAPI(jassProgramVisitor, triggerType, triggerActionType, triggerConditionType, boolExprType,
 					conditionFuncType, filterType, eventidType);
 		}
+	}
+
+	/** Shared registration also used by the headless simulation harness. */
+	public static void registerAbilityLevelNatives(
+			final com.etheller.interpreter.ast.function.JassNativeManager natives, final CSimulation simulation) {
+		natives.createNative("GetUnitAbilityLevel", (arguments, globalScope, triggerScope) -> {
+			final CUnit unit = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+			final War3ID id = new War3ID(arguments.get(1).visit(IntegerJassValueVisitor.getInstance()));
+			return IntegerJassValue.of(unit == null ? 0 : unit.getAbilityLevel(id));
+		});
+		natives.createNative("IncUnitAbilityLevel", (arguments, globalScope, triggerScope) -> {
+			final CUnit unit = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+			final War3ID id = new War3ID(arguments.get(1).visit(IntegerJassValueVisitor.getInstance()));
+			final CLevelingAbility ability = unit == null ? null
+					: unit.getAbility(GetAbilityByRawcodeVisitor.getInstance().reset(id));
+			return IntegerJassValue.of(setAbilityLevel(simulation, unit, ability,
+					ability == null ? 1 : (long) ability.getLevel() + 1));
+		});
+		natives.createNative("DecUnitAbilityLevel", (arguments, globalScope, triggerScope) -> {
+			final CUnit unit = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+			final War3ID id = new War3ID(arguments.get(1).visit(IntegerJassValueVisitor.getInstance()));
+			final CLevelingAbility ability = unit == null ? null
+					: unit.getAbility(GetAbilityByRawcodeVisitor.getInstance().reset(id));
+			return IntegerJassValue.of(setAbilityLevel(simulation, unit, ability,
+					ability == null ? 1 : (long) ability.getLevel() - 1));
+		});
+		natives.createNative("SetUnitAbilityLevel", (arguments, globalScope, triggerScope) -> {
+			final CUnit unit = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+			final War3ID id = new War3ID(arguments.get(1).visit(IntegerJassValueVisitor.getInstance()));
+			final CLevelingAbility ability = unit == null ? null
+					: unit.getAbility(GetAbilityByRawcodeVisitor.getInstance().reset(id));
+			return IntegerJassValue.of(setAbilityLevel(simulation, unit, ability,
+					arguments.get(2).visit(IntegerJassValueVisitor.getInstance())));
+		});
+		natives.createNative("SetAbilityLevel", (arguments, globalScope, triggerScope) ->
+			IntegerJassValue.of(setAbilityLevel(simulation,
+					nullable(arguments, 0, ObjectJassValueVisitor.getInstance()),
+					nullable(arguments, 1, ObjectJassValueVisitor.getInstance()),
+					arguments.get(2).visit(IntegerJassValueVisitor.getInstance()))));
+		natives.createNative("GetAbilityLevel", (arguments, globalScope, triggerScope) -> {
+			final CLevelingAbility ability = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+			return IntegerJassValue.of(ability == null ? 0 : ability.getLevel());
+		});
+	}
+
+	private static int setAbilityLevel(final CSimulation simulation, final CUnit unit,
+			final CLevelingAbility ability, final long requestedLevel) {
+		if ((unit == null) || (ability == null) || !unit.getAbilities().contains(ability)) {
+			return 0;
+		}
+		final CAbilityType<?> type = simulation.getAbilityData().getAbilityType(ability.getAlias());
+		if ((type != null) && (type.getLevelCount() > 0)) {
+			final int level = (int) Math.max(1, Math.min(requestedLevel, type.getLevelCount()));
+			if (level != ability.getLevel()) {
+				type.setLevel(simulation, unit, ability, level);
+			}
+		}
+		return ability.getLevel();
+	}
+
+	/**
+	 * Shared registration also used by the headless simulation harness.
+	 *
+	 * Unit, destructable and item spell events only fill their own scope field, so the point
+	 * responses fall back to the target widget's current coordinates (unit, then destructable,
+	 * then item). That fallback follows WC3 community documentation (unit-targeted spells report
+	 * the target unit's position); it has not been verified against the original client.
+	 */
+	public static void registerSpellTargetNatives(
+			final com.etheller.interpreter.ast.function.JassNativeManager natives, final HandleJassType unitType,
+			final HandleJassType locationType, final CSimulation simulation) {
+		natives.createNative("GetSpellTargetUnit", (arguments, globalScope, triggerScope) -> {
+			final CUnit targetUnit = triggerScope instanceof CommonTriggerExecutionScope
+					? ((CommonTriggerExecutionScope) triggerScope).getSpellTargetUnit()
+					: null;
+			return targetUnit == null ? unitType.getNullValue() : new HandleJassValue(unitType, targetUnit);
+		});
+		natives.createNative("GetSpellTargetPoint", (arguments, globalScope, triggerScope) -> locationValue(
+				spellTargetPoint(triggerScope), locationType, simulation));
+		natives.createNative("GetSpellTargetX", (arguments, globalScope, triggerScope) -> {
+			final AbilityPointTarget spellTargetPoint = spellTargetPoint(triggerScope);
+			return RealJassValue.of(spellTargetPoint == null ? 0 : spellTargetPoint.x);
+		});
+		natives.createNative("GetSpellTargetY", (arguments, globalScope, triggerScope) -> {
+			final AbilityPointTarget spellTargetPoint = spellTargetPoint(triggerScope);
+			return RealJassValue.of(spellTargetPoint == null ? 0 : spellTargetPoint.y);
+		});
+		natives.createNative("GetSpellTargetLoc", (arguments, globalScope, triggerScope) -> locationValue(
+				spellTargetPoint(triggerScope), locationType, simulation));
+	}
+
+	/** Null when the scope is not an event scope, or when the event has no target. */
+	private static AbilityPointTarget spellTargetPoint(final TriggerExecutionScope triggerScope) {
+		if (!(triggerScope instanceof CommonTriggerExecutionScope)) {
+			return null;
+		}
+		final CommonTriggerExecutionScope scope = (CommonTriggerExecutionScope) triggerScope;
+		final AbilityPointTarget point = scope.getSpellTargetPoint();
+		if (point != null) {
+			return point;
+		}
+		// Widget fallback: WC3 community documentation semantics, not verified against the
+		// original client.
+		final CWidget target;
+		final CUnit targetUnit = scope.getSpellTargetUnit();
+		if (targetUnit != null) {
+			target = targetUnit;
+		}
+		else {
+			final CDestructable targetDestructable = scope.getSpellTargetDestructable();
+			if (targetDestructable != null) {
+				target = targetDestructable;
+			}
+			else {
+				target = scope.getSpellTargetItem();
+			}
+		}
+		return target == null ? null : new AbilityPointTarget(target.getX(), target.getY());
+	}
+
+	private static HandleJassValue locationValue(final AbilityPointTarget point, final HandleJassType locationType,
+			final CSimulation simulation) {
+		if (point == null) {
+			return locationType.getNullValue();
+		}
+		return new HandleJassValue(locationType,
+				new LocationJass(point.x, point.y, simulation.getHandleIdAllocator().createId()));
 	}
 
 	public static final class CommonEnvironment {
@@ -2078,8 +2221,11 @@ public class Jass2 {
 						final CScriptDialog dialog = arguments.get(0).visit(ObjectJassValueVisitor.getInstance());
 						final String buttonText = arguments.get(1).visit(StringJassValueVisitor.getInstance());
 						final int hotkeyInt = arguments.get(2).visit(IntegerJassValueVisitor.getInstance());
-						meleeUI.createScriptDialogButton(dialog, buttonText, (char) hotkeyInt);
-						return null;
+						if (dialog == null) {
+							return buttonType.getNullValue();
+						}
+						return new HandleJassValue(buttonType,
+								meleeUI.createScriptDialogButton(dialog, buttonText, (char) hotkeyInt));
 					});
 			jassProgramVisitor.getJassNativeManager().createNative("DialogDisplay",
 					(arguments, globalScope, triggerScope) -> {
@@ -2103,8 +2249,8 @@ public class Jass2 {
 			jassProgramVisitor.getJassNativeManager().createNative("TriggerRegisterDialogButtonEvent",
 					(arguments, globalScope, triggerScope) -> {
 						final Trigger trigger = arguments.get(0).visit(ObjectJassValueVisitor.getInstance());
-						final CScriptDialogButton dialogButton = arguments.get(1)
-								.visit(ObjectJassValueVisitor.getInstance());
+						final CScriptDialogButton dialogButton = nullable(arguments, 1,
+								ObjectJassValueVisitor.getInstance());
 						if (dialogButton == null) {
 							return eventType.getNullValue();
 						}
@@ -3343,6 +3489,22 @@ public class Jass2 {
 						}
 						return RealJassValue.ZERO;
 					});
+			jassProgramVisitor.getJassNativeManager().createNative("ReviveHero",
+					(arguments, globalScope, triggerScope) -> {
+						final CUnit hero = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						return BooleanJassValue.of(CAbilityHero.reviveHero(this.simulation, hero,
+								arguments.get(1).visit(RealJassValueVisitor.getInstance()).floatValue(),
+								arguments.get(2).visit(RealJassValueVisitor.getInstance()).floatValue(),
+								arguments.get(3).visit(BooleanJassValueVisitor.getInstance())));
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("ReviveHeroLoc",
+					(arguments, globalScope, triggerScope) -> {
+						final CUnit hero = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						final Vector2 location = nullable(arguments, 1, ObjectJassValueVisitor.getInstance());
+						return BooleanJassValue.of(location != null && CAbilityHero.reviveHero(this.simulation,
+								hero, location.x, location.y,
+								arguments.get(2).visit(BooleanJassValueVisitor.getInstance())));
+					});
 			jassProgramVisitor.getJassNativeManager().createNative("SetUnitOwner",
 					(arguments, globalScope, triggerScope) -> {
 						final CUnit whichUnit = arguments.get(0).visit(ObjectJassValueVisitor.getInstance());
@@ -4361,6 +4523,77 @@ public class Jass2 {
 						final CTimer timer = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
 						return new HandleJassValue(timerdialogType, meleeUI.createTimerDialog(timer));
 					});
+			jassProgramVisitor.getJassNativeManager().createNative("DestroyTimerDialog",
+					(arguments, globalScope, triggerScope) -> {
+						final CTimerDialog dialog = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						if (dialog != null) {
+							meleeUI.destroyTimerDialog(dialog);
+						}
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("TimerDialogSetTitle",
+					(arguments, globalScope, triggerScope) -> {
+						final CTimerDialog dialog = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						if (dialog != null) {
+							dialog.setTitle(CommonEnvironment.this.gameUI,
+									arguments.get(1).visit(StringJassValueVisitor.getInstance()));
+						}
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("TimerDialogDisplay",
+					(arguments, globalScope, triggerScope) -> {
+						final CTimerDialog dialog = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						if (dialog != null) {
+							dialog.setVisible(arguments.get(1).visit(BooleanJassValueVisitor.getInstance()));
+						}
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("IsTimerDialogDisplayed",
+					(arguments, globalScope, triggerScope) -> {
+						final CTimerDialog dialog = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						return BooleanJassValue.of(dialog != null && dialog.isVisible());
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("TimerDialogSetTitleColor",
+					(arguments, globalScope, triggerScope) -> {
+						final CTimerDialog dialog = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						if (dialog != null) {
+							dialog.setTitleColor(new Color(
+									arguments.get(1).visit(IntegerJassValueVisitor.getInstance()) / 255f,
+									arguments.get(2).visit(IntegerJassValueVisitor.getInstance()) / 255f,
+									arguments.get(3).visit(IntegerJassValueVisitor.getInstance()) / 255f,
+									arguments.get(4).visit(IntegerJassValueVisitor.getInstance()) / 255f));
+						}
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("TimerDialogSetTimeColor",
+					(arguments, globalScope, triggerScope) -> {
+						final CTimerDialog dialog = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						if (dialog != null) {
+							dialog.setTimeColor(new Color(
+									arguments.get(1).visit(IntegerJassValueVisitor.getInstance()) / 255f,
+									arguments.get(2).visit(IntegerJassValueVisitor.getInstance()) / 255f,
+									arguments.get(3).visit(IntegerJassValueVisitor.getInstance()) / 255f,
+									arguments.get(4).visit(IntegerJassValueVisitor.getInstance()) / 255f));
+						}
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("TimerDialogSetSpeed",
+					(arguments, globalScope, triggerScope) -> {
+						final CTimerDialog dialog = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						if (dialog != null) {
+							dialog.setSpeed(arguments.get(1).visit(RealJassValueVisitor.getInstance()).floatValue());
+						}
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("TimerDialogSetRealTimeRemaining",
+					(arguments, globalScope, triggerScope) -> {
+						final CTimerDialog dialog = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						if (dialog != null) {
+							dialog.setRealTimeRemaining(CommonEnvironment.this.simulation,
+									arguments.get(1).visit(RealJassValueVisitor.getInstance()).floatValue());
+						}
+						return null;
+					});
 			jassProgramVisitor.getJassNativeManager().createNative("IsPlayerObserver",
 					(arguments, globalScope, triggerScope) -> {
 						final CPlayer player = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
@@ -4518,76 +4751,7 @@ public class Jass2 {
 						return new HandleJassValue(locationType, new LocationJass(whichWidget.getX(),
 								whichWidget.getY(), this.simulation.getHandleIdAllocator().createId()));
 					});
-			jassProgramVisitor.getJassNativeManager().createNative("GetUnitAbilityLevel",
-					(arguments, globalScope, triggerScope) -> {
-						final CUnit whichWidget = arguments.get(0).visit(ObjectJassValueVisitor.getInstance());
-						final int rawcode = arguments.get(1).visit(IntegerJassValueVisitor.getInstance());
-						if (whichWidget == null) {
-							return IntegerJassValue.ZERO;
-						}
-						final CAbility ability = whichWidget
-								.getAbility(GetAbilityByRawcodeVisitor.getInstance().reset(new War3ID(rawcode)));
-						// TODO below code is very stupid!!
-						return IntegerJassValue.of(ability == null ? 0 : 1);
-					});
-			jassProgramVisitor.getJassNativeManager().createNative("IncUnitAbilityLevel",
-					(arguments, globalScope, triggerScope) -> {
-						final CUnit whichWidget = arguments.get(0).visit(ObjectJassValueVisitor.getInstance());
-						final int rawcode = arguments.get(1).visit(IntegerJassValueVisitor.getInstance());
-						final War3ID war3id = new War3ID(rawcode);
-						final CLevelingAbility ability = whichWidget
-								.getAbility(GetAbilityByRawcodeVisitor.getInstance().reset(war3id));
-						if (ability == null) {
-							whichWidget.add(CommonEnvironment.this.simulation,
-									CommonEnvironment.this.simulation.getAbilityData().createAbility(war3id,
-											CommonEnvironment.this.simulation.getHandleIdAllocator().createId()));
-							// TODO below code is very stupid!!
-							return IntegerJassValue.of(1);
-						}
-						else {
-							final int newLevel = ability.getLevel() + 1;
-							ability.setLevel(CommonEnvironment.this.simulation, whichWidget, newLevel);
-							return IntegerJassValue.of(newLevel);
-						}
-					});
-			jassProgramVisitor.getJassNativeManager().createNative("SetUnitAbilityLevel",
-					(arguments, globalScope, triggerScope) -> {
-						final CUnit whichUnit = arguments.get(0).visit(ObjectJassValueVisitor.getInstance());
-							if (whichUnit == null) {
-								return IntegerJassValue.of(0);
-							}
-						final int rawcode = arguments.get(1).visit(IntegerJassValueVisitor.getInstance());
-						final int newLevel = arguments.get(2).visit(IntegerJassValueVisitor.getInstance());
-						final War3ID war3id = new War3ID(rawcode);
-						final CLevelingAbility ability = whichUnit
-								.getAbility(GetAbilityByRawcodeVisitor.getInstance().reset(war3id));
-						if (ability != null) {
-							ability.setLevel(CommonEnvironment.this.simulation, whichUnit, newLevel);
-							return IntegerJassValue.of(newLevel);
-						}
-						return IntegerJassValue.of(newLevel);
-					});
-			jassProgramVisitor.getJassNativeManager().createNative("SetAbilityLevel",
-					(arguments, globalScope, triggerScope) -> {
-						final CUnit whichUnit = arguments.get(0).visit(ObjectJassValueVisitor.getInstance());
-							if (whichUnit == null) {
-								return IntegerJassValue.of(0);
-							}
-						final CLevelingAbility whichAbility = arguments.get(1)
-								.visit(ObjectJassValueVisitor.getInstance());
-						final int newLevel = arguments.get(2).visit(IntegerJassValueVisitor.getInstance());
-						if (whichAbility != null) {
-							whichAbility.setLevel(CommonEnvironment.this.simulation, whichUnit, newLevel);
-							return IntegerJassValue.of(newLevel);
-						}
-						return IntegerJassValue.of(newLevel);
-					});
-			jassProgramVisitor.getJassNativeManager().createNative("GetAbilityLevel",
-					(arguments, globalScope, triggerScope) -> {
-						final CLevelingAbility whichAbility = arguments.get(0)
-								.visit(ObjectJassValueVisitor.getInstance());
-						return IntegerJassValue.of(whichAbility.getLevel());
-					});
+			registerAbilityLevelNatives(jassProgramVisitor.getJassNativeManager(), this.simulation);
 			jassProgramVisitor.getJassNativeManager().createNative("GetPlayerHandicap",
 					(arguments, globalScope, triggerScope) -> {
 						final CPlayer whichPlayer = arguments.get(0).visit(ObjectJassValueVisitor.getInstance());
@@ -4936,6 +5100,74 @@ public class Jass2 {
 						}
 						return new HandleJassValue(itemType, null);
 					});
+			jassProgramVisitor.getJassNativeManager().createNative("SetDoodadAnimation",
+					(arguments, globalScope, triggerScope) -> {
+						final float x = arguments.get(0).visit(RealJassValueVisitor.getInstance()).floatValue();
+						final float y = arguments.get(1).visit(RealJassValueVisitor.getInstance()).floatValue();
+						final float radius = arguments.get(2).visit(RealJassValueVisitor.getInstance()).floatValue();
+						final int typeId = arguments.get(3).visit(IntegerJassValueVisitor.getInstance());
+						final boolean nearestOnly = arguments.get(4).visit(BooleanJassValueVisitor.getInstance());
+						final String animation = arguments.get(5).visit(StringJassValueVisitor.getInstance());
+						final boolean random = arguments.get(6).visit(BooleanJassValueVisitor.getInstance());
+						if (radius < 0 || !Float.isFinite(radius)) {
+							return null;
+						}
+						double nearestDistance = (double) radius * radius;
+						com.etheller.warsmash.viewer5.handlers.w3x.rendersim.RenderDoodad nearest = null;
+						for (final com.etheller.warsmash.viewer5.handlers.w3x.rendersim.RenderDoodad doodad
+								: war3MapViewer.doodads) {
+							if (doodad.hasType(typeId)) {
+								final double distance = doodad.distanceSquared(x, y);
+								if (distance <= nearestDistance) {
+									if (nearestOnly) {
+										nearest = doodad;
+										nearestDistance = distance;
+									}
+									else {
+										doodad.playAnimation(animation, random);
+									}
+								}
+							}
+						}
+						if (nearest != null) {
+							nearest.playAnimation(animation, random);
+						}
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("SetDoodadAnimationRect",
+					(arguments, globalScope, triggerScope) -> {
+						final Rectangle area = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						final int typeId = arguments.get(1).visit(IntegerJassValueVisitor.getInstance());
+						final String animation = arguments.get(2).visit(StringJassValueVisitor.getInstance());
+						final boolean random = arguments.get(3).visit(BooleanJassValueVisitor.getInstance());
+						if (area != null) {
+							for (final com.etheller.warsmash.viewer5.handlers.w3x.rendersim.RenderDoodad doodad
+									: war3MapViewer.doodads) {
+								if (doodad.matches(typeId, area)) {
+									doodad.playAnimation(animation, random);
+								}
+							}
+						}
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("SetCameraField",
+					(arguments, globalScope, triggerScope) -> {
+						final CCameraField field = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						meleeUI.getCameraManager().setField(field,
+								arguments.get(1).visit(RealJassValueVisitor.getInstance()).floatValue(),
+								arguments.get(2).visit(RealJassValueVisitor.getInstance()).floatValue());
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("GetCameraField",
+					(arguments, globalScope, triggerScope) -> {
+						final CCameraField field = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						final float value = meleeUI.getCameraManager().getField(field);
+						if (field == CCameraField.ANGLE_OF_ATTACK || field == CCameraField.FIELD_OF_VIEW
+								|| field == CCameraField.ROTATION || field == CCameraField.ROLL) {
+							return RealJassValue.of(Math.toRadians(value));
+						}
+						return RealJassValue.of(value);
+					});
 			jassProgramVisitor.getJassNativeManager().createNative("SetCameraTargetController",
 					(arguments, globalScope, triggerScope) -> {
 						final CUnit whichUnit = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
@@ -5103,16 +5335,9 @@ public class Jass2 {
 						meleeUI.getCameraManager().resetToGameCamera(forceDuration);
 						return null;
 					});
-			jassProgramVisitor.getJassNativeManager().createNative("LeaderboardGetItemCount",
-					(arguments, globalScope, triggerScope) -> {
-						// TODO NYI
-						return IntegerJassValue.of(0);
-					});
-			jassProgramVisitor.getJassNativeManager().createNative("LeaderboardGetPlayerIndex",
-					(arguments, globalScope, triggerScope) -> {
-						// TODO NYI
-						return IntegerJassValue.of(0);
-					});
+			LeaderboardNatives.register(jassProgramVisitor.getJassNativeManager(), meleeUI.getLeaderboardManager(),
+					this.simulation.getHandleIdAllocator()::createId, leaderboardType);
+			UnitSimulationNatives.register(jassProgramVisitor.getJassNativeManager(), this.simulation, eventType);
 			jassProgramVisitor.getJassNativeManager().createNative("SetUnitInvulnerable",
 					(arguments, globalScope, triggerScope) -> {
 						final CUnit whichUnit = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
@@ -5270,6 +5495,25 @@ public class Jass2 {
 						final float fadeDuration = arguments.get(1).visit(RealJassValueVisitor.getInstance())
 								.floatValue();
 						meleeUI.showInterface(show, fadeDuration);
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("ClearSelection",
+					(arguments, globalScope, triggerScope) -> {
+						meleeUI.clearSelection();
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("SelectUnit",
+					(arguments, globalScope, triggerScope) -> {
+						final CUnit unit = nullable(arguments, 0, ObjectJassValueVisitor.getInstance());
+						if (unit != null) {
+							meleeUI.selectUnitFromScript(unit,
+									arguments.get(1).visit(BooleanJassValueVisitor.getInstance()));
+						}
+						return null;
+					});
+			jassProgramVisitor.getJassNativeManager().createNative("EnableUserUI",
+					(arguments, globalScope, triggerScope) -> {
+						meleeUI.showInterface(arguments.get(0).visit(BooleanJassValueVisitor.getInstance()), 0f);
 						return null;
 					});
 			jassProgramVisitor.getJassNativeManager().createNative("EnableUserControl",
@@ -5442,38 +5686,8 @@ public class Jass2 {
 						return new HandleJassValue(unitType,
 								((CommonTriggerExecutionScope) triggerScope).getSpellAbilityUnit());
 					});
-			jassProgramVisitor.getJassNativeManager().createNative("GetSpellTargetUnit",
-					(arguments, globalScope, triggerScope) -> {
-						return new HandleJassValue(unitType,
-								((CommonTriggerExecutionScope) triggerScope).getSpellTargetUnit());
-					});
-			jassProgramVisitor.getJassNativeManager().createNative("GetSpellTargetPoint",
-					(arguments, globalScope, triggerScope) -> {
-						final AbilityPointTarget spellTargetPoint = ((CommonTriggerExecutionScope) triggerScope)
-								.getSpellTargetPoint();
-						final LocationJass jassLocation = new LocationJass(spellTargetPoint.x, spellTargetPoint.y,
-								this.simulation.getHandleIdAllocator().createId());
-						return new HandleJassValue(locationType, jassLocation);
-					});
-			jassProgramVisitor.getJassNativeManager().createNative("GetSpellTargetX",
-					(arguments, globalScope, triggerScope) -> {
-						final AbilityPointTarget spellTargetPoint = ((CommonTriggerExecutionScope) triggerScope)
-								.getSpellTargetPoint();
-						return RealJassValue.of(spellTargetPoint.x);
-					});
-			jassProgramVisitor.getJassNativeManager().createNative("GetSpellTargetY",
-					(arguments, globalScope, triggerScope) -> {
-						final AbilityPointTarget spellTargetPoint = ((CommonTriggerExecutionScope) triggerScope)
-								.getSpellTargetPoint();
-						return RealJassValue.of(spellTargetPoint.y);
-					});
-			jassProgramVisitor.getJassNativeManager().createNative("GetSpellTargetLoc",
-					(arguments, globalScope, triggerScope) -> {
-						final AbilityPointTarget spellTargetPoint = ((CommonTriggerExecutionScope) triggerScope)
-								.getSpellTargetPoint();
-						return new HandleJassValue(locationType, new LocationJass(spellTargetPoint.x,
-								spellTargetPoint.y, this.simulation.getHandleIdAllocator().createId()));
-					});
+			registerSpellTargetNatives(jassProgramVisitor.getJassNativeManager(), unitType, locationType,
+					this.simulation);
 			jassProgramVisitor.getJassNativeManager().createNative("GetSpellAbilityId",
 					(arguments, globalScope, triggerScope) -> {
 						final War3ID spellAbilityId = ((CommonTriggerExecutionScope) triggerScope).getSpellAbilityId();
@@ -9504,15 +9718,10 @@ public class Jass2 {
 
 		public void main() {
 			this.simulation.setGlobalScope(this.jassProgramVisitor.getGlobals());
-			try {
+			if (this.jassProgramVisitor.getGlobals().getFunctionDefinitionByName("abilities_main") != null) {
 				final JassThread abilitiesThread = this.jassProgramVisitor.getGlobals().createThread("abilities_main",
 						Collections.emptyList(), TriggerExecutionScope.EMPTY);
 				this.jassProgramVisitor.getGlobals().queueThread(abilitiesThread);
-			}
-			catch (final Exception exc) {
-				new JassException(this.jassProgramVisitor.getGlobals(),
-						"Exception on Line " + this.jassProgramVisitor.getGlobals().getLineNumber(), exc)
-						.printStackTrace();
 			}
 			try {
 				final JassThread mainThread = this.jassProgramVisitor.getGlobals().createThread("main",
@@ -9926,6 +10135,11 @@ public class Jass2 {
 	}
 
 	public static void registerRandomNatives(final JassProgram jassProgramVisitor, final CSimulation simulation) {
+		jassProgramVisitor.getJassNativeManager().createNative("SetRandomSeed",
+				(arguments, globalScope, triggerScope) -> {
+					simulation.getSeededRandom().setSeed(arguments.get(0).visit(IntegerJassValueVisitor.getInstance()));
+					return null;
+				});
 		jassProgramVisitor.getJassNativeManager().createNative("GetRandomReal",
 				(arguments, globalScope, triggerScope) -> {
 					final float lowBound = arguments.get(0).visit(RealJassValueVisitor.getInstance()).floatValue();

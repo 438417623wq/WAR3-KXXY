@@ -291,7 +291,11 @@ public class LwjglApplication implements Application {
 			this.audio.dispose();
 		}
 		if (this.graphics.config.forceExit) {
-			System.exit(Boolean.getBoolean("warsmash.probe.exitAfter300") || Integer.getInteger("warsmash.probe.cycles",0)>0 ? 0 : -1);
+			final boolean diagnosticExit = Boolean.getBoolean("warsmash.probe.exitAfter300")
+					|| Boolean.getBoolean("warsmash.probe.exitAtSnapshot")
+					|| Integer.getInteger("warsmash.probe.cycles", 0) > 0
+					|| System.getProperty("warsmash.diag.scenario") != null;
+			System.exit(diagnosticExit ? 0 : -1);
 		}
 	}
 

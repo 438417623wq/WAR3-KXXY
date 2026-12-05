@@ -65,6 +65,14 @@ public class AndroidLauncher extends AndroidApplication {
     // The glue/menu UI is drawn with GL, so adb `input tap` cannot address its widgets reliably; these
     // switches let the acceptance runs drive the real code paths and screenshot the result.
     if(BuildConfig.DEBUG){
+     System.clearProperty("warsmash.diag.scenario");
+     String scenarioName=getIntent().getStringExtra("scenario");
+     if(scenarioName!=null&&!scenarioName.isEmpty()){
+      if(!scenarioName.matches("[a-z0-9-]+"))throw new IllegalArgumentException("Invalid scenario name");
+      File scenarioFile=new File(root,"diag/scenario-input/"+scenarioName+".json");
+      if(!scenarioFile.isFile())throw new IllegalArgumentException("Scenario file not found: "+scenarioName);
+      System.setProperty("warsmash.diag.scenario",scenarioFile.getAbsolutePath());
+     }
      String optionsPage=getIntent().getStringExtra("diagOptionsPage");
      if(optionsPage!=null&&!optionsPage.isEmpty())System.setProperty("warsmash.diag.optionsPage",optionsPage);
      if(getIntent().getBooleanExtra("openMainMenuOptions",false))System.setProperty("warsmash.diag.openMainMenuOptions","true");

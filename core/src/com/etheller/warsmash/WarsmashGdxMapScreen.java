@@ -100,6 +100,7 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen, TouchTarget
 	private final WarsmashGdxMenuScreen menuScreen;
 	private final CPlayerUnitOrderListener uiOrderListener;
 	private CommonEnvironment commonEnv;
+	private com.etheller.warsmash.util.ScenarioProbe scenarioProbe;
 
 	public WarsmashGdxMapScreen(final War3MapViewer mapViewer, final WarsmashGdxMultiScreenGame screenManager,
 			final WarsmashGdxMenuScreen menuScreen, final CPlayerUnitOrderListener uiOrderListener) {
@@ -262,6 +263,10 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen, TouchTarget
 			this.pendingSaveRestore=pendingSave;
 		}
 		com.etheller.warsmash.util.MapCompatReport.stage("MAIN_INITIALIZED");
+		if (this.scenarioProbe == null) {
+			this.scenarioProbe = com.etheller.warsmash.util.ScenarioProbe.loadIfEnabled(this.viewer.simulation,
+					this.commonEnv.getGlobalScope(), this.menuScreen.getLastLoadedMapPath());
+		}
 		Gdx.app.log("War3Native", "MAP_READY");
 		if (Gdx.app.getType() == com.badlogic.gdx.Application.ApplicationType.Android
 				&& Boolean.getBoolean("warsmash.diag.heap")) {
@@ -383,7 +388,19 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen, TouchTarget
 			Gdx.app.log("War3Diag", "QUEST_DIALOG_OPENED tick=" + this.viewer.simulation.getGameTurnTick()
 					+ " quests=" + this.viewer.simulation.getQuests().size());
 		}
-		this.viewer.updateAndRender();
+		if (this.scenarioProbe == null) {
+			this.viewer.updateAndRender();
+		}
+		else {
+			try {
+				this.viewer.updateAndRender();
+			}
+			catch (final RuntimeException failure) {
+				this.scenarioProbe.runtimeFailure(failure);
+				throw failure;
+			}
+			this.scenarioProbe.afterFrame();
+		}
 		// One tick has now run, so main() has registered its triggers and created the starting world;
 		// only here is it safe to replace that world with the saved one.
 		applyPendingSaveRestore();
@@ -586,6 +603,7 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen, TouchTarget
 	public void dispose() {
 		if (this.disposed) return;
 		this.disposed = true;
+		if (this.scenarioProbe != null) this.scenarioProbe.dispose();
 		this.frameDiagnostics.dispose();
 		this.meleeUI.dispose(); // Owns the GameUI; do not release shared font pool twice.
 		this.batch.dispose();
@@ -760,7 +778,7 @@ public class WarsmashGdxMapScreen implements InputProcessor, Screen, TouchTarget
 
 	@Override
 	public boolean skipCinematic() {
-		return false;
+		return this.meleeUIBase.skipCinematic();
 	}
 
 	private static class Message {

@@ -1,5 +1,6 @@
 package com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.hero;
 
+import java.util.ArrayList;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
@@ -23,6 +24,8 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.types.CAb
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.behaviors.CBehavior;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.combat.attacks.CUnitAttack;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.data.CAbilityData;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayer;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.trigger.enumtypes.CEffectType;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.util.AbilityActivationReceiver;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.util.AbilityTargetCheckReceiver;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.util.BooleanAbilityActivationReceiver;
@@ -39,6 +42,7 @@ public class CAbilityHero extends AbstractCAbility {
 	private String properName;
 	private boolean awaitingRevive;
 	private boolean reviving;
+	private boolean xpSuspended;
 
 	public CAbilityHero(final int handleId, final List<War3ID> skillsAvailable) {
 		super(handleId, War3ID.fromString("AHer"));
@@ -180,11 +184,14 @@ public class CAbilityHero extends AbstractCAbility {
 		if (this.skillsAvailable.contains(orderIdAsRawtype)) {
 			if (this.skillPoints > 0) {
 				final CAbilityData abilityData = game.getAbilityData();
+				final CAbilityType<?> abilityType = abilityData.getAbilityType(orderIdAsRawtype);
+				if (abilityType == null) {
+					receiver.activationCheckFailed("NOTEXTERN: 未实现技能: " + orderIdAsRawtype);
+					return;
+				}
 				final int priorLevel = unit.getAbilityLevel(orderIdAsRawtype);
 				final int heroRequiredLevel = abilityData.getHeroRequiredLevel(game, orderIdAsRawtype, priorLevel);
-				final CAbilityType<?> abilityType = abilityData.getAbilityType(orderIdAsRawtype);
-				// TODO check abilityType.getRequiredLevel() which api doesn't currently offer!!
-				if ((abilityType == null) || (priorLevel < abilityType.getLevelCount())) {
+				if (priorLevel < abilityType.getLevelCount()) {
 					if (this.heroLevel >= heroRequiredLevel) {
 						receiver.useOk();
 					}
@@ -241,6 +248,54 @@ public class CAbilityHero extends AbstractCAbility {
 		return this.properName;
 	}
 
+	/** Shared ReviveHero/ReviveHeroLoc operation; retains the original unit and abilities. */
+	public static boolean reviveHero(final CSimulation game, final CUnit hero, final float x, final float y,
+			final boolean doEyecandy) {
+		if ((hero == null) || hero.isRemoved() || !hero.isDead()) {
+			return false;
+		}
+		final CAbilityHero heroData = hero.getHeroData();
+		if (heroData == null) {
+			return false;
+		}
+		// An instant scripted revival must not leave an altar queued to revive the same
+		// hero again. Cancellation uses the existing reservation/refund bookkeeping.
+		if (heroData.isReviving()) {
+			for (final CUnit building : new ArrayList<>(game.getUnits())) {
+				final War3ID[] queue = building.getBuildQueue();
+				final CUnit.QueueItemType[] types = building.getBuildQueueTypes();
+				for (int index = queue.length - 1; index >= 0; index--) {
+					if ((types[index] == CUnit.QueueItemType.HERO_REVIVE) && (queue[index] != null)
+							&& (queue[index].getValue() == hero.getHandleId())) {
+						building.cancelBuildQueueItem(game, index);
+					}
+				}
+			}
+		}
+		heroData.setReviving(false);
+		heroData.setAwaitingRevive(false);
+		hero.setFalseDeath(false);
+		// This removes either live/dead collision registration and clears all corpse
+		// phases, so it also works during the death animation before awaitingRevive.
+		hero.resurrect(game);
+		hero.setHidden(false);
+		final CGameplayConstants constants = game.getGameplayConstants();
+		final CUnitType unitType = hero.getUnitType();
+		hero.setLife(game, hero.getMaximumLife() * constants.getHeroReviveLifeFactor());
+		hero.setMana((hero.getMaximumMana() * constants.getHeroReviveManaFactor())
+				+ (constants.getHeroReviveManaStart() * unitType.getManaInitial()));
+		final CPlayer player = game.getPlayer(hero.getPlayerIndex());
+		player.setUnitFoodUsed(hero, unitType.getFoodUsed());
+		player.setUnitFoodMade(hero, unitType.getFoodMade());
+		hero.setPointAndCheckUnstuck(x, y, game);
+		if (doEyecandy) {
+			// resurrect already rebuilt the render unit/shadow. Only add the optional art.
+			game.createPersistentSpellEffectOnUnit(hero, War3ID.fromString("Arev"), CEffectType.TARGET,
+					player.getRace().ordinal()).remove();
+		}
+		return true;
+	}
+
 	public void setAwaitingRevive(final boolean awaitingRevive) {
 		this.awaitingRevive = awaitingRevive;
 	}
@@ -268,6 +323,22 @@ public class CAbilityHero extends AbstractCAbility {
 		}
 	}
 
+	public boolean isXpSuspended() {
+		return this.xpSuspended;
+	}
+
+	public void setXpSuspended(final boolean suspended) {
+		this.xpSuspended = suspended;
+	}
+
+	public void addXpFromKill(final CSimulation simulation, final CUnit unit, final int xp) {
+		if (!this.xpSuspended) {
+			addXp(simulation, unit, xp, true);
+		}
+	}
+
+	// Scripted AddHeroXP/SetHeroXP/SetHeroLevel remain explicit grants while normal
+	// kill experience is suspended.
 	public void addXp(final CSimulation simulation, final CUnit unit, final int xp, boolean showEffect) {
 		this.xp += xp * simulation.getPlayer(unit.getPlayerIndex()).getHandicapXP();
 		levelUpHero(simulation, unit, showEffect);

@@ -23,6 +23,9 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.neutral.C
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.nightelf.eattree.CAbilityEatTree;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.nightelf.moonwell.CAbilityMoonWell;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.nightelf.root.CAbilityEntangleGoldMine;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.channel.CAbilityEarthquake;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.channel.CAbilitySiphonMana;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.channel.CAbilityTranquility;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.archmage.CAbilityBlizzard;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.archmage.CAbilityBrilliance;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.archmage.CAbilityMassTeleport;
@@ -34,8 +37,10 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.hu
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.paladin.CAbilityDivineShield;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.paladin.CAbilityHolyLight;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.human.paladin.CAbilityResurrect;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.CAbilityPermanentImmolation;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.beastmaster.CAbilitySummonGrizzly;
-import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.beastmaster.CAbilitySummonHawk;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.brewmaster.CAbilityBreathOfFire;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.brewmaster.CAbilityDrunkenHaze;import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.beastmaster.CAbilitySummonHawk;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.beastmaster.CAbilitySummonQuilbeast;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.darkranger.CAbilityCharm;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.sappers.CAbilityKaboom;
@@ -44,6 +49,7 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.ne
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.neutral.tinker.CAbilityPocketFactory;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.nightelf.demonhunter.CAbilityManaBurn;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.nightelf.keeper.CAbilityForceOfNature;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.nightelf.keeper.CAbilityEntanglingRoots;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.nightelf.moonpriestess.CAbilitySummonOwlScout;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.nightelf.warden.CAbilityBlink;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.orc.blademaster.CAbilityWhirlWind;
@@ -53,6 +59,9 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.or
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.undead.deathknight.CAbilityDarkRitual;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.undead.deathknight.CAbilityDeathCoil;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.undead.deathknight.CAbilityDeathPact;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.undead.deathknight.CAbilityAnimateDead;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.undead.CAbilityDarkSummoning;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.skills.undead.lich.CAbilityFrostNova;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.types.CAbilityType;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.types.definitions.CAbilityTypeDefinition;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.types.definitions.impl.AbilityFields;
@@ -99,12 +108,15 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilitybuilder.pars
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilitybuilder.parser.AbilityBuilderParserUtil;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilitybuilder.parser.AbilityBuilderType;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilitybuilder.types.definitions.impl.CAbilityTypeDefinitionAbilityTemplateBuilder;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.orders.OrderIds;
 
 public class CAbilityData {
 
 	private final ObjectData abilityData;
 	private Map<War3ID, CAbilityType<?>> aliasToAbilityType = new HashMap<>();
 	private final Map<War3ID, CAbilityTypeDefinition> codeToAbilityTypeDefinition = new HashMap<>();
+	private final Map<War3ID, String> codeToImplementationSource = new HashMap<>();
+	private final java.util.Set<War3ID> reportedMissingObjects = new java.util.HashSet<>();
 	/** Codes already reported as having no behavior, so a busy map does not flood logcat. */
 	private final java.util.Set<War3ID> reportedMissingCodes = new java.util.HashSet<>();
 
@@ -137,6 +149,12 @@ public class CAbilityData {
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityThunderBolt(handleId, alias)));
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHtc"),
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityThunderClap(handleId, alias)));
+		// Creep variants share the level-data schema and effects, but use distinct orders.
+		// Keep the requested alias so ACt2 and custom derivatives retain their own data.
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("ACtb"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilityThunderBolt(handleId, alias, OrderIds.creepthunderbolt)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("ACtc"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilityThunderClap(handleId, alias, OrderIds.creepthunderclap)));
 		// Fire Bolt. The code is "ANfb" (alias ANfb / Awfb / ACfb all share it); it is easy to
 		// misread as the Brewmaster's ANbf, which is a different ability and is still unhandled.
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("ANfb"),
@@ -148,6 +166,9 @@ public class CAbilityData {
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("Apxf"), new CAbilityTypeDefinitionPhoenixFire());
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHpx"),
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilitySummonPhoenix(handleId, alias)));
+		// Mana Siphon drains an enemy or transfers mana to an ally while channeling.
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AHdr"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilitySiphonMana(handleId, alias)));
 
 		// ----Orc----
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AOsf"),
@@ -158,6 +179,8 @@ public class CAbilityData {
 		// Tauren Chieftain
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AOws"),
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityWarStomp(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AOeq"),
+				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityEarthquake(handleId, alias)));
 
 		// Burrow:
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("Abun"), new CAbilityTypeDefinitionCargoHoldBurrow());
@@ -167,6 +190,8 @@ public class CAbilityData {
 		// Keeper
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AEfn"),
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityForceOfNature(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AEer"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilityEntanglingRoots(handleId, alias)));
 
 		// Demon Hunter:
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AEim"), new CAbilityTypeDefinitionImmolation());
@@ -176,6 +201,8 @@ public class CAbilityData {
 		// Moon Priestess
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AEst"),
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilitySummonOwlScout(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AEtq"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilityTranquility(handleId, alias)));
 
 		// Warden
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AEbl"),
@@ -191,6 +218,14 @@ public class CAbilityData {
 		// Light
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AUdr"),
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityDarkRitual(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AUan"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilityAnimateDead(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AUds"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilityDarkSummoning(handleId, alias)));
+
+		// Lich
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AUfn"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilityFrostNova(handleId, alias)));
 
 		// Entangled Mine:
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("Aenc"),
@@ -208,9 +243,15 @@ public class CAbilityData {
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("Ambt"),
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityMoonWell(handleId, alias)));
 		// ----Neutral----
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("ANpi"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilityPermanentImmolation(handleId, alias)));
 		// Dark Ranger:
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("ANch"),
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityCharm(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("ANbf"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilityBreathOfFire(handleId, alias)));
+		this.codeToAbilityTypeDefinition.put(War3ID.fromString("ANdh"), new CAbilityTypeDefinitionSpellBase(
+				(handleId, alias) -> new CAbilityDrunkenHaze(handleId, alias)));
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AIco"), // Item Command
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityCharm(handleId, alias)));
 		// Tinker
@@ -291,6 +332,17 @@ public class CAbilityData {
 		this.codeToAbilityTypeDefinition.put(War3ID.fromString("AOww"),
 				new CAbilityTypeDefinitionSpellBase((handleId, alias) -> new CAbilityWhirlWind(handleId, alias)));
 
+		com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.batches.Batch1A
+				.register(this.codeToAbilityTypeDefinition);
+		com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.batches.Batch1B
+				.register(this.codeToAbilityTypeDefinition);
+		com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.batches.Batch1C
+				.register(this.codeToAbilityTypeDefinition);
+
+		for (final War3ID code : this.codeToAbilityTypeDefinition.keySet()) {
+			this.codeToImplementationSource.put(code, "java");
+		}
+
 		System.err.println("========================================================================");
 		System.err.println("Starting to load ability builder");
 		System.err.println("========================================================================");
@@ -301,6 +353,7 @@ public class CAbilityData {
 					for (final AbilityBuilderDupe dupe : behavior.getIds()) {
 						this.codeToAbilityTypeDefinition.put(War3ID.fromString(dupe.getId()),
 								new CAbilityTypeDefinitionAbilityTemplateBuilder(behavior));
+						this.codeToImplementationSource.put(War3ID.fromString(dupe.getId()), "ability-builder");
 					}
 				}
 				else {
@@ -308,6 +361,7 @@ public class CAbilityData {
 						final AbilityBuilderConfiguration config = new AbilityBuilderConfiguration(behavior, dupe);
 						this.codeToAbilityTypeDefinition.put(War3ID.fromString(config.getId()),
 								config.createDefinition());
+						this.codeToImplementationSource.put(War3ID.fromString(config.getId()), "ability-builder");
 					}
 				}
 			});
@@ -321,10 +375,23 @@ public class CAbilityData {
 
 	public void registerJassType(final War3ID war3id, final CAbilityTypeJassDefinition whichAbilityType) {
 		this.codeToAbilityTypeDefinition.put(war3id, whichAbilityType);
+		this.codeToImplementationSource.put(war3id, "jass");
+		this.aliasToAbilityType.clear();
 	}
 
 	public void registerAbilityBuilderType(final War3ID war3id, final AbilityBuilderConfiguration configuration) {
 		this.codeToAbilityTypeDefinition.put(war3id, configuration.createDefinition());
+		this.codeToImplementationSource.put(war3id, "ability-builder");
+		this.aliasToAbilityType.clear();
+	}
+
+	public String getImplementationSource(final War3ID alias) {
+		final GameObject gameObject = this.abilityData.get(alias);
+		if (gameObject == null) {
+			return "missing-object";
+		}
+		final War3ID code = War3ID.fromString(gameObject.readSLKTag("code"));
+		return this.codeToImplementationSource.getOrDefault(code, "missing-code");
 	}
 
 	public CAbilityType<?> getAbilityType(final War3ID alias) {
@@ -332,6 +399,9 @@ public class CAbilityData {
 		if (abilityType == null) {
 			final GameObject gameObject = this.abilityData.get(alias);
 			if (gameObject == null) {
+				if (this.reportedMissingObjects.add(alias)) {
+					System.err.println("MISSING_ABILITY_OBJECT alias=" + alias);
+				}
 				return null;
 			}
 			final War3ID code = War3ID.fromString(gameObject.readSLKTag("code"));

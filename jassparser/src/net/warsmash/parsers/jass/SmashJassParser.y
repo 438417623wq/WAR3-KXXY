@@ -336,7 +336,7 @@ baseExpression:
 	|
 	STRING_LITERAL //StringLiteralExpression
 	{
-		$$ = new LiteralJassExpression(StringJassValue.of($1));
+		$$ = new LiteralJassExpression(StringJassValue.of(jassProgram.resolveStringLiteral($1)));
 	}
 	|
 	INTEGER //IntegerLiteralExpression

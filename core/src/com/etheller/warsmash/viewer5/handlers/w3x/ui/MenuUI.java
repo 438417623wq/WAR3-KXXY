@@ -38,9 +38,11 @@ import com.etheller.warsmash.parsers.fdf.GameSkin;
 import com.etheller.warsmash.parsers.fdf.GameUI;
 import com.etheller.warsmash.parsers.fdf.datamodel.AnchorDefinition;
 import com.etheller.warsmash.parsers.fdf.datamodel.FramePoint;
+import com.etheller.warsmash.parsers.fdf.datamodel.MenuItem;
 import com.etheller.warsmash.parsers.fdf.datamodel.TextJustify;
 import com.etheller.warsmash.parsers.fdf.frames.CheckBoxFrame;
 import com.etheller.warsmash.parsers.fdf.frames.EditBoxFrame;
+import com.etheller.warsmash.parsers.fdf.frames.MenuFrame;
 import com.etheller.warsmash.parsers.fdf.frames.PopupMenuFrame;
 import com.etheller.warsmash.parsers.fdf.frames.GlueButtonFrame;
 import com.etheller.warsmash.parsers.fdf.frames.GlueTextButtonFrame;
@@ -86,6 +88,7 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayerUnit
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CRace;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CRaceManagerEntry;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CRacePreference;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.trigger.enumtypes.CMapDifficulty;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.trigger.enumtypes.CPlayerSlotState;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.command.ClickableFrame;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.command.FocusableFrame;
@@ -96,6 +99,7 @@ import com.etheller.warsmash.viewer5.handlers.w3x.ui.mapsetup.CurrentNetGameMapL
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.mapsetup.MapInfoPane;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.mapsetup.MapListContainer;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.mapsetup.PlayerSlotPaneListener;
+import com.etheller.warsmash.viewer5.handlers.w3x.ui.mapsetup.SinglePlayerMapSetup;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.mapsetup.TeamSetupPane;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.menu.BattleNetUI;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.menu.BattleNetUIActionListener;
@@ -164,6 +168,7 @@ public class MenuUI {
 	private MenuState menuState;
 	/** Path of the map that was last handed to {@link #startMap(String)}. */
 	private String lastLoadedMapPath;
+	private CMapDifficulty lastGameDifficulty = CMapDifficulty.NORMAL;
 
 	/** Used by the in-game "Restart" button to reload the same map. */
 	public String getLastLoadedMapPath() {
@@ -214,6 +219,11 @@ public class MenuUI {
 
 	private SpriteFrame warcraftIIILogo;
 	// Campaign
+	private static final CMapDifficulty[] CAMPAIGN_DIFFICULTIES = {
+			CMapDifficulty.EASY, CMapDifficulty.NORMAL, CMapDifficulty.HARD };
+	private static final String[] CAMPAIGN_DIFFICULTY_LABELS = { "容易", "普通", "困难" };
+	private CMapDifficulty selectedCampaignDifficulty = CMapDifficulty.NORMAL;
+	private PopupMenuFrame campaignDifficultyMenu;
 	private UIFrame campaignMenu;
 	private SpriteFrame campaignFade;
 	private GlueTextButtonFrame campaignBackButton;
@@ -252,6 +262,8 @@ public class MenuUI {
 	private boolean unifiedCampaignInfo = false;
 	private MapInfoPane skirmishMapInfoPane;
 	private War3MapConfig currentMapConfig;
+	private War3MapConfig selectedSkirmishMapConfig;
+	private String selectedSkirmishMapPath;
 	private final DataTable musicSLK;
 	private Music[] currentMusics;
 	private int currentMusicIndex;
@@ -1154,62 +1166,32 @@ public class MenuUI {
 
 		final GlueTextButtonFrame playGameButton = (GlueTextButtonFrame) this.rootFrame.getFrameByName("PlayGameButton",
 				0);
+		playGameButton.setEnabled(false);
 		final MapListContainer mapListContainer = new MapListContainer(this.rootFrame, this.uiViewport,
 				"MapListContainer", this.dataSource, profileListText.getFrameFont());
 		mapListContainer.addSelectionListener(new ListBoxSelelectionListener() {
-			War3Map lastMapListMap;
-			String prevSelectedItem = "";
-
 			@Override
 			public void onSelectionChanged(final int newSelectedIndex, final String newSelectedItem) {
+				if ((newSelectedItem != null) && newSelectedItem.equals(MenuUI.this.selectedSkirmishMapPath)
+						&& (MenuUI.this.selectedSkirmishMapConfig != null)
+						&& (MenuUI.this.currentMapConfig == MenuUI.this.selectedSkirmishMapConfig)) {
+					return;
+				}
+				// Invalidate the old selection before opening/configuring the next map. A failed
+				// selection must never start a different map with the previous lobby's config.
+				MenuUI.this.currentMapConfig = null;
+				MenuUI.this.selectedSkirmishMapConfig = null;
+				MenuUI.this.selectedSkirmishMapPath = null;
+				playGameButton.setEnabled(false);
+				teamSetupPane.clearMap(MenuUI.this.rootFrame, MenuUI.this.uiViewport);
+				MenuUI.this.skirmishMapInfoPane.toggleMapInfo(false);
 				if (newSelectedItem != null) {
-					if (newSelectedItem.compareTo(this.prevSelectedItem) == 0) {
-						return;
-					}
-					this.prevSelectedItem = newSelectedItem;
-
-					try {
-						final War3Map map = War3MapViewer.beginLoadingMap(MenuUI.this.dataSource, newSelectedItem);
-						if (this.lastMapListMap != null) {
-							try {
-								this.lastMapListMap.close();
-							}
-							catch (final IOException e) {
-								e.printStackTrace();
-							}
-							this.lastMapListMap = map;
-						}
+					try (final War3Map map = War3MapViewer.beginLoadingMap(MenuUI.this.dataSource, newSelectedItem)) {
 						final War3MapW3i mapInfo = map.readMapInformation();
-						final WTS wtsFile = Warcraft3MapObjectData.loadWTS(map);
-						MenuUI.this.rootFrame.setMapStrings(wtsFile);
-						final War3MapConfig war3MapConfig = new War3MapConfig(WarsmashConstants.MAX_PLAYERS);
-						for (int i = 0; (i < WarsmashConstants.MAX_PLAYERS) && (i < mapInfo.getPlayers().size()); i++) {
-							final CBasePlayer player = war3MapConfig.getPlayer(i);
-							player.setName(MenuUI.this.rootFrame.getTrigStr(mapInfo.getPlayers().get(i).getName()));
-						}
-						war3MapConfig.setMapName("NOTEXTERN: default name string");
-						war3MapConfig.setMapDescription("NOTEXTERN: default description string");
-						Jass2.loadConfig(map, MenuUI.this.uiViewport, MenuUI.this.uiScene, MenuUI.this.rootFrame,
-								war3MapConfig, WarsmashConstants.JASS_FILE_LIST).config();
-						boolean foundFirstHuman = false;
-						boolean foundFirstComp = false;
-						for (int i = 0; i < WarsmashConstants.MAX_PLAYERS; i++) {
-							final CBasePlayer player = war3MapConfig.getPlayer(i);
-							if (player.getController() == CMapControl.USER) {
-								if (!foundFirstHuman) {
-									player.setSlotState(CPlayerSlotState.PLAYING);
-									player.setName(MenuUI.this.profileManager.getCurrentProfile());
-									foundFirstHuman = true;
-								}
-							}
-							else if (player.getController() == CMapControl.COMPUTER) {
-								if (!foundFirstComp
-										|| mapInfo.hasFlag(War3MapW3iFlags.FIXED_PLAYER_SETTINGS_FOR_CUSTOM_FORCES)) {
-									player.setSlotState(CPlayerSlotState.PLAYING);
-									foundFirstComp = true;
-								}
-							}
-						}
+						final War3MapConfig war3MapConfig = readMapConfig(map, mapInfo);
+						SinglePlayerMapSetup.initialize(war3MapConfig, WarsmashConstants.MAX_PLAYERS,
+								mapInfo.hasFlag(War3MapW3iFlags.FIXED_PLAYER_SETTINGS_FOR_CUSTOM_FORCES),
+								MenuUI.this.profileManager.getCurrentProfile());
 						MenuUI.this.skirmishMapInfoPane.setMap(MenuUI.this.rootFrame, MenuUI.this.uiViewport, map,
 								mapInfo, war3MapConfig);
 						teamSetupPane.setMap(MenuUI.this.rootFrame, MenuUI.this.uiViewport, war3MapConfig,
@@ -1218,46 +1200,43 @@ public class MenuUI {
 										MenuUI.this.rootFrame, MenuUI.this.uiViewport));
 						MenuUI.this.currentMapConfig = war3MapConfig;
 						MenuUI.this.syncAdvancedOptions();
+						MenuUI.this.selectedSkirmishMapConfig = war3MapConfig;
+						MenuUI.this.selectedSkirmishMapPath = newSelectedItem;
+						playGameButton.setEnabled(true);
 					}
-					catch (final IOException e) {
-						e.printStackTrace();
-					}
-					catch (final RuntimeException e) {
-						// One unusable map must not take the whole menu down: a single bad archive
-						// used to kill the process from inside war3map.j config, which read as "the
-						// map list does nothing" from the outside.
-						com.badlogic.gdx.Gdx.app.error("War3UI", "MAP_SELECT_FAILED " + newSelectedItem, e);
+					catch (final IOException | RuntimeException e) {
 						MenuUI.this.currentMapConfig = null;
+						MenuUI.this.selectedSkirmishMapConfig = null;
+						MenuUI.this.selectedSkirmishMapPath = null;
+						playGameButton.setEnabled(false);
+						teamSetupPane.clearMap(MenuUI.this.rootFrame, MenuUI.this.uiViewport);
+						MenuUI.this.skirmishMapInfoPane.toggleMapInfo(false);
+						com.badlogic.gdx.Gdx.app.error("War3UI", "MAP_SELECT_FAILED " + newSelectedItem, e);
 					}
 				}
 			}
 		});
+
 		playGameButton.setOnClick(new Runnable() {
 			@Override
 			public void run() {
 				final String selectedItem = mapListContainer.getSelectedItem();
-				if (selectedItem != null) {
+				final int localPlayerIndex = getSkirmishLocalPlayer(selectedItem);
+				if (localPlayerIndex >= 0) {
 					MenuUI.this.campaignMenu.setVisible(false);
 					MenuUI.this.campaignBackButton.setVisible(false);
 					MenuUI.this.missionSelectFrame.setVisible(false);
 					MenuUI.this.campaignSelectFrame.setVisible(false);
 					MenuUI.this.campaignWarcraftIIILogo.setVisible(false);
 					MenuUI.this.campaignRootMenuUI.setVisible(false);
-					MenuUI.this.currentMissionSelectMenuUI.setVisible(false);
+					if (MenuUI.this.currentMissionSelectMenuUI != null) {
+						MenuUI.this.currentMissionSelectMenuUI.setVisible(false);
+					}
 					MenuUI.this.skirmish.setVisible(false);
 					MenuUI.this.glueSpriteLayerTopLeft.setSequence("Death");
 					MenuUI.this.glueSpriteLayerTopRight.setSequence("Death");
 					MenuUI.this.beginGameInformation = new BeginGameInformation();
 					MenuUI.this.beginGameInformation.gameMapLookup = new CurrentNetGameMapLookupPath(selectedItem);
-					int localPlayerIndex = -1;
-					for (int i = 0; i < WarsmashConstants.MAX_PLAYERS; i++) {
-						final CBasePlayer configPlayer = MenuUI.this.currentMapConfig.getPlayer(i);
-						if ((configPlayer.getSlotState() == CPlayerSlotState.PLAYING)
-								&& (configPlayer.getController() == CMapControl.USER)) {
-							localPlayerIndex = i;
-							break;
-						}
-					}
 					MenuUI.this.beginGameInformation.localPlayerIndex = localPlayerIndex;
 					MenuUI.this.lastGameMode = "skirmish";
 					MenuUI.this.menuState = MenuState.GOING_TO_MAP;
@@ -1293,6 +1272,7 @@ public class MenuUI {
 
 		this.campaignSelectFrame = this.rootFrame.getFrameByName("CampaignSelectFrame", 0);
 		this.campaignSelectFrame.setVisible(false);
+		bindCampaignDifficulty();
 
 		this.campaignWarcraftIIILogo = (SpriteFrame) this.rootFrame.getFrameByName("WarCraftIIILogo", 0);
 		this.rootFrame.setSpriteFrameModel(this.campaignWarcraftIIILogo, this.rootFrame.getSkinField("MainMenuLogo"));
@@ -1311,6 +1291,7 @@ public class MenuUI {
 		this.campaignBackButton.setOnClick(new Runnable() {
 			@Override
 			public void run() {
+				closeCampaignDifficultyMenu();
 				if (MenuUI.this.menuState == MenuState.MISSION_SELECT) {
 					MenuUI.this.currentMissionSelectMenuUI.setVisible(false);
 					MenuUI.this.missionSelectFrame.setVisible(false);
@@ -1360,6 +1341,7 @@ public class MenuUI {
 						missionSelectMenuUI.addButton(mission.getHeader(), mission.getMissionName(), new Runnable() {
 							@Override
 							public void run() {
+								closeCampaignDifficultyMenu();
 								// CampaignStrings can point a mission at a non-map
 								// asset (for example the undead campaign's final
 								// entry points at
@@ -1384,9 +1366,13 @@ public class MenuUI {
 								try {
 									loadAndCacheMapConfigs(mission.getMapFilename());
 								}
-								catch (final IOException e) {
-									e.printStackTrace();
+								catch (final IOException | RuntimeException e) {
+									MenuUI.this.currentMapConfig = null;
+									Gdx.app.error("War3UI", "MAP_CONFIG_FAILED " + mission.getMapFilename(), e);
+									reportMapLoadFailure(mission.getMapFilename(), "无法读取地图配置");
+									return;
 								}
+								MenuUI.this.currentMapConfig.setGameDifficulty(MenuUI.this.selectedCampaignDifficulty);
 								int localPlayerIndex = -1;
 								for (int i = 0; i < WarsmashConstants.MAX_PLAYERS; i++) {
 									final CBasePlayer player = MenuUI.this.currentMapConfig.getPlayer(i);
@@ -1410,6 +1396,7 @@ public class MenuUI {
 					this.campaignRootMenuUI.addButton(campaign.getHeader(), campaign.getName(), new Runnable() {
 						@Override
 						public void run() {
+							closeCampaignDifficultyMenu();
 							if (campaign != MenuUI.this.currentCampaign) {
 								MenuUI.this.campaignMenu.setVisible(false);
 								MenuUI.this.campaignBackButton.setVisible(false);
@@ -1698,10 +1685,57 @@ public class MenuUI {
 		this.glueScreenLoop.play(this.uiScene.audioContext, 0f, 0f, 0f);
 	}
 
+	private void bindCampaignDifficulty() {
+		this.campaignDifficultyMenu = popupMenuFrame("DifficultySelect");
+		if ((this.campaignDifficultyMenu == null)
+				|| !(this.campaignDifficultyMenu.getPopupMenuFrame() instanceof MenuFrame)) {
+			return;
+		}
+		final MenuFrame items = (MenuFrame) this.campaignDifficultyMenu.getPopupMenuFrame();
+		final List<MenuItem> choices = new ArrayList<>();
+		for (int i = 0; i < CAMPAIGN_DIFFICULTIES.length; i++) {
+			final String key = CAMPAIGN_DIFFICULTIES[i].name();
+			final String localized = this.rootFrame.getTemplates().getDecoratedString(key);
+			choices.add(new MenuItem(key.equals(localized) ? CAMPAIGN_DIFFICULTY_LABELS[i] : localized, i));
+		}
+		// The campaign FDF supplies an empty MENU; setItems also creates its clickable rows.
+		items.setItems(this.uiViewport, choices);
+		this.campaignDifficultyMenu.setMenuClickListener((button, index) -> {
+			closeCampaignDifficultyMenu();
+			if ((index >= 0) && (index < CAMPAIGN_DIFFICULTIES.length)) {
+				this.selectedCampaignDifficulty = CAMPAIGN_DIFFICULTIES[index];
+				setPopupTitle(this.campaignDifficultyMenu, index, CAMPAIGN_DIFFICULTY_LABELS);
+			}
+		});
+		setPopupTitle(this.campaignDifficultyMenu, this.selectedCampaignDifficulty.ordinal(),
+				CAMPAIGN_DIFFICULTY_LABELS);
+		closeCampaignDifficultyMenu();
+	}
+
+	private void closeCampaignDifficultyMenu() {
+		// PopupMenuFrame's menu is attached to GameUI, outside the campaign panel's subtree.
+		if ((this.campaignDifficultyMenu != null) && (this.campaignDifficultyMenu.getPopupMenuFrame() != null)) {
+			this.campaignDifficultyMenu.getPopupMenuFrame().setVisible(false);
+		}
+	}
+
+	private void rememberStartedMap(final String mapFilename) {
+		this.lastLoadedMapPath = mapFilename;
+		this.lastGameDifficulty = this.currentMapConfig.getGameDifficulty();
+	}
+
+	private void restoreRestartDifficulty(final String mapFilename) {
+		if ((mapFilename != null) && mapFilename.equals(this.lastLoadedMapPath)) {
+			this.currentMapConfig.setGameDifficulty(this.lastGameDifficulty == null
+					? CMapDifficulty.NORMAL : this.lastGameDifficulty);
+		}
+	}
+
 	private void internalStartMap(final String mapFilename, final int localPlayerIndex) {
 		// Every entry point (skirmish, campaign, -loadfile, load-game) funnels through here, so this is the
 		// one place that can reliably answer "which map is the in-game save/restart UI looking at?".
-		this.lastLoadedMapPath = mapFilename;
+		closeCampaignDifficultyMenu();
+		rememberStartedMap(mapFilename);
 		this.loadingFrame.setVisible(true);
 		this.loadingBar.setVisible(true);
 		this.loadingCustomPanel.setVisible(true);
@@ -1777,6 +1811,15 @@ public class MenuUI {
 		return string;
 	}
 
+	/** A path and its successfully selected config must still match before leaving the lobby. */
+	private int getSkirmishLocalPlayer(final String selectedItem) {
+		if ((selectedItem == null) || !selectedItem.equals(this.selectedSkirmishMapPath)
+				|| (this.currentMapConfig == null) || (this.currentMapConfig != this.selectedSkirmishMapConfig)) {
+			return -1;
+		}
+		return SinglePlayerMapSetup.findLocalPlayer(this.currentMapConfig, WarsmashConstants.MAX_PLAYERS);
+	}
+
 	public void startMap(final String mapFilename) {
 		startMap(mapFilename, null);
 	}
@@ -1786,25 +1829,51 @@ public class MenuUI {
 	 * taken in a skirmish keeps the same races, teams, colours and local slot instead of the map defaults.
 	 */
 	public void startMap(final String mapFilename, final SaveSnapshot.MapConfigState savedConfig) {
+		closeCampaignDifficultyMenu();
 		// A bad -es map path used to reach War3MapViewer.beginLoadingMap on the render thread and kill
 		// the process with IllegalArgumentException. Reject it here while the menu is still intact.
 		if (!isMapPathResolvable(mapFilename)) {
 			reportMapLoadFailure(mapFilename, "找不到地图文件");
 			return;
 		}
+		final int localPlayerIndex;
+		try {
+			final War3MapW3i mapInfo = loadAndCacheMapConfigs(mapFilename);
+			if ((savedConfig != null) && savedConfig.valid) {
+				applySavedMapConfig(savedConfig);
+				localPlayerIndex = savedConfig.localPlayerIndex < 0 ? 0 : savedConfig.localPlayerIndex;
+				this.lastGameMode = savedConfig.gameMode;
+			}
+			else {
+				if (savedConfig == null) {
+					restoreRestartDifficulty(mapFilename);
+				}
+				else {
+					// Saves predating lobby capture must not inherit the last session's difficulty.
+					this.currentMapConfig.setGameDifficulty(CMapDifficulty.NORMAL);
+				}
+				localPlayerIndex = SinglePlayerMapSetup.initialize(this.currentMapConfig, WarsmashConstants.MAX_PLAYERS,
+						mapInfo.hasFlag(War3MapW3iFlags.FIXED_PLAYER_SETTINGS_FOR_CUSTOM_FORCES),
+						this.profileManager.getCurrentProfile());
+				if (localPlayerIndex < 0) {
+					this.currentMapConfig = null;
+					reportMapLoadFailure(mapFilename, "地图没有可用的人类玩家槽");
+					return;
+				}
+			}
+		}
+		catch (final IOException | RuntimeException e) {
+			this.currentMapConfig = null;
+			com.badlogic.gdx.Gdx.app.error("War3UI", "MAP_CONFIG_FAILED " + mapFilename, e);
+			reportMapLoadFailure(mapFilename, "无法读取地图配置");
+			return;
+		}
+
 		this.singlePlayerMenu.setVisible(false);
 		if(this.saveLoadDialog!=null)this.saveLoadDialog.hide();
 		if(this.loadSavedGameScreen!=null)this.loadSavedGameScreen.hide();
-		this.lastLoadedMapPath = mapFilename;
+		rememberStartedMap(mapFilename);
 		this.mainMenuFrame.setVisible(false);
-
-		try {
-			loadAndCacheMapConfigs(mapFilename);
-		}
-		catch (final IOException e) {
-			e.printStackTrace();
-		}
-
 		MenuUI.this.campaignMenu.setVisible(false);
 		MenuUI.this.campaignBackButton.setVisible(false);
 		MenuUI.this.missionSelectFrame.setVisible(false);
@@ -1819,28 +1888,6 @@ public class MenuUI {
 		MenuUI.this.glueSpriteLayerTopRight.setSequence("Death");
 		MenuUI.this.beginGameInformation = new BeginGameInformation();
 		MenuUI.this.beginGameInformation.gameMapLookup = new CurrentNetGameMapLookupPath(mapFilename);
-		int localPlayerIndex = -1;
-		if ((savedConfig != null) && savedConfig.valid) {
-			applySavedMapConfig(savedConfig);
-			localPlayerIndex = savedConfig.localPlayerIndex;
-			this.lastGameMode = savedConfig.gameMode;
-		}
-		else {
-			for (int i = 0; i < WarsmashConstants.MAX_PLAYERS; i++) {
-				final CBasePlayer player = this.currentMapConfig.getPlayer(i);
-				if (player.getController() == CMapControl.USER) {
-					player.setSlotState(CPlayerSlotState.PLAYING);
-//					player.setName(MenuUI.this.profileManager.getCurrentProfile());
-//					break;
-					if (localPlayerIndex == -1) {
-						localPlayerIndex = i;
-					}
-				}
-			}
-		}
-		if (localPlayerIndex < 0) {
-			localPlayerIndex = 0;
-		}
 		MenuUI.this.beginGameInformation.localPlayerIndex = localPlayerIndex;
 //		this.beginGameInformation.loadingStarted = true;
 		MenuUI.this.menuState = MenuState.GOING_TO_MAP;
@@ -1872,6 +1919,7 @@ public class MenuUI {
 	 * is restored first so the user is left in a usable state.
 	 */
 	private void reportMapLoadFailure(final String mapFilename, final String reason) {
+		closeCampaignDifficultyMenu();
 		final String message = "无法打开地图：\n" + (mapFilename == null ? "(空路径)" : mapFilename) + "\n" + reason;
 		this.lastSaveError = message;
 		System.out.println("[War3MapLoad] MAP_LOAD_REJECTED path=" + mapFilename + " reason=" + reason);
@@ -1903,10 +1951,15 @@ public class MenuUI {
 		}
 	}
 
-	/** Re-applies a snapshot's lobby setup onto the freshly parsed map configuration. */	private void applySavedMapConfig(final SaveSnapshot.MapConfigState saved) {
+	/** Re-applies a snapshot's lobby setup onto the freshly parsed map configuration. */
+	private void applySavedMapConfig(final SaveSnapshot.MapConfigState saved) {
 		if (this.currentMapConfig == null) {
 			return;
 		}
+		final CMapDifficulty[] gameDifficulties = CMapDifficulty.values();
+		this.currentMapConfig.setGameDifficulty((saved.gameDifficulty >= 0)
+				&& (saved.gameDifficulty < gameDifficulties.length)
+						? gameDifficulties[saved.gameDifficulty] : CMapDifficulty.NORMAL);
 		final CMapControl[] controls = CMapControl.values();
 		final CPlayerSlotState[] slots = CPlayerSlotState.values();
 		final AIDifficulty[] difficulties = AIDifficulty.values();
@@ -1959,21 +2012,31 @@ public class MenuUI {
 		return lower.endsWith(".w3x") || lower.endsWith(".w3m");
 	}
 
-	private void loadAndCacheMapConfigs(final String mapFilename) throws IOException {
-		try (final War3Map map = War3MapViewer.beginLoadingMap(MenuUI.this.dataSource, mapFilename)) {
-		final War3MapW3i mapInfo = map.readMapInformation();
+	private War3MapW3i loadAndCacheMapConfigs(final String mapFilename) throws IOException {
+		final War3MapW3i mapInfo;
+		final War3MapConfig war3MapConfig;
+		try (final War3Map map = War3MapViewer.beginLoadingMap(this.dataSource, mapFilename)) {
+			mapInfo = map.readMapInformation();
+			war3MapConfig = readMapConfig(map, mapInfo);
+		}
+		this.currentMapConfig = war3MapConfig;
+		return mapInfo;
+	}
+
+	private War3MapConfig readMapConfig(final War3Map map, final War3MapW3i mapInfo) throws IOException {
 		final WTS wtsFile = Warcraft3MapObjectData.loadWTS(map);
-		MenuUI.this.rootFrame.setMapStrings(wtsFile);
+		this.rootFrame.setMapStrings(wtsFile);
 		final War3MapConfig war3MapConfig = new War3MapConfig(WarsmashConstants.MAX_PLAYERS);
 		for (int i = 0; (i < WarsmashConstants.MAX_PLAYERS) && (i < mapInfo.getPlayers().size()); i++) {
 			final CBasePlayer player = war3MapConfig.getPlayer(i);
-			player.setName(MenuUI.this.rootFrame.getTrigStr(mapInfo.getPlayers().get(i).getName()));
+			player.setName(this.rootFrame.getTrigStr(mapInfo.getPlayers().get(i).getName()));
 		}
-		Jass2.loadConfig(map, MenuUI.this.uiViewport, MenuUI.this.uiScene, MenuUI.this.rootFrame, war3MapConfig,
+		war3MapConfig.setMapName("NOTEXTERN: default name string");
+		war3MapConfig.setMapDescription("NOTEXTERN: default description string");
+		Jass2.loadConfig(map, this.uiViewport, this.uiScene, this.rootFrame, war3MapConfig,
 				WarsmashConstants.JASS_FILE_LIST).config();
 		com.etheller.warsmash.util.MapCompatReport.stage("CONFIG_ENTRY_RETURNED");
-		MenuUI.this.currentMapConfig = war3MapConfig;
-		}
+		return war3MapConfig;
 	}
 
 	private void setCurrentProfile(final String selectedProfileName) {
@@ -2444,7 +2507,8 @@ public class MenuUI {
 			this.pendingSave=snapshot;
 			if(this.saveLoadDialog!=null)this.saveLoadDialog.hide();
 			if(this.loadSavedGameScreen!=null)this.loadSavedGameScreen.hide();
-			startMap(snapshot.header.mapPath, snapshot.mapConfig);
+			startMap(snapshot.header.mapPath,
+					snapshot.mapConfig == null ? new SaveSnapshot.MapConfigState() : snapshot.mapConfig);
 		}catch(java.io.IOException failure){throw new IllegalStateException("读取失败："+failure.getMessage(),failure);}
 	}
 
@@ -3191,6 +3255,7 @@ public class MenuUI {
 	}
 
 	public void hide() {
+		closeCampaignDifficultyMenu();
 		this.glueScreenLoop.stop();
 		stopMusic();
 	}

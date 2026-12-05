@@ -92,6 +92,8 @@ public final class SaveSnapshot {
     public static final class MapConfigState {
         public boolean valid;
         public int localPlayerIndex=-1;
+        /** Missing in older saves; those sessions use normal difficulty. */
+        public int gameDifficulty=com.etheller.warsmash.viewer5.handlers.w3x.simulation.trigger.enumtypes.CMapDifficulty.NORMAL.ordinal();
         public String gameMode="",mapName="";
         public int[] controller=new int[0],slotState=new int[0],color=new int[0],teamSlot=new int[0];
         public int[] racePref=new int[0],handicap=new int[0],aiDifficulty=new int[0];

@@ -85,8 +85,16 @@ public class DesktopLauncher {
 				iniPath = arg[argIndex];
 			}
 		}
-		if (Boolean.getBoolean("warsmash.probe.exitAfter300") || Boolean.getBoolean("warsmash.probe.exitAtSnapshot")) {
+		if (Boolean.getBoolean("warsmash.probe.exitAfter300") || Boolean.getBoolean("warsmash.probe.exitAtSnapshot")
+				|| (System.getProperty("warsmash.diag.scenario") != null)) {
 			config.width = 1280;config.height = 720;config.fullscreen = false;
+		}
+		for (final String argument : arg) {
+			if ("-hidden".equals(argument)) {
+				// Scenario runs: LWJGL 2 cannot hide its window, so keep it off every monitor.
+				config.x = 30000;
+				config.y = 30000;
+			}
 		}
 		if (!noLogs) {
 			new File("Logs").mkdir();

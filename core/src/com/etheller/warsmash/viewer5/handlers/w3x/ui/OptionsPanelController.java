@@ -15,6 +15,10 @@ import com.etheller.warsmash.parsers.fdf.frames.SetPoint;
 import com.etheller.warsmash.parsers.fdf.frames.StringFrame;
 import com.etheller.warsmash.parsers.fdf.frames.UIFrame;
 import com.etheller.warsmash.util.GameSettings;
+import com.etheller.warsmash.viewer5.Scene;
+import com.etheller.warsmash.viewer5.handlers.w3x.War3MapViewer;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.config.War3MapConfig;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.trigger.enumtypes.CMapDifficulty;
 
 /**
  * Drives a vanilla Warcraft III options panel so that the in-game F10 menu and the main
@@ -142,9 +146,9 @@ public class OptionsPanelController {
 				"InputSprocketCheckBox", "InputSprocketLabel", "GameSpeedSlider", "GameSpeedLabel", "GameSpeedValue",
 				"GammaSlider", "GammaDarkLabel", "GammaBrightLabel", "GammaNotch" };
 		esc.staticLabelNames = new String[] { "ResolutionValue", "ModelDetailValue", "AnimQualityValue",
-				"TextureQualityValue", "SpellFilterValue", "DifficultyValue", "CustomKeysValue", "ProviderValue" };
+				"TextureQualityValue", "SpellFilterValue", "CustomKeysValue", "ProviderValue" };
 		esc.staticLabelTexts = new String[] { null /* filled with the real screen size */, "高", "高", "高", "高",
-				"普通", "关", "默认" };
+				"关", "默认" };
 		ESC = esc;
 
 		final Schema glue = new Schema("OptionsMenu", null, "GameplayPanel", "VideoPanel", "SoundPanel", null,
@@ -1231,10 +1235,36 @@ public class OptionsPanelController {
 				this.keyScrollSlider.setValue(this.rootFrame, this.uiViewport, scrollPercent);
 			}
 			refreshQualityLabels();
+			refreshDifficultyLabel();
 		}
 		finally {
 			this.syncing = false;
 		}
+	}
+
+	private void refreshDifficultyLabel() {
+		final UIFrame frame = find("DifficultyValue");
+		if (!(frame instanceof StringFrame)) {
+			return;
+		}
+		CMapDifficulty difficulty = CMapDifficulty.NORMAL;
+		final Scene scene = this.rootFrame.getUiScene();
+		if ((scene != null) && (scene.viewer instanceof War3MapViewer)) {
+			final War3MapConfig config = ((War3MapViewer) scene.viewer).getMapConfig();
+			if ((config != null) && (config.getGameDifficulty() != null)) {
+				difficulty = config.getGameDifficulty();
+			}
+		}
+		String text = this.rootFrame.getTemplates().getDecoratedString(difficulty.name());
+		if (difficulty.name().equals(text)) {
+			switch (difficulty) {
+			case EASY: text = "容易"; break;
+			case HARD: text = "困难"; break;
+			case INSANE: text = "疯狂"; break;
+			default: text = "普通"; break;
+			}
+		}
+		setLabel((StringFrame) frame, text);
 	}
 
 	private void refreshQualityLabels() {

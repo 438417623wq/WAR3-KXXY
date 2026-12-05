@@ -13,14 +13,15 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilitybuilder.core
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.behaviors.CBehavior;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.behaviors.CBehaviorCategory;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.behaviors.CBehaviorVisitor;
-import com.etheller.warsmash.viewer5.handlers.w3x.simulation.trigger.JassGameEventsWar3;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.behaviors.skills.CSpellCastEvents;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.util.CommandStringErrorKeys;
 
 public class CBehaviorAbilityBuilderNoTarget implements ABBehavior {
 	private Map<String, Object> localStore;
 	private AbilityBuilderActiveAbility ability;
 	
-	private int castStartTick = 0;
+	private int castStartTick = -1;
+	private final CSpellCastEvents castEvents;
 	private boolean doneEffect = false;
 	private boolean channeling = false;
 	
@@ -35,6 +36,7 @@ public class CBehaviorAbilityBuilderNoTarget implements ABBehavior {
 		this.unit = unit;
 		this.localStore = localStore;
 		this.ability = ability;
+		this.castEvents = new CSpellCastEvents(unit, ability);
 	}
 	
 	public void setInstant(boolean instant) {
@@ -68,7 +70,9 @@ public class CBehaviorAbilityBuilderNoTarget implements ABBehavior {
 	@Override
 	public ABBehavior reset() {
 		this.doneEffect = false;
-		this.castStartTick = 0;
+		this.channeling = false;
+		this.castEvents.reset(null);
+		this.castStartTick = -1;
 		this.localStore.put(ABLocalStoreKeys.CHANNELING, false);
 		this.orderId = this.ability.getBaseOrderId();
 		return this;
@@ -77,7 +81,9 @@ public class CBehaviorAbilityBuilderNoTarget implements ABBehavior {
 	@Override
 	public ABBehavior reset(int orderId) {
 		this.doneEffect = false;
-		this.castStartTick = 0;
+		this.channeling = false;
+		this.castEvents.reset(null);
+		this.castStartTick = -1;
 		this.localStore.put(ABLocalStoreKeys.CHANNELING, false);
 		this.orderId = orderId;
 		return this;
@@ -85,14 +91,10 @@ public class CBehaviorAbilityBuilderNoTarget implements ABBehavior {
 
 	@Override
 	public CBehavior update(final CSimulation game) {
-		boolean wasChanneling = this.channeling;
-		if (this.castStartTick == 0) {
-			this.unit.fireSpellEvents(game, JassGameEventsWar3.EVENT_UNIT_SPELL_CAST, this.ability, null);
-			if (this.unit.getCurrentBehavior() != this) {
-				return this.unit.getCurrentBehavior();
-			} else if (this.unit.isPaused()) {
-				return this;
-			}
+		if (!this.castEvents.start(game, this)) {
+			return this.castEvents.interruptedBehavior(game, this);
+		}
+		if (this.castStartTick == -1) {
 			this.castStartTick = game.getGameTurnTick();
 			
 			if (!this.unit.chargeMana(this.ability.getChargedManaCost())) {
@@ -103,6 +105,9 @@ public class CBehaviorAbilityBuilderNoTarget implements ABBehavior {
 			this.ability.startCooldown(game, this.unit);
 			
 			this.ability.runBeginCastingActions(game, unit, orderId);
+			if (!this.castEvents.isActive(this)) {
+				return this.castEvents.interruptedBehavior(game, this);
+			}
 			CBehavior newBehavior = (CBehavior) localStore.get(ABLocalStoreKeys.NEWBEHAVIOR);
 			if (newBehavior != null) {
 				localStore.remove(ABLocalStoreKeys.NEWBEHAVIOR);
@@ -116,7 +121,7 @@ public class CBehaviorAbilityBuilderNoTarget implements ABBehavior {
 		}
 		
 		if (instant) {
-			CBehavior beh = tryDoEffect(game, wasChanneling);
+			CBehavior beh = tryDoEffect(game);
 			if (beh != null) {
 				return beh;
 			}
@@ -126,6 +131,7 @@ public class CBehaviorAbilityBuilderNoTarget implements ABBehavior {
 				return newBehavior;
 			}
 			if (!this.channeling) {
+				this.castEvents.complete();
 				return this.unit.pollNextOrderBehavior(game);
 			}
 		} else {
@@ -135,7 +141,7 @@ public class CBehaviorAbilityBuilderNoTarget implements ABBehavior {
 			final int backswingTicks = (int) (this.unit.getUnitType().getCastBackswingPoint()
 					/ WarsmashConstants.SIMULATION_STEP_TIME);
 			if ((ticksSinceCast >= castPointTicks) || (ticksSinceCast >= backswingTicks)) {
-				CBehavior beh = tryDoEffect(game, wasChanneling);
+				CBehavior beh = tryDoEffect(game);
 				if (beh != null) {
 					return beh;
 				}
@@ -146,42 +152,41 @@ public class CBehaviorAbilityBuilderNoTarget implements ABBehavior {
 				}
 			}
 			if ((ticksSinceCast >= backswingTicks) && !this.channeling) {
+				this.castEvents.complete();
 				return this.unit.pollNextOrderBehavior(game);
 			}
 		}
 		return this;
 	}
 	
-	private CBehavior tryDoEffect(CSimulation game, boolean wasChanneling) {
-		boolean wasEffectDone = this.doneEffect;
-		if (!wasEffectDone) {
-			this.unit.fireSpellEvents(game, JassGameEventsWar3.EVENT_UNIT_SPELL_EFFECT, this.ability, null);
-			if (this.unit.getCurrentBehavior() != this) {
-				return this.unit.getCurrentBehavior();
-			} else if (this.unit.isPaused()) {
-				return this;
+	private CBehavior tryDoEffect(CSimulation game) {
+		if (!this.doneEffect) {
+			if (!this.castEvents.effect(game, this)) {
+				return this.castEvents.interruptedBehavior(game, this);
 			}
+			this.doneEffect = true;
 			if (this.channeling) {
-				this.unit.fireSpellEvents(game, JassGameEventsWar3.EVENT_UNIT_SPELL_CHANNEL, this.ability, null);
-				if (this.unit.getCurrentBehavior() != this) {
-					return this.unit.getCurrentBehavior();
-				} else if (this.unit.isPaused()) {
-					return this;
-				}
 				game.unitLoopSoundEffectEvent(this.unit, this.ability.getAlias());
 			}
 			else {
 				game.unitSoundEffectEvent(this.unit, this.ability.getAlias());
 			}
-			this.doneEffect = true;
-			
 			this.ability.runEndCastingActions(game, unit, orderId);
 			this.channeling = (boolean) localStore.get(ABLocalStoreKeys.CHANNELING);
-			
 		}
-		this.channeling = this.channeling && this.doChannelTick(game, this.unit);
-		if (wasEffectDone && wasChanneling && !this.channeling) {
-			endChannel(game, false);
+		if (!this.castEvents.isActive(this)) {
+			checkEndChannel(game, true);
+			return this.castEvents.interruptedBehavior(game, this);
+		}
+		if (this.channeling) {
+			final boolean keepChanneling = this.doChannelTick(game, this.unit);
+			if (this.channeling && !keepChanneling) {
+				this.channeling = false;
+				endChannel(game, false);
+			}
+		}
+		if (!this.castEvents.isActive(this)) {
+			return this.castEvents.interruptedBehavior(game, this);
 		}
 		return null;
 	}
@@ -197,9 +202,8 @@ public class CBehaviorAbilityBuilderNoTarget implements ABBehavior {
 
 	@Override
 	public void end(final CSimulation game, boolean interrupted) {
-		checkEndChannel(game, interrupted);
-		this.unit.fireSpellEvents(game, JassGameEventsWar3.EVENT_UNIT_SPELL_ENDCAST, this.ability, null);
-		this.unit.fireSpellEvents(game, JassGameEventsWar3.EVENT_UNIT_SPELL_FINISH, this.ability, null);
+		checkEndChannel(game, true);
+		this.castEvents.end(game, interrupted);
 	}
 
 	private void checkEndChannel(final CSimulation game, final boolean interrupted) {

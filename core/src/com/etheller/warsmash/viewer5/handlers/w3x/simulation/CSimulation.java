@@ -61,6 +61,7 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.pathing.CPathfindin
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CAllianceType;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CMapControl;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayer;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CMapFlag;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayerColor;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayerJass;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayerState;
@@ -117,6 +118,7 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 	private final LinkedList<CTimer> activeTimers = new LinkedList<>();
 	private final List<CTimer> addedTimers = new ArrayList<>();
 	private final List<CTimer> removedTimers = new ArrayList<>();
+	private final CUnitRangeEvents unitRangeEvents = new CUnitRangeEvents(this);
 	private final List<Trigger> addedOnTickTriggers = new ArrayList<>();
 	private final List<Trigger> removedOnTickTriggers = new ArrayList<>();
 	private final LinkedList<Trigger> onTickTriggers = new LinkedList<>();
@@ -131,6 +133,9 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 	private boolean daytime;
 	private final Set<CDestructable> ownedTreeSet = new HashSet<>();
 	private GlobalScope globalScope;
+	// Lobby visibility overrides the fog switches controlled by map scripts.
+	private final boolean mapAlwaysVisible;
+	private final boolean mapExplored;
 	private boolean fogMaskEnabled = true;
 	private boolean fogEnabled = true;
 	private final List<Runnable> postUpdateCallbacks = new ArrayList<>();
@@ -162,6 +167,8 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 			final DataTable standardUpgradeEffectMeta, final SimulationRenderController simulationRenderController,
 			final PathingGrid pathingGrid, final Rectangle entireMapBounds, final Random seededRandom,
 			final CommandErrorListener commandErrorListener, final com.etheller.warsmash.datasources.DataSource dataSource) {
+		this.mapAlwaysVisible = config.isMapFlagSet(CMapFlag.MAP_FOG_ALWAYS_VISIBLE);
+		this.mapExplored = config.isMapFlagSet(CMapFlag.MAP_FOG_MAP_EXPLORED);
 		this.mapVersion = mapVersion;
 		this.gameplayConstants = new CGameplayConstants(miscData);
 		CFogModifier.setConstants(this.gameplayConstants);
@@ -279,6 +286,7 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 
 	public void clearWorldForStateRestore() {
 		if (!this.globalScope.isStateRestoreInProgress()) throw new IllegalStateException("State restore guard required");
+		this.unitRangeEvents.clear();
 		finishAddingNewUnits();
 		for (final CUnit unit : new ArrayList<>(this.units)) {
 			final com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.inventory.CAbilityInventory inventory=unit.getInventoryData();
@@ -313,6 +321,15 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 
 	public List<CDestructable> getDestructables() {
 		return this.destructables;
+	}
+
+	public RemovableTriggerEvent registerUnitInRangeEvent(final GlobalScope globalScope, final Trigger trigger,
+			final CUnit center, final float radius, final TriggerBooleanExpression filter) {
+		return this.unitRangeEvents.register(globalScope, trigger, center, radius, filter);
+	}
+
+	void onUnitRemovedFromRanges(final CUnit unit) {
+		this.unitRangeEvents.unitRemoved(unit);
 	}
 
 	public void registerTimer(final CTimer timer) {
@@ -714,6 +731,10 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 	}
 
 	public void removeUnit(final CUnit unit) {
+		if ((unit == null) || unit.isRemoved()) {
+			return;
+		}
+		unit.markRemoved(this);
 		unit.setHidden(true);
 		final CPlayer player = this.getPlayer(unit.getPlayerIndex());
 		if (unit.getFoodMade() != 0) {
@@ -790,6 +811,15 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 
 	public Random getSeededRandom() {
 		return this.seededRandom;
+	}
+
+	/**
+	 * Bounded roll in [0, bound). Use this instead of Random.nextFloat(float): that
+	 * overload only exists where java.util.Random implements RandomGenerator, which
+	 * is not the case on Android's ART runtime.
+	 */
+	public float nextRandomFloat(final float bound) {
+		return this.seededRandom.nextFloat() * bound;
 	}
 
 	public void unitDamageEvent(final CUnit damagedUnit, final String weaponSound, final String armorType) {
@@ -1286,7 +1316,7 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 
 	@Override
 	public boolean isFogMaskEnabled() {
-		return this.fogMaskEnabled;
+		return this.fogMaskEnabled && !this.mapAlwaysVisible && !this.mapExplored;
 	}
 
 	public void setFogEnabled(final boolean fogEnabled) {
@@ -1295,7 +1325,7 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 
 	@Override
 	public boolean isFogEnabled() {
-		return this.fogEnabled;
+		return this.fogEnabled && !this.mapAlwaysVisible;
 	}
 
 	@Override
@@ -1303,30 +1333,30 @@ public class CSimulation implements CPlayerAPI, CFogMaskSettings {
 		final CFogState state = CFogState.getByMask(mask);
 		switch (state) {
 		case MASKED:
-			if (this.fogMaskEnabled) {
-				if (this.fogEnabled) {
+			if (isFogMaskEnabled()) {
+				if (isFogEnabled()) {
 					return CFogState.MASKED.getMask();
 				}
 				else {
 					return CFogState.MASKED.getMask();
 				}
 			}
-			else if (this.fogEnabled) {
+			else if (isFogEnabled()) {
 				return CFogState.FOGGED.getMask();
 			}
 			else {
 				return CFogState.VISIBLE.getMask();
 			}
 		case FOGGED:
-			if (this.fogMaskEnabled) {
-				if (this.fogEnabled) {
+			if (isFogMaskEnabled()) {
+				if (isFogEnabled()) {
 					return CFogState.FOGGED.getMask();
 				}
 				else {
 					return CFogState.VISIBLE.getMask();
 				}
 			}
-			else if (this.fogEnabled) {
+			else if (isFogEnabled()) {
 				return CFogState.FOGGED.getMask();
 			}
 			else {

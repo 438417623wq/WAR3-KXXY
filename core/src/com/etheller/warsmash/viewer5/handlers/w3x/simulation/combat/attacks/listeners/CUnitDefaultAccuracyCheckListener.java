@@ -1,7 +1,5 @@
 package com.etheller.warsmash.viewer5.handlers.w3x.simulation.combat.attacks.listeners;
 
-import java.util.Random;
-
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.CSimulation;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.abilities.targeting.AbilityTarget;
@@ -21,8 +19,7 @@ public class CUnitDefaultAccuracyCheckListener implements CUnitAttackPreDamageLi
 		boolean miss = false;
 		if (target instanceof CUnit) {
 			if (simulation.getTerrainHeight(attacker.getX(), attacker.getY()) < simulation.getTerrainHeight(target.getX(), target.getY())) {
-				Random random = simulation.getSeededRandom();
-				if (random.nextFloat(1f) < simulation.getGameplayConstants().getChanceToMiss()) {
+				if (simulation.nextRandomFloat(1f) < simulation.getGameplayConstants().getChanceToMiss()) {
 					miss = true;
 				}
 			}

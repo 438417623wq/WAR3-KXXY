@@ -255,6 +255,9 @@ public class CWorldCollision {
 
 	public boolean intersectsAnythingOtherThan(final Rectangle newPossibleRectangle, final CUnit sourceUnitToIgnore,
 			final CUnit sourceSecondUnitToIgnore, final MovementType movementType, final boolean forConstruction) {
+		if (!forConstruction && (sourceUnitToIgnore != null) && !sourceUnitToIgnore.isPathing()) {
+			return false;
+		}
 		if (movementType != null) {
 			switch (movementType) {
 			case AMPHIBIOUS:
@@ -325,6 +328,17 @@ public class CWorldCollision {
 						this.airUnitCollision.translate(unit, bounds, xShift, yShift);
 						break;
 					case DISABLED:
+						// Not in a movement layer right now, but it may still be indexed in one
+						// from before it was disabled: keep every layer in step with the unit.
+						bounds.x = oldX;
+						bounds.y = oldY;
+						this.groundUnitCollision.translate(unit, bounds, xShift, yShift);
+						bounds.x = oldX;
+						bounds.y = oldY;
+						this.airUnitCollision.translate(unit, bounds, xShift, yShift);
+						bounds.x = oldX;
+						bounds.y = oldY;
+						this.seaUnitCollision.translate(unit, bounds, xShift, yShift);
 						break;
 					default:
 					case FOOT:
@@ -363,7 +377,7 @@ public class CWorldCollision {
 
 		@Override
 		public boolean onIntersect(final CUnit intersectingObject) {
-			if (intersectingObject.isHidden()
+			if (intersectingObject.isHidden() || intersectingObject.isRemoved() || !intersectingObject.isPathing()
 					|| MovementType.FOOT_NO_COLLISION.equals(intersectingObject.getMovementType())
 					|| (this.forConstruction && intersectingObject.isNoBuildingCollision())
 					|| (!this.forConstruction && intersectingObject.isNoUnitCollision())) {

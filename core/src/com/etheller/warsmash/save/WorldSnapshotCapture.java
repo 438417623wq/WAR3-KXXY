@@ -177,6 +177,9 @@ public final class WorldSnapshotCapture {
         com.etheller.warsmash.viewer5.handlers.w3x.simulation.config.War3MapConfig config=viewer.getMapConfig();
         if(config==null)return;
         state.valid=true;state.mapName=config.getMapName();state.localPlayerIndex=viewer.getLocalPlayerIndex();
+        state.gameDifficulty=(config.getGameDifficulty()==null
+                ? com.etheller.warsmash.viewer5.handlers.w3x.simulation.trigger.enumtypes.CMapDifficulty.NORMAL
+                : config.getGameDifficulty()).ordinal();
         int players=WarsmashConstants.MAX_PLAYERS;
         state.controller=new int[players];state.slotState=new int[players];state.color=new int[players];state.teamSlot=new int[players];
         state.racePref=new int[players];state.aiDifficulty=new int[players];state.playerName=new String[players];

@@ -15,63 +15,74 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.util.CommandStringE
 public class CBehaviorTargetSpellBase extends CAbstractRangedBehavior {
 	protected final CAbilitySpellBase ability;
 	private final AbilityTargetStillAliveAndTargetableVisitor stillAliveVisitor;
-	private int castStartTick = 0;
-	private boolean doneEffect = false;
-	private boolean channeling = false;
+	private final CSpellCastEvents castEvents;
+	private int castStartTick = -1;
+	private boolean doneEffect;
+	private boolean channeling;
 
 	public CBehaviorTargetSpellBase(final CUnit unit, final CAbilitySpellBase ability) {
 		super(unit);
 		this.ability = ability;
+		this.castEvents = new CSpellCastEvents(unit, ability);
 		this.stillAliveVisitor = new AbilityTargetStillAliveAndTargetableVisitor();
 	}
 
 	public CBehavior reset(CSimulation game, final CWidget target) {
-		this.castStartTick = 0;
+		this.castStartTick = -1;
 		this.doneEffect = false;
+		this.effectApplied = false;
 		this.channeling = false;
+		this.castEvents.reset(target);
 		return innerReset(game, target, false);
 	}
 
 	public CBehavior reset(CSimulation game, final AbilityPointTarget target) {
-		this.castStartTick = 0;
+		this.castStartTick = -1;
 		this.doneEffect = false;
+		this.effectApplied = false;
 		this.channeling = false;
+		this.castEvents.reset(target);
 		return innerReset(game, target, false);
 	}
 
 	@Override
 	public boolean isWithinRange(final CSimulation simulation) {
-		if (this.channeling) {
-			return true; // dont run away after channeling begins
-		}
-		final float castRange = this.ability.getCastRange();
-		return this.unit.canReach(this.target, castRange);
+		return this.channeling || this.unit.canReach(this.target, this.ability.getCastRange());
 	}
 
 	@Override
 	protected CBehavior update(final CSimulation simulation, final boolean withinFacingWindow) {
+		if (!this.castEvents.start(simulation, this)) {
+			return this.castEvents.interruptedBehavior(simulation, this);
+		}
 		this.unit.getUnitAnimationListener().playAnimation(false, this.ability.getCastingPrimaryTag(),
 				this.ability.getCastingSecondaryTags(), 1.0f, true);
-		if (this.castStartTick == 0) {
+		if (this.castStartTick == -1) {
 			this.castStartTick = simulation.getGameTurnTick();
 		}
 		final int ticksSinceCast = simulation.getGameTurnTick() - this.castStartTick;
-		final int castPointTicks =
-				(int) (this.unit.getUnitType().getCastPoint() / WarsmashConstants.SIMULATION_STEP_TIME);
-		final int backswingTicks =
-				(int) (this.unit.getUnitType().getCastBackswingPoint() / WarsmashConstants.SIMULATION_STEP_TIME);
+		final int castPointTicks = (int) (this.unit.getUnitType().getCastPoint() / WarsmashConstants.SIMULATION_STEP_TIME);
+		final int backswingTicks = (int) (this.unit.getUnitType().getCastBackswingPoint() / WarsmashConstants.SIMULATION_STEP_TIME);
 		if ((ticksSinceCast >= castPointTicks) || (ticksSinceCast >= backswingTicks)) {
-			boolean wasEffectDone = this.doneEffect;
-			boolean wasChanneling = this.channeling;
-			if (!wasEffectDone) {
-				this.doneEffect = true;
+			if (!this.doneEffect) {
 				if (!this.unit.chargeMana(this.ability.getManaCost())) {
 					simulation.getCommandErrorListener().showInterfaceError(this.unit.getPlayerIndex(),
 							CommandStringErrorKeys.NOT_ENOUGH_MANA);
 					return this.unit.pollNextOrderBehavior(simulation);
 				}
 				this.unit.beginCooldown(simulation, this.ability.getCode(), this.ability.getCooldown());
+				this.doneEffect = true;
+			}
+			if (!this.effectApplied) {
+				if (!this.castEvents.effect(simulation, this)) {
+					return this.castEvents.interruptedBehavior(simulation, this);
+				}
+				this.effectApplied = true;
 				this.channeling = this.ability.doEffect(simulation, this.unit, this.target);
+				if (!this.castEvents.isActive(this)) {
+					checkEndChannel(simulation, true);
+					return this.castEvents.interruptedBehavior(simulation, this);
+				}
 				if (this.channeling) {
 					simulation.unitLoopSoundEffectEvent(this.unit, this.ability.getAlias());
 				}
@@ -79,16 +90,25 @@ public class CBehaviorTargetSpellBase extends CAbstractRangedBehavior {
 					simulation.unitSoundEffectEvent(this.unit, this.ability.getAlias());
 				}
 			}
-			this.channeling = this.channeling && this.ability.doChannelTick(simulation, this.unit, this.target);
-			if (wasEffectDone && wasChanneling && !this.channeling) {
-				endChannel(simulation, false);
+			if (this.channeling) {
+				final boolean keepChanneling = this.ability.doChannelTick(simulation, this.unit, this.target);
+				if (this.channeling && !keepChanneling) {
+					this.channeling = false;
+					endChannel(simulation, false);
+				}
 			}
 		}
+		if (!this.castEvents.isActive(this)) {
+			return this.castEvents.interruptedBehavior(simulation, this);
+		}
 		if ((ticksSinceCast >= backswingTicks) && !this.channeling) {
+			this.castEvents.complete();
 			return this.unit.pollNextOrderBehavior(simulation);
 		}
 		return this;
 	}
+
+	private boolean effectApplied;
 
 	@Override
 	protected CBehavior updateOnInvalidTarget(final CSimulation simulation) {
@@ -97,17 +117,13 @@ public class CBehaviorTargetSpellBase extends CAbstractRangedBehavior {
 
 	@Override
 	protected boolean checkTargetStillValid(final CSimulation simulation) {
-		/*
-		 * BELOW: "doneEffect" allows us to channel "at" something that died, if you hit
-		 * a bug with that, then fix it here
-		 */
 		return this.doneEffect || this.target.visit(this.stillAliveVisitor.reset(simulation, this.unit,
 				this.ability.getTargetsAllowed()));
 	}
 
 	@Override
 	protected void resetBeforeMoving(final CSimulation simulation) {
-		this.castStartTick = 0;
+		this.castStartTick = -1;
 	}
 
 	@Override
@@ -116,12 +132,15 @@ public class CBehaviorTargetSpellBase extends CAbstractRangedBehavior {
 
 	@Override
 	public void end(final CSimulation game, final boolean interrupted) {
-		checkEndChannel(game, interrupted);
+		checkEndChannel(game, true);
+		this.castEvents.end(game, interrupted);
 	}
 
 	@Override
 	public void endMove(final CSimulation game, final boolean interrupted) {
-		checkEndChannel(game, interrupted);
+		if (interrupted) {
+			end(game, true);
+		}
 	}
 
 	private void checkEndChannel(final CSimulation game, final boolean interrupted) {
@@ -131,27 +150,16 @@ public class CBehaviorTargetSpellBase extends CAbstractRangedBehavior {
 		}
 	}
 
-	private void endChannel(CSimulation game, boolean interrupted) {
+	private void endChannel(final CSimulation game, final boolean interrupted) {
 		game.unitStopSoundEffectEvent(this.unit, this.ability.getAlias());
 		this.ability.doChannelEnd(game, this.unit, this.target, interrupted);
 	}
 
 	@Override
-	public int getHighlightOrderId() {
-		return this.ability.getBaseOrderId();
-	}
-
-	public CAbilitySpellBase getAbility() {
-		return this.ability;
-	}
-
+	public int getHighlightOrderId() { return this.ability.getBaseOrderId(); }
+	public CAbilitySpellBase getAbility() { return this.ability; }
 	@Override
-	public boolean interruptable() {
-		return true;
-	}
-
+	public boolean interruptable() { return true; }
 	@Override
-	public CBehaviorCategory getBehaviorCategory() {
-		return CBehaviorCategory.SPELL;
-	}
+	public CBehaviorCategory getBehaviorCategory() { return CBehaviorCategory.SPELL; }
 }

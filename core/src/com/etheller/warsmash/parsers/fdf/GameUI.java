@@ -1042,6 +1042,7 @@ public final class GameUI extends AbstractUIFrame implements UIFrame {
 				final String controlDisabledBackdropKey = frameDefinition.getString("ControlDisabledBackdrop");
 				final String controlMouseOverHighlightKey = frameDefinition.getString("ControlMouseOverHighlight");
 				final Vector2Definition pushedTextOffset = frameDefinition.getVector2("ButtonPushedTextOffset");
+				final String buttonTextKey = frameDefinition.getString("ButtonText");
 				if (pushedTextOffset != null) {
 					glueButtonFrame.setButtonPushedTextOffsetX(pushedTextOffset.getX());
 					glueButtonFrame.setButtonPushedTextOffsetY(pushedTextOffset.getY());
@@ -1070,6 +1071,12 @@ public final class GameUI extends AbstractUIFrame implements UIFrame {
 								inDecorateFileNames || childDefinition.has("DecorateFileNames"));
 						inflatedChild.setSetAllPoints(true);
 						glueButtonFrame.setControlMouseOverHighlight(inflatedChild);
+					}
+					else if (childDefinition.getName().equals(buttonTextKey)) {
+						final UIFrame inflatedChild = inflate(childDefinition, glueButtonFrame, frameDefinition,
+								inDecorateFileNames || childDefinition.has("DecorateFileNames"));
+						inflatedChild.setSetAllPoints(true);
+						glueButtonFrame.setButtonText(inflatedChild);
 					}
 				}
 				final String controlStyleString = frameDefinition.getString("ControlStyle");

@@ -9,6 +9,7 @@ import com.etheller.warsmash.viewer5.handlers.w3x.simulation.CUnit;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.players.CPlayerColor;
 import com.etheller.warsmash.viewer5.handlers.w3x.simulation.timers.CTimer;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.command.CommandErrorListener;
+import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CLeaderboardManager;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CScriptDialog;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CScriptDialogButton;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CTimerDialog;
@@ -44,6 +45,14 @@ public interface WarsmashUI extends CommandErrorListener, WarsmashBaseUI {
 	Scene getUiScene();
 
 	CTimerDialog createTimerDialog(CTimer timer);
+
+	void destroyTimerDialog(CTimerDialog dialog);
+
+	CLeaderboardManager getLeaderboardManager();
+
+	void selectUnitFromScript(CUnit unit, boolean select);
+
+	void clearSelection();
 
 	void removedUnit(CUnit whichUnit);
 

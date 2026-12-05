@@ -27,6 +27,14 @@ public interface CAbility extends CAbilityView, CExtensibleHandle {
 	void onDeath(CSimulation game, CUnit cUnit);
 
 	/*
+	 * should fire when a script raises a dead unit's life back above zero (SetUnitLife and the BJ
+	 * wrappers around it) while this ability is still on the unit. Abilities that detach state in
+	 * onDeath must restore it here, otherwise a revived unit silently loses them.
+	 */
+	default void onRevive(CSimulation game, CUnit cUnit) {
+	}
+
+	/*
 	 * should fire for "permanent" abilities that are kept across unit type change
 	 */
 	void onSetUnitType(CSimulation game, CUnit cUnit);

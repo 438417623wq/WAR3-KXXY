@@ -19,6 +19,7 @@ import com.etheller.warsmash.viewer5.handlers.w3x.ui.MeleeUI;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.WarsmashBaseUI;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.WarsmashToggleableUI;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.WarsmashUI;
+import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CLeaderboardManager;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CScriptDialog;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CScriptDialogButton;
 import com.etheller.warsmash.viewer5.handlers.w3x.ui.dialog.CTimerDialog;
@@ -217,6 +218,26 @@ public class MeleeToggleUI implements WarsmashUI {
 	@Override
 	public CTimerDialog createTimerDialog(final CTimer timer) {
 		return this.meleeUI.createTimerDialog(timer);
+	}
+
+	@Override
+	public void destroyTimerDialog(final CTimerDialog dialog) {
+		this.meleeUI.destroyTimerDialog(dialog);
+	}
+
+	@Override
+	public CLeaderboardManager getLeaderboardManager() {
+		return this.meleeUI.getLeaderboardManager();
+	}
+
+	@Override
+	public void selectUnitFromScript(final CUnit unit, final boolean select) {
+		this.meleeUI.selectUnitFromScript(unit, select);
+	}
+
+	@Override
+	public void clearSelection() {
+		this.meleeUI.clearSelection();
 	}
 
 	@Override

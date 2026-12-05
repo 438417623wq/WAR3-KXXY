@@ -6,6 +6,7 @@ import com.badlogic.gdx.math.Rectangle;
 import com.badlogic.gdx.math.Vector2;
 import com.etheller.warsmash.input.touch.RtsOverlayState;
 import com.etheller.warsmash.viewer5.handlers.w3x.rendersim.RenderUnit;
+import com.etheller.warsmash.viewer5.handlers.w3x.simulation.trigger.enumtypes.CCameraField;
 
 public final class GameCameraManager extends CameraManager {
 	private static final float TWO_PI = (float) Math.PI * 2;
@@ -322,18 +323,18 @@ public final class GameCameraManager extends CameraManager {
 
 	public static float applyAtRateAngle(final float oldValue, final float newValue, float rate) {
 		rate *= Gdx.graphics.getDeltaTime();
-		final float deltaDistance = newValue - oldValue;
-		final float absDistance = Math.abs(deltaDistance);
-		if ((absDistance <= rate) || ((TWO_PI - absDistance) <= rate)) {
-			return newValue;
+		final float deltaDistance = shortestAngleDelta(oldValue, newValue);
+		if (Math.abs(deltaDistance) <= rate) {
+			return oldValue + deltaDistance;
 		}
-		else {
-			float signum = Math.signum(deltaDistance);
-			if (absDistance > Math.PI) {
-				signum *= -1;
-			}
-			return (oldValue + (signum * rate)) % TWO_PI;
-		}
+		return oldValue + Math.signum(deltaDistance) * rate;
+	}
+
+	private static float shortestAngleDelta(final float from, final float to) {
+		float delta = (to - from) % TWO_PI;
+		if (delta > Math.PI) delta -= TWO_PI;
+		if (delta < -Math.PI) delta += TWO_PI;
+		return delta;
 	}
 
 	public void restoreSnapshot(final float[] state) {
@@ -517,6 +518,47 @@ public final class GameCameraManager extends CameraManager {
 		final float rate = Math.abs((targetZOffset - this.targetZOffset) / duration);
 		this.zOffsetDestination = targetZOffset;
 		this.zOffsetRate = rate;
+	}
+
+	public void setField(final CCameraField field, final float value, final float duration) {
+		if (field == null || !Float.isFinite(value) || !Float.isFinite(duration)) {
+			return;
+		}
+		final CameraSetup current = getCurrentSetup();
+		final CustomCameraSetup setup = new CustomCameraSetup(current.getAoa(), current.getFov(),
+				current.getRotation(), current.getRoll(), current.getDistance(), current.getFarZ(),
+				current.getNearZ(), current.getHeight());
+		setup.setDestPositionX(this.target.x);
+		setup.setDestPositionY(this.target.y);
+		setup.setField(field, value);
+		this.customSetup = setup;
+		if (field == CCameraField.ZOFFSET) {
+			if (duration > 0) {
+				setTargetZOffset(value, duration);
+			}
+			else {
+				setTargetZOffset(value);
+			}
+		}
+		// Several SetCameraField calls in the same trigger must keep earlier fields
+		// moving. Derive rates from the rendered state, not the previous destination.
+		if (duration > 0) {
+			this.customCameraRates = new CameraRates(
+					Math.abs((float) Math.toDegrees(shortestAngleDelta(this.verticalAngle,
+							(float) Math.toRadians(setup.getAoa() - 270)))) / duration,
+					Math.abs(setup.getFov() / 2 - (float) Math.toDegrees(this.fov)) / duration,
+					Math.abs((float) Math.toDegrees(shortestAngleDelta(this.horizontalAngle,
+							(float) Math.toRadians(setup.getRotation() - 90)))) / duration,
+					Math.abs(setup.getDistance() / Math.max(0.2f, this.zoomScale) - this.distance) / duration,
+					this.cameraRates.forward, this.cameraRates.strafe);
+		}
+		else {
+			this.customCameraRates = CameraRates.INFINITY;
+		}
+	}
+
+	public float getField(final CCameraField field) {
+		return field == null ? 0f : getCurrentSetup().getField(field);
 	}
 
 	public void applyCameraSetupForceDuration(final CustomCameraSetup cameraSetup, final boolean doPan,
