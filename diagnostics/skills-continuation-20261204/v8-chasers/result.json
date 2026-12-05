@@ -1,0 +1,28 @@
+﻿{
+    "status":  "PASS",
+    "mapSha256":  "2e20cc37f939bac5341520d6d1d10bf30dfbd57ac25c0b0a949d80d100b401c6",
+    "configSha256":  "1bb78aa1f5d23a29c2ef4d873f11cb7dbd3a75a02ff0c3c873fe9b5dd93a24ec",
+    "summary":  [
+                    {
+                        "event":  "summary",
+                        "scenario":  "warchasers-gameplay",
+                        "map":  "Maps/Scenario/(4)WarChasers.w3m",
+                        "tick":  1000,
+                        "seconds":  50.00000074505806,
+                        "wallMillis":  1796442375367,
+                        "status":  "PASS",
+                        "passed":  12,
+                        "failed":  0,
+                        "complete":  true,
+                        "error":  null,
+                        "flow":  "natural",
+                        "interventions":  [
+
+                                          ]
+                    }
+                ],
+    "failures":  [
+
+                 ],
+    "evidence":  "files/diag/scenario/warchasers-gameplay.json-1796442330385-61914026402369"
+}

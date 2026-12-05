@@ -1,0 +1,13 @@
+﻿{
+    "status":  "PASS",
+    "seconds":  170.6,
+    "exitCode":  0,
+    "map":  "E:\\deepseek-harness\\WAR3\\_maps\\All-Units.w3x",
+    "config":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\allunits-skills.json",
+    "sourceExitWhenDone":  false,
+    "hidden":  true,
+    "screenshotsStripped":  true,
+    "passed":  11,
+    "failed":  0,
+    "evidence":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\skills-continuation-20261204\\desktop-timing-1\\diag\\scenario\\scenario.json-1796408495372-107853570595000\\results.jsonl"
+}

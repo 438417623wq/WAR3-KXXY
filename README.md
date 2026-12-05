@@ -13,9 +13,9 @@ Box64 / Winlator 的完整实现。
 > 不执行 `War3.exe`。启动器直接装载 MPQ 数据源、初始化 GLES3 上下文，
 > 然后把控制权交给引擎的主菜单，全程走原生代码路径。
 
-**版本**：`0.4.4-dev`（versionCode 15），使用 Warcraft III 1.27 MPQ 素材。
+**版本**：`0.5.2-visuals-dev`（versionCode 18），使用 Warcraft III 1.27 MPQ 素材。
 
-本轮更新与验收范围见 [1.27 兼容更新说明](docs/UPSTREAM_BACKPORTS_1_27.md)。
+本版修复自定义游戏可见度、血条遮挡菜单及封面黑块。三张地图、五个可见度运行场景验证通过，已安装到手机复核封面、开局和菜单。详见 [0.5.2 修复说明](docs/CUSTOM_GAME_VISUAL_FIXES_0_5_2.md) 与 [Android 说明](README_ANDROID.md)。完整通关和全部地图兼容不在本轮验收范围；此前 0.4.4 更新见 [1.27 兼容更新说明](docs/UPSTREAM_BACKPORTS_1_27.md)。
 
 ---
 

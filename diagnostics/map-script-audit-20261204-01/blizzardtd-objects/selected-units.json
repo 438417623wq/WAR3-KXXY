@@ -1,0 +1,3573 @@
+{
+  "source": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\map-script-audit-20261204-01\\blizzardtd\\war3map.w3u",
+  "version": 2,
+  "units": {
+    "h002": {
+      "id": "h002",
+      "base": "hgtw",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_548",
+          "byte_offset": 27728,
+          "resolved": "毒药之塔 等级 3"
+        },
+        "umdl": {
+          "value": "buildings\\other\\ElvenGuardMagicTower\\ElvenGuardMagicTower",
+          "byte_offset": 27752
+        },
+        "uani": {
+          "value": "",
+          "byte_offset": 27822
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNElvenGuardTower.blp",
+          "byte_offset": 27835
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 27905
+        },
+        "ugol": {
+          "value": 8,
+          "byte_offset": 27921
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 27937
+        },
+        "ureq": {
+          "value": "",
+          "byte_offset": 27953
+        },
+        "uabi": {
+          "value": "Avul,A003,A014",
+          "byte_offset": 27966
+        },
+        "ua1m": {
+          "value": "Abilities\\Weapons\\ChimaeraAcidMissile\\ChimaeraAcidMissile.mdl",
+          "byte_offset": 27993
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 28067
+        },
+        "ua1b": {
+          "value": 3,
+          "byte_offset": 28125
+        },
+        "uacq": {
+          "value": 1000.0,
+          "byte_offset": 28141
+        },
+        "ua1c": {
+          "value": 1.899999976158142,
+          "byte_offset": 28157
+        },
+        "utub": {
+          "value": "TRIGSTR_494",
+          "byte_offset": 28173,
+          "resolved": "减速对手并持续对其造成伤害。 |n|cff00ff00全面升级。|n|n|cffffcc00能攻击地面和空中单位。|r"
+        },
+        "utip": {
+          "value": "TRIGSTR_1205",
+          "byte_offset": 28197,
+          "resolved": "TRIGSTR_1205"
+        },
+        "uhot": {
+          "value": "TRIGSTR_1206",
+          "byte_offset": 28222,
+          "resolved": "TRIGSTR_1206"
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 28247
+        },
+        "unsf": {
+          "value": "TRIGSTR_1207",
+          "byte_offset": 28260,
+          "resolved": "TRIGSTR_1207"
+        },
+        "uclb": {
+          "value": 100,
+          "byte_offset": 28285
+        },
+        "uclr": {
+          "value": 100,
+          "byte_offset": 28301
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 28317
+        },
+        "ubpx": {
+          "value": 2,
+          "byte_offset": 28336
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 28352
+        },
+        "ua1s": {
+          "value": 4,
+          "byte_offset": 28368
+        },
+        "upoi": {
+          "value": 4,
+          "byte_offset": 28384
+        },
+        "usca": {
+          "value": 0.949999988079071,
+          "byte_offset": 28400
+        }
+      }
+    },
+    "h003": {
+      "id": "h003",
+      "base": "hgtw",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_549",
+          "byte_offset": 28428,
+          "resolved": "毒药之塔 等级 2"
+        },
+        "umdl": {
+          "value": "buildings\\other\\ElvenGuardMagicTower\\ElvenGuardMagicTower",
+          "byte_offset": 28452
+        },
+        "uani": {
+          "value": "",
+          "byte_offset": 28522
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNElvenGuardTower.blp",
+          "byte_offset": 28535
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 28605
+        },
+        "ugol": {
+          "value": 8,
+          "byte_offset": 28621
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 28637
+        },
+        "ureq": {
+          "value": "",
+          "byte_offset": 28653
+        },
+        "uabi": {
+          "value": "Avul,A002,A014",
+          "byte_offset": 28666
+        },
+        "ua1m": {
+          "value": "Abilities\\Weapons\\ChimaeraAcidMissile\\ChimaeraAcidMissile.mdl",
+          "byte_offset": 28693
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 28767
+        },
+        "ua1b": {
+          "value": 2,
+          "byte_offset": 28825
+        },
+        "uacq": {
+          "value": 1000.0,
+          "byte_offset": 28841
+        },
+        "ua1c": {
+          "value": 2.0,
+          "byte_offset": 28857
+        },
+        "utub": {
+          "value": "TRIGSTR_1208",
+          "byte_offset": 28873,
+          "resolved": "TRIGSTR_1208"
+        },
+        "utip": {
+          "value": "TRIGSTR_1209",
+          "byte_offset": 28898,
+          "resolved": "TRIGSTR_1209"
+        },
+        "uhot": {
+          "value": "TRIGSTR_1210",
+          "byte_offset": 28923,
+          "resolved": "TRIGSTR_1210"
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 28948
+        },
+        "unsf": {
+          "value": "TRIGSTR_1211",
+          "byte_offset": 28961,
+          "resolved": "TRIGSTR_1211"
+        },
+        "uclb": {
+          "value": 150,
+          "byte_offset": 28986
+        },
+        "uclr": {
+          "value": 150,
+          "byte_offset": 29002
+        },
+        "usca": {
+          "value": 0.8500000238418579,
+          "byte_offset": 29018
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 29034
+        },
+        "ua1s": {
+          "value": 4,
+          "byte_offset": 29053
+        },
+        "ubpx": {
+          "value": 2,
+          "byte_offset": 29069
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 29085
+        },
+        "upoi": {
+          "value": 4,
+          "byte_offset": 29101
+        }
+      }
+    },
+    "h005": {
+      "id": "h005",
+      "base": "hgtw",
+      "table": "custom",
+      "fields": {
+        "ubld": {
+          "value": 5,
+          "byte_offset": 29890
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 29906
+        },
+        "ugol": {
+          "value": 4,
+          "byte_offset": 29922
+        },
+        "ureq": {
+          "value": "",
+          "byte_offset": 29938
+        },
+        "ua1b": {
+          "value": 1,
+          "byte_offset": 29951
+        },
+        "ua1s": {
+          "value": 2,
+          "byte_offset": 29967
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 29983
+        },
+        "utip": {
+          "value": "TRIGSTR_614",
+          "byte_offset": 30041,
+          "resolved": "(|cffffcc00G|r)建造月刃塔"
+        },
+        "utub": {
+          "value": "TRIGSTR_544",
+          "byte_offset": 30065,
+          "resolved": "单独攻击单位。 |n|cff00ff00单独升级。 |n|n|cffffcc00能攻击地面和空中单位。|r"
+        },
+        "ua1c": {
+          "value": 1.2000000476837158,
+          "byte_offset": 30089
+        },
+        "uabi": {
+          "value": "Avul,A014",
+          "byte_offset": 30105
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 30127
+        },
+        "unsf": {
+          "value": "TRIGSTR_1213",
+          "byte_offset": 30140,
+          "resolved": "TRIGSTR_1213"
+        },
+        "ua1m": {
+          "value": "Abilities\\Weapons\\GlaiveMissile\\GlaiveMissile.mdl",
+          "byte_offset": 30165
+        },
+        "unam": {
+          "value": "TRIGSTR_581",
+          "byte_offset": 30227,
+          "resolved": "月刃塔 等级 1"
+        },
+        "umdl": {
+          "value": "buildings\\orc\\WatchTower\\WatchTower.mdl",
+          "byte_offset": 30251
+        },
+        "usca": {
+          "value": 0.699999988079071,
+          "byte_offset": 30303
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNOrcTower.tga",
+          "byte_offset": 30319
+        },
+        "uani": {
+          "value": "",
+          "byte_offset": 30382
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 30395
+        },
+        "ua1r": {
+          "value": 550,
+          "byte_offset": 30411
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 30427
+        },
+        "uupt": {
+          "value": "h006",
+          "byte_offset": 30446
+        },
+        "ua1z": {
+          "value": 1400,
+          "byte_offset": 30463
+        },
+        "ucs1": {
+          "value": "MetalMediumSlice",
+          "byte_offset": 30479
+        },
+        "upoi": {
+          "value": 2,
+          "byte_offset": 30508
+        }
+      }
+    },
+    "h008": {
+      "id": "h008",
+      "base": "hpea",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_191",
+          "byte_offset": 40377,
+          "resolved": "看守 (元素建造者)"
+        },
+        "umdl": {
+          "value": "units\\undead\\KelThuzadGhost\\KelThuzadGhost.mdl",
+          "byte_offset": 40401
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNGhostOfKelThuzad.tga",
+          "byte_offset": 40460
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 40531
+        },
+        "ubui": {
+          "value": "h00I,h00H,h00G,h00D,h00E,h00F,n004,n005,n003,n007,n006,n008,n001,n002,n000",
+          "byte_offset": 40547
+        },
+        "uabi": {
+          "value": "A01K,Avul,Ahrp",
+          "byte_offset": 40634
+        },
+        "utip": {
+          "value": "TRIGSTR_195",
+          "byte_offset": 40661,
+          "resolved": "(|cffffcc00J|r)训练看守(元素建造者)"
+        },
+        "uhot": {
+          "value": "TRIGSTR_540",
+          "byte_offset": 40685,
+          "resolved": "J"
+        },
+        "utub": {
+          "value": "TRIGSTR_059",
+          "byte_offset": 40709,
+          "resolved": "|cff00ff00建造|r - 水之塔 |r|n|cff00ff00建造|r - 火焰塔 |r|n|cff00ff00建造|r - 闪电塔 |r|n|cff00ff00建造|r - 冰霜之塔"
+        },
+        "umvs": {
+          "value": 522,
+          "byte_offset": 40733
+        },
+        "ufoo": {
+          "value": 0,
+          "byte_offset": 40749
+        },
+        "utyp": {
+          "value": "undead,peon",
+          "byte_offset": 40765
+        },
+        "urac": {
+          "value": "undead",
+          "byte_offset": 40789
+        },
+        "umvt": {
+          "value": "fly",
+          "byte_offset": 40808
+        },
+        "umvh": {
+          "value": 280.0,
+          "byte_offset": 40824
+        },
+        "umvf": {
+          "value": 90.0,
+          "byte_offset": 40840
+        },
+        "ubpx": {
+          "value": 1,
+          "byte_offset": 40856
+        },
+        "uaen": {
+          "value": 0,
+          "byte_offset": 40872
+        },
+        "usnd": {
+          "value": "KelThuzadLich",
+          "byte_offset": 40888
+        },
+        "usca": {
+          "value": 1.5,
+          "byte_offset": 40914
+        },
+        "ugol": {
+          "value": 60,
+          "byte_offset": 40930
+        },
+        "ussc": {
+          "value": 2.0,
+          "byte_offset": 40946
+        }
+      }
+    },
+    "h009": {
+      "id": "h009",
+      "base": "hpea",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_661",
+          "byte_offset": 41504,
+          "resolved": "刽子手 (最终的建造者)"
+        },
+        "umdl": {
+          "value": "units\\creeps\\BansheeGhost\\BansheeGhost.mdl",
+          "byte_offset": 41528
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNGhost.tga",
+          "byte_offset": 41583
+        },
+        "ugol": {
+          "value": 300,
+          "byte_offset": 41643
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 41659
+        },
+        "ubui": {
+          "value": "n00S,n009",
+          "byte_offset": 41675
+        },
+        "uabi": {
+          "value": "A01K,Avul,Ahrp",
+          "byte_offset": 41697
+        },
+        "utip": {
+          "value": "TRIGSTR_667",
+          "byte_offset": 41724,
+          "resolved": "(|cffffcc00E|r)训练刽子手 (最终的建造者)"
+        },
+        "uhot": {
+          "value": "TRIGSTR_573",
+          "byte_offset": 41748,
+          "resolved": "E"
+        },
+        "utub": {
+          "value": "TRIGSTR_572",
+          "byte_offset": 41772,
+          "resolved": "|cff00ff00建造|r - 刺客塔 |r|n|cff00ff00建造|r - 死亡之塔"
+        },
+        "umvs": {
+          "value": 522,
+          "byte_offset": 41796
+        },
+        "ufoo": {
+          "value": 0,
+          "byte_offset": 41812
+        },
+        "utyp": {
+          "value": "undead,peon",
+          "byte_offset": 41828
+        },
+        "urac": {
+          "value": "undead",
+          "byte_offset": 41852
+        },
+        "umvt": {
+          "value": "fly",
+          "byte_offset": 41871
+        },
+        "umvh": {
+          "value": 280.0,
+          "byte_offset": 41887
+        },
+        "umvf": {
+          "value": 90.0,
+          "byte_offset": 41903
+        },
+        "ubpx": {
+          "value": 2,
+          "byte_offset": 41919
+        },
+        "uaen": {
+          "value": 0,
+          "byte_offset": 41935
+        },
+        "usnd": {
+          "value": "Banshee",
+          "byte_offset": 41951
+        },
+        "usca": {
+          "value": 1.5,
+          "byte_offset": 41971
+        },
+        "ussc": {
+          "value": 2.0,
+          "byte_offset": 41987
+        }
+      }
+    },
+    "h00D": {
+      "id": "h00D",
+      "base": "hgtw",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_1245",
+          "byte_offset": 44838,
+          "resolved": "TRIGSTR_1245"
+        },
+        "umdl": {
+          "value": "buildings\\other\\TowerDefenseTower\\TowerDefenseTower.mdl",
+          "byte_offset": 44863
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNColdTower.tga",
+          "byte_offset": 44931
+        },
+        "uani": {
+          "value": " ,fourth",
+          "byte_offset": 44995
+        },
+        "ugol": {
+          "value": 7,
+          "byte_offset": 45016
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 45032
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 45048
+        },
+        "ureq": {
+          "value": "",
+          "byte_offset": 45064
+        },
+        "uabi": {
+          "value": "Avul",
+          "byte_offset": 45077
+        },
+        "ua1m": {
+          "value": "Abilities\\Spells\\Other\\CrushingWave\\CrushingWaveDamage.mdl",
+          "byte_offset": 45094
+        },
+        "ua1g": {
+          "value": "_",
+          "byte_offset": 45165
+        },
+        "ua1b": {
+          "value": 0,
+          "byte_offset": 45179
+        },
+        "ua1d": {
+          "value": 0,
+          "byte_offset": 45195
+        },
+        "ua1s": {
+          "value": 0,
+          "byte_offset": 45211
+        },
+        "utip": {
+          "value": "TRIGSTR_835",
+          "byte_offset": 45227,
+          "resolved": "(|cffffcc00W|r)建造水塔 (水流)"
+        },
+        "ua1c": {
+          "value": 0.6000000238418579,
+          "byte_offset": 45251
+        },
+        "ua1z": {
+          "value": 0,
+          "byte_offset": 45267
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 45283
+        },
+        "uaen": {
+          "value": 2,
+          "byte_offset": 45302
+        },
+        "ua2r": {
+          "value": 800,
+          "byte_offset": 45318
+        },
+        "ua2g": {
+          "value": "air,ground",
+          "byte_offset": 45334
+        },
+        "ua2c": {
+          "value": 0.1599999964237213,
+          "byte_offset": 45357
+        },
+        "ua2d": {
+          "value": 1,
+          "byte_offset": 45373
+        },
+        "ua2s": {
+          "value": 1,
+          "byte_offset": 45389
+        },
+        "ua2z": {
+          "value": 1000,
+          "byte_offset": 45405
+        },
+        "ua2w": {
+          "value": "missile",
+          "byte_offset": 45421
+        },
+        "ua2m": {
+          "value": "Abilities\\Weapons\\WaterElementalMissile\\WaterElementalMissile.mdl",
+          "byte_offset": 45441
+        },
+        "ua1w": {
+          "value": "normal",
+          "byte_offset": 45519
+        },
+        "ua1r": {
+          "value": 0,
+          "byte_offset": 45538
+        },
+        "utub": {
+          "value": "TRIGSTR_1246",
+          "byte_offset": 45554,
+          "resolved": "TRIGSTR_1246"
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 45579
+        },
+        "unsf": {
+          "value": "TRIGSTR_482",
+          "byte_offset": 45592,
+          "resolved": "(假的 1)"
+        },
+        "usca": {
+          "value": 0.75,
+          "byte_offset": 45616
+        },
+        "uhot": {
+          "value": "TRIGSTR_369",
+          "byte_offset": 45632,
+          "resolved": "W"
+        },
+        "uacq": {
+          "value": 800.0,
+          "byte_offset": 45656
+        },
+        "ua2p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 45672
+        },
+        "upoi": {
+          "value": 3,
+          "byte_offset": 45703
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 45719
+        }
+      }
+    },
+    "h00E": {
+      "id": "h00E",
+      "base": "hgtw",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_1247",
+          "byte_offset": 45747,
+          "resolved": "TRIGSTR_1247"
+        },
+        "umdl": {
+          "value": "buildings\\other\\TowerDefenseTower\\TowerDefenseTower.mdl",
+          "byte_offset": 45772
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNColdTower.tga",
+          "byte_offset": 45840
+        },
+        "uani": {
+          "value": " ,fourth",
+          "byte_offset": 45904
+        },
+        "ugol": {
+          "value": 7,
+          "byte_offset": 45925
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 45941
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 45957
+        },
+        "ureq": {
+          "value": "",
+          "byte_offset": 45973
+        },
+        "uabi": {
+          "value": "Avul",
+          "byte_offset": 45986
+        },
+        "ua1m": {
+          "value": "",
+          "byte_offset": 46003
+        },
+        "ua1g": {
+          "value": "_",
+          "byte_offset": 46016
+        },
+        "ua1b": {
+          "value": 0,
+          "byte_offset": 46030
+        },
+        "ua1d": {
+          "value": 0,
+          "byte_offset": 46046
+        },
+        "ua1s": {
+          "value": 0,
+          "byte_offset": 46062
+        },
+        "utip": {
+          "value": "TRIGSTR_1248",
+          "byte_offset": 46078,
+          "resolved": "TRIGSTR_1248"
+        },
+        "ua1c": {
+          "value": 0.6000000238418579,
+          "byte_offset": 46103
+        },
+        "ua1z": {
+          "value": 0,
+          "byte_offset": 46119
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 46135
+        },
+        "uaen": {
+          "value": 2,
+          "byte_offset": 46154
+        },
+        "ua2r": {
+          "value": 800,
+          "byte_offset": 46170
+        },
+        "ua2g": {
+          "value": "air,ground",
+          "byte_offset": 46186
+        },
+        "ua2c": {
+          "value": 0.1599999964237213,
+          "byte_offset": 46209
+        },
+        "ua2d": {
+          "value": 2,
+          "byte_offset": 46225
+        },
+        "ua2s": {
+          "value": 1,
+          "byte_offset": 46241
+        },
+        "ua2z": {
+          "value": 1000,
+          "byte_offset": 46257
+        },
+        "ua2w": {
+          "value": "missile",
+          "byte_offset": 46273
+        },
+        "ua2m": {
+          "value": "Abilities\\Weapons\\WaterElementalMissile\\WaterElementalMissile.mdl",
+          "byte_offset": 46293
+        },
+        "ua1w": {
+          "value": "normal",
+          "byte_offset": 46371
+        },
+        "ua1r": {
+          "value": 0,
+          "byte_offset": 46390
+        },
+        "utub": {
+          "value": "TRIGSTR_1249",
+          "byte_offset": 46406,
+          "resolved": "TRIGSTR_1249"
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 46431
+        },
+        "unsf": {
+          "value": "TRIGSTR_483",
+          "byte_offset": 46444,
+          "resolved": "(假的 2)"
+        },
+        "usca": {
+          "value": 0.949999988079071,
+          "byte_offset": 46468
+        },
+        "uclg": {
+          "value": 200,
+          "byte_offset": 46484
+        },
+        "uclr": {
+          "value": 100,
+          "byte_offset": 46500
+        },
+        "uhot": {
+          "value": "TRIGSTR_1250",
+          "byte_offset": 46516,
+          "resolved": "TRIGSTR_1250"
+        },
+        "uacq": {
+          "value": 800.0,
+          "byte_offset": 46541
+        },
+        "ua2p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 46557
+        },
+        "upoi": {
+          "value": 3,
+          "byte_offset": 46588
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 46604
+        }
+      }
+    },
+    "h00F": {
+      "id": "h00F",
+      "base": "hgtw",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_1251",
+          "byte_offset": 46632,
+          "resolved": "TRIGSTR_1251"
+        },
+        "umdl": {
+          "value": "buildings\\other\\TowerDefenseTower\\TowerDefenseTower.mdl",
+          "byte_offset": 46657
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNColdTower.tga",
+          "byte_offset": 46725
+        },
+        "uani": {
+          "value": " ,fourth",
+          "byte_offset": 46789
+        },
+        "ugol": {
+          "value": 7,
+          "byte_offset": 46810
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 46826
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 46842
+        },
+        "ureq": {
+          "value": "",
+          "byte_offset": 46858
+        },
+        "uabi": {
+          "value": "Avul",
+          "byte_offset": 46871
+        },
+        "ua1m": {
+          "value": "Abilities\\Spells\\Other\\CrushingWave\\CrushingWaveMissile.mdl",
+          "byte_offset": 46888
+        },
+        "ua1g": {
+          "value": "_",
+          "byte_offset": 46960
+        },
+        "ua1b": {
+          "value": 0,
+          "byte_offset": 46974
+        },
+        "ua1d": {
+          "value": 0,
+          "byte_offset": 46990
+        },
+        "ua1s": {
+          "value": 0,
+          "byte_offset": 47006
+        },
+        "utip": {
+          "value": "TRIGSTR_1252",
+          "byte_offset": 47022,
+          "resolved": "TRIGSTR_1252"
+        },
+        "ua1c": {
+          "value": 0.6000000238418579,
+          "byte_offset": 47047
+        },
+        "ua1z": {
+          "value": 0,
+          "byte_offset": 47063
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 47079
+        },
+        "uaen": {
+          "value": 2,
+          "byte_offset": 47098
+        },
+        "ua2r": {
+          "value": 800,
+          "byte_offset": 47114
+        },
+        "ua2g": {
+          "value": "air,ground",
+          "byte_offset": 47130
+        },
+        "ua2d": {
+          "value": 3,
+          "byte_offset": 47153
+        },
+        "ua2s": {
+          "value": 1,
+          "byte_offset": 47169
+        },
+        "ua2z": {
+          "value": 1000,
+          "byte_offset": 47185
+        },
+        "ua2w": {
+          "value": "missile",
+          "byte_offset": 47201
+        },
+        "ua2m": {
+          "value": "Abilities\\Weapons\\WaterElementalMissile\\WaterElementalMissile.mdl",
+          "byte_offset": 47221
+        },
+        "ua1w": {
+          "value": "normal",
+          "byte_offset": 47299
+        },
+        "ua1r": {
+          "value": 0,
+          "byte_offset": 47318
+        },
+        "utub": {
+          "value": "TRIGSTR_1253",
+          "byte_offset": 47334,
+          "resolved": "TRIGSTR_1253"
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 47359
+        },
+        "unsf": {
+          "value": "TRIGSTR_484",
+          "byte_offset": 47372,
+          "resolved": "(假的 3)"
+        },
+        "usca": {
+          "value": 1.0499999523162842,
+          "byte_offset": 47396
+        },
+        "uclg": {
+          "value": 100,
+          "byte_offset": 47412
+        },
+        "uclr": {
+          "value": 100,
+          "byte_offset": 47428
+        },
+        "ua2q": {
+          "value": 13,
+          "byte_offset": 47444
+        },
+        "ua2p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 47460
+        },
+        "uhot": {
+          "value": "TRIGSTR_1254",
+          "byte_offset": 47491,
+          "resolved": "TRIGSTR_1254"
+        },
+        "ua2c": {
+          "value": 0.1599999964237213,
+          "byte_offset": 47516
+        },
+        "uacq": {
+          "value": 800.0,
+          "byte_offset": 47532
+        },
+        "upoi": {
+          "value": 3,
+          "byte_offset": 47548
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 47564
+        }
+      }
+    },
+    "h00G": {
+      "id": "h00G",
+      "base": "hgtw",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_1255",
+          "byte_offset": 47592,
+          "resolved": "TRIGSTR_1255"
+        },
+        "umdl": {
+          "value": "buildings\\other\\TowerDefenseTower\\TowerDefenseTower.mdl",
+          "byte_offset": 47617
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNAdvancedFrostTower.tga",
+          "byte_offset": 47685
+        },
+        "uani": {
+          "value": " ,fourth",
+          "byte_offset": 47758
+        },
+        "ugol": {
+          "value": 7,
+          "byte_offset": 47779
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 47795
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 47811
+        },
+        "ureq": {
+          "value": "",
+          "byte_offset": 47827
+        },
+        "uabi": {
+          "value": "Avul",
+          "byte_offset": 47840
+        },
+        "ua1m": {
+          "value": "Abilities\\Spells\\Other\\CrushingWave\\CrushingWaveMissile.mdl",
+          "byte_offset": 47857
+        },
+        "ua1g": {
+          "value": "_",
+          "byte_offset": 47929
+        },
+        "ua1b": {
+          "value": 0,
+          "byte_offset": 47943
+        },
+        "ua1d": {
+          "value": 0,
+          "byte_offset": 47959
+        },
+        "ua1s": {
+          "value": 0,
+          "byte_offset": 47975
+        },
+        "utip": {
+          "value": "TRIGSTR_487",
+          "byte_offset": 47991,
+          "resolved": "(|cffffcc00B|r)建造水之塔爆炸"
+        },
+        "ua1c": {
+          "value": 0.6000000238418579,
+          "byte_offset": 48015
+        },
+        "ua1z": {
+          "value": 0,
+          "byte_offset": 48031
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 48047
+        },
+        "uaen": {
+          "value": 2,
+          "byte_offset": 48066
+        },
+        "ua2r": {
+          "value": 800,
+          "byte_offset": 48082
+        },
+        "ua2g": {
+          "value": "air,ground",
+          "byte_offset": 48098
+        },
+        "ua2d": {
+          "value": 1,
+          "byte_offset": 48121
+        },
+        "ua2s": {
+          "value": 1,
+          "byte_offset": 48137
+        },
+        "ua2z": {
+          "value": 1000,
+          "byte_offset": 48153
+        },
+        "ua2w": {
+          "value": "missile",
+          "byte_offset": 48169
+        },
+        "ua2m": {
+          "value": "units\\human\\WaterElemental\\WaterElemental.mdl",
+          "byte_offset": 48189
+        },
+        "ua1w": {
+          "value": "normal",
+          "byte_offset": 48247
+        },
+        "ua1r": {
+          "value": 0,
+          "byte_offset": 48266
+        },
+        "utub": {
+          "value": "TRIGSTR_1256",
+          "byte_offset": 48282,
+          "resolved": "TRIGSTR_1256"
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 48307
+        },
+        "unsf": {
+          "value": "TRIGSTR_723",
+          "byte_offset": 48320,
+          "resolved": "(假的 3)"
+        },
+        "usca": {
+          "value": 1.0499999523162842,
+          "byte_offset": 48344
+        },
+        "uclg": {
+          "value": 100,
+          "byte_offset": 48360
+        },
+        "uclr": {
+          "value": 100,
+          "byte_offset": 48376
+        },
+        "ua2p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 48392
+        },
+        "uhot": {
+          "value": "TRIGSTR_486",
+          "byte_offset": 48423,
+          "resolved": "B"
+        },
+        "ua2c": {
+          "value": 2.5,
+          "byte_offset": 48447
+        },
+        "uacq": {
+          "value": 800.0,
+          "byte_offset": 48463
+        },
+        "ua2b": {
+          "value": 48,
+          "byte_offset": 48479
+        },
+        "upoi": {
+          "value": 3,
+          "byte_offset": 48495
+        },
+        "ubpy": {
+          "value": 1,
+          "byte_offset": 48511
+        }
+      }
+    },
+    "h00H": {
+      "id": "h00H",
+      "base": "hgtw",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_1257",
+          "byte_offset": 48539,
+          "resolved": "TRIGSTR_1257"
+        },
+        "umdl": {
+          "value": "buildings\\other\\TowerDefenseTower\\TowerDefenseTower.mdl",
+          "byte_offset": 48564
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNAdvancedFrostTower.tga",
+          "byte_offset": 48632
+        },
+        "uani": {
+          "value": " ,fourth",
+          "byte_offset": 48705
+        },
+        "ugol": {
+          "value": 7,
+          "byte_offset": 48726
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 48742
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 48758
+        },
+        "ureq": {
+          "value": "",
+          "byte_offset": 48774
+        },
+        "uabi": {
+          "value": "Avul",
+          "byte_offset": 48787
+        },
+        "ua1m": {
+          "value": "",
+          "byte_offset": 48804
+        },
+        "ua1g": {
+          "value": "_",
+          "byte_offset": 48817
+        },
+        "ua1b": {
+          "value": 0,
+          "byte_offset": 48831
+        },
+        "ua1d": {
+          "value": 0,
+          "byte_offset": 48847
+        },
+        "ua1s": {
+          "value": 0,
+          "byte_offset": 48863
+        },
+        "utip": {
+          "value": "TRIGSTR_1258",
+          "byte_offset": 48879,
+          "resolved": "TRIGSTR_1258"
+        },
+        "ua1c": {
+          "value": 0.6000000238418579,
+          "byte_offset": 48904
+        },
+        "ua1z": {
+          "value": 0,
+          "byte_offset": 48920
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 48936
+        },
+        "uaen": {
+          "value": 2,
+          "byte_offset": 48955
+        },
+        "ua2r": {
+          "value": 800,
+          "byte_offset": 48971
+        },
+        "ua2g": {
+          "value": "air,ground",
+          "byte_offset": 48987
+        },
+        "ua2c": {
+          "value": 2.5,
+          "byte_offset": 49010
+        },
+        "ua2d": {
+          "value": 2,
+          "byte_offset": 49026
+        },
+        "ua2s": {
+          "value": 1,
+          "byte_offset": 49042
+        },
+        "ua2z": {
+          "value": 1000,
+          "byte_offset": 49058
+        },
+        "ua2w": {
+          "value": "missile",
+          "byte_offset": 49074
+        },
+        "ua2m": {
+          "value": "units\\human\\WaterElemental\\WaterElemental.mdl",
+          "byte_offset": 49094
+        },
+        "ua1w": {
+          "value": "normal",
+          "byte_offset": 49152
+        },
+        "ua1r": {
+          "value": 0,
+          "byte_offset": 49171
+        },
+        "utub": {
+          "value": "TRIGSTR_1259",
+          "byte_offset": 49187,
+          "resolved": "TRIGSTR_1259"
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 49212
+        },
+        "unsf": {
+          "value": "TRIGSTR_725",
+          "byte_offset": 49225,
+          "resolved": "(假的 2)"
+        },
+        "usca": {
+          "value": 0.949999988079071,
+          "byte_offset": 49249
+        },
+        "uclg": {
+          "value": 200,
+          "byte_offset": 49265
+        },
+        "uclr": {
+          "value": 100,
+          "byte_offset": 49281
+        },
+        "uhot": {
+          "value": "TRIGSTR_1260",
+          "byte_offset": 49297,
+          "resolved": "TRIGSTR_1260"
+        },
+        "uacq": {
+          "value": 800.0,
+          "byte_offset": 49322
+        },
+        "ua2p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 49338
+        },
+        "ua2b": {
+          "value": 32,
+          "byte_offset": 49369
+        },
+        "upoi": {
+          "value": 3,
+          "byte_offset": 49385
+        },
+        "ubpy": {
+          "value": 1,
+          "byte_offset": 49401
+        }
+      }
+    },
+    "h00I": {
+      "id": "h00I",
+      "base": "hgtw",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_1261",
+          "byte_offset": 49429,
+          "resolved": "TRIGSTR_1261"
+        },
+        "umdl": {
+          "value": "buildings\\other\\TowerDefenseTower\\TowerDefenseTower.mdl",
+          "byte_offset": 49454
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNAdvancedFrostTower.tga",
+          "byte_offset": 49522
+        },
+        "uani": {
+          "value": " ,fourth",
+          "byte_offset": 49595
+        },
+        "ugol": {
+          "value": 7,
+          "byte_offset": 49616
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 49632
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 49648
+        },
+        "ureq": {
+          "value": "",
+          "byte_offset": 49664
+        },
+        "uabi": {
+          "value": "Avul",
+          "byte_offset": 49677
+        },
+        "ua1m": {
+          "value": "Abilities\\Spells\\Other\\CrushingWave\\CrushingWaveDamage.mdl",
+          "byte_offset": 49694
+        },
+        "ua1g": {
+          "value": "_",
+          "byte_offset": 49765
+        },
+        "ua1b": {
+          "value": 0,
+          "byte_offset": 49779
+        },
+        "ua1d": {
+          "value": 0,
+          "byte_offset": 49795
+        },
+        "ua1s": {
+          "value": 0,
+          "byte_offset": 49811
+        },
+        "utip": {
+          "value": "TRIGSTR_1262",
+          "byte_offset": 49827,
+          "resolved": "TRIGSTR_1262"
+        },
+        "ua1c": {
+          "value": 0.6000000238418579,
+          "byte_offset": 49852
+        },
+        "ua1z": {
+          "value": 0,
+          "byte_offset": 49868
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 49884
+        },
+        "uaen": {
+          "value": 2,
+          "byte_offset": 49903
+        },
+        "ua2r": {
+          "value": 800,
+          "byte_offset": 49919
+        },
+        "ua2g": {
+          "value": "air,ground",
+          "byte_offset": 49935
+        },
+        "ua2c": {
+          "value": 2.5,
+          "byte_offset": 49958
+        },
+        "ua2d": {
+          "value": 1,
+          "byte_offset": 49974
+        },
+        "ua2s": {
+          "value": 1,
+          "byte_offset": 49990
+        },
+        "ua2z": {
+          "value": 1000,
+          "byte_offset": 50006
+        },
+        "ua2w": {
+          "value": "missile",
+          "byte_offset": 50022
+        },
+        "ua2m": {
+          "value": "units\\human\\WaterElemental\\WaterElemental.mdl",
+          "byte_offset": 50042
+        },
+        "ua1w": {
+          "value": "normal",
+          "byte_offset": 50100
+        },
+        "ua1r": {
+          "value": 0,
+          "byte_offset": 50119
+        },
+        "utub": {
+          "value": "TRIGSTR_1263",
+          "byte_offset": 50135,
+          "resolved": "TRIGSTR_1263"
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 50160
+        },
+        "unsf": {
+          "value": "TRIGSTR_727",
+          "byte_offset": 50173,
+          "resolved": "(假的 1)"
+        },
+        "usca": {
+          "value": 0.75,
+          "byte_offset": 50197
+        },
+        "uhot": {
+          "value": "TRIGSTR_1264",
+          "byte_offset": 50213,
+          "resolved": "TRIGSTR_1264"
+        },
+        "uacq": {
+          "value": 800.0,
+          "byte_offset": 50238
+        },
+        "ua2p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 50254
+        },
+        "ua2b": {
+          "value": 16,
+          "byte_offset": 50285
+        },
+        "upoi": {
+          "value": 3,
+          "byte_offset": 50301
+        },
+        "ubpy": {
+          "value": 1,
+          "byte_offset": 50317
+        }
+      }
+    },
+    "h00L": {
+      "id": "h00L",
+      "base": "hwtw",
+      "table": "custom",
+      "fields": {
+        "ubld": {
+          "value": 5,
+          "byte_offset": 54786
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 54802
+        },
+        "ugol": {
+          "value": 5,
+          "byte_offset": 54818
+        },
+        "uabi": {
+          "value": "Avul,A00A,A00Z,A010,A011,A012,A014",
+          "byte_offset": 54834
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 54881
+        },
+        "ua1w": {
+          "value": "normal",
+          "byte_offset": 54894
+        },
+        "uacq": {
+          "value": 1000.0,
+          "byte_offset": 54913
+        },
+        "unam": {
+          "value": "TRIGSTR_367",
+          "byte_offset": 54929,
+          "resolved": "加速塔"
+        },
+        "uupt": {
+          "value": "",
+          "byte_offset": 54953
+        },
+        "utip": {
+          "value": "TRIGSTR_133",
+          "byte_offset": 54966,
+          "resolved": "(|cffffcc00s|r)建造加速塔"
+        },
+        "utub": {
+          "value": "TRIGSTR_277",
+          "byte_offset": 54990,
+          "resolved": "具有很多可进行研究的光环。有些是影响你的单位的，有些则是影响附近的敌军的。|n|n|cffff0000不攻击|r"
+        },
+        "umdl": {
+          "value": "Objects\\InventoryItems\\Glyph\\Glyph.mdl",
+          "byte_offset": 55014
+        },
+        "ussc": {
+          "value": 2.200000047683716,
+          "byte_offset": 55065
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNGlyph.tga",
+          "byte_offset": 55081
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 55141
+        },
+        "uhot": {
+          "value": "TRIGSTR_615",
+          "byte_offset": 55157,
+          "resolved": "S"
+        },
+        "upoi": {
+          "value": 2,
+          "byte_offset": 55181
+        },
+        "usca": {
+          "value": 0.8999999761581421,
+          "byte_offset": 55197
+        },
+        "ubpx": {
+          "value": 3,
+          "byte_offset": 55213
+        },
+        "ureq": {
+          "value": "R00N",
+          "byte_offset": 55229
+        }
+      }
+    },
+    "hC04": {
+      "id": "hC04",
+      "base": "hgtw",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_542",
+          "byte_offset": 5072,
+          "resolved": "毒药之塔 等级 1"
+        },
+        "umdl": {
+          "value": "buildings\\other\\ElvenGuardMagicTower\\ElvenGuardMagicTower",
+          "byte_offset": 5096
+        },
+        "uani": {
+          "value": "",
+          "byte_offset": 5166
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNElvenGuardTower.blp",
+          "byte_offset": 5179
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 5249
+        },
+        "ugol": {
+          "value": 8,
+          "byte_offset": 5265
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 5281
+        },
+        "ureq": {
+          "value": "R00M",
+          "byte_offset": 5297
+        },
+        "uabi": {
+          "value": "Avul,A000,A014",
+          "byte_offset": 5314
+        },
+        "ua1m": {
+          "value": "Abilities\\Weapons\\ChimaeraAcidMissile\\ChimaeraAcidMissile.mdl",
+          "byte_offset": 5341
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 5415
+        },
+        "ua1b": {
+          "value": 1,
+          "byte_offset": 5473
+        },
+        "uacq": {
+          "value": 1000.0,
+          "byte_offset": 5489
+        },
+        "ua1c": {
+          "value": 2.0999999046325684,
+          "byte_offset": 5505
+        },
+        "utub": {
+          "value": "TRIGSTR_489",
+          "byte_offset": 5521,
+          "resolved": "减速对手并持续对其造成伤害。 |n|cff00ff00全面升级|n|n|cffffcc00能攻击地面和空中单位。|r"
+        },
+        "utip": {
+          "value": "TRIGSTR_372",
+          "byte_offset": 5545,
+          "resolved": "(|cffffcc00P|r)建造毒药之塔"
+        },
+        "uhot": {
+          "value": "TRIGSTR_336",
+          "byte_offset": 5569,
+          "resolved": "P"
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 5593
+        },
+        "unsf": {
+          "value": "TRIGSTR_323",
+          "byte_offset": 5606,
+          "resolved": "(等级 1)"
+        },
+        "usca": {
+          "value": 0.75,
+          "byte_offset": 5630
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 5646
+        },
+        "ubpx": {
+          "value": 2,
+          "byte_offset": 5662
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 5678
+        },
+        "ua1s": {
+          "value": 4,
+          "byte_offset": 5697
+        },
+        "upoi": {
+          "value": 4,
+          "byte_offset": 5713
+        }
+      }
+    },
+    "hC06": {
+      "id": "hC06",
+      "base": "hpea",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_117",
+          "byte_offset": 5741,
+          "resolved": "守卫 (基本建造者)"
+        },
+        "umdl": {
+          "value": "units\\nightelf\\Wisp\\Wisp.mdl",
+          "byte_offset": 5765
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNWisp.tga",
+          "byte_offset": 5806
+        },
+        "ugol": {
+          "value": 10,
+          "byte_offset": 5865
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 5881
+        },
+        "ubui": {
+          "value": "h005,n00C,h00L,hC04,h003,h002",
+          "byte_offset": 5897
+        },
+        "uabi": {
+          "value": "A01K,Avul,Ahrp",
+          "byte_offset": 5939
+        },
+        "umvs": {
+          "value": 522,
+          "byte_offset": 5966
+        },
+        "utip": {
+          "value": "TRIGSTR_161",
+          "byte_offset": 5982,
+          "resolved": "(|cffffcc00G|r)训练守卫(基本建造者)"
+        },
+        "uhot": {
+          "value": "TRIGSTR_579",
+          "byte_offset": 6006,
+          "resolved": "G"
+        },
+        "utub": {
+          "value": "TRIGSTR_491",
+          "byte_offset": 6030,
+          "resolved": "|cff00ff00建造|r - 月刃塔 |r|n|cff00ff00建造|r - 巨石之塔|r|n|cff00ff00建造|r - 毒药之塔 |r|n|cff00ff00建造|r - 加速塔"
+        },
+        "ufoo": {
+          "value": 0,
+          "byte_offset": 6054
+        },
+        "utyp": {
+          "value": "undead,peon",
+          "byte_offset": 6070
+        },
+        "urac": {
+          "value": "undead",
+          "byte_offset": 6094
+        },
+        "umvt": {
+          "value": "fly",
+          "byte_offset": 6113
+        },
+        "umvh": {
+          "value": 280.0,
+          "byte_offset": 6129
+        },
+        "umvf": {
+          "value": 90.0,
+          "byte_offset": 6145
+        },
+        "uaen": {
+          "value": 0,
+          "byte_offset": 6161
+        },
+        "usnd": {
+          "value": "Wisp",
+          "byte_offset": 6177
+        },
+        "usca": {
+          "value": 2.0,
+          "byte_offset": 6194
+        },
+        "ussc": {
+          "value": 2.0,
+          "byte_offset": 6210
+        }
+      }
+    },
+    "n000": {
+      "id": "n000",
+      "base": "nft1",
+      "table": "custom",
+      "fields": {
+        "ua2m": {
+          "value": "Abilities\\Weapons\\Mortar\\MortarMissile.mdl",
+          "byte_offset": 31167
+        },
+        "ua2z": {
+          "value": 1500,
+          "byte_offset": 31222
+        },
+        "umh2": {
+          "value": 1,
+          "byte_offset": 31238
+        },
+        "uma2": {
+          "value": 0.3499999940395355,
+          "byte_offset": 31254
+        },
+        "ua2c": {
+          "value": 1.399999976158142,
+          "byte_offset": 31270
+        },
+        "ua2b": {
+          "value": 38,
+          "byte_offset": 31286
+        },
+        "ua2d": {
+          "value": 1,
+          "byte_offset": 31302
+        },
+        "ua2s": {
+          "value": 10,
+          "byte_offset": 31318
+        },
+        "ua2r": {
+          "value": 550,
+          "byte_offset": 31334
+        },
+        "urb2": {
+          "value": 250.0,
+          "byte_offset": 31350
+        },
+        "ua2g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 31366
+        },
+        "ua2w": {
+          "value": "aline",
+          "byte_offset": 31424
+        },
+        "ucam": {
+          "value": 0,
+          "byte_offset": 31442
+        },
+        "unsf": {
+          "value": "TRIGSTR_1216",
+          "byte_offset": 31458,
+          "resolved": "TRIGSTR_1216"
+        },
+        "uani": {
+          "value": "third, ",
+          "byte_offset": 31483
+        },
+        "upat": {
+          "value": "PathTextures\\6x6SimpleSolid.tga",
+          "byte_offset": 31503
+        },
+        "uubs": {
+          "value": "OSMA",
+          "byte_offset": 31547
+        },
+        "usca": {
+          "value": 1.5,
+          "byte_offset": 31564
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 31580
+        },
+        "ussc": {
+          "value": 3.0,
+          "byte_offset": 31604
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 31620
+        },
+        "uupt": {
+          "value": "",
+          "byte_offset": 31636
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 31649
+        },
+        "ubld": {
+          "value": 10,
+          "byte_offset": 31665
+        },
+        "ua2f": {
+          "value": 200,
+          "byte_offset": 31681
+        },
+        "ua2p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 31697
+        },
+        "uabi": {
+          "value": "A014,Avul",
+          "byte_offset": 31728
+        },
+        "ugol": {
+          "value": 30,
+          "byte_offset": 31750
+        },
+        "uaen": {
+          "value": 2,
+          "byte_offset": 31766
+        },
+        "unam": {
+          "value": "TRIGSTR_553",
+          "byte_offset": 31782,
+          "resolved": "火焰塔 等级 3"
+        },
+        "usr2": {
+          "value": 50.0,
+          "byte_offset": 31806
+        },
+        "uclg": {
+          "value": 100,
+          "byte_offset": 31822
+        },
+        "uclb": {
+          "value": 100,
+          "byte_offset": 31838
+        },
+        "ubpx": {
+          "value": 1,
+          "byte_offset": 31854
+        },
+        "upoi": {
+          "value": 10,
+          "byte_offset": 31870
+        },
+        "utub": {
+          "value": "TRIGSTR_546",
+          "byte_offset": 31886,
+          "resolved": "能射出灼热的火焰。擅长于毁灭靠近的敌人。 |n|cff00ff00全面升级。|n|n|cffffcc00能攻击地面和空中单位。|r"
+        }
+      }
+    },
+    "n001": {
+      "id": "n001",
+      "base": "nft1",
+      "table": "custom",
+      "fields": {
+        "ua2m": {
+          "value": "Abilities\\Weapons\\RedDragonBreath\\RedDragonMissile.mdl",
+          "byte_offset": 31922
+        },
+        "ua2z": {
+          "value": 1500,
+          "byte_offset": 31989
+        },
+        "umh2": {
+          "value": 1,
+          "byte_offset": 32005
+        },
+        "uma2": {
+          "value": 0.3499999940395355,
+          "byte_offset": 32021
+        },
+        "ua2c": {
+          "value": 1.399999976158142,
+          "byte_offset": 32037
+        },
+        "ua2b": {
+          "value": 17,
+          "byte_offset": 32053
+        },
+        "ua2d": {
+          "value": 1,
+          "byte_offset": 32069
+        },
+        "ua2s": {
+          "value": 10,
+          "byte_offset": 32085
+        },
+        "ua2r": {
+          "value": 550,
+          "byte_offset": 32101
+        },
+        "urb2": {
+          "value": 250.0,
+          "byte_offset": 32117
+        },
+        "ua2g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 32133
+        },
+        "ua2w": {
+          "value": "aline",
+          "byte_offset": 32191
+        },
+        "ucam": {
+          "value": 0,
+          "byte_offset": 32209
+        },
+        "unsf": {
+          "value": "TRIGSTR_1217",
+          "byte_offset": 32225,
+          "resolved": "TRIGSTR_1217"
+        },
+        "upat": {
+          "value": "PathTextures\\6x6SimpleSolid.tga",
+          "byte_offset": 32250
+        },
+        "uubs": {
+          "value": "OSMA",
+          "byte_offset": 32294
+        },
+        "uani": {
+          "value": "third, ",
+          "byte_offset": 32311
+        },
+        "usca": {
+          "value": 1.100000023841858,
+          "byte_offset": 32331
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 32347
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 32371
+        },
+        "uupt": {
+          "value": "",
+          "byte_offset": 32387
+        },
+        "ugol": {
+          "value": 20,
+          "byte_offset": 32400
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 32416
+        },
+        "ubld": {
+          "value": 10,
+          "byte_offset": 32432
+        },
+        "ua2p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 32448
+        },
+        "ua2f": {
+          "value": 50,
+          "byte_offset": 32479
+        },
+        "ua2h": {
+          "value": 100,
+          "byte_offset": 32495
+        },
+        "ua2q": {
+          "value": 150,
+          "byte_offset": 32511
+        },
+        "uabi": {
+          "value": "A014,Avul",
+          "byte_offset": 32527
+        },
+        "ureq": {
+          "value": "R004",
+          "byte_offset": 32549
+        },
+        "uaen": {
+          "value": 2,
+          "byte_offset": 32566
+        },
+        "unam": {
+          "value": "TRIGSTR_554",
+          "byte_offset": 32582,
+          "resolved": "火焰塔 等级 1"
+        },
+        "usr2": {
+          "value": 50.0,
+          "byte_offset": 32606
+        },
+        "ubpx": {
+          "value": 1,
+          "byte_offset": 32622
+        },
+        "upoi": {
+          "value": 10,
+          "byte_offset": 32638
+        },
+        "utub": {
+          "value": "TRIGSTR_1218",
+          "byte_offset": 32654,
+          "resolved": "TRIGSTR_1218"
+        }
+      }
+    },
+    "n002": {
+      "id": "n002",
+      "base": "nft1",
+      "table": "custom",
+      "fields": {
+        "ua2m": {
+          "value": "Abilities\\Weapons\\FireBallMissile\\FireBallMissile.mdl",
+          "byte_offset": 32691
+        },
+        "ua2z": {
+          "value": 1500,
+          "byte_offset": 32757
+        },
+        "umh2": {
+          "value": 1,
+          "byte_offset": 32773
+        },
+        "uma2": {
+          "value": 0.3499999940395355,
+          "byte_offset": 32789
+        },
+        "ua2c": {
+          "value": 1.399999976158142,
+          "byte_offset": 32805
+        },
+        "ua2b": {
+          "value": 27,
+          "byte_offset": 32821
+        },
+        "ua2d": {
+          "value": 1,
+          "byte_offset": 32837
+        },
+        "ua2s": {
+          "value": 10,
+          "byte_offset": 32853
+        },
+        "ua2r": {
+          "value": 550,
+          "byte_offset": 32869
+        },
+        "urb2": {
+          "value": 250.0,
+          "byte_offset": 32885
+        },
+        "ua2g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 32901
+        },
+        "ua2w": {
+          "value": "aline",
+          "byte_offset": 32959
+        },
+        "ucam": {
+          "value": 0,
+          "byte_offset": 32977
+        },
+        "unsf": {
+          "value": "TRIGSTR_1219",
+          "byte_offset": 32993,
+          "resolved": "TRIGSTR_1219"
+        },
+        "upat": {
+          "value": "PathTextures\\6x6SimpleSolid.tga",
+          "byte_offset": 33018
+        },
+        "uubs": {
+          "value": "OSMA",
+          "byte_offset": 33062
+        },
+        "usca": {
+          "value": 1.2999999523162842,
+          "byte_offset": 33079
+        },
+        "uani": {
+          "value": "third, ",
+          "byte_offset": 33095
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 33115
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 33139
+        },
+        "uupt": {
+          "value": "",
+          "byte_offset": 33155
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 33168
+        },
+        "ubld": {
+          "value": 10,
+          "byte_offset": 33184
+        },
+        "ua2f": {
+          "value": 100,
+          "byte_offset": 33200
+        },
+        "ua2h": {
+          "value": 125,
+          "byte_offset": 33216
+        },
+        "ua2q": {
+          "value": 150,
+          "byte_offset": 33232
+        },
+        "ua2p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 33248
+        },
+        "uabi": {
+          "value": "A014,Avul",
+          "byte_offset": 33279
+        },
+        "ugol": {
+          "value": 25,
+          "byte_offset": 33301
+        },
+        "uaen": {
+          "value": 2,
+          "byte_offset": 33317
+        },
+        "unam": {
+          "value": "TRIGSTR_555",
+          "byte_offset": 33333,
+          "resolved": "火焰塔 等级 2"
+        },
+        "usr2": {
+          "value": 50.0,
+          "byte_offset": 33357
+        },
+        "uclg": {
+          "value": 140,
+          "byte_offset": 33373
+        },
+        "uclb": {
+          "value": 140,
+          "byte_offset": 33389
+        },
+        "ussc": {
+          "value": 2.799999952316284,
+          "byte_offset": 33405
+        },
+        "ubpx": {
+          "value": 1,
+          "byte_offset": 33421
+        },
+        "upoi": {
+          "value": 10,
+          "byte_offset": 33437
+        },
+        "utub": {
+          "value": "TRIGSTR_1220",
+          "byte_offset": 33453,
+          "resolved": "TRIGSTR_1220"
+        }
+      }
+    },
+    "n003": {
+      "id": "n003",
+      "base": "ndt1",
+      "table": "custom",
+      "fields": {
+        "ucam": {
+          "value": 0,
+          "byte_offset": 33490
+        },
+        "unsf": {
+          "value": "TRIGSTR_1221",
+          "byte_offset": 33506,
+          "resolved": "TRIGSTR_1221"
+        },
+        "upat": {
+          "value": "PathTextures\\6x6SimpleSolid.tga",
+          "byte_offset": 33531
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 33575
+        },
+        "uubs": {
+          "value": "OSMA",
+          "byte_offset": 33599
+        },
+        "uani": {
+          "value": "upgrade,second",
+          "byte_offset": 33616
+        },
+        "ua1m": {
+          "value": "Abilities\\Weapons\\FrostWyrmMissile\\FrostWyrmMissile.mdl",
+          "byte_offset": 33643
+        },
+        "ussc": {
+          "value": 2.75,
+          "byte_offset": 33711
+        },
+        "umdl": {
+          "value": "buildings\\undead\\Ziggurat\\Ziggurat.mdl",
+          "byte_offset": 33727
+        },
+        "uaap": {
+          "value": "medium",
+          "byte_offset": 33778
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNFrostTower.tga",
+          "byte_offset": 33797
+        },
+        "ubpx": {
+          "value": 3,
+          "byte_offset": 33862
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 33878
+        },
+        "uupt": {
+          "value": "",
+          "byte_offset": 33894
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 33907
+        },
+        "ubld": {
+          "value": 10,
+          "byte_offset": 33923
+        },
+        "uabi": {
+          "value": "Avul,A00B,A014",
+          "byte_offset": 33939
+        },
+        "ua1p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 33966
+        },
+        "ua1q": {
+          "value": 250,
+          "byte_offset": 33997
+        },
+        "ua1h": {
+          "value": 200,
+          "byte_offset": 34013
+        },
+        "ua1f": {
+          "value": 150,
+          "byte_offset": 34029
+        },
+        "ua1w": {
+          "value": "msplash",
+          "byte_offset": 34045
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 34065
+        },
+        "ua1c": {
+          "value": 1.149999976158142,
+          "byte_offset": 34084
+        },
+        "ua1b": {
+          "value": 21,
+          "byte_offset": 34100
+        },
+        "ua1d": {
+          "value": 1,
+          "byte_offset": 34116
+        },
+        "ua1s": {
+          "value": 19,
+          "byte_offset": 34132
+        },
+        "ugol": {
+          "value": 30,
+          "byte_offset": 34148
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 34164
+        },
+        "unam": {
+          "value": "TRIGSTR_556",
+          "byte_offset": 34222,
+          "resolved": "冰霜之塔 等级 3"
+        },
+        "umh1": {
+          "value": 0,
+          "byte_offset": 34246
+        },
+        "usca": {
+          "value": 0.75,
+          "byte_offset": 34262
+        },
+        "upoi": {
+          "value": 10,
+          "byte_offset": 34278
+        },
+        "utub": {
+          "value": "TRIGSTR_547",
+          "byte_offset": 34294,
+          "resolved": "射出冰片进行攻击。擅长于减慢敌人的速度。 |n|cff00ff00全面升级。|n|n|cffffcc00能攻击地面和空中单位。|r"
+        }
+      }
+    },
+    "n004": {
+      "id": "n004",
+      "base": "ndt1",
+      "table": "custom",
+      "fields": {
+        "ucam": {
+          "value": 0,
+          "byte_offset": 34330
+        },
+        "unsf": {
+          "value": "TRIGSTR_1222",
+          "byte_offset": 34346,
+          "resolved": "TRIGSTR_1222"
+        },
+        "upat": {
+          "value": "PathTextures\\6x6SimpleSolid.tga",
+          "byte_offset": 34371
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 34415
+        },
+        "uubs": {
+          "value": "OSMA",
+          "byte_offset": 34439
+        },
+        "uani": {
+          "value": "upgrade,second",
+          "byte_offset": 34456
+        },
+        "usca": {
+          "value": 0.550000011920929,
+          "byte_offset": 34483
+        },
+        "umdl": {
+          "value": "buildings\\undead\\Ziggurat\\Ziggurat.mdl",
+          "byte_offset": 34499
+        },
+        "uaap": {
+          "value": "medium",
+          "byte_offset": 34550
+        },
+        "ussc": {
+          "value": 2.0,
+          "byte_offset": 34569
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNFrostTower.tga",
+          "byte_offset": 34585
+        },
+        "ubpx": {
+          "value": 3,
+          "byte_offset": 34650
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 34666
+        },
+        "uupt": {
+          "value": "",
+          "byte_offset": 34682
+        },
+        "ugol": {
+          "value": 20,
+          "byte_offset": 34695
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 34711
+        },
+        "ubld": {
+          "value": 10,
+          "byte_offset": 34727
+        },
+        "uabi": {
+          "value": "Avul,A00B,A014",
+          "byte_offset": 34743
+        },
+        "ua1p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 34770
+        },
+        "ua1f": {
+          "value": 50,
+          "byte_offset": 34801
+        },
+        "ua1h": {
+          "value": 100,
+          "byte_offset": 34817
+        },
+        "ua1q": {
+          "value": 125,
+          "byte_offset": 34833
+        },
+        "ua1w": {
+          "value": "msplash",
+          "byte_offset": 34849
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 34869
+        },
+        "ua1c": {
+          "value": 2.0,
+          "byte_offset": 34888
+        },
+        "ua1b": {
+          "value": 15,
+          "byte_offset": 34904
+        },
+        "ua1d": {
+          "value": 1,
+          "byte_offset": 34920
+        },
+        "ua1s": {
+          "value": 12,
+          "byte_offset": 34936
+        },
+        "ureq": {
+          "value": "R005",
+          "byte_offset": 34952
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 34969
+        },
+        "unam": {
+          "value": "TRIGSTR_557",
+          "byte_offset": 35027,
+          "resolved": "冰霜之塔 等级 1"
+        },
+        "umh1": {
+          "value": 0,
+          "byte_offset": 35051
+        },
+        "ua1m": {
+          "value": "Abilities\\Weapons\\FrostWyrmMissile\\FrostWyrmMissile.mdl",
+          "byte_offset": 35067
+        },
+        "upoi": {
+          "value": 10,
+          "byte_offset": 35135
+        },
+        "utub": {
+          "value": "TRIGSTR_1223",
+          "byte_offset": 35151,
+          "resolved": "TRIGSTR_1223"
+        }
+      }
+    },
+    "n005": {
+      "id": "n005",
+      "base": "ndt1",
+      "table": "custom",
+      "fields": {
+        "ucam": {
+          "value": 0,
+          "byte_offset": 35188
+        },
+        "unsf": {
+          "value": "TRIGSTR_1224",
+          "byte_offset": 35204,
+          "resolved": "TRIGSTR_1224"
+        },
+        "ua1m": {
+          "value": "Abilities\\Weapons\\FrostWyrmMissile\\FrostWyrmMissile.mdl",
+          "byte_offset": 35229
+        },
+        "upat": {
+          "value": "PathTextures\\6x6SimpleSolid.tga",
+          "byte_offset": 35297
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 35341
+        },
+        "uubs": {
+          "value": "OSMA",
+          "byte_offset": 35365
+        },
+        "uani": {
+          "value": "upgrade,second",
+          "byte_offset": 35382
+        },
+        "umdl": {
+          "value": "buildings\\undead\\Ziggurat\\Ziggurat.mdl",
+          "byte_offset": 35409
+        },
+        "uaap": {
+          "value": "medium",
+          "byte_offset": 35460
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNFrostTower.tga",
+          "byte_offset": 35479
+        },
+        "ubpx": {
+          "value": 3,
+          "byte_offset": 35544
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 35560
+        },
+        "uupt": {
+          "value": "",
+          "byte_offset": 35576
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 35589
+        },
+        "ubld": {
+          "value": 10,
+          "byte_offset": 35605
+        },
+        "uabi": {
+          "value": "Avul,A00B,A014",
+          "byte_offset": 35621
+        },
+        "ua1p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 35648
+        },
+        "ua1f": {
+          "value": 100,
+          "byte_offset": 35679
+        },
+        "ua1h": {
+          "value": 150,
+          "byte_offset": 35695
+        },
+        "ua1q": {
+          "value": 200,
+          "byte_offset": 35711
+        },
+        "ua1w": {
+          "value": "msplash",
+          "byte_offset": 35727
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 35747
+        },
+        "ua1c": {
+          "value": 1.4299999475479126,
+          "byte_offset": 35766
+        },
+        "ua1b": {
+          "value": 16,
+          "byte_offset": 35782
+        },
+        "ua1d": {
+          "value": 1,
+          "byte_offset": 35798
+        },
+        "ua1s": {
+          "value": 15,
+          "byte_offset": 35814
+        },
+        "ugol": {
+          "value": 25,
+          "byte_offset": 35830
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 35846
+        },
+        "unam": {
+          "value": "TRIGSTR_558",
+          "byte_offset": 35904,
+          "resolved": "冰霜之塔 等级 2"
+        },
+        "umh1": {
+          "value": 0,
+          "byte_offset": 35928
+        },
+        "usca": {
+          "value": 0.6499999761581421,
+          "byte_offset": 35944
+        },
+        "upoi": {
+          "value": 10,
+          "byte_offset": 35960
+        },
+        "utub": {
+          "value": "TRIGSTR_1225",
+          "byte_offset": 35976,
+          "resolved": "TRIGSTR_1225"
+        }
+      }
+    },
+    "n006": {
+      "id": "n006",
+      "base": "net1",
+      "table": "custom",
+      "fields": {
+        "ucam": {
+          "value": 0,
+          "byte_offset": 36013
+        },
+        "unsf": {
+          "value": "TRIGSTR_1226",
+          "byte_offset": 36029,
+          "resolved": "TRIGSTR_1226"
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 36054
+        },
+        "upat": {
+          "value": "PathTextures\\6x6SimpleSolid.tga",
+          "byte_offset": 36078
+        },
+        "uani": {
+          "value": "first, ",
+          "byte_offset": 36122
+        },
+        "uubs": {
+          "value": "OSMA",
+          "byte_offset": 36142
+        },
+        "uabi": {
+          "value": "Avul,Alit,ACct,A014",
+          "byte_offset": 36159
+        },
+        "ubpx": {
+          "value": 2,
+          "byte_offset": 36191
+        },
+        "usca": {
+          "value": 1.2000000476837158,
+          "byte_offset": 36207
+        },
+        "ua1m": {
+          "value": "Abilities\\Weapons\\ChimaeraLightningMissile\\ChimaeraLightningMissile.mdl",
+          "byte_offset": 36223
+        },
+        "uupt": {
+          "value": "",
+          "byte_offset": 36307
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 36320
+        },
+        "ubld": {
+          "value": 10,
+          "byte_offset": 36336
+        },
+        "utip": {
+          "value": "TRIGSTR_376",
+          "byte_offset": 36352,
+          "resolved": "(|cffffcc00L|r)建造闪电塔"
+        },
+        "unam": {
+          "value": "TRIGSTR_559",
+          "byte_offset": 36376,
+          "resolved": "闪电塔 等级 2"
+        },
+        "uhot": {
+          "value": "TRIGSTR_378",
+          "byte_offset": 36400,
+          "resolved": "L"
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 36424
+        },
+        "ua1r": {
+          "value": 1100,
+          "byte_offset": 36443
+        },
+        "ua1c": {
+          "value": 1.75,
+          "byte_offset": 36459
+        },
+        "ua1b": {
+          "value": 13,
+          "byte_offset": 36475
+        },
+        "ua1d": {
+          "value": 1,
+          "byte_offset": 36491
+        },
+        "ua1s": {
+          "value": 76,
+          "byte_offset": 36507
+        },
+        "ugol": {
+          "value": 25,
+          "byte_offset": 36523
+        },
+        "uacq": {
+          "value": 1100.0,
+          "byte_offset": 36539
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 36555
+        },
+        "ua1z": {
+          "value": 1800,
+          "byte_offset": 36613
+        },
+        "umh1": {
+          "value": 0,
+          "byte_offset": 36629
+        },
+        "upoi": {
+          "value": 10,
+          "byte_offset": 36645
+        },
+        "utub": {
+          "value": "TRIGSTR_166",
+          "byte_offset": 36661,
+          "resolved": "射出能量之箭。擅长对付敌方的单个单位。具有致命一击技能。 |n|cff00ff00全面升级 |n|n|cffffcc00能攻击地面和空中单位。|r"
+        }
+      }
+    },
+    "n007": {
+      "id": "n007",
+      "base": "net1",
+      "table": "custom",
+      "fields": {
+        "ucam": {
+          "value": 0,
+          "byte_offset": 36697
+        },
+        "unsf": {
+          "value": "TRIGSTR_1227",
+          "byte_offset": 36713,
+          "resolved": "TRIGSTR_1227"
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 36738
+        },
+        "upat": {
+          "value": "PathTextures\\6x6SimpleSolid.tga",
+          "byte_offset": 36762
+        },
+        "uani": {
+          "value": "first, ",
+          "byte_offset": 36806
+        },
+        "uubs": {
+          "value": "OSMA",
+          "byte_offset": 36826
+        },
+        "ussc": {
+          "value": 2.200000047683716,
+          "byte_offset": 36843
+        },
+        "ubpx": {
+          "value": 2,
+          "byte_offset": 36859
+        },
+        "uupt": {
+          "value": "",
+          "byte_offset": 36875
+        },
+        "ugol": {
+          "value": 20,
+          "byte_offset": 36888
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 36904
+        },
+        "ubld": {
+          "value": 10,
+          "byte_offset": 36920
+        },
+        "uabi": {
+          "value": "Avul,Alit,A014",
+          "byte_offset": 36936
+        },
+        "unam": {
+          "value": "TRIGSTR_560",
+          "byte_offset": 36963,
+          "resolved": "闪电塔 等级 1"
+        },
+        "uhot": {
+          "value": "TRIGSTR_1228",
+          "byte_offset": 36987,
+          "resolved": "TRIGSTR_1228"
+        },
+        "utip": {
+          "value": "TRIGSTR_1229",
+          "byte_offset": 37012,
+          "resolved": "TRIGSTR_1229"
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 37037
+        },
+        "ua1r": {
+          "value": 1100,
+          "byte_offset": 37056
+        },
+        "ua1c": {
+          "value": 1.75,
+          "byte_offset": 37072
+        },
+        "ua1b": {
+          "value": 7,
+          "byte_offset": 37088
+        },
+        "ua1d": {
+          "value": 1,
+          "byte_offset": 37104
+        },
+        "ua1s": {
+          "value": 66,
+          "byte_offset": 37120
+        },
+        "ureq": {
+          "value": "R006",
+          "byte_offset": 37136
+        },
+        "uacq": {
+          "value": 1100.0,
+          "byte_offset": 37153
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 37169
+        },
+        "ua1z": {
+          "value": 1800,
+          "byte_offset": 37227
+        },
+        "ua1m": {
+          "value": "Abilities\\Weapons\\ChimaeraLightningMissile\\ChimaeraLightningMissile.mdl",
+          "byte_offset": 37243
+        },
+        "umh1": {
+          "value": 0,
+          "byte_offset": 37327
+        },
+        "upoi": {
+          "value": 10,
+          "byte_offset": 37343
+        },
+        "utub": {
+          "value": "TRIGSTR_551",
+          "byte_offset": 37359,
+          "resolved": "射出能量之箭。 |n|cff00ff00全面升级。|n|n|cffffcc00能攻击地面和空中单位。|r"
+        }
+      }
+    },
+    "n008": {
+      "id": "n008",
+      "base": "net1",
+      "table": "custom",
+      "fields": {
+        "ucam": {
+          "value": 0,
+          "byte_offset": 37395
+        },
+        "unsf": {
+          "value": "TRIGSTR_1230",
+          "byte_offset": 37411,
+          "resolved": "TRIGSTR_1230"
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 37436
+        },
+        "upat": {
+          "value": "PathTextures\\6x6SimpleSolid.tga",
+          "byte_offset": 37460
+        },
+        "uani": {
+          "value": "first, ",
+          "byte_offset": 37504
+        },
+        "uubs": {
+          "value": "OSMA",
+          "byte_offset": 37524
+        },
+        "usca": {
+          "value": 1.399999976158142,
+          "byte_offset": 37541
+        },
+        "ua1m": {
+          "value": "Abilities\\Weapons\\ChimaeraLightningMissile\\ChimaeraLightningMissile.mdl",
+          "byte_offset": 37557
+        },
+        "ussc": {
+          "value": 3.0,
+          "byte_offset": 37641
+        },
+        "uabi": {
+          "value": "Avul,Alit,ACct,A00H,A014",
+          "byte_offset": 37657
+        },
+        "ubpx": {
+          "value": 2,
+          "byte_offset": 37694
+        },
+        "uupt": {
+          "value": "",
+          "byte_offset": 37710
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 37723
+        },
+        "ubld": {
+          "value": 10,
+          "byte_offset": 37739
+        },
+        "utip": {
+          "value": "TRIGSTR_1231",
+          "byte_offset": 37755,
+          "resolved": "TRIGSTR_1231"
+        },
+        "unam": {
+          "value": "TRIGSTR_561",
+          "byte_offset": 37780,
+          "resolved": "闪电塔 等级 3"
+        },
+        "uhot": {
+          "value": "TRIGSTR_1232",
+          "byte_offset": 37804,
+          "resolved": "TRIGSTR_1232"
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 37829
+        },
+        "ua1r": {
+          "value": 1100,
+          "byte_offset": 37848
+        },
+        "ua1c": {
+          "value": 1.75,
+          "byte_offset": 37864
+        },
+        "ua1b": {
+          "value": 17,
+          "byte_offset": 37880
+        },
+        "ua1d": {
+          "value": 1,
+          "byte_offset": 37896
+        },
+        "ua1s": {
+          "value": 84,
+          "byte_offset": 37912
+        },
+        "ugol": {
+          "value": 30,
+          "byte_offset": 37928
+        },
+        "uacq": {
+          "value": 1100.0,
+          "byte_offset": 37944
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 37960
+        },
+        "ua1z": {
+          "value": 1800,
+          "byte_offset": 38018
+        },
+        "umh1": {
+          "value": 0,
+          "byte_offset": 38034
+        },
+        "upoi": {
+          "value": 10,
+          "byte_offset": 38050
+        },
+        "utub": {
+          "value": "TRIGSTR_552",
+          "byte_offset": 38066,
+          "resolved": "射出能量之箭。具有致命一击和重击技能。|n|cff00ff00全面升级。|n|n|cffffcc00能攻击地面和空中单位。|r"
+        }
+      }
+    },
+    "n009": {
+      "id": "n009",
+      "base": "ntt1",
+      "table": "custom",
+      "fields": {
+        "uabi": {
+          "value": "A014,Avul",
+          "byte_offset": 38102
+        },
+        "ucam": {
+          "value": 0,
+          "byte_offset": 38124
+        },
+        "ua1m": {
+          "value": "Abilities\\Spells\\Undead\\DeathCoil\\DeathCoilMissile.mdl",
+          "byte_offset": 38140
+        },
+        "uani": {
+          "value": "upgrade,fifth",
+          "byte_offset": 38207
+        },
+        "ussc": {
+          "value": 2.0,
+          "byte_offset": 38233
+        },
+        "upat": {
+          "value": "PathTextures\\8x8SimpleSolid.tga",
+          "byte_offset": 38249
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 38293
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 38317
+        },
+        "uupt": {
+          "value": "n00Q",
+          "byte_offset": 38333
+        },
+        "ugol": {
+          "value": 40,
+          "byte_offset": 38350
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 38366
+        },
+        "ubld": {
+          "value": 10,
+          "byte_offset": 38382
+        },
+        "ua1b": {
+          "value": 119,
+          "byte_offset": 38398
+        },
+        "ua1r": {
+          "value": 1800,
+          "byte_offset": 38414
+        },
+        "ua1c": {
+          "value": 2.200000047683716,
+          "byte_offset": 38430
+        },
+        "ua1s": {
+          "value": 51,
+          "byte_offset": 38446
+        },
+        "uacq": {
+          "value": 1800.0,
+          "byte_offset": 38462
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 38478
+        },
+        "unsf": {
+          "value": "TRIGSTR_712",
+          "byte_offset": 38536,
+          "resolved": "(等级 1)"
+        },
+        "utip": {
+          "value": "TRIGSTR_993",
+          "byte_offset": 38560,
+          "resolved": "(|cffffcc00n|r)建造刺客塔"
+        },
+        "unam": {
+          "value": "TRIGSTR_083",
+          "byte_offset": 38584,
+          "resolved": "刺客塔 等级 1"
+        },
+        "uhot": {
+          "value": "TRIGSTR_864",
+          "byte_offset": 38608,
+          "resolved": "N"
+        },
+        "utub": {
+          "value": "TRIGSTR_565",
+          "byte_offset": 38632,
+          "resolved": "能缓慢射出远程的火焰箭。擅长摧毁大部队。|n|cff00ff00单独升级  |n|n|cffffcc00能攻击地面和空中单位。|r"
+        },
+        "upoi": {
+          "value": 20,
+          "byte_offset": 38656
+        },
+        "usca": {
+          "value": 0.800000011920929,
+          "byte_offset": 38672
+        },
+        "uubs": {
+          "value": "EMDA",
+          "byte_offset": 38688
+        },
+        "ua1d": {
+          "value": 1,
+          "byte_offset": 38705
+        }
+      }
+    },
+    "n00C": {
+      "id": "n00C",
+      "base": "nbt1",
+      "table": "custom",
+      "fields": {
+        "ucam": {
+          "value": 0,
+          "byte_offset": 39875
+        },
+        "unsf": {
+          "value": "TRIGSTR_1236",
+          "byte_offset": 39891,
+          "resolved": "TRIGSTR_1236"
+        },
+        "uani": {
+          "value": " ,second",
+          "byte_offset": 39916
+        },
+        "usca": {
+          "value": 0.800000011920929,
+          "byte_offset": 39937
+        },
+        "uupt": {
+          "value": "n00A",
+          "byte_offset": 39953
+        },
+        "ugol": {
+          "value": 4,
+          "byte_offset": 39970
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 39986
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 40010
+        },
+        "ubld": {
+          "value": 5,
+          "byte_offset": 40026
+        },
+        "ua1b": {
+          "value": 2,
+          "byte_offset": 40042
+        },
+        "ua1p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 40058
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 40089
+        },
+        "uabi": {
+          "value": "Avul,A014",
+          "byte_offset": 40147
+        },
+        "ua1t": {
+          "value": "normal",
+          "byte_offset": 40169
+        },
+        "ua1r": {
+          "value": 550,
+          "byte_offset": 40188
+        },
+        "ua1c": {
+          "value": 2.0,
+          "byte_offset": 40204
+        },
+        "ua1s": {
+          "value": 6,
+          "byte_offset": 40220
+        },
+        "unam": {
+          "value": "TRIGSTR_564",
+          "byte_offset": 40236,
+          "resolved": "巨石之塔 等级 1"
+        },
+        "uaen": {
+          "value": 1,
+          "byte_offset": 40260
+        },
+        "ua1z": {
+          "value": 1300,
+          "byte_offset": 40276
+        },
+        "ua1h": {
+          "value": 75,
+          "byte_offset": 40292
+        },
+        "ua1q": {
+          "value": 100,
+          "byte_offset": 40308
+        },
+        "utub": {
+          "value": "TRIGSTR_1237",
+          "byte_offset": 40324,
+          "resolved": "TRIGSTR_1237"
+        },
+        "upoi": {
+          "value": 2,
+          "byte_offset": 40349
+        }
+      }
+    },
+    "n00S": {
+      "id": "n00S",
+      "base": "ntt1",
+      "table": "custom",
+      "fields": {
+        "uabi": {
+          "value": "A014,Avul",
+          "byte_offset": 79985
+        },
+        "ucam": {
+          "value": 0,
+          "byte_offset": 80007
+        },
+        "ua1m": {
+          "value": "Abilities\\Weapons\\ChimaeraAcidMissile\\ChimaeraAcidMissile.mdl",
+          "byte_offset": 80023
+        },
+        "uani": {
+          "value": "fifth, ",
+          "byte_offset": 80097
+        },
+        "ussc": {
+          "value": 1.7000000476837158,
+          "byte_offset": 80117
+        },
+        "upap": {
+          "value": "unbuildable",
+          "byte_offset": 80133
+        },
+        "ubpy": {
+          "value": 0,
+          "byte_offset": 80157
+        },
+        "uupt": {
+          "value": "n00T",
+          "byte_offset": 80173
+        },
+        "ugol": {
+          "value": 40,
+          "byte_offset": 80190
+        },
+        "ulum": {
+          "value": 0,
+          "byte_offset": 80206
+        },
+        "ubld": {
+          "value": 10,
+          "byte_offset": 80222
+        },
+        "ua1b": {
+          "value": 39,
+          "byte_offset": 80238
+        },
+        "ua1r": {
+          "value": 800,
+          "byte_offset": 80254
+        },
+        "ua1c": {
+          "value": 0.699999988079071,
+          "byte_offset": 80270
+        },
+        "ua1d": {
+          "value": 1,
+          "byte_offset": 80286
+        },
+        "ua1s": {
+          "value": 11,
+          "byte_offset": 80302
+        },
+        "uacq": {
+          "value": 800.0,
+          "byte_offset": 80318
+        },
+        "ua1g": {
+          "value": "air,debris,enemies,ground,item,structure,ward",
+          "byte_offset": 80334
+        },
+        "unsf": {
+          "value": "TRIGSTR_1298",
+          "byte_offset": 80392,
+          "resolved": "TRIGSTR_1298"
+        },
+        "ua1h": {
+          "value": 50,
+          "byte_offset": 80417
+        },
+        "ua1q": {
+          "value": 75,
+          "byte_offset": 80433
+        },
+        "ua1p": {
+          "value": "air,enemies,ground",
+          "byte_offset": 80449
+        },
+        "ubpx": {
+          "value": 1,
+          "byte_offset": 80480
+        },
+        "usca": {
+          "value": 0.6499999761581421,
+          "byte_offset": 80496
+        },
+        "umdl": {
+          "value": "Doodads\\Cityscape\\Props\\CrystalShield\\CrystalShield.mdl",
+          "byte_offset": 80512
+        },
+        "ulpz": {
+          "value": 30.0,
+          "byte_offset": 80580
+        },
+        "ua1z": {
+          "value": 1100,
+          "byte_offset": 80596
+        },
+        "uma1": {
+          "value": 0.15000000596046448,
+          "byte_offset": 80612
+        },
+        "ua1w": {
+          "value": "artillery",
+          "byte_offset": 80628
+        },
+        "umh1": {
+          "value": 0,
+          "byte_offset": 80650
+        },
+        "uico": {
+          "value": "war3mapImported\\BTNPowerGenerator.tga",
+          "byte_offset": 80666
+        },
+        "utub": {
+          "value": "TRIGSTR_591",
+          "byte_offset": 80716,
+          "resolved": "攻击具有溅射效果。能有效对付大量的单位。|n|cff00ff00单独升级。|n|n|cffffcc00能攻击地面和空中单位。|r"
+        },
+        "unam": {
+          "value": "TRIGSTR_077",
+          "byte_offset": 80740,
+          "resolved": "死亡之塔 等级 1"
+        },
+        "upoi": {
+          "value": 20,
+          "byte_offset": 80764
+        },
+        "uclb": {
+          "value": 50,
+          "byte_offset": 80780
+        },
+        "uclr": {
+          "value": 100,
+          "byte_offset": 80796
+        },
+        "ua1f": {
+          "value": 25,
+          "byte_offset": 80812
+        }
+      }
+    }
+  }
+}

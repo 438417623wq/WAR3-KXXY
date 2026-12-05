@@ -1,0 +1,100 @@
+﻿{
+    "status":  "FAIL",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "ae0ea98a226802eb8b43ed96e3dcdfd9a6c655c2a814217e20dc9420c923d7e0",
+    "summary":  [
+                    {
+                        "event":  "summary",
+                        "scenario":  "allunits-frost-nova",
+                        "map":  "Maps/SkillRegression/All-Units.w3x",
+                        "tick":  112,
+                        "seconds":  5.600000083446503,
+                        "status":  "FAIL",
+                        "passed":  9,
+                        "failed":  1,
+                        "complete":  true,
+                        "error":  null,
+                        "flow":  "controlled",
+                        "interventions":  [
+                                              "rescue-caster",
+                                              "fill-caster-mana",
+                                              "set-target-life",
+                                              "make-lich-hostile"
+                                          ]
+                    }
+                ],
+    "failures":  [
+                     {
+                         "event":  "action",
+                         "scenario":  "allunits-frost-nova",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  100,
+                         "seconds":  5.000000074505806,
+                         "id":  "nova-damage",
+                         "type":  "unit",
+                         "scheduledTick":  100,
+                         "controlled":  false,
+                         "request":  {
+                                         "id":  "nova-damage",
+                                         "type":  "unit",
+                                         "tick":  100,
+                                         "unit":  {
+                                                      "type":  "Udre"
+                                                  },
+                                         "expect":  {
+                                                        "alive":  true,
+                                                        "life":  {
+                                                                     "lt":  500
+                                                                 }
+                                                    },
+                                         "screenshot":  true
+                                     },
+                         "actual":  {
+                                        "exists":  true,
+                                        "alive":  true,
+                                        "handle":  3413720,
+                                        "type":  "Udre",
+                                        "owner":  15,
+                                        "life":  554.5506591796875,
+                                        "maxLife":  1150,
+                                        "constructing":  false,
+                                        "x":  -139.93406677246094,
+                                        "y":  1857.3544921875,
+                                        "orderId":  0
+                                    },
+                         "status":  "FAIL",
+                         "error":  "java.lang.IllegalStateException: Assertion failed at actual.life: actual=554.5506591796875, expect={\"lt\":500}",
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "rescue-caster",
+                                               "fill-caster-mana",
+                                               "set-target-life",
+                                               "make-lich-hostile"
+                                           ],
+                         "screenshot":  "nova-damage-tick-100.png",
+                         "captureTick":  112,
+                         "width":  2310,
+                         "height":  1080
+                     },
+                     {
+                         "event":  "summary",
+                         "scenario":  "allunits-frost-nova",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  112,
+                         "seconds":  5.600000083446503,
+                         "status":  "FAIL",
+                         "passed":  9,
+                         "failed":  1,
+                         "complete":  true,
+                         "error":  null,
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "rescue-caster",
+                                               "fill-caster-mana",
+                                               "set-target-life",
+                                               "make-lich-hostile"
+                                           ]
+                     }
+                 ],
+    "evidence":  "files/diag/scenario/allunits-frost-nova.json-1796403601529-23185170127195"
+}

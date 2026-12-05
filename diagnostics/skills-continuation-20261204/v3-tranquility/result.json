@@ -1,0 +1,32 @@
+﻿{
+    "status":  "PASS",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "54ae5d112c2563472b04477676db5db8e1858d19c7885b0e275646af911375a9",
+    "summary":  [
+                    {
+                        "event":  "summary",
+                        "scenario":  "allunits-tranquility-runtime",
+                        "map":  "Maps/SkillRegression/All-Units.w3x",
+                        "tick":  1278,
+                        "seconds":  63.9000009521842,
+                        "status":  "PASS",
+                        "passed":  11,
+                        "failed":  0,
+                        "complete":  true,
+                        "error":  null,
+                        "flow":  "controlled",
+                        "interventions":  [
+                                              "ensure-mana",
+                                              "baseline-life",
+                                              "reset-before-channel",
+                                              "cast-tranquility",
+                                              "stop-channel",
+                                              "reset-after-stop"
+                                          ]
+                    }
+                ],
+    "failures":  [
+
+                 ],
+    "evidence":  "files/diag/scenario/allunits-skills.json-1796403686625-23270266676069"
+}

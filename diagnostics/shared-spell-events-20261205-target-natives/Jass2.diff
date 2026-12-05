@@ -1,0 +1,115 @@
+--- Jass2.before.java
++++ Jass2.java
+@@ -669,4 +669,73 @@
+ 	}
+ 
++	/**
++	 * Shared registration also used by the headless simulation harness.
++	 *
++	 * Unit, destructable and item spell events only fill their own scope field, so the point
++	 * responses fall back to the target widget's current coordinates (unit, then destructable,
++	 * then item). That fallback follows WC3 community documentation (unit-targeted spells report
++	 * the target unit's position); it has not been verified against the original client.
++	 */
++	public static void registerSpellTargetNatives(
++			final com.etheller.interpreter.ast.function.JassNativeManager natives, final HandleJassType unitType,
++			final HandleJassType locationType, final CSimulation simulation) {
++		natives.createNative("GetSpellTargetUnit", (arguments, globalScope, triggerScope) -> {
++			final CUnit targetUnit = triggerScope instanceof CommonTriggerExecutionScope
++					? ((CommonTriggerExecutionScope) triggerScope).getSpellTargetUnit()
++					: null;
++			return targetUnit == null ? unitType.getNullValue() : new HandleJassValue(unitType, targetUnit);
++		});
++		natives.createNative("GetSpellTargetPoint", (arguments, globalScope, triggerScope) -> locationValue(
++				spellTargetPoint(triggerScope), locationType, simulation));
++		natives.createNative("GetSpellTargetX", (arguments, globalScope, triggerScope) -> {
++			final AbilityPointTarget spellTargetPoint = spellTargetPoint(triggerScope);
++			return RealJassValue.of(spellTargetPoint == null ? 0 : spellTargetPoint.x);
++		});
++		natives.createNative("GetSpellTargetY", (arguments, globalScope, triggerScope) -> {
++			final AbilityPointTarget spellTargetPoint = spellTargetPoint(triggerScope);
++			return RealJassValue.of(spellTargetPoint == null ? 0 : spellTargetPoint.y);
++		});
++		natives.createNative("GetSpellTargetLoc", (arguments, globalScope, triggerScope) -> locationValue(
++				spellTargetPoint(triggerScope), locationType, simulation));
++	}
++
++	/** Null when the scope is not an event scope, or when the event has no target. */
++	private static AbilityPointTarget spellTargetPoint(final TriggerExecutionScope triggerScope) {
++		if (!(triggerScope instanceof CommonTriggerExecutionScope)) {
++			return null;
++		}
++		final CommonTriggerExecutionScope scope = (CommonTriggerExecutionScope) triggerScope;
++		final AbilityPointTarget point = scope.getSpellTargetPoint();
++		if (point != null) {
++			return point;
++		}
++		// Widget fallback: WC3 community documentation semantics, not verified against the
++		// original client.
++		final CWidget target;
++		final CUnit targetUnit = scope.getSpellTargetUnit();
++		if (targetUnit != null) {
++			target = targetUnit;
++		}
++		else {
++			final CDestructable targetDestructable = scope.getSpellTargetDestructable();
++			if (targetDestructable != null) {
++				target = targetDestructable;
++			}
++			else {
++				target = scope.getSpellTargetItem();
++			}
++		}
++		return target == null ? null : new AbilityPointTarget(target.getX(), target.getY());
++	}
++
++	private static HandleJassValue locationValue(final AbilityPointTarget point, final HandleJassType locationType,
++			final CSimulation simulation) {
++		if (point == null) {
++			return locationType.getNullValue();
++		}
++		return new HandleJassValue(locationType,
++				new LocationJass(point.x, point.y, simulation.getHandleIdAllocator().createId()));
++	}
++
+ 	public static final class CommonEnvironment {
+ 
+@@ -5618,36 +5687,6 @@
+ 								((CommonTriggerExecutionScope) triggerScope).getSpellAbilityUnit());
+ 					});
+-			jassProgramVisitor.getJassNativeManager().createNative("GetSpellTargetUnit",
+-					(arguments, globalScope, triggerScope) -> {
+-						return new HandleJassValue(unitType,
+-								((CommonTriggerExecutionScope) triggerScope).getSpellTargetUnit());
+-					});
+-			jassProgramVisitor.getJassNativeManager().createNative("GetSpellTargetPoint",
+-					(arguments, globalScope, triggerScope) -> {
+-						final AbilityPointTarget spellTargetPoint = ((CommonTriggerExecutionScope) triggerScope)
+-								.getSpellTargetPoint();
+-						final LocationJass jassLocation = new LocationJass(spellTargetPoint.x, spellTargetPoint.y,
+-								this.simulation.getHandleIdAllocator().createId());
+-						return new HandleJassValue(locationType, jassLocation);
+-					});
+-			jassProgramVisitor.getJassNativeManager().createNative("GetSpellTargetX",
+-					(arguments, globalScope, triggerScope) -> {
+-						final AbilityPointTarget spellTargetPoint = ((CommonTriggerExecutionScope) triggerScope)
+-								.getSpellTargetPoint();
+-						return RealJassValue.of(spellTargetPoint.x);
+-					});
+-			jassProgramVisitor.getJassNativeManager().createNative("GetSpellTargetY",
+-					(arguments, globalScope, triggerScope) -> {
+-						final AbilityPointTarget spellTargetPoint = ((CommonTriggerExecutionScope) triggerScope)
+-								.getSpellTargetPoint();
+-						return RealJassValue.of(spellTargetPoint.y);
+-					});
+-			jassProgramVisitor.getJassNativeManager().createNative("GetSpellTargetLoc",
+-					(arguments, globalScope, triggerScope) -> {
+-						final AbilityPointTarget spellTargetPoint = ((CommonTriggerExecutionScope) triggerScope)
+-								.getSpellTargetPoint();
+-						return new HandleJassValue(locationType, new LocationJass(spellTargetPoint.x,
+-								spellTargetPoint.y, this.simulation.getHandleIdAllocator().createId()));
+-					});
++			registerSpellTargetNatives(jassProgramVisitor.getJassNativeManager(), unitType, locationType,
++					this.simulation);
+ 			jassProgramVisitor.getJassNativeManager().createNative("GetSpellAbilityId",
+ 					(arguments, globalScope, triggerScope) -> {

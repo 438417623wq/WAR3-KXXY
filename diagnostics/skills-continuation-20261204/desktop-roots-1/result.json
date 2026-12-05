@@ -1,0 +1,13 @@
+﻿{
+    "status":  "TIMEOUT",
+    "seconds":  240.8,
+    "exitCode":  -1,
+    "map":  "E:\\deepseek-harness\\WAR3\\_maps\\All-Units.w3x",
+    "config":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\allunits-roots.json",
+    "sourceExitWhenDone":  false,
+    "hidden":  true,
+    "screenshotsStripped":  true,
+    "passed":  null,
+    "failed":  null,
+    "evidence":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\skills-continuation-20261204\\desktop-roots-1\\diag\\scenario\\scenario.json-1796406489039-105847243647400\\results.jsonl"
+}

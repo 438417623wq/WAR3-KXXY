@@ -1,0 +1,62 @@
+[
+  {
+    "map": "Maps/Scenario/(4)WarChasers.w3m",
+    "status": "PASS",
+    "mapSha256": "2e20cc37f939bac5341520d6d1d10bf30dfbd57ac25c0b0a949d80d100b401c6",
+    "originalUnchanged": true,
+    "scenario": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\warchasers-gameplay.json",
+    "evidence": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\three-scenarios-20261204\\chasers-combat-r3\\chasers",
+    "summary": [
+      {
+        "event": "summary",
+        "scenario": "warchasers-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\Scenario\\(4)WarChasers.w3m",
+        "tick": 1000,
+        "seconds": 50.00000074505806,
+        "status": "PASS",
+        "passed": 12,
+        "failed": 0,
+        "complete": true,
+        "error": null,
+        "flow": "natural",
+        "interventions": []
+      }
+    ],
+    "failures": [],
+    "process": {
+      "exitCode": 0,
+      "timedOut": false,
+      "elapsedSeconds": 74.3,
+      "finishedAt": "2026-12-04T18:41:30"
+    },
+    "missingNatives": [],
+    "missingAbilities": [
+      "ACad alias=ACad",
+      "AHfa alias=ACsa",
+      "AUfa alias=ACfa",
+      "Aadm alias=ACd2",
+      "Aams alias=ACam",
+      "Aapl alias=Aap3",
+      "Ablo alias=ACbl",
+      "Acri alias=Acri",
+      "Acyc alias=ACcy",
+      "Adda alias=Amnx",
+      "Adis alias=Adsm",
+      "Aens alias=ACen",
+      "Afrb alias=Afrb",
+      "Alit alias=Alit",
+      "Alsh alias=ACls",
+      "Amin alias=Amin",
+      "Anhe alias=Anh1",
+      "Aprg alias=ACpu",
+      "Aspa alias=Aspa",
+      "Aspd alias=Aspd",
+      "Aspi alias=Aspi",
+      "Aspo alias=Aspo",
+      "Assp alias=Assp",
+      "Auhf alias=Auhf",
+      "Aven alias=ACvs",
+      "Awan alias=Awan"
+    ]
+  }
+]

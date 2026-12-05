@@ -1,0 +1,521 @@
+[
+  {
+    "map": "Maps/FrozenThrone/Scenario/(12)WormWar.w3x",
+    "status": "FAIL",
+    "mapSha256": "78bdb766d05abba47ed40a3ea34bc9cf0f8d2243d256194d94d7d60519bbf63f",
+    "originalUnchanged": true,
+    "scenario": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\worm-gameplay.json",
+    "evidence": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\three-scenarios-20261204\\gameplay-r2\\worm",
+    "summary": [
+      {
+        "event": "summary",
+        "scenario": "worm-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(12)WormWar.w3x",
+        "tick": 503,
+        "seconds": 25.150000374764204,
+        "status": "FAIL",
+        "passed": 12,
+        "failed": 6,
+        "complete": false,
+        "error": "Simulation/render failed before scenario completion",
+        "flow": "controlled",
+        "interventions": [
+          "food-fixture",
+          "death-event",
+          "victory-routine"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "event": "action",
+        "scenario": "worm-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(12)WormWar.w3x",
+        "tick": 150,
+        "seconds": 7.500000111758709,
+        "id": "food-increased-length",
+        "type": "assert",
+        "scheduledTick": 150,
+        "controlled": false,
+        "request": {
+          "tick": 150,
+          "id": "food-increased-length",
+          "type": "assert",
+          "global": "udg_WormLength",
+          "index": 0,
+          "expect": {
+            "min": 1
+          }
+        },
+        "actual": 0,
+        "status": "FAIL",
+        "error": "java.lang.IllegalStateException: Assertion failed at actual: actual=0, expect={\"min\":1}",
+        "flow": "controlled",
+        "interventions": [
+          "food-fixture"
+        ]
+      },
+      {
+        "event": "action",
+        "scenario": "worm-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(12)WormWar.w3x",
+        "tick": 150,
+        "seconds": 7.500000111758709,
+        "id": "segment-created",
+        "type": "unit",
+        "scheduledTick": 150,
+        "controlled": false,
+        "request": {
+          "tick": 150,
+          "id": "segment-created",
+          "type": "unit",
+          "unit": "udg_WormSegments[0]",
+          "expect": {
+            "exists": true,
+            "alive": true,
+            "owner": 0,
+            "type": "e000"
+          }
+        },
+        "actual": {
+          "exists": false,
+          "alive": false
+        },
+        "status": "FAIL",
+        "error": "java.lang.IllegalStateException: Assertion failed at actual.exists: actual=false, expect=true",
+        "flow": "controlled",
+        "interventions": [
+          "food-fixture"
+        ]
+      },
+      {
+        "event": "action",
+        "scenario": "worm-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(12)WormWar.w3x",
+        "tick": 150,
+        "seconds": 7.500000111758709,
+        "id": "score-updated",
+        "type": "assert",
+        "scheduledTick": 150,
+        "controlled": false,
+        "request": {
+          "tick": 150,
+          "id": "score-updated",
+          "type": "assert",
+          "global": "udg_Scoreboard",
+          "expect": {
+            "displayed": true,
+            "count": 1,
+            "items": [
+              {
+                "value": {
+                  "min": 1
+                }
+              }
+            ]
+          },
+          "screenshot": true
+        },
+        "actual": {
+          "handleType": "leaderboard",
+          "handle": 3412898,
+          "count": 1,
+          "visible": true,
+          "displayed": true,
+          "destroyed": false,
+          "label": "儒虫 长度 (60 = 胜利!)",
+          "items": [
+            {
+              "label": "WorldEdit",
+              "value": 0,
+              "player": 0,
+              "showLabel": true,
+              "showValue": true,
+              "showIcon": true
+            }
+          ]
+        },
+        "status": "FAIL",
+        "error": "java.lang.IllegalStateException: Assertion failed at actual.items[0].value: actual=0, expect={\"min\":1}",
+        "flow": "controlled",
+        "interventions": [
+          "food-fixture"
+        ],
+        "screenshot": "score-updated-tick-150.png",
+        "captureTick": 187,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "event": "action",
+        "scenario": "worm-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(12)WormWar.w3x",
+        "tick": 260,
+        "seconds": 13.000000193715096,
+        "id": "respawned",
+        "type": "unit",
+        "scheduledTick": 260,
+        "controlled": false,
+        "request": {
+          "tick": 260,
+          "id": "respawned",
+          "type": "unit",
+          "unit": "udg_WormHead[0]",
+          "expect": {
+            "exists": true,
+            "alive": true,
+            "owner": 0
+          }
+        },
+        "actual": {
+          "exists": true,
+          "alive": false,
+          "handle": 3412756,
+          "type": "U000",
+          "owner": 0,
+          "life": 0.0,
+          "maxLife": 675,
+          "constructing": false,
+          "x": -684.0,
+          "y": 1824.0,
+          "orderId": 851986
+        },
+        "status": "FAIL",
+        "error": "java.lang.IllegalStateException: Assertion failed at actual.alive: actual=false, expect=true",
+        "flow": "controlled",
+        "interventions": [
+          "food-fixture",
+          "death-event"
+        ]
+      },
+      {
+        "event": "runtime",
+        "scenario": "worm-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(12)WormWar.w3x",
+        "tick": 503,
+        "seconds": 25.150000374764204,
+        "status": "FAIL",
+        "error": "com.etheller.interpreter.ast.debug.JassException: runThreads() encountered exception"
+      },
+      {
+        "event": "callComplete",
+        "scenario": "worm-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(12)WormWar.w3x",
+        "tick": 503,
+        "seconds": 25.150000374764204,
+        "id": "victory-routine",
+        "status": "FAIL",
+        "error": "Simulation/render failed before scenario completion"
+      },
+      {
+        "event": "summary",
+        "scenario": "worm-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(12)WormWar.w3x",
+        "tick": 503,
+        "seconds": 25.150000374764204,
+        "status": "FAIL",
+        "passed": 12,
+        "failed": 6,
+        "complete": false,
+        "error": "Simulation/render failed before scenario completion",
+        "flow": "controlled",
+        "interventions": [
+          "food-fixture",
+          "death-event",
+          "victory-routine"
+        ]
+      }
+    ],
+    "process": {
+      "exitCode": 0,
+      "timedOut": false,
+      "elapsedSeconds": 35.1,
+      "finishedAt": "2026-12-04T18:34:23"
+    },
+    "missingNatives": [
+      "EnableOcclusion",
+      "EnableWorldFogBoundary",
+      "ReviveHeroLoc",
+      "SetAllyColorFilterState",
+      "SetSoundChannel",
+      "TerrainDeformRipple",
+      "VolumeGroupSetVolume"
+    ],
+    "missingAbilities": [
+      "Awan alias=Awan"
+    ]
+  },
+  {
+    "map": "Maps/Scenario/(4)WarChasers.w3m",
+    "status": "FAIL",
+    "mapSha256": "2e20cc37f939bac5341520d6d1d10bf30dfbd57ac25c0b0a949d80d100b401c6",
+    "originalUnchanged": true,
+    "scenario": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\warchasers-gameplay.json",
+    "evidence": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\three-scenarios-20261204\\gameplay-r2\\chasers",
+    "summary": [
+      {
+        "event": "summary",
+        "scenario": "warchasers-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\Scenario\\(4)WarChasers.w3m",
+        "tick": 1000,
+        "seconds": 50.00000074505806,
+        "status": "FAIL",
+        "passed": 9,
+        "failed": 3,
+        "complete": true,
+        "error": null,
+        "flow": "natural",
+        "interventions": []
+      }
+    ],
+    "failures": [
+      {
+        "event": "action",
+        "scenario": "warchasers-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\Scenario\\(4)WarChasers.w3m",
+        "tick": 420,
+        "seconds": 21.000000312924385,
+        "id": "attack-first-spawner",
+        "type": "order",
+        "scheduledTick": 420,
+        "controlled": false,
+        "request": {
+          "tick": 420,
+          "id": "attack-first-spawner",
+          "type": "order",
+          "unit": "udg_Player1",
+          "order": "attack",
+          "targetUnit": "udg_MonsterSpawners[0]"
+        },
+        "before": {
+          "exists": true,
+          "alive": true,
+          "handle": 3413957,
+          "type": "UC09",
+          "owner": 0,
+          "life": 475.0,
+          "maxLife": 475,
+          "constructing": false,
+          "x": -4111.501953125,
+          "y": -7693.748046875,
+          "orderId": 0
+        },
+        "targetBefore": {
+          "exists": true,
+          "alive": true,
+          "handle": 3412748,
+          "type": "ngnh",
+          "owner": 11,
+          "life": 125.0,
+          "maxLife": 125,
+          "constructing": false,
+          "x": -2976.0,
+          "y": -7264.0,
+          "orderId": 0
+        },
+        "orderId": 851983,
+        "accepted": false,
+        "verification": "order_acceptance_only; assert subsequent position/life/count/globals separately",
+        "actual": {
+          "exists": true,
+          "alive": true,
+          "handle": 3413957,
+          "type": "UC09",
+          "owner": 0,
+          "life": 475.0,
+          "maxLife": 475,
+          "constructing": false,
+          "x": -4111.501953125,
+          "y": -7693.748046875,
+          "orderId": 0
+        },
+        "status": "FAIL",
+        "error": "java.lang.IllegalStateException: CUnit.order rejected order 851983 for handle 3413957",
+        "flow": "natural",
+        "interventions": []
+      },
+      {
+        "event": "action",
+        "scenario": "warchasers-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\Scenario\\(4)WarChasers.w3m",
+        "tick": 1000,
+        "seconds": 50.00000074505806,
+        "id": "kills-recorded",
+        "type": "assert",
+        "scheduledTick": 1000,
+        "controlled": false,
+        "request": {
+          "tick": 1000,
+          "id": "kills-recorded",
+          "type": "assert",
+          "global": "udg_Kills",
+          "index": 1,
+          "expect": {
+            "min": 1
+          }
+        },
+        "actual": 0,
+        "status": "FAIL",
+        "error": "java.lang.IllegalStateException: Assertion failed at actual: actual=0, expect={\"min\":1}",
+        "flow": "natural",
+        "interventions": []
+      },
+      {
+        "event": "action",
+        "scenario": "warchasers-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\Scenario\\(4)WarChasers.w3m",
+        "tick": 1000,
+        "seconds": 50.00000074505806,
+        "id": "kill-scoreboard",
+        "type": "assert",
+        "scheduledTick": 1000,
+        "controlled": false,
+        "request": {
+          "tick": 1000,
+          "id": "kill-scoreboard",
+          "type": "assert",
+          "global": "udg_TheLeaderBoard",
+          "expect": {
+            "displayed": true,
+            "count": 1,
+            "items": [
+              {
+                "value": {
+                  "min": 1
+                }
+              }
+            ]
+          },
+          "screenshot": true
+        },
+        "actual": {
+          "handleType": "leaderboard",
+          "handle": 3413972,
+          "count": 1,
+          "visible": true,
+          "displayed": true,
+          "destroyed": false,
+          "label": "杀敌数",
+          "items": [
+            {
+              "label": "WorldEdit",
+              "value": 0,
+              "player": 0,
+              "showLabel": true,
+              "showValue": true,
+              "showIcon": true
+            }
+          ]
+        },
+        "status": "FAIL",
+        "error": "java.lang.IllegalStateException: Assertion failed at actual.items[0].value: actual=0, expect={\"min\":1}",
+        "flow": "natural",
+        "interventions": [],
+        "screenshot": "kill-scoreboard-tick-1000.png",
+        "captureTick": 1000,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "event": "summary",
+        "scenario": "warchasers-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\Scenario\\(4)WarChasers.w3m",
+        "tick": 1000,
+        "seconds": 50.00000074505806,
+        "status": "FAIL",
+        "passed": 9,
+        "failed": 3,
+        "complete": true,
+        "error": null,
+        "flow": "natural",
+        "interventions": []
+      }
+    ],
+    "process": {
+      "exitCode": 0,
+      "timedOut": false,
+      "elapsedSeconds": 59.7,
+      "finishedAt": "2026-12-04T18:35:23"
+    },
+    "missingNatives": [],
+    "missingAbilities": [
+      "ACad alias=ACad",
+      "AHfa alias=ACsa",
+      "AUfa alias=ACfa",
+      "Aadm alias=ACd2",
+      "Aams alias=ACam",
+      "Aapl alias=Aap3",
+      "Ablo alias=ACbl",
+      "Acri alias=Acri",
+      "Acyc alias=ACcy",
+      "Adda alias=Amnx",
+      "Adis alias=Adsm",
+      "Aens alias=ACen",
+      "Afrb alias=Afrb",
+      "Alit alias=Alit",
+      "Alsh alias=ACls",
+      "Amin alias=Amin",
+      "Anhe alias=Anh1",
+      "Aprg alias=ACpu",
+      "Aspa alias=Aspa",
+      "Aspd alias=Aspd",
+      "Aspi alias=Aspi",
+      "Aspo alias=Aspo",
+      "Assp alias=Assp",
+      "Auhf alias=Auhf",
+      "Aven alias=ACvs",
+      "Awan alias=Awan"
+    ]
+  },
+  {
+    "map": "Maps/FrozenThrone/Scenario/(6)BlizzardTD.w3x",
+    "status": "PASS",
+    "mapSha256": "42dab2fe98b0f9e147b61e5fc5d12117d5bc27c1f31303cf26cd0462a9a8e9ee",
+    "originalUnchanged": true,
+    "scenario": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\blizzardtd-gameplay.json",
+    "evidence": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\three-scenarios-20261204\\gameplay-r2\\td",
+    "summary": [
+      {
+        "event": "summary",
+        "scenario": "blizzardtd-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(6)BlizzardTD.w3x",
+        "tick": 3600,
+        "seconds": 180.00000268220901,
+        "status": "PASS",
+        "passed": 16,
+        "failed": 0,
+        "complete": true,
+        "error": null,
+        "flow": "natural",
+        "interventions": []
+      }
+    ],
+    "failures": [],
+    "process": {
+      "exitCode": 0,
+      "timedOut": false,
+      "elapsedSeconds": 195.1,
+      "finishedAt": "2026-12-04T18:38:39"
+    },
+    "missingNatives": [
+      "CameraSetSmoothingFactor",
+      "EnableOcclusion",
+      "EnableWorldFogBoundary",
+      "IsUnitIllusion",
+      "PingMinimap",
+      "RemoveGuardPosition",
+      "SetSkyModel",
+      "VolumeGroupReset",
+      "VolumeGroupSetVolume"
+    ],
+    "missingAbilities": [
+      "AAns alias=A014",
+      "ANef alias=A008",
+      "Aphx alias=A01J",
+      "Apsh alias=A00R",
+      "Asid alias=Asid",
+      "Assk alias=A022",
+      "Asud alias=Asud"
+    ]
+  }
+]

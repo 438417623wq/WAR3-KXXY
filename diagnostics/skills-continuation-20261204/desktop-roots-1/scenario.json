@@ -1,0 +1,338 @@
+{
+    "version":  1,
+    "name":  "allunits-roots-runtime",
+    "map":  "All-Units.w3x",
+    "exitWhenDone":  true,
+    "actions":  [
+                    {
+                        "id":  "rescue-caster",
+                        "type":  "call",
+                        "tick":  10,
+                        "controlled":  true,
+                        "reason":  "Transfer the existing Keeper to player zero as the roots caster",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "owner-confirmed",
+                        "type":  "unit",
+                        "tick":  14,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "exists":  true,
+                                       "alive":  true,
+                                       "owner":  0
+                                   }
+                    },
+                    {
+                        "id":  "fill-caster-mana",
+                        "type":  "call",
+                        "tick":  16,
+                        "controlled":  true,
+                        "reason":  "Ensure the existing Keeper can cast roots",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "move-caster-to-clearing",
+                        "type":  "teleport",
+                        "tick":  20,
+                        "controlled":  true,
+                        "reason":  "Open ground far from every other unit, so nothing else joins the fight",
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "x":  -4900,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "take-target",
+                        "type":  "call",
+                        "tick":  22,
+                        "controlled":  true,
+                        "reason":  "Give the Demon Hunter its own owner so one alliance pair changes instead of every neutral unit",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "target-owner",
+                        "type":  "unit",
+                        "tick":  26,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "exists":  true,
+                                       "alive":  true,
+                                       "owner":  1
+                                   }
+                    },
+                    {
+                        "id":  "move-target-to-clearing",
+                        "type":  "teleport",
+                        "tick":  28,
+                        "controlled":  true,
+                        "reason":  "Place the target 300 units east of the caster, inside the 800 root range",
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "x":  -4600,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "hold-target",
+                        "type":  "call",
+                        "tick":  30,
+                        "controlled":  true,
+                        "reason":  "A hostile idle unit would walk at the caster; hold position keeps it still before the cast",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     "holdposition"
+                                 ]
+                    },
+                    {
+                        "id":  "make-target-hostile",
+                        "type":  "call",
+                        "tick":  32,
+                        "controlled":  true,
+                        "reason":  "Roots only target non-allies",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "caster-in-clearing",
+                        "type":  "unit",
+                        "tick":  40,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "exists":  true,
+                                       "alive":  true,
+                                       "x":  {
+                                                 "approx":  -4900,
+                                                 "tolerance":  64
+                                             },
+                                       "y":  {
+                                                 "approx":  -5632,
+                                                 "tolerance":  64
+                                             }
+                                   }
+                    },
+                    {
+                        "id":  "target-in-clearing",
+                        "type":  "unit",
+                        "tick":  40,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "exists":  true,
+                                       "alive":  true,
+                                       "x":  {
+                                                 "approx":  -4600,
+                                                 "tolerance":  64
+                                             },
+                                       "y":  {
+                                                 "approx":  -5632,
+                                                 "tolerance":  64
+                                             }
+                                   }
+                    },
+                    {
+                        "id":  "set-target-life",
+                        "type":  "call",
+                        "tick":  42,
+                        "controlled":  true,
+                        "reason":  "Set known target life for damage observation",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     900
+                                 ]
+                    },
+                    {
+                        "id":  "cast-roots",
+                        "type":  "order",
+                        "tick":  50,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "order":  "entanglingroots",
+                        "targetUnit":  {
+                                           "type":  "Edem"
+                                       }
+                    },
+                    {
+                        "id":  "t-70",
+                        "type":  "unit",
+                        "tick":  70,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 }
+                    },
+                    {
+                        "id":  "rooted-damage",
+                        "type":  "unit",
+                        "tick":  80,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "lt":  890
+                                                },
+                                       "x":  {
+                                                 "approx":  -4600,
+                                                 "tolerance":  8
+                                             },
+                                       "y":  {
+                                                 "approx":  -5632,
+                                                 "tolerance":  8
+                                             }
+                                   }
+                    },
+                    {
+                        "id":  "attempt-move-while-rooted",
+                        "type":  "order",
+                        "tick":  82,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "order":  "move",
+                        "x":  -4200,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "rooted-still-100",
+                        "type":  "unit",
+                        "tick":  100,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "x":  {
+                                                 "approx":  -4600,
+                                                 "tolerance":  8
+                                             },
+                                       "y":  {
+                                                 "approx":  -5632,
+                                                 "tolerance":  8
+                                             }
+                                   }
+                    },
+                    {
+                        "id":  "rooted-still-130",
+                        "type":  "unit",
+                        "tick":  130,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "x":  {
+                                                 "approx":  -4600,
+                                                 "tolerance":  8
+                                             },
+                                       "y":  {
+                                                 "approx":  -5632,
+                                                 "tolerance":  8
+                                             }
+                                   }
+                    },
+                    {
+                        "id":  "t-150",
+                        "type":  "unit",
+                        "tick":  150,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 }
+                    },
+                    {
+                        "id":  "t-170",
+                        "type":  "unit",
+                        "tick":  170,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 }
+                    },
+                    {
+                        "id":  "c-170",
+                        "type":  "unit",
+                        "tick":  170,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 }
+                    },
+                    {
+                        "id":  "t-200",
+                        "type":  "unit",
+                        "tick":  200,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 }
+                    },
+                    {
+                        "id":  "movement-restored",
+                        "type":  "unit",
+                        "tick":  240,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "x":  {
+                                                 "gt":  -4450
+                                             }
+                                   }
+                    }
+                ]
+}

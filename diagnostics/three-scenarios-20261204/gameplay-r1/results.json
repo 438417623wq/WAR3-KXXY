@@ -1,0 +1,117 @@
+[
+  {
+    "map": "Maps/FrozenThrone/Scenario/(6)BlizzardTD.w3x",
+    "status": "PASS",
+    "mapSha256": "42dab2fe98b0f9e147b61e5fc5d12117d5bc27c1f31303cf26cd0462a9a8e9ee",
+    "originalUnchanged": true,
+    "scenario": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\blizzardtd-gameplay.json",
+    "evidence": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\three-scenarios-20261204\\gameplay-r1\\td",
+    "summary": [
+      {
+        "event": "summary",
+        "scenario": "blizzardtd-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(6)BlizzardTD.w3x",
+        "tick": 1500,
+        "seconds": 75.00000111758709,
+        "status": "PASS",
+        "passed": 12,
+        "failed": 0,
+        "complete": true,
+        "error": null,
+        "flow": "natural",
+        "interventions": []
+      }
+    ],
+    "failures": [],
+    "process": {
+      "exitCode": 4294967295,
+      "timedOut": false,
+      "elapsedSeconds": 89.3,
+      "finishedAt": "2026-12-04T18:09:04"
+    },
+    "missingNatives": [
+      "CameraSetSmoothingFactor",
+      "EnableOcclusion",
+      "EnableWorldFogBoundary",
+      "IsUnitIllusion",
+      "PingMinimap",
+      "RemoveGuardPosition",
+      "SetSkyModel",
+      "SetUnitPathing",
+      "VolumeGroupReset",
+      "VolumeGroupSetVolume"
+    ],
+    "missingAbilities": [
+      "AAns alias=A014",
+      "ANef alias=A008",
+      "Aphx alias=A01J",
+      "Apsh alias=A00R",
+      "Asid alias=Asid",
+      "Assk alias=A022",
+      "Asud alias=Asud"
+    ]
+  },
+  {
+    "map": "Maps/Scenario/(4)WarChasers.w3m",
+    "status": "PASS",
+    "mapSha256": "2e20cc37f939bac5341520d6d1d10bf30dfbd57ac25c0b0a949d80d100b401c6",
+    "originalUnchanged": true,
+    "scenario": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\warchasers-gameplay.json",
+    "evidence": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\three-scenarios-20261204\\gameplay-r1\\chasers",
+    "summary": [
+      {
+        "event": "summary",
+        "scenario": "warchasers-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\Scenario\\(4)WarChasers.w3m",
+        "tick": 600,
+        "seconds": 30.000000447034836,
+        "status": "PASS",
+        "passed": 9,
+        "failed": 0,
+        "complete": true,
+        "error": null,
+        "flow": "natural",
+        "interventions": []
+      }
+    ],
+    "failures": [],
+    "process": {
+      "exitCode": 4294967295,
+      "timedOut": false,
+      "elapsedSeconds": 38.6,
+      "finishedAt": "2026-12-04T18:09:43"
+    },
+    "missingNatives": [],
+    "missingAbilities": [
+      "ACad alias=ACad",
+      "ACtb alias=ACtb",
+      "ACtc alias=ACt2",
+      "AHfa alias=ACsa",
+      "ANpi alias=ANpi",
+      "AUfa alias=ACfa",
+      "Aadm alias=ACd2",
+      "Aams alias=ACam",
+      "Aapl alias=Aap3",
+      "Ablo alias=ACbl",
+      "Acri alias=Acri",
+      "Acyc alias=ACcy",
+      "Adda alias=Amnx",
+      "Adis alias=Adsm",
+      "Aens alias=ACen",
+      "Afrb alias=Afrb",
+      "Alit alias=Alit",
+      "Alsh alias=ACls",
+      "Amin alias=Amin",
+      "Anhe alias=Anh1",
+      "Aprg alias=ACpu",
+      "Aspa alias=Aspa",
+      "Aspd alias=Aspd",
+      "Aspi alias=Aspi",
+      "Aspo alias=Aspo",
+      "Assp alias=Assp",
+      "Auhf alias=Auhf",
+      "Aven alias=ACvs",
+      "Awan alias=Awan"
+    ]
+  }
+]

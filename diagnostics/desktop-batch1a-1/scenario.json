@@ -1,0 +1,368 @@
+{
+    "version":  1,
+    "name":  "allunits-batch1a",
+    "map":  "All-Units.w3x",
+    "exitWhenDone":  true,
+    "actions":  [
+                    {
+                        "id":  "rescue-caster",
+                        "type":  "call",
+                        "tick":  10,
+                        "controlled":  true,
+                        "reason":  "Transfer the existing Shadow Hunter to player zero as the Hex/Healing Wave caster",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Oshd"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "rescue-ally",
+                        "type":  "call",
+                        "tick":  12,
+                        "controlled":  true,
+                        "reason":  "A second player-zero unit is needed for Healing Wave to bounce to",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "owner-confirmed",
+                        "type":  "unit",
+                        "tick":  14,
+                        "unit":  {
+                                     "type":  "Oshd"
+                                 },
+                        "expect":  {
+                                       "exists":  true,
+                                       "alive":  true,
+                                       "owner":  0
+                                   }
+                    },
+                    {
+                        "id":  "fill-caster-mana",
+                        "type":  "call",
+                        "tick":  16,
+                        "controlled":  true,
+                        "reason":  "Ensure the Shadow Hunter can cast",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Oshd"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "move-caster-to-clearing",
+                        "type":  "teleport",
+                        "tick":  20,
+                        "controlled":  true,
+                        "reason":  "Open ground far from every other unit, so nothing else joins the fight",
+                        "unit":  {
+                                     "type":  "Oshd"
+                                 },
+                        "x":  -4900,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "move-ally-to-clearing",
+                        "type":  "teleport",
+                        "tick":  22,
+                        "controlled":  true,
+                        "reason":  "Ally 100 units east of the caster, inside the 500 jump radius",
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "x":  -4800,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "move-target-to-clearing",
+                        "type":  "teleport",
+                        "tick":  24,
+                        "controlled":  true,
+                        "reason":  "Place the target 300 units east of the caster, inside the 800 Hex range",
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "x":  -4600,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "hold-target",
+                        "type":  "call",
+                        "tick":  28,
+                        "controlled":  true,
+                        "reason":  "A hostile idle unit would walk at the caster; hold position keeps it still",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     "holdposition"
+                                 ]
+                    },
+                    {
+                        "id":  "take-target",
+                        "type":  "call",
+                        "tick":  32,
+                        "controlled":  true,
+                        "reason":  "Give the target its own owner so one alliance pair changes instead of every neutral unit",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "make-target-hostile",
+                        "type":  "call",
+                        "tick":  34,
+                        "controlled":  true,
+                        "reason":  "Hex only targets non-allies",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "set-target-life",
+                        "type":  "call",
+                        "tick":  36,
+                        "controlled":  true,
+                        "reason":  "Set known target life so later damage is measurable",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     900
+                                 ]
+                    },
+                    {
+                        "id":  "set-caster-life",
+                        "type":  "call",
+                        "tick":  38,
+                        "controlled":  true,
+                        "reason":  "Leave room for the Healing Wave heal",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Oshd"
+                                                  }
+                                     },
+                                     500
+                                 ]
+                    },
+                    {
+                        "id":  "set-ally-life",
+                        "type":  "call",
+                        "tick":  39,
+                        "controlled":  true,
+                        "reason":  "Leave room for the Healing Wave bounce",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     500
+                                 ]
+                    },
+                    {
+                        "id":  "target-in-clearing",
+                        "type":  "unit",
+                        "tick":  44,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "exists":  true,
+                                       "alive":  true,
+                                       "owner":  1,
+                                       "x":  {
+                                                 "approx":  -4600,
+                                                 "tolerance":  8
+                                             },
+                                       "y":  {
+                                                 "approx":  -5632,
+                                                 "tolerance":  8
+                                             }
+                                   }
+                    },
+                    {
+                        "id":  "caster-in-clearing",
+                        "type":  "unit",
+                        "tick":  44,
+                        "unit":  {
+                                     "type":  "Oshd"
+                                 },
+                        "expect":  {
+                                       "exists":  true,
+                                       "alive":  true,
+                                       "x":  {
+                                                 "approx":  -4900,
+                                                 "tolerance":  8
+                                             },
+                                       "y":  {
+                                                 "approx":  -5632,
+                                                 "tolerance":  8
+                                             }
+                                   }
+                    },
+                    {
+                        "id":  "cast-hex",
+                        "type":  "order",
+                        "tick":  50,
+                        "unit":  {
+                                     "type":  "Oshd"
+                                 },
+                        "order":  "hex",
+                        "targetUnit":  {
+                                           "type":  "Edem"
+                                       }
+                    },
+                    {
+                        "id":  "hex-applied",
+                        "type":  "unit",
+                        "tick":  58,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "buffs":  [
+                                                     {
+                                                         "alias":  "BOhx"
+                                                     }
+                                                 ]
+                                   }
+                    },
+                    {
+                        "id":  "hex-holds",
+                        "type":  "unit",
+                        "tick":  200,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "buffs":  [
+                                                     {
+                                                         "alias":  "BOhx"
+                                                     }
+                                                 ]
+                                   }
+                    },
+                    {
+                        "id":  "hex-expired",
+                        "type":  "unit",
+                        "tick":  380,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "buffs":  {
+                                                     "eq":  [
+
+                                                            ]
+                                                 }
+                                   }
+                    },
+                    {
+                        "id":  "refill-mana",
+                        "type":  "call",
+                        "tick":  384,
+                        "controlled":  true,
+                        "reason":  "Second cast needs mana after Hex",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Oshd"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "cast-healing-wave",
+                        "type":  "order",
+                        "tick":  390,
+                        "unit":  {
+                                     "type":  "Oshd"
+                                 },
+                        "order":  "healingwave",
+                        "targetUnit":  {
+                                           "type":  "Oshd"
+                                       }
+                    },
+                    {
+                        "id":  "wave-healed-caster",
+                        "type":  "unit",
+                        "tick":  398,
+                        "unit":  {
+                                     "type":  "Oshd"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "gt":  600
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "wave-healed-ally",
+                        "type":  "unit",
+                        "tick":  398,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "gt":  560
+                                                }
+                                   }
+                    }
+                ]
+}

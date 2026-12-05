@@ -1,0 +1,264 @@
+﻿Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        cc1b55c com.war3.mobile/.LauncherActivity filter 4e47065
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Domain verification status:
+
+Key Set Manager:
+  [com.war3.mobile]
+      Signing KeySets: 483
+
+Packages:
+  Package [com.war3.mobile] (ddf0f09):
+    userId=10535
+    pkg=Package{bf472c1 com.war3.mobile}
+    codePath=/data/app/~~ggr48f1u5Wc2lZFLs8IW_g==/com.war3.mobile-0xc3qYU94-BPtvtUu4w32Q==
+    resourcePath=/data/app/~~ggr48f1u5Wc2lZFLs8IW_g==/com.war3.mobile-0xc3qYU94-BPtvtUu4w32Q==
+    legacyNativeLibraryDir=/data/app/~~ggr48f1u5Wc2lZFLs8IW_g==/com.war3.mobile-0xc3qYU94-BPtvtUu4w32Q==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=22 minSdk=26 targetSdk=33
+    minExtensionVersions=[]
+    versionName=0.5.6-skills-dev
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    dataDir=/data/user/0/com.war3.mobile
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2026-12-05 11:30:20
+    lastUpdateTime=2026-12-05 11:30:20
+    packageSource=0
+    signatures=PackageSignatures{b6b1cf5 version:2, signatures:[6635d708], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA LARGE_HEAP ]
+    requested permissions:
+      android.permission.INTERNET
+    install permissions:
+      android.permission.INTERNET: granted=true
+    User 0: ceDataInode=3102213 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      installReason=0
+      firstInstallTime=2026-12-01 05:25:09
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/GestureLineOverlay.apk
+        /data/resource-cache/com.android.systemui-neutral-nFU1.frro
+        /data/resource-cache/com.android.systemui-accent-OimZ.frro
+      legacy overlay paths:
+        /product/overlay/GestureLineOverlay.apk
+      gids=[3003]
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    [com.miui.cloudconfig,com.android.nfc,com.miui.tsmclient]:
+      com.war3.mobile
+    com.android.contacts:
+      com.war3.mobile
+    com.miui.packageinstaller:
+      com.war3.mobile
+    com.xiaomi.gamecenter.sdk.service:
+      com.war3.mobile
+    com.android.settings.intelligence:
+      com.war3.mobile
+    com.miui.nextpay:
+      com.war3.mobile
+    com.xiaomi.account:
+      com.war3.mobile
+    com.xiaomi.payment:
+      com.war3.mobile
+    com.mipay.wallet:
+      com.war3.mobile
+    com.android.calendar:
+      com.war3.mobile
+    com.hellobike.hitch:
+      com.war3.mobile
+    com.quark.browser:
+      com.war3.mobile
+    com.JINCOUAON:
+      com.war3.mobile
+    com.wn.app.np:
+      com.war3.mobile
+    com.sankuai.meituan:
+      com.war3.mobile
+    com.tmri.app.main:
+      com.war3.mobile
+    com.jingyao.easybike:
+      com.war3.mobile
+    com.yd.circle:
+      com.war3.mobile
+    com.ultfuture.aurorasleep:
+      com.war3.mobile
+    com.tencent.gamehelper.smoba:
+      com.war3.mobile
+    com.xingin.xhs:
+      com.war3.mobile
+    com.aiduxiaoshuo.rd:
+      com.war3.mobile
+    com.tencent.mm:
+      com.war3.mobile
+    com.dz.hmjc:
+      com.war3.mobile
+    com.lixiangdong.ledbanner:
+      com.war3.mobile
+    com.hortor.juliancysj:
+      com.war3.mobile
+    com.woapp.hebei:
+      com.war3.mobile
+    com.xmcy.hykb:
+      com.war3.mobile
+    aihuishou.aihuishouapp:
+      com.war3.mobile
+    com.aiwu.market:
+      com.war3.mobile
+    com.mfcloudcalculate.networkdisk:
+      com.war3.mobile
+    com.liuzh.deviceinfo:
+      com.war3.mobile
+    com.xhey.xcamera:
+      com.war3.mobile
+    com.gh.gamecenter:
+      com.war3.mobile
+    com.upgadata.up7723:
+      com.war3.mobile
+    com.xunmeng.pinduoduo:
+      com.war3.mobile
+    com.zjrx.gamestore:
+      com.war3.mobile
+    com.netease.android.cloudgame:
+      com.war3.mobile
+    com.lyy.gridpost:
+      com.war3.mobile
+    com.xsd.xasud:
+      com.war3.mobile
+    com.maidu.gkld:
+      com.war3.mobile
+    com.youdao.note:
+      com.war3.mobile
+    com.mcore.gameforum:
+      com.war3.mobile
+    com.UCMobile:
+      com.war3.mobile
+    com.ss.android.merchant:
+      com.war3.mobile
+    com.baidu.tieba:
+      com.war3.mobile
+    com.gZ0PI.Omr0L:
+      com.war3.mobile
+    com.ss.android.auto:
+      com.war3.mobile
+    traveller.cddaguide:
+      com.war3.mobile
+    ru.zdevs.zarchiver.pro:
+      com.war3.mobile
+    com.wlljzd.relax:
+      com.war3.mobile
+    com.suning.mobile.ebuy:
+      com.war3.mobile
+    com.snda.wifilocating:
+      com.war3.mobile
+    com.ahaiqjsp.cn:
+      com.war3.mobile
+    com.gotokeep.keep:
+      com.war3.mobile
+    com.coolapk.market:
+      com.war3.mobile
+    com.duoduo.read:
+      com.war3.mobile
+    com.sky.movie:
+      com.war3.mobile
+    com.jswy.dxdsjb:
+      com.war3.mobile
+    cn.bd.dt:
+      com.war3.mobile
+    com.jingdong.app.mall:
+      com.war3.mobile
+    com.okinc.okex.gp:
+      com.war3.mobile
+    com.aliyun.tongyi:
+      com.war3.mobile
+    com.taobao.idlefish:
+      com.war3.mobile
+    com.piaxiya.app:
+      com.war3.mobile
+    cn.fjnu.edu.paint:
+      com.war3.mobile
+    com.sina.weibo:
+      com.war3.mobile
+    com.cscjapp.htmlide:
+      com.war3.mobile
+    com.taobao.taobao:
+      com.war3.mobile
+    com.taptap:
+      com.war3.mobile
+    com.fenbi.android.souti:
+      com.war3.mobile
+    com.netease.cloudmusic:
+      com.war3.mobile
+    com.autonavi.minimap:
+      com.war3.mobile
+    xd.sce.box:
+      com.war3.mobile
+    com.cccs.xxjz:
+      com.war3.mobile
+    com.cainiao.wireless:
+      com.war3.mobile
+    com.sohu.inputmethod.sogou:
+      com.war3.mobile
+    com.ct.client:
+      com.war3.mobile
+    com.haima.cloudpc.mobile:
+      com.war3.mobile
+    com.xiaomi.shop:
+      com.war3.mobile
+    com.chinamobile.mcloud:
+      com.war3.mobile
+    com.lanzou.cloud:
+      com.war3.mobile
+    com.oray.sunlogin:
+      com.war3.mobile
+    com.netease.uuremote:
+      com.war3.mobile
+    cn.wondershare.filmorago:
+      com.war3.mobile
+    com.meta.box:
+      com.war3.mobile
+    com.cefilemanager.app:
+      com.war3.mobile
+    net.huanci.hsjpro:
+      com.war3.mobile
+    com.smallyin.videodown:
+      com.war3.mobile
+    fun.sanguos3.c:
+      com.war3.mobile
+  queryable via interaction:
+    User 0:
+      [com.miui.screenrecorder,com.xiaomi.mi_connect_service,com.xiaomi.touchservice,com.xiaomi.joyose,com.android.location.fused,com.miui.cit,com.miui.notification,com.miui.freeform,com.android.localtransport,com.xiaomi.location.fused,com.android.wallpaperbackup,com.qti.qcc,com.miui.securitycenter,com.qti.diagservices,android,com.miui.powerkeeper,com.xiaomi.misettings,com.android.systemui,com.android.keychain,com.qti.snapdragon.qdcm_ff,com.android.networkstack.tethering.inprocess,com.miui.daemon,com.xiaomi.barrage,com.android.inputdevices,com.miui.miinput,com.xiaomi.otrpbroker,com.xiaomi.mtb,com.miui.securitycore,com.xiaomi.digitalkey,com.xiaomi.NetworkBoost,com.modemdebug,com.miui.audiomonitor,com.miui.contentcatcher,com.android.providers.settings,com.xiaomi.gnss.polaris,com.xiaomi.mirror,com.miui.cleanmaster,com.android.dynsystem,com.miui.touchassistant,com.ifaa.seccam,com.miui.catcherpatch,miui.systemui.plugin,com.xiaomi.aiasst.service,com.miui.aod,com.android.networkstack.inprocess,com.android.provision,com.xiaomi.aiasst.vision,com.android.settings,com.miui.qr,com.android.server.telecom,com.wapi.wapicertmanage,com.miui.wmsvc]:
+        com.war3.mobile
+      com.android.providers.media.module:
+        com.war3.mobile
+      com.sohu.inputmethod.sogou:
+        com.war3.mobile
+      com.war3.mobile:
+        com.android.externalstorage
+  queryable via uses-library:
+
+Dexopt state:
+  [com.war3.mobile]
+    path: /data/app/~~ggr48f1u5Wc2lZFLs8IW_g==/com.war3.mobile-0xc3qYU94-BPtvtUu4w32Q==/base.apk
+      arm64: [status=run-from-apk] [reason=unknown]
+      odex file size: null
+
+Compiler stats:
+  [com.war3.mobile]
+     base.apk - 263

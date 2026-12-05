@@ -1,0 +1,49 @@
+[
+  {
+    "map": "Maps/FrozenThrone/Scenario/(12)WormWar.w3x",
+    "status": "PASS",
+    "mapSha256": "78bdb766d05abba47ed40a3ea34bc9cf0f8d2243d256194d94d7d60519bbf63f",
+    "originalUnchanged": true,
+    "scenario": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\worm-gameplay.json",
+    "evidence": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\three-scenarios-20261204\\worm-gameplay-r3\\worm",
+    "summary": [
+      {
+        "event": "summary",
+        "scenario": "worm-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(12)WormWar.w3x",
+        "tick": 503,
+        "seconds": 25.150000374764204,
+        "status": "PASS",
+        "passed": 17,
+        "failed": 0,
+        "complete": true,
+        "error": null,
+        "flow": "controlled",
+        "interventions": [
+          "food-fixture",
+          "death-event",
+          "victory-routine"
+        ]
+      }
+    ],
+    "failures": [],
+    "process": {
+      "exitCode": 0,
+      "timedOut": false,
+      "elapsedSeconds": 33.3,
+      "finishedAt": "2026-12-04T18:51:09"
+    },
+    "missingNatives": [
+      "EnableOcclusion",
+      "EnableWorldFogBoundary",
+      "PauseGame",
+      "SetAllyColorFilterState",
+      "SetSoundChannel",
+      "TerrainDeformRipple",
+      "VolumeGroupSetVolume"
+    ],
+    "missingAbilities": [
+      "Awan alias=Awan"
+    ]
+  }
+]

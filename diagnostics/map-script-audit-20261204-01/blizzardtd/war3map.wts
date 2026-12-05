@@ -1,0 +1,5462 @@
+﻿STRING 0
+{
+从天空中召唤出多个地狱火恶魔来。
+}
+
+STRING 1
+{
+玩家 1
+}
+
+STRING 2
+{
+
+}
+
+STRING 3
+{
+Blizzard's Tower Defense
+}
+
+STRING 4
+{
+1 到 6
+}
+
+STRING 5
+{
+投掷出一道具有攻击力的闪电，第一个单位造成 <A01H,DataA1>点的伤害，然后闪电跳跃向周围<A01H,DataB1>个敌方的其他单位。每次跳跃都会减小闪电的攻击力。
+}
+
+STRING 6
+{
+Blizzard Entertainment
+}
+
+STRING 7
+{
+玩家 2
+}
+
+STRING 8
+{
+玩家 3
+}
+
+STRING 9
+{
+玩家 4
+}
+
+STRING 10
+{
+玩家 5
+}
+
+STRING 11
+{
+玩家 6
+}
+
+STRING 12
+{
+投掷出一道具有攻击力的闪电，第一个单位造成 <A01H,DataA2>点的伤害，然后闪电跳跃向周围<A01H,DataB2>个敌方的其他单位。每次跳跃都会减小闪电的攻击力。
+}
+
+STRING 13
+{
+投掷出一道具有攻击力的闪电，第一个单位造成 <A01H,DataA3>点的伤害，然后闪电跳跃向周围<A01H,DataB3>个敌方的其他单位。每次跳跃都会减小闪电的攻击力。
+}
+
+STRING 14
+{
+
+}
+
+STRING 15
+{
+守望者对周围的敌人发射出锋利的尖刀进行伤害，每把尖刀能造成<A01I,DataA1>点的伤害。
+}
+
+STRING 16
+{
+守望者对周围的敌人发射出锋利的尖刀进行伤害，每把尖刀能造成<A01I,DataA2>点的伤害。
+}
+
+STRING 17
+{
+守望者对周围的敌人发射出锋利的尖刀进行伤害，每把尖刀能造成<A01I,DataA3>点的伤害。
+}
+
+STRING 18
+{
+你赢了！
+}
+
+STRING 19
+{
+你赢了！
+}
+
+STRING 20
+{
+你赢了！
+}
+
+STRING 21
+{
+你赢了！
+}
+
+STRING 22
+{
+ (鬼魂)
+}
+
+STRING 23
+{
+你赢了！
+}
+
+STRING 24
+{
+小野兽卷轴
+}
+
+STRING 25
+{
+ (等级 5)
+}
+
+STRING 26
+{
+召唤出一个蛇行守卫来攻击敌人。守卫具有16－18点的攻击力。 |n持续 <A00I,Dur1> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 27
+{
+敏捷之书  +3
+}
+
+STRING 28
+{
+玛雅
+}
+
+STRING 29
+{
+(|cffffcc00C|r)闪电链 - [|cffffcc00等级 4|r]
+}
+
+STRING 30
+{
+投掷出一道具有攻击力的闪电，第一个单位造成 <A01H,DataA4>点的伤害，然后闪电跳跃向周围<A01H,DataB4>个敌方的其他单位。每次跳跃都会减小闪电的攻击力。
+}
+
+STRING 31
+{
+守望者对周围的敌人发射出锋利的尖刀进行伤害，每把尖刀造成<A01I,DataA4>点的伤害。
+}
+
+STRING 32
+{
+(|cffffcc00F|r)刀阵旋风 - [|cffffcc00等级 4|r]
+}
+
+STRING 33
+{
+龙卵
+}
+
+STRING 34
+{
+使用的时候能恢复英雄的魔法能量<AIpr,DataB1>点，持续时间为 <AIpr,Dur1>秒。
+}
+
+STRING 35
+{
+死亡光环 - [|cffffcc00等级 4|r]
+}
+
+STRING 36
+{
+这个光环能提高周围的友军<A016,DataA1,%>%的攻击力。
+}
+
+STRING 37
+{
+提高周围单位<A019,DataB1,%>%的攻击速度。
+}
+
+STRING 38
+{
+水之塔 (爆炸)
+}
+
+STRING 39
+{
+小咆哮
+}
+
+STRING 40
+{
+|cffff0000选择英雄|r |n|n能学习到痛苦之指、召唤火元素、致命一击和自然之力这几个技能。|n|n|cff00ff00主要属性 - |cffff0000敏捷|r |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 41
+{
+小狂暴野兽
+}
+
+STRING 42
+{
+(45)
+}
+
+STRING 43
+{
+辉煌光环
+}
+
+STRING 44
+{
+龙卵
+}
+
+STRING 45
+{
+小狂暴野兽是一种防御很弱的动物。
+}
+
+STRING 46
+{
+召唤出一个不能移动的魔法球来攻击敌人。魔法球具有11－13点的攻击力，并能进行一次弹射。|n持续<A02G,Dur1> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 47
+{
+宇宙中最为狡诈的罪犯被关押在了这个坚固的牢笼里，它能将他们永久地锁在里面。
+}
+
+STRING 49
+{
+智力之书 +5
+}
+
+STRING 50
+{
+能对敌人进行一轮冰冻攻击，对其造成一定伤害并使其减速。|n|n|cffffcc00等级 1|r - <A00M,DataB1>点常规伤害， <A00M,DataA1> 点新星伤害。|n|cffffcc00等级 2|r - <A00M,DataB2>点常规伤害， <A00M,DataA2> 点新星伤害。|n|cffffcc00等级 3|r - <A00M,DataB3>点常规伤害， <A00M,DataA3> 点新星伤害。|n|cffffcc00等级 4|r - <A00M,DataB4>点常规伤害， <A00M,DataA4> 点新星伤害。|n|cffffcc00等级 5|r - <A00M,DataB5>点常规伤害， <A00M,DataA5> 点新星伤害。
+}
+
+STRING 51
+{
+ (波浪)
+}
+
+STRING 52
+{
+赛纳留斯守望者
+}
+
+STRING 53
+{
+可召唤的 (英雄塔)
+}
+
+STRING 54
+{
+ (E2)
+}
+
+STRING 55
+{
+(|cffffcc00C|r)召唤赛纳留斯守望者
+}
+
+STRING 56
+{
+(|cffffcc00(G)|r)购买 敏捷之书 +3  
+}
+
+STRING 57
+{
+建造一座可召唤英雄的塔。
+}
+
+STRING 58
+{
+区域效果 (英雄塔)
+}
+
+STRING 59
+{
+|cff00ff00建造|r - 水之塔 |r|n|cff00ff00建造|r - 火焰塔 |r|n|cff00ff00建造|r - 闪电塔 |r|n|cff00ff00建造|r - 冰霜之塔
+}
+
+STRING 60
+{
+查看你的任务记录以获得更多信息。
+}
+
+STRING 61
+{
+建造一个具有区域效果的英雄塔。
+}
+
+STRING 62
+{
+A
+}
+
+STRING 63
+{
+群体伤害 (英雄塔)
+}
+
+STRING 64
+{
+(|cffffcc00M|r)购买群体伤害塔
+}
+
+STRING 65
+{
+慢性毒药攻击能造成每秒<A000,DataA1>的伤害，并在<A000,Dur1>秒内减慢敌人<A000,DataB1,%>%的移动速度。
+}
+
+STRING 66
+{
+建造一座群体伤害英雄塔。
+}
+
+STRING 67
+{
+M
+}
+
+STRING 68
+{
+(英雄塔)
+}
+
+STRING 69
+{
+(超级 2)
+}
+
+STRING 70
+{
+使用之后，永久增加英雄<AIgm,DataA1>点的敏捷度。
+}
+
+STRING 71
+{
+增加攻击力6。
+}
+
+STRING 72
+{
+购买攻击之爪 +6
+}
+
+STRING 73
+{
+在使用之后，增加英雄3点的敏捷度。
+}
+
+STRING 74
+{
+在佩戴之后，能增加英雄6点的攻击力。
+}
+
+STRING 75
+{
+增加攻击力15。
+}
+
+STRING 76
+{
+购买攻击之爪 +15
+}
+
+STRING 77
+{
+死亡之塔 等级 1
+}
+
+STRING 78
+{
+死亡之塔 等级 2
+}
+
+STRING 79
+{
+死亡之塔 等级 3
+}
+
+STRING 80
+{
+(|cffffcc00G|r)升级到月刃塔等级 3
+}
+
+STRING 81
+{
+(|cffffcc00G|r)升级到月刃塔 等级 2
+}
+
+STRING 82
+{
+在佩戴之后，增加英雄15点的攻击力。
+}
+
+STRING 83
+{
+刺客塔 等级 1
+}
+
+STRING 84
+{
+(|cffffcc00B|r)升级到巨石之塔等级 2
+}
+
+STRING 85
+{
+(|cffffcc00B|r)升级到巨石之塔等级 3
+}
+
+STRING 86
+{
+(|cffffcc00G|r)升级到月刃塔 等级 4
+}
+
+STRING 87
+{
+(|cffffcc00G|r)升级到月刃塔 等级 5
+}
+
+STRING 88
+{
+(|cffffcc00B|r)升级到巨石之塔等级 4
+}
+
+STRING 89
+{
+(|cffffcc00B|r)升级到巨石之塔等级 5
+}
+
+STRING 90
+{
+这个单位处于破坏光环的作用之下; 它的攻击能造成更多的伤害。
+}
+
+STRING 91
+{
+刺客塔 等级 2
+}
+
+STRING 92
+{
+刺客塔 等级 3
+}
+
+STRING 93
+{
+在使用之后，能永久性地增加英雄5点的智力。
+}
+
+STRING 94
+{
+(|cffffcc00D|r)升级到死亡之塔 等级 2
+}
+
+STRING 95
+{
+(|cffffcc00D|r)升级到死亡之塔 等级 3
+}
+
+STRING 96
+{
+(可召唤的)
+}
+
+STRING 97
+{
+(区域效果)
+}
+
+STRING 98
+{
+(群体伤害)
+}
+
+STRING 99
+{
+增加3点的智力、敏捷和力量。
+}
+
+STRING 100
+{
+增加3点的智力、敏捷和力量。
+}
+
+STRING 101
+{
+佩戴之后，增加英雄6点的敏捷和力量。
+}
+
+STRING 102
+{
+佩戴之后，增加英雄6点的敏捷和智力。
+}
+
+STRING 103
+{
+佩戴之后，增加英雄6点的力量和智力。
+}
+
+STRING 104
+{
+小魔法药水
+}
+
+STRING 105
+{
+使用之后给予玩家<A01P,DataA1>金币。
+}
+
+STRING 106
+{
+使用之后给予玩家<A01O,DataA1> 金币。
+}
+
+STRING 107
+{
+提高周围友军单位<A01E,DataA1,%>% 的攻击力，持续时间为 <A01E,Dur1> 秒。
+}
+
+STRING 108
+{
+国王之冠 +10
+}
+
+STRING 109
+{
+增加10点的敏捷、力量和智力。
+}
+
+STRING 110
+{
+大野兽卷轴
+}
+
+STRING 111
+{
+增加10点的敏捷、力量和智力。
+}
+
+STRING 112
+{
+狂暴野兽
+}
+
+STRING 113
+{
+(|cffffcc00N|r)霜冻新星 - [|cffffcc00等级 5|r]
+}
+
+STRING 114
+{
+(+15 敏捷)
+}
+
+STRING 115
+{
+(+15 智力)
+}
+
+STRING 116
+{
+大狂暴野兽
+}
+
+STRING 117
+{
+守卫 (基本建造者)
+}
+
+STRING 118
+{
+ ＝＝被击败 ＝＝
+}
+
+STRING 119
+{
+这个单位处于急速光环的作用下，进攻速度会加快。
+}
+
+STRING 120
+{
+这个单位处于减速光环的作用下，移动速度会减慢。
+}
+
+STRING 121
+{
+这个单位处于残废光环的作用下，护甲会变弱。
+}
+
+STRING 122
+{
+减慢附近敌军单位<A007,DataA1,%>%的移动速度。
+}
+
+STRING 123
+{
+减慢附近敌军单位<A01A,DataA1,%>%的移动速度。
+}
+
+STRING 124
+{
+|cff0000cd暴风雪防御塔|r
+}
+
+STRING 125
+{
+力量之书 +5
+}
+
+STRING 126
+{
+辉煌光环 (E)
+}
+
+STRING 127
+{
+第一波
+}
+
+STRING 128
+{
+下一波
+}
+
+STRING 129
+{
+能加快周围友军单位每秒<A01X,DataA1>的魔法值恢复速度。
+}
+
+STRING 130
+{
+(50)
+}
+
+STRING 131
+{
+ == 被击败 ==
+}
+
+STRING 132
+{
+慢性毒药攻击能造成每秒 <A002,DataA1>的伤害，并在<A002,Dur1> 秒内减慢敌人<A002,DataB1,%>% 的移动速度。
+}
+
+STRING 133
+{
+(|cffffcc00s|r)建造加速塔
+}
+
+STRING 135
+{
+ == 被击败 ==
+}
+
+STRING 136
+{
+当前模式 - 爆炸
+}
+
+STRING 137
+{
+(假图标)
+}
+
+STRING 138
+{
+使用之后，增加英雄5点的力量。
+}
+
+STRING 139
+{
+ == 被击败 ==
+}
+
+STRING 140
+{
+水之塔 (水流)
+}
+
+STRING 141
+{
+当前模式 - 水流
+}
+
+STRING 142
+{
+震击地面，对周围的敌方地面单位造成<A01N,DataA1>点的伤害，并在<A01N,Dur1>秒内让其处于昏晕状态。
+}
+
+STRING 143
+{
+ == 被击败 ==
+}
+
+STRING 145
+{
+工兵
+}
+
+STRING 146
+{
+
+}
+
+STRING 147
+{
+宇宙中最为狡诈的罪犯被关押在了这个坚固的牢笼里，它能将他们永久地锁在里面。现在这些可怕的生物发誓要报复那些当初捕获他们的人。他们进行了详细的计划准备逃跑。虽然希望渺茫，但是处在监狱的三个守望者还是会誓死组织这些叛乱者的行动。
+}
+
+STRING 148
+{
+ == 被击败 ==
+}
+
+STRING 149
+{
+毒药之塔 升级 等级 1
+}
+
+STRING 150
+{
+栅栏
+}
+
+STRING 151
+{
+(|cffffcc00P|r)升级毒药之塔等级 1
+}
+
+STRING 152
+{
+对敌人造成<A00M,DataB5>点的常规伤害和<A00M,DataA5> 的新星伤害。所具有的冰冻效果能在<A00M,Dur5> 秒内减慢敌人的移动和进攻速度。
+}
+
+STRING 153
+{
+加速塔 升级
+}
+
+STRING 154
+{
+(|cffffcc00B|r)升级加速塔
+}
+
+STRING 155
+{
+向目标投掷一巨大的魔法斧，对其造成一定伤害并使其处于眩晕状态。|n|n|cffffcc00等级 1|r - <A00Q,DataA1>点伤害, <A00Q,Dur1>秒眩晕状态。|n|cffffcc00等级 2|r - <A00Q,DataA2>点伤害, <A00Q,Dur2> 秒眩晕状态。|n|cffffcc00等级 3|r - <A00Q,DataA3>点伤害, <A00Q,Dur3>秒眩晕状态。|n|cffffcc00等级 4|r - <A00Q,DataA4> 点伤害, <A00Q,Dur4>秒眩晕状态。|n|cffffcc00等级 5|r - <A00Q,DataA5> 点伤害, <A00Q,Dur5>秒眩晕状态。
+}
+
+STRING 156
+{
+兵工厂
+}
+
+STRING 157
+{
+慢性毒药攻击能造成每秒<A003,DataA1>的伤害，并在 <A003,Dur1> 秒内减慢敌人<A003,DataB1,%>%的移动速度。
+}
+
+STRING 158
+{
+召唤出一道巨大的火焰，对目标区域内的敌方步兵造成长时间的伤害。|n|n|cffffcc00等级 1|r - 持续3秒，每秒150点的伤害，在接下来的6秒时间内持续造成极度轻微的伤害。|n|cffffcc00等级 2|r - 持续3秒，每秒450点的伤害，在接下来的6秒时间内持续造成轻微的伤害。 
+}
+
+STRING 161
+{
+(|cffffcc00G|r)训练守卫(基本建造者)
+}
+
+STRING 162
+{
+弓箭手
+}
+
+STRING 164
+{
+如果你愿意，你可以选择继续观看游戏。
+}
+
+STRING 165
+{
+如果你愿意，你可以选择继续观看游戏。
+}
+
+STRING 166
+{
+射出能量之箭。擅长对付敌方的单个单位。具有致命一击技能。 |n|cff00ff00全面升级 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 168
+{
+如果你愿意，你可以选择继续观看游戏。
+}
+
+STRING 169
+{
+
+}
+
+STRING 171
+{
+如果你愿意，你可以选择继续观看游戏。
+}
+
+STRING 172
+{
+(5 金币)
+}
+
+STRING 174
+{
+如果你愿意，你可以选择继续观看游戏。
+}
+
+STRING 175
+{
+如果你愿意，你可以选择继续观看游戏。
+}
+
+STRING 177
+{
+(10 金币)
+}
+
+STRING 178
+{
+
+}
+
+STRING 179
+{
+D
+}
+
+STRING 180
+{
+
+}
+
+STRING 181
+{
+(海龟)
+}
+
+STRING 182
+{
+魔法神符
+}
+
+STRING 183
+{
+ (|cffffcc00M|r)购买魔法神符
+}
+
+STRING 184
+{
+高度机动的飞行单位。具有狂热技能。|n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 185
+{
+(|cffffcc00F|r)野兽幽魂 - [|cffffcc00等级 4|r]
+}
+
+STRING 186
+{
+(|cffffcc00F|r)野兽幽魂 - [|cffffcc00等级 1|r]
+}
+
+STRING 187
+{
+(|cffffcc00F|r)野兽幽魂 - [|cffffcc00等级 2|r]
+}
+
+STRING 188
+{
+(|cffffcc00F|r)野兽幽魂 - [|cffffcc00等级 3|r]
+}
+
+STRING 189
+{
+|cffff0000不再可用 |n|n|cff00ff00建造|r - 月刃塔 |r|n|cff00ff00建造|r - 巨石之塔 |r|n|cff00ff00建造|r - 毒药之塔 |r|n|cff00ff00建造|r - 加速塔 
+}
+
+STRING 190
+{
+(冰霜之塔)
+}
+
+STRING 191
+{
+看守 (元素建造者)
+}
+
+STRING 192
+{
+(26)
+}
+
+STRING 193
+{
+(25)
+}
+
+STRING 194
+{
+
+}
+
+STRING 195
+{
+(|cffffcc00J|r)训练看守(元素建造者)
+}
+
+STRING 196
+{
+(35)
+}
+
+STRING 197
+{
+该单位受到了慢性毒药； 因此其移动速度和攻击速度都被减慢了，也会在一定的时间内持续地受到伤害。
+}
+
+STRING 198
+{
+召唤出一道巨大的火焰, 持续时间为3秒, 每秒对敌方的地面单位造成150点的伤害。 在火焰慢慢熄灭的过程中，敌方单位将持续受到极度轻微的伤害。该技能能摧毁树木。
+}
+
+STRING 199
+{
+最后一波
+}
+
+STRING 200
+{
+ (水爆炸之塔)
+}
+
+STRING 201
+{
+水流攻击
+}
+
+STRING 202
+{
+(|cffffcc00a|r)召唤守望者吉安娜
+}
+
+STRING 203
+{
+守望者吉安娜
+}
+
+STRING 204
+{
+死亡之球
+}
+
+STRING 205
+{
+守望者萨尔
+}
+
+STRING 206
+{
+(|cffffcc00R|r)混乱之雨 - [|cffffcc00等级 2|r]
+}
+
+STRING 207
+{
+(|cffffcc00R|r)混乱之雨 - [|cffffcc00等级 1|r]
+}
+
+STRING 208
+{
+(|cffffcc00F|r)霹雳闪电- [|cffffcc00等级 2|r]
+}
+
+STRING 209
+{
+(|cffffcc00F|r)霹雳闪电- [|cffffcc00等级 3|r]
+}
+
+STRING 210
+{
+(|cffffcc00F|r)霹雳闪电- [|cffffcc00等级 4|r]
+}
+
+STRING 211
+{
+(|cffffcc00F|r)霹雳闪电- [|cffffcc00等级 1|r]
+}
+
+STRING 212
+{
+没有
+}
+
+STRING 213
+{
+利爪德鲁伊
+}
+
+STRING 214
+{
+在指定区域建造一座英雄塔。具有闪电链、刀阵旋风、死亡光环和蝗虫群技能。|n|n|cff00ff00主要属性 - |cffff0000敏捷|r
+}
+
+STRING 215
+{
+(47)
+}
+
+STRING 216
+{
+在指定区域建造一座英雄塔。具有霹雳闪电、纠缠根须、战嚎和季风技能。|n|n|cff00ff00主要属性 - |cffff0000力量|r
+}
+
+STRING 217
+{
+逃跑者
+}
+
+STRING 218
+{
+假单位
+}
+
+STRING 219
+{
+(|cffffcc00T|r)召唤守望者萨尔
+}
+
+STRING 220
+{
+这个单位处于死亡光环的作用之下，每秒会降低生命值。
+}
+
+STRING 221
+{
+供给储备
+}
+
+STRING 222
+{
+回想一下的话，你会感到奇怪的：将所有邪恶的罪犯关押在同一个牢笼里面真的是一个好主意吗？
+}
+
+STRING 223
+{
+给予建造冰霜之塔的能力。
+}
+
+STRING 224
+{
+(43)
+}
+
+STRING 225
+{
+召唤出一道巨大的火焰, 持续时间为3秒, 每秒对敌方的地面单位造成450点的伤害。 在火焰慢慢熄灭的过程中，敌方单位将持续受到极度轻微的伤害。该技能能摧毁树木。
+}
+
+STRING 226
+{
+(|cffffcc00A|r)购买敏捷之书 +2
+}
+
+STRING 227
+{
+使用之后增加英雄<AItm,DataB1>点的智力。
+}
+
+STRING 228
+{
+锁镣
+}
+
+STRING 229
+{
+(|cffffcc00c|r)锁镣
+}
+
+STRING 230
+{
+重击地面,对周围的地面单位造成<A01N,DataA2>点伤害并在<A01N,Dur2> 秒内使其处于昏晕状态。
+}
+
+STRING 231
+{
+死亡之球弹射
+}
+
+STRING 232
+{
+巫师
+}
+
+STRING 233
+{
+(|cffffcc00T|r)购买智力之书+2
+}
+
+STRING 234
+{
+狂暴野兽要比小狂暴野兽更难对付。
+}
+
+STRING 235
+{
+(双足飞龙)
+}
+
+STRING 236
+{
+(|cffffcc00D|r)死亡之球 - [|cffffcc00等级 4|r]
+}
+
+STRING 237
+{
+锁定某个目标，使其不能移动，并每秒对其造成 <A025,DataA1>点伤害。|n持续<A025,Dur1> 秒。
+}
+
+STRING 238
+{
+飞龙
+}
+
+STRING 239
+{
+没有
+}
+
+STRING 240
+{
+出售塔
+}
+
+STRING 241
+{
+出售塔能得到50％的造价。
+}
+
+STRING 242
+{
+没有
+}
+
+STRING 243
+{
+没有
+}
+
+STRING 244
+{
+没有
+}
+
+STRING 245
+{
+ 
+}
+
+STRING 246
+{
+(|cffffcc00D|r)死亡之球 - [|cffffcc00等级 1|r]
+}
+
+STRING 247
+{
+龙海龟
+}
+
+STRING 248
+{
+(|cffffcc00D|r)死亡之球 - [|cffffcc00等级 2|r]
+}
+
+STRING 249
+{
+(|cffffcc00D|r)死亡之球 - [|cffffcc00等级 3|r]
+}
+
+STRING 250
+{
+给予建造水之塔的能力。
+}
+
+STRING 251
+{
+(|cffffcc00D|r)学习死亡之球 - [|cffffcc00等级 %d|r]
+}
+
+STRING 252
+{
+高护甲
+}
+
+STRING 253
+{
+高护甲
+}
+
+STRING 254
+{
+暗夜精灵德鲁伊
+}
+
+STRING 255
+{
+|cffff0000(没有)|r
+}
+
+STRING 256
+{
+|cffff0000(没有)|r
+}
+
+STRING 257
+{
+|cffff0000(没有)|r
+}
+
+STRING 258
+{
+暗夜精灵战士
+}
+
+STRING 259
+{
+|cffff0000(没有)|r
+}
+
+STRING 260
+{
+|cffff0000(没有)|r
+}
+
+STRING 261
+{
+鹰
+}
+
+STRING 262
+{
+奇美拉
+}
+
+STRING 263
+{
+ (等级 4)
+}
+
+STRING 264
+{
+高护甲
+}
+
+STRING 265
+{
+重击地面,对周围的地面单位造成<A01N,DataA3>点伤害并在<A01N,Dur3> 秒内使其处于昏晕状态。
+}
+
+STRING 266
+{
+奇美拉
+}
+
+STRING 267
+{
+控制着大批大狂暴野兽的领主是我们的主要目标。请确保消灭它和它的大狂暴野兽部队。
+}
+
+STRING 268
+{
+奇美拉
+}
+
+STRING 269
+{
+你赢了！
+}
+
+STRING 270
+{
+狂暴野兽
+}
+
+STRING 271
+{
+获得金币 = 
+}
+
+STRING 272
+{
+奇美拉之母
+}
+
+STRING 273
+{
+     
+}
+
+STRING 274
+{
+(|cffffcc00E|r)购买区域效果塔
+}
+
+STRING 275
+{
+恶魔领主
+}
+
+STRING 276
+{
+一群领主正在前往传送门。如果你有足够的塔，那么你就可以阻止他们。
+}
+
+STRING 277
+{
+具有很多可进行研究的光环。有些是影响你的单位的，有些则是影响附近的敌军的。|n|n|cffff0000不攻击|r
+}
+
+STRING 278
+{
+闪烁
+}
+
+STRING 279
+{
+一群飞行速度很快的老鹰准备逃跑，请确保你能将其全部杀死。
+}
+
+STRING 280
+{
+九头怪蛇
+}
+
+STRING 281
+{
+让单位的攻击带有冰冻效果，从而减慢敌人的移动速度。
+}
+
+STRING 282
+{
+老鹰
+}
+
+STRING 283
+{
+狼
+}
+
+STRING 284
+{
+人类力量
+}
+
+STRING 285
+{
+(等级 1)
+}
+
+STRING 287
+{
+(等级 2)
+}
+
+STRING 288
+{
+(|cffffcc00I|r)购买 智力之书 +5 
+}
+
+STRING 289
+{
+I
+}
+
+STRING 290
+{
+飞龙
+}
+
+STRING 291
+{
+ = 
+}
+
+STRING 292
+{
+龙海龟
+}
+
+STRING 293
+{
+精灵德鲁伊
+}
+
+STRING 294
+{
+德鲁伊弓箭手
+}
+
+STRING 295
+{
+精灵战士
+}
+
+STRING 296
+{
+守望者
+}
+
+STRING 297
+{
+给予建造加速塔的能力。
+}
+
+STRING 298
+{
+|cffff0000(闪烁)|r
+}
+
+STRING 299
+{
+一群血鹰正在赶往传送门，请确保你有足够的防御塔来阻止它们。
+}
+
+STRING 300
+{
+ (英雄 1)
+}
+
+STRING 301
+{
+ (英雄 2)
+}
+
+STRING 302
+{
+ (英雄 3)
+}
+
+STRING 303
+{
+(可召唤的)
+}
+
+STRING 304
+{
+|cffff0000(高护甲)|r
+}
+
+STRING 305
+{
+奇美拉
+}
+
+STRING 306
+{
+|cffff0000(高护甲)|r
+}
+
+STRING 307
+{
+技能
+}
+
+STRING 308
+{
+|cffff0000(高护甲)|r
+}
+
+STRING 309
+{
+奇美拉之母
+}
+
+STRING 310
+{
+蜥蜴
+}
+
+STRING 311
+{
+|cffff0000(高护甲)|r
+}
+
+STRING 312
+{
+奇美拉之母
+}
+
+STRING 313
+{
+(|cffffcc00F|r)学习野兽幽魂 - [|cffffcc00等级 %d|r].
+}
+
+STRING 314
+{
+|cffff0000(高护甲)|r
+}
+
+STRING 315
+{
+一个狮鹫骑士带领着一群老鹰正在飞往传送门。快去消灭它们。
+}
+
+STRING 316
+{
+ = 
+}
+
+STRING 317
+{
+|cffff0000(放下单位)|r
+}
+
+STRING 318
+{
+给予建造火焰塔的能力。
+}
+
+STRING 319
+{
+(|cffffcc00L|r)蝗虫群
+}
+
+STRING 320
+{
+九头怪蛇
+}
+
+STRING 321
+{
+巨型蜥蜴
+}
+
+STRING 322
+{
+|cffff0000(分身)|r
+}
+
+STRING 323
+{
+ (等级 1)
+}
+
+STRING 324
+{
+召唤出一群蝗虫来攻击敌人。
+}
+
+STRING 325
+{
+(|cffffcc00w|r)召唤老鹰 - [|cffffcc00等级 4|r]
+}
+
+STRING 326
+{
+兽族巨魔
+}
+
+STRING 327
+{
+ (混乱之雨)
+}
+
+STRING 328
+{
+重击地面,对周围的地面单位造成<A01N,DataA4>点伤害并在<A01N,Dur4> 秒内使其处于昏晕状态。
+}
+
+STRING 329
+{
+小狂暴野兽
+}
+
+STRING 330
+{
+|cffffcc00(N)|r购买力量之书 +5
+}
+
+STRING 331
+{
+兽族战士
+}
+
+STRING 333
+{
+一群狮鹫骑士被释放了出来。快去消灭他们。
+}
+
+STRING 334
+{
+阿卡那瑟德
+}
+
+STRING 335
+{
+|n
+}
+
+STRING 336
+{
+P
+}
+
+STRING 337
+{
+迫击炮小队
+}
+
+STRING 338
+{
+高护甲
+}
+
+STRING 339
+{
+蜥蜴
+}
+
+STRING 340
+{
+飞龙
+}
+
+STRING 341
+{
+飞艇
+}
+
+STRING 343
+{
+选择英雄
+}
+
+STRING 344
+{
+(|cffffcc00E|r)纠缠根须 - [|cffffcc00等级 4|r]
+}
+
+STRING 345
+{
+熊猫酒仙
+}
+
+STRING 346
+{
+地面冒出根须使目标在<A02N,Dur1>秒内不能动弹,并对其造成每秒<A02N,DataA1>点的伤害。
+}
+
+STRING 347
+{
+地面冒出根须使目标在<A02N,Dur2>秒内不能动弹,并对其造成每秒<A02N,DataA2>点的伤害。
+}
+
+STRING 348
+{
+灵肉傀儡
+}
+
+STRING 349
+{
+地面冒出根须使目标在<A02N,Dur3>秒内不能动弹,并对其造成每秒<A02N,DataA3>点的伤害。
+}
+
+STRING 350
+{
+石像鬼
+}
+
+STRING 351
+{
+高护甲
+}
+
+STRING 352
+{
+岩石傀儡s
+}
+
+STRING 353
+{
+|cffff0000(下蛋)|r
+}
+
+STRING 354
+{
+护甲 = 
+}
+
+STRING 355
+{
+爆炸
+}
+
+STRING 356
+{
+     
+}
+
+STRING 357
+{
+ (等级 2)
+}
+
+STRING 358
+{
+ (等级 3)
+}
+
+STRING 359
+{
+爆炸塔
+}
+
+STRING 360
+{
+Y
+}
+
+STRING 361
+{
+将塔爆炸以获得空间。
+}
+
+STRING 362
+{
+花岗岩傀儡
+}
+
+STRING 363
+{
+当前一波
+}
+
+STRING 364
+{
+(37-38)
+}
+
+STRING 365
+{
+攻城傀儡
+}
+
+STRING 366
+{
+元素车间
+}
+
+STRING 367
+{
+加速塔
+}
+
+STRING 368
+{
+放下单位
+}
+
+STRING 369
+{
+W
+}
+
+STRING 370
+{
+H
+}
+
+STRING 371
+{
+ (吉安娜)
+}
+
+STRING 372
+{
+(|cffffcc00P|r)建造毒药之塔
+}
+
+STRING 373
+{
+亡灵天灾
+}
+
+STRING 374
+{
+ (萨尔)
+}
+
+STRING 375
+{
+(|cffffcc00B|r)风暴之锤 - [|cffffcc00等级 4|r]
+}
+
+STRING 376
+{
+(|cffffcc00L|r)建造闪电塔
+}
+
+STRING 377
+{
+
+}
+
+STRING 378
+{
+L
+}
+
+STRING 379
+{
+Learn (|cffffcc00B|r)风暴之锤 - [|cffffcc00等级 %d|r]
+}
+
+STRING 380
+{
+(|cffffcc00B|r)风暴之锤 - [|cffffcc00等级 1|r]
+}
+
+STRING 381
+{
+
+}
+
+STRING 382
+{
+(|cffffcc00B|r)风暴之锤 - [|cffffcc00等级 2|r]
+}
+
+STRING 383
+{
+(|cffffcc00B|r)风暴之锤 - [|cffffcc00等级 3|r]
+}
+
+STRING 384
+{
+ (英雄)
+}
+
+STRING 385
+{
+向目标投掷巨大的魔法斧，对其造成<A00Q,DataA5>点伤害并使其<A00Q,Dur5>秒内处于眩晕状态。
+}
+
+STRING 386
+{
+ (2)
+}
+
+STRING 387
+{
+(吉安娜)
+}
+
+STRING 388
+{
+(萨尔)
+}
+
+STRING 389
+{
+(|cffffcc00T|r)静止陷阱 - [|cffffcc00等级 2|r]
+}
+
+STRING 390
+{
+(|cffffcc00T|r)静止陷阱 - [|cffffcc00等级 3|r]
+}
+
+STRING 391
+{
+(|cffffcc00T|r)静止陷阱 - [|cffffcc00等级 4|r]
+}
+
+STRING 392
+{
+(|cffffcc00B|r)风暴之锤 - [|cffffcc00等级 5|r]
+}
+
+STRING 393
+{
+亡灵天灾
+}
+
+STRING 394
+{
+领主
+}
+
+STRING 395
+{
+憎恶
+}
+
+STRING 396
+{
+ (1)
+}
+
+STRING 397
+{
+地面冒出根须使目标在<A02N,Dur4>秒内不能动弹,并对其造成每秒<A02N,DataA4>点的伤害。
+}
+
+STRING 398
+{
+(|cffffcc00T|r)学习静止陷阱 - [|cffffcc00等级 %d|r]
+}
+
+STRING 399
+{
+(|cffffcc00F|r)野兽幽魂 - [|cffffcc00等级 5|r]
+}
+
+STRING 400
+{
+精灵龙
+}
+
+STRING 401
+{
+ (3)
+}
+
+STRING 402
+{
+冰霜之塔 升级 等级 2
+}
+
+STRING 403
+{
+水之塔 升级 等级 2
+}
+
+STRING 404
+{
+冰霜之塔 升级 等级 1
+}
+
+STRING 405
+{
+冰霜之塔 升级 等级 3
+}
+
+STRING 406
+{
+(|cffffcc00T|r)静止陷阱 - [|cffffcc00等级 1|r]
+}
+
+STRING 407
+{
+水之塔 升级 等级 3
+}
+
+STRING 408
+{
+(|cffffcc00E|r)地震 - [|cffffcc00等级 2|r]
+}
+
+STRING 409
+{
+火焰塔升级 等级 2
+}
+
+STRING 410
+{
+使大地摇动，能让处于有效范围内的单位减速<A00K,DataC2,%>%。|n持续<A00K,Dur2> 秒。
+}
+
+STRING 411
+{
+闪电塔 升级 等级 2
+}
+
+STRING 412
+{
+使大地摇动，能让处于有效范围内的单位减速<A00K,DataC1,%>%。|n持续<A00K,Dur1> 秒。
+}
+
+STRING 413
+{
+火焰塔升级 等级 1
+}
+
+STRING 414
+{
+熊猫
+}
+
+STRING 415
+{
+(|cffffcc00E|r)地震 - [|cffffcc00等级 1|r]
+}
+
+STRING 416
+{
+闪电塔 升级 等级 1
+}
+
+STRING 417
+{
+(|cffffcc00W|r)毒蛇守卫 - [|cffffcc00等级 4|r]
+}
+
+STRING 418
+{
+|n
+}
+
+STRING 419
+{
+虚无行者
+}
+
+STRING 420
+{
+火焰塔升级 等级 3
+}
+
+STRING 421
+{
+大狂暴野兽
+}
+
+STRING 422
+{
+闪电塔 升级 等级 3
+}
+
+STRING 424
+{
+阿克蒙德
+}
+
+STRING 425
+{
+(|cffffcc00F|r)痛苦之指 - [|cffffcc00等级 2|r]
+}
+
+STRING 426
+{
+(|cffffcc00F|r)痛苦之指 - [|cffffcc00等级 3|r]
+}
+
+STRING 427
+{
+(|cffffcc00F|r)痛苦之指 - [|cffffcc00等级 4|r]
+}
+
+STRING 428
+{
+(|cffffcc00F|r)痛苦之指 - [|cffffcc00等级 1|r]
+}
+
+STRING 429
+{
+提高周围单位<A02O,DataA1>点的攻击力。|n持续<A02O,Dur1> 秒。
+}
+
+STRING 430
+{
+提高周围单位<A02O,DataA2>点的攻击力。|n持续<A02O,Dur2> 秒。
+}
+
+STRING 431
+{
+提高周围单位<A02O,DataA3>点的攻击力。|n持续<A02O,Dur3> 秒。
+}
+
+STRING 432
+{
+落下物品 = 
+}
+
+STRING 433
+{
+
+}
+
+STRING 434
+{
+将一小块区域内的树木转化成<A00J,DataA1> 个树人。 树人具有41-90的攻击力。 |n持续<A00J,Dur1> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 435
+{
+给予一定的概率使得攻击力能大大增强。|n|n|cffffcc00等级 1|r - <A00P,DataA1>% 的概率， <A00P,DataB1> 倍于一般攻击的伤害值。|n|cffffcc00等级 2|r - <A00P,DataA2>% 的概率，<A00P,DataB2> 倍于一般攻击的伤害值。|n|cffffcc00等级 3|r - <A00P,DataA3>%的概率，<A00P,DataB3>倍于一般攻击的伤害值。|n|cffffcc00等级 4|r - <A00P,DataA4>%的概率，<A00P,DataB4>倍于一般攻击的伤害值。
+}
+
+STRING 436
+{
+致命一击 - [|cffffcc00等级 4|r]
+}
+
+STRING 437
+{
+给予 <A00P,DataA1>%的概率使得该单位能施放出常规攻击 <A00P,DataB1> 倍的伤害值。
+}
+
+STRING 438
+{
+给予 <A00P,DataA2>%的概率使得该单位能施放出常规攻击 <A00P,DataB2> 倍的伤害值。
+}
+
+STRING 439
+{
+给予 <A00P,DataA3>%的概率使得该单位能施放出常规攻击 <A00P,DataB3> 倍的伤害值。
+}
+
+STRING 440
+{
+给予 <A00P,DataA4>%的概率使得该单位能施放出常规攻击 <A00P,DataB4> 倍的伤害值。
+}
+
+STRING 441
+{
+这些低速飞行的地精飞艇必须被消灭。这样子就可以杀死乘坐在上面的地精工兵。
+}
+
+STRING 442
+{
+ (毒药之塔 Lvl 1)
+}
+
+STRING 443
+{
+ (毒药之塔 Lvl 2)
+}
+
+STRING 444
+{
+ (毒药之塔 Lvl 3)
+}
+
+STRING 445
+{
+
+}
+
+STRING 446
+{
+这个强大的生物会在间隙产下自己的卵。立刻前去摧毁已经产下的龙卵。
+}
+
+STRING 447
+{
+领主
+}
+
+STRING 448
+{
+鹰
+}
+
+STRING 449
+{
+(|cffffcc00F|r)学习火焰雨 - [|cffffcc00等级 %d|r]
+}
+
+STRING 450
+{
+
+}
+
+STRING 451
+{
+一大群飞龙逃出了牢笼。你需要很多的防御塔来对付它们。
+}
+
+STRING 452
+{
+提高 <A02O,DataA4> 点的攻击力。 |n持续<A02O,Dur4> 秒。
+}
+
+STRING 453
+{
+狂暴者
+}
+
+STRING 454
+{
+(|cffffcc00F|r)火焰雨 - [|cffffcc00等级 1|r]
+}
+
+STRING 455
+{
+(|cffffcc00F|r)火焰雨 - [|cffffcc00等级 2|r]
+}
+
+STRING 456
+{
+(|cffffcc00F|r)火焰雨 - [|cffffcc00等级 3|r]
+}
+
+STRING 457
+{
+T
+}
+
+STRING 458
+{
+(|cffffcc00F|r)火焰雨 - [|cffffcc00等级 4|r]
+}
+
+STRING 459
+{
+ (毒蛇守卫)
+}
+
+STRING 460
+{
+(毒蛇守卫)
+}
+
+STRING 461
+{
+娜迦海妖
+}
+
+STRING 462
+{
+在一小块区域内召唤出闪电风暴对敌人造成<A02P,DataA1> 点伤害。 |n持续<A02P,Dur1> 秒。
+}
+
+STRING 463
+{
+守望者s
+}
+
+STRING 464
+{
+将一小块区域内的树木转化成 <A00J,DataA2>个树人。 树人具有 73-223点的攻击力。 |n持续<A00J,Dur2> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 465
+{
+巨石之塔 升级 等级 2
+}
+
+STRING 466
+{
+在一小块区域内召唤出闪电风暴对敌人造成<A02P,DataA1> 伤害力。 |n持续<A02P,Dur1>秒. |n|n|cffffcc00等级 1|r - 小区域。 |n|cffffcc00等级 2|r - 大区域
+}
+
+STRING 467
+{
+给予建造巨石之塔的能力
+}
+
+STRING 468
+{
+巨石之塔 升级 等级 3
+}
+
+STRING 469
+{
+召唤一头鹰来为你战斗。 |n持续<A02Q,Dur1> 秒。
+}
+
+STRING 470
+{
+召唤一头鹰来为你战斗。 |n持续<A02Q,Dur2> 秒。
+}
+
+STRING 471
+{
+(|cffffcc00k|r)学习烈焰风暴 - [|cffffcc00等级 %d|r]
+}
+
+STRING 472
+{
+K
+}
+
+STRING 473
+{
+(|cffffcc00k|r)烈焰风暴 - [|cffffcc00等级 1|r]
+}
+
+STRING 474
+{
+(|cffffcc00k|r)烈焰风暴 - [|cffffcc00等级 2|r]
+}
+
+STRING 475
+{
+毒药之塔 升级 等级 2
+}
+
+STRING 476
+{
+召唤一头鹰来为你战斗。 |n持续<A02Q,Dur3> 秒。
+}
+
+STRING 477
+{
+大 阿卡那瑟德
+}
+
+STRING 478
+{
+毒药之塔 升级 等级 3
+}
+
+STRING 479
+{
+召唤一头鹰来为你战斗。 |n持续<A02Q,Dur4> 秒。
+}
+
+STRING 480
+{
+门
+}
+
+STRING 481
+{
+下一波
+}
+
+STRING 482
+{
+ (假的 1)
+}
+
+STRING 483
+{
+ (假的 2)
+}
+
+STRING 484
+{
+ (假的 3)
+}
+
+STRING 485
+{
+魔法防御
+}
+
+STRING 486
+{
+B
+}
+
+STRING 487
+{
+(|cffffcc00B|r)建造水之塔爆炸
+}
+
+STRING 488
+{
+(可购买单位)
+}
+
+STRING 489
+{
+减速对手并持续对其造成伤害。 |n|cff00ff00全面升级|n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 490
+{
+召唤者
+}
+
+STRING 491
+{
+|cff00ff00建造|r - 月刃塔 |r|n|cff00ff00建造|r - 巨石之塔|r|n|cff00ff00建造|r - 毒药之塔 |r|n|cff00ff00建造|r - 加速塔 
+}
+
+STRING 492
+{
+兽族步兵
+}
+
+STRING 493
+{
+进攻速度很快，但攻击力不高。|n|cff00ff00全面升级。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 494
+{
+减速对手并持续对其造成伤害。 |n|cff00ff00全面升级。|n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 495
+{
+分身
+}
+
+STRING 496
+{
+将一小块区域内的树木转化成树人。 |n|n|cffffcc00能攻击地面和空中单位。|r |n|n|cffffcc00等级 1|r - 树人具有41-90点的攻击力。持续 <A00J,Dur1> 秒。 |n|cffffcc00等级 2|r - 树人具有 73-223 点攻击力。持续 <A00J,Dur2> 秒。 
+}
+
+STRING 497
+{
+召唤<A00D,DataB1>匹狼。每匹狼具有14-22点攻击力。|n持续<A00D,Dur1> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 498
+{
+C
+}
+
+STRING 499
+{
+(|cffffcc00C|r)升级冰霜之塔 等级 2
+}
+
+STRING 500
+{
+(|cffffcc00W|r)升级水塔 等级 3
+}
+
+STRING 501
+{
+(|cffffcc00F|r)升级火焰塔等级 2
+}
+
+STRING 502
+{
+(|cffffcc00L|r)升级闪电塔 等级 2
+}
+
+STRING 503
+{
+(|cffffcc00F|r)升级火焰塔等级 1
+}
+
+STRING 504
+{
+(|cffffcc00C|r)升级冰霜之塔 等级 1
+}
+
+STRING 505
+{
+(|cffffcc00L|r)升级闪电塔 等级 1
+}
+
+STRING 506
+{
+(|cffffcc00W|r)升级水塔 等级 2
+}
+
+STRING 507
+{
+(|cffffcc00C|r)升级冰霜之塔 等级 3
+}
+
+STRING 508
+{
+F
+}
+
+STRING 509
+{
+(|cffffcc00F|r)升级火焰塔等级 3
+}
+
+STRING 510
+{
+(|cffffcc00L|r)升级闪电塔 等级 3
+}
+
+STRING 511
+{
+(|cffffcc00B|r)升级巨石之塔 等级 2
+}
+
+STRING 512
+{
+(|cffffcc00B|r)升级巨石之塔 等级 3
+}
+
+STRING 513
+{
+具有弹射技能。 |n|cff00ff00单独升级。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 514
+{
+|cffff0000(放下单位)|r
+}
+
+STRING 515
+{
+(|cffffcc00P|r)升级毒药之塔等级 2
+}
+
+STRING 516
+{
+(|cffffcc00P|r)升级毒药之塔等级 3
+}
+
+STRING 517
+{
+能残忍地杀害敌人的单位，具有 <A00L,DataC1> 点攻击力。
+}
+
+STRING 518
+{
+鹰
+}
+
+STRING 519
+{
+一群强大的龙海龟逃脱了。你必须建造足够多的冰霜之塔。
+}
+
+STRING 521
+{
+召唤<A00D,DataB2>匹狼。每匹狼具有27-37点攻击力。 |n持续<A00D,Dur2> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 528
+{
+火元素
+}
+
+STRING 529
+{
+能残忍地杀害敌人的单位，具有 <A00L,DataC2> 点攻击力。
+}
+
+STRING 531
+{
+(|cffffcc00E|r)召唤火元素- [|cffffcc00等级 4|r]
+}
+
+STRING 532
+{
+召唤一个火元素来攻击敌人。具有 21-29点攻击力。 |n持续<A02J,Dur1> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 533
+{
+召唤一个火元素来攻击敌人。具有32-40点攻击力。 |n持续<A02J,Dur2> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 534
+{
+召唤一个火元素来攻击敌人。具有44-56点攻击力。 |n持续<A02J,Dur3> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 535
+{
+召唤一个火元素来攻击敌人。具有 58-74点攻击力。具有燃烧汽油技能。 |n持续<A02J,Dur4> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 536
+{
+召唤火元素
+}
+
+STRING 537
+{
+(|cffffcc00E|r)学习召唤火元素- [|cffffcc00等级 %d|r]
+}
+
+STRING 538
+{
+(|cffffcc00E|r)召唤火元素- [|cffffcc00等级 1|r]
+}
+
+STRING 539
+{
+娜迦召唤者
+}
+
+STRING 540
+{
+J
+}
+
+STRING 541
+{
+能残忍地杀害敌人的单位，具有 <A00L,DataC3> 点攻击力。
+}
+
+STRING 542
+{
+毒药之塔 等级 1
+}
+
+STRING 543
+{
+能残忍地杀害敌人的单位，具有 <A00L,DataC4> 点攻击力。
+}
+
+STRING 544
+{
+单独攻击单位。 |n|cff00ff00单独升级。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 545
+{
+领主
+}
+
+STRING 546
+{
+能射出灼热的火焰。擅长于毁灭靠近的敌人。 |n|cff00ff00全面升级。|n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 547
+{
+射出冰片进行攻击。擅长于减慢敌人的速度。 |n|cff00ff00全面升级。|n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 548
+{
+毒药之塔 等级 3
+}
+
+STRING 549
+{
+毒药之塔 等级 2
+}
+
+STRING 550
+{
+投掷出一道能进行跳跃的闪电。每次跳跃都会减小闪电的攻击力。|n|n|cffffcc00等级 1|r - <A01H,DataA1> 点伤害，跳跃 <A01H,DataB1>次。 |n|cffffcc00等级 2|r - <A01H,DataA2>  点伤害，跳跃 <A01H,DataB2> 次。 |n|cffffcc00等级 3|r - <A01H,DataA3> 点伤害，跳跃  <A01H,DataB3>次。 |n|cffffcc00等级 4|r - <A01H,DataA4> 点伤害，跳跃 <A01H,DataB4>次。 |n|cffffcc00等级 5|r - <A01H,DataA5>  点伤害，跳跃 <A01H,DataB5>次。
+}
+
+STRING 551
+{
+射出能量之箭。 |n|cff00ff00全面升级。|n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 552
+{
+射出能量之箭。具有致命一击和重击技能。|n|cff00ff00全面升级。|n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 553
+{
+火焰塔 等级 3
+}
+
+STRING 554
+{
+火焰塔 等级 1
+}
+
+STRING 555
+{
+火焰塔 等级 2
+}
+
+STRING 556
+{
+冰霜之塔 等级 3
+}
+
+STRING 557
+{
+冰霜之塔 等级 1
+}
+
+STRING 558
+{
+冰霜之塔 等级 2
+}
+
+STRING 559
+{
+闪电塔 等级 2
+}
+
+STRING 560
+{
+闪电塔 等级 1
+}
+
+STRING 561
+{
+闪电塔 等级 3
+}
+
+STRING 562
+{
+巨石之塔 等级 2
+}
+
+STRING 563
+{
+巨石之塔 等级 3
+}
+
+STRING 564
+{
+巨石之塔 等级 1
+}
+
+STRING 565
+{
+能缓慢射出远程的火焰箭。擅长摧毁大部队。|n|cff00ff00单独升级  |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 566
+{
+缓慢的范围攻击。 |n|cff00ff00单独升级。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 568
+{
+召唤出一个隐形的陷阱，被触发之后能震晕周围的敌人。 |n这个陷阱持续<A029,Dur2> 秒。 震晕效果持续<A029,DataD2> 秒。
+}
+
+STRING 569
+{
+狮鹫骑士
+}
+
+STRING 570
+{
+召唤出一个隐形的陷阱，被触发之后能震晕周围的敌人。 |n这个陷阱持续<A029,Dur3> 秒。 震晕效果持续<A029,DataD3> 秒。
+}
+
+STRING 571
+{
+召唤出一个隐形的陷阱，被触发之后能震晕周围的敌人。 |n这个陷阱持续<A029,Dur4> 秒。 震晕效果持续<A029,DataD4> 秒。
+}
+
+STRING 572
+{
+|cff00ff00建造|r - 刺客塔 |r|n|cff00ff00建造|r - 死亡之塔
+}
+
+STRING 573
+{
+E
+}
+
+STRING 574
+{
+缓慢的范围攻击。 |n|cff00ff00全面升级。|n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 575
+{
+娜迦战士
+}
+
+STRING 576
+{
+召唤出一个隐形的陷阱，被触发之后能震晕周围的敌人。 |n这个陷阱持续<A029,Dur1> 秒。 震晕效果持续<A029,DataD1> 秒。
+}
+
+STRING 577
+{
+具有弹射技能。 |n|cff00ff00单独升级。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 578
+{
+没有
+}
+
+STRING 579
+{
+G
+}
+
+STRING 580
+{
+月刃塔 等级 3
+}
+
+STRING 581
+{
+月刃塔 等级 1
+}
+
+STRING 582
+{
+月刃塔 等级 2
+}
+
+STRING 583
+{
+残废光环
+}
+
+STRING 584
+{
+击败！
+}
+
+STRING 585
+{
+残废技能 - [|cffffcc00等级 1|r]
+}
+
+STRING 586
+{
+减速光环
+}
+
+STRING 587
+{
+强击光环
+}
+
+STRING 588
+{
+耐久光环
+}
+
+STRING 589
+{
+具有弹射技能。 |n|cff00ff00单独升级。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 590
+{
+狮鹫骑士
+}
+
+STRING 591
+{
+攻击具有溅射效果。能有效对付大量的单位。|n|cff00ff00单独升级。|n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 592
+{
+娜迦飞蛇
+}
+
+STRING 593
+{
+
+}
+
+STRING 594
+{
+
+}
+
+STRING 595
+{
+火凤凰
+}
+
+STRING 596
+{
+|cffff0000(没有)|r
+}
+
+STRING 597
+{
+|cffff0000(没有)|r
+}
+
+STRING 598
+{
+虫族群
+}
+
+STRING 599
+{
+召唤<A00D,DataB3>匹狼。每匹狼具有 51-63 点攻击力。 |n持续<A00D,Dur3> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 600
+{
+|cffff0000(没有)|r
+}
+
+STRING 601
+{
+巫师
+}
+
+STRING 602
+{
+|cffff0000(没有)|r
+}
+
+STRING 603
+{
+大型的地精飞艇
+}
+
+STRING 604
+{
+ (A)
+}
+
+STRING 605
+{
+ (D)
+}
+
+STRING 606
+{
+ (C)
+}
+
+STRING 607
+{
+ (B)
+}
+
+STRING 608
+{
+
+}
+
+STRING 609
+{
+神圣之盾
+}
+
+STRING 610
+{
+
+}
+
+STRING 611
+{
+女妖精
+}
+
+STRING 612
+{
+召唤<A00D,DataB4>匹狼。每匹狼具有  77-91点攻击力。 |n持续<A00D,Dur4> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 613
+{
+
+}
+
+STRING 614
+{
+(|cffffcc00G|r)建造月刃塔
+}
+
+STRING 615
+{
+S
+}
+
+STRING 616
+{
+巴罗格
+}
+
+STRING 617
+{
+没有
+}
+
+STRING 618
+{
+获得金币 = 
+}
+
+STRING 619
+{
+急速光环
+}
+
+STRING 620
+{
+破坏光环
+}
+
+STRING 621
+{
+月刃塔 升级 等级 2
+}
+
+STRING 622
+{
+(|cffffcc00G|r)升级月刃塔 等级 2
+}
+
+STRING 623
+{
+(|cffffcc00C|r)闪电链 - [|cffffcc00等级 5|r]
+}
+
+STRING 624
+{
+月刃塔 升级 等级 3
+}
+
+STRING 625
+{
+(|cffffcc00G|r)升级月刃塔 等级 3
+}
+
+STRING 626
+{
+(|cffffcc00B|r)爆炸塔
+}
+
+STRING 627
+{
+摧毁塔。
+}
+
+STRING 628
+{
+(|cffffcc00E|r)召唤火元素- [|cffffcc00等级 2|r]
+}
+
+STRING 629
+{
+(|cffffcc00E|r)召唤火元素- [|cffffcc00等级 3|r]
+}
+
+STRING 630
+{
+恶魔领主
+}
+
+STRING 631
+{
+给予建造闪电塔的能力。具有致命一击的技能。
+}
+
+STRING 632
+{
+巴罗格
+}
+
+STRING 633
+{
+没有
+}
+
+STRING 634
+{
+(|cffffcc00E|r)召唤火元素- [|cffffcc00等级 5|r]
+}
+
+STRING 635
+{
+给予建造火焰塔的能力。
+}
+
+STRING 636
+{
+没有
+}
+
+STRING 637
+{
+召唤一个火元素来攻击敌人。具有  74-90点攻击力。 具有燃烧汽油技能。 |n持续<A02J,Dur5> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 638
+{
+召唤一个静止不动的毒蛇守卫来攻击敌人。守卫具有 34-37点攻击力。 |n持续<A00I,Dur2> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 639
+{
+闪避
+}
+
+STRING 640
+{
+|cffff0000(没有)|r
+}
+
+STRING 641
+{
+|cffff0000(没有)|r
+}
+
+STRING 642
+{
+|cffff0000(没有)|r
+}
+
+STRING 643
+{
+|cffff0000(没有)|r
+}
+
+STRING 644
+{
+|cffff0000(没有)|r
+}
+
+STRING 645
+{
+召唤一个静止不动的毒蛇守卫来攻击敌人。守卫具有 66-70 点攻击力。 |n持续<A00I,Dur3> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 646
+{
+娜迦暴徒
+}
+
+STRING 647
+{
+给予建造冰霜之塔的能力。
+}
+
+STRING 648
+{
+娜迦皇家守卫
+}
+
+STRING 649
+{
+减少附近单位的生命值。 (-15)
+}
+
+STRING 650
+{
+天神下凡
+}
+
+STRING 651
+{
+召唤一个静止不动的圆球来攻击敌人。圆球具有81-85点的攻击力。能弹射4次。 |n持续<A02G,Dur4> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 652
+{
+刺蛇
+}
+
+STRING 653
+{
+月刃塔
+}
+
+STRING 654
+{
+ (E)
+}
+
+STRING 655
+{
+|cffff0000(变相移动)|r
+}
+
+STRING 656
+{
+地狱火恶魔
+}
+
+STRING 657
+{
+ = 
+}
+
+STRING 658
+{
+召唤一个静止不动的圆球来攻击敌人。圆球具有23-26点的攻击力。能弹射2次。 |n持续<A02G,Dur2> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 659
+{
+召唤一个静止不动的圆球来攻击敌人。圆球具有41-45点的攻击力。能弹射3次。|n持续<A02G,Dur3> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 660
+{
+当前建造的
+}
+
+STRING 661
+{
+刽子手 (最终的建造者)
+}
+
+STRING 662
+{
+巨型蜥蜴
+}
+
+STRING 663
+{
+投掷出一道具有攻击力的闪电，能跳跃<A01H,DataB5>次，首次攻击具有 <A01H,DataA5> 点的攻击力。
+}
+
+STRING 664
+{
+|cffff0000不再可用 |n|n|cff00ff00建造|r - 水之塔 |r|n|cff00ff00建造|r - 水爆炸之塔 |r|n|cff00ff00建造|r - 火焰塔 |r|n|cff00ff00建造|r - 闪电塔 |r|n|cff00ff00建造|r - 冰霜之塔
+}
+
+STRING 665
+{
+血鹰
+}
+
+STRING 666
+{
+|cffff0000不再可用 |n|n|cff00ff00建造|r - 刺客塔 |r|n|cff00ff00建造|r - 死亡之塔
+}
+
+STRING 667
+{
+(|cffffcc00E|r)训练刽子手 (最终的建造者)
+}
+
+STRING 668
+{
+击败！
+}
+
+STRING 669
+{
+ 
+}
+
+STRING 670
+{
+ 
+}
+
+STRING 671
+{
+闪避3
+}
+
+STRING 672
+{
+从周围单位那里吸取<A004,DataA1> 点护甲。
+}
+
+STRING 673
+{
+击败！
+}
+
+STRING 674
+{
+(巨魔)
+}
+
+STRING 675
+{
+(毒蝎)
+}
+
+STRING 676
+{
+|cffff0000选择英雄|r |n|n能学习到死亡之球、火焰雨、霜冻新星和烈焰风暴。|n|n|cff00ff00主要属性 - |cffff0000智力|r |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 677
+{
+这把巨大的斧子上面有着很多的刮痕和兽族的符文。
+}
+
+STRING 678
+{
+提高英雄<AIsx,DataA1,%>%的攻击速度和<AItf,DataA1>点的攻击力。
+}
+
+STRING 679
+{
+|cffff0000(没有)|r
+}
+
+STRING 680
+{
+(恶魔形态进攻波 50)
+}
+
+STRING 681
+{
+击败！
+}
+
+STRING 682
+{
+ (蜥蜴)
+}
+
+STRING 683
+{
+|cffff0000(没有)|r
+}
+
+STRING 684
+{
+减少<A00G,DataC1>点的伤害。低于 <A00G,DataB1>点的攻击不能被减少伤害。
+}
+
+STRING 685
+{
+击败！
+}
+
+STRING 686
+{
+|cffff0000(没有)|r
+}
+
+STRING 687
+{
+给予建造闪电塔的能力。
+}
+
+STRING 688
+{
+|cffff0000(没有)|r
+}
+
+STRING 689
+{
+|cffff0000(没有)|r
+}
+
+STRING 690
+{
+给予建造闪电塔的能力。具有致命一击和重击技能。
+}
+
+STRING 691
+{
+ (熊猫 48_49)
+}
+
+STRING 692
+{
+ (点燃塔)
+}
+
+STRING 693
+{
+使得有<A00H,DataA1>%的概率让一次进攻能施放出<A00H,DataC1>点的额外伤害并能在<A00H,Dur1>秒内让对手处于昏晕状态。
+}
+
+STRING 694
+{
+给予建造更强的巨石之塔的能力。
+}
+
+STRING 695
+{
+使得能射出痛苦之箭来对敌人造成<AIfz,DataC1>点的伤害。同时能增加英雄 <AImz,DataA1>点的魔法值。
+}
+
+STRING 696
+{
+一个结构简单的皇冠，上面刻着一些圣骑士的规章制度。
+}
+
+STRING 697
+{
+提高英雄<AItx,DataA1>点的攻击力。
+}
+
+STRING 698
+{
+一把月牙型的战斧，上面散发着鲜血和盐水的味道。
+}
+
+STRING 699
+{
+让英雄处于狂暴愤怒的状态，从而增加其<AIxk,DataB1,%>% 的攻击速度。同时增加英雄5点的力量，智力和敏捷属性。
+}
+
+STRING 700
+{
+这个神奇的舵能让你扭转战局。
+}
+
+STRING 701
+{
+提高英雄2点的力量、敏捷和智力。
+}
+
+STRING 702
+{
+提高英雄2点的力量、敏捷和智力。
+}
+
+STRING 703
+{
+给予建造更强的月刃塔的能力。
+}
+
+STRING 704
+{
+给予建造更强的毒药之塔的能力。
+}
+
+STRING 705
+{
+提高周围单位<A006,DataA1,%>%点的远程攻击力。
+}
+
+STRING 706
+{
+提高周围单位<A005,DataB1,%>%的攻击速度。
+}
+
+STRING 707
+{
+|cffff0000(没有)|r
+}
+
+STRING 708
+{
+水之塔 (水流) 等级 3
+}
+
+STRING 709
+{
+水之塔 (水流) 等级 1
+}
+
+STRING 710
+{
+水之塔 (水流) 等级 2
+}
+
+STRING 711
+{
+水之塔 (爆炸) 等级 1
+}
+
+STRING 712
+{
+(等级 1)
+}
+
+STRING 713
+{
+水之塔 (爆炸) 等级 2
+}
+
+STRING 714
+{
+(等级 2)
+}
+
+STRING 715
+{
+水之塔 (爆炸) 等级 3
+}
+
+STRING 716
+{
+(等级 3)
+}
+
+STRING 717
+{
+(|cffffcc00T|r)变换到水之塔 (水流) 等级 1
+}
+
+STRING 718
+{
+|cffff0000(没有)|r
+}
+
+STRING 719
+{
+(|cffffcc00T|r)变换到水之塔 (水流) 等级 2
+}
+
+STRING 720
+{
+(|cffffcc00T|r)变换到水之塔 (水流) 等级 3
+}
+
+STRING 721
+{
+(|cffffcc00T|r)变换到水之塔 (爆炸) 等级 3
+}
+
+STRING 722
+{
+|cffff0000(没有)|r
+}
+
+STRING 723
+{
+(假的 3)
+}
+
+STRING 724
+{
+(|cffffcc00T|r)变换到水之塔 (爆炸) 等级 2
+}
+
+STRING 725
+{
+(假的 2)
+}
+
+STRING 726
+{
+(|cffffcc00T|r)变换到水之塔 (爆炸) 等级 1
+}
+
+STRING 727
+{
+(假的 1)
+}
+
+STRING 728
+{
+击败！
+}
+
+STRING 729
+{
+(|cffffcc00F|r)刀阵旋风 - [|cffffcc00等级 5|r]
+}
+
+STRING 730
+{
+守望者对周围的敌人发射出锋利的尖刀进行伤害，每把尖刀造成<A01I,DataA5>点的伤害。
+}
+
+STRING 731
+{
+给予月刃塔攻击更多敌人的能力。
+}
+
+STRING 732
+{
+|cffff0000(没有)|r
+}
+
+STRING 733
+{
+给予建造毒药之塔的能力。
+}
+
+STRING 736
+{
+(|cffffcc00F|r)霹雳闪电- [|cffffcc00等级 5|r]
+}
+
+STRING 737
+{
+人类力量
+}
+
+STRING 738
+{
+(虚无状态)
+}
+
+STRING 739
+{
+圣骑士
+}
+
+STRING 741
+{
+|cffff0000(神圣之盾)|r
+}
+
+STRING 742
+{
+召唤出一个隐形的陷阱，被触发之后能震晕周围的敌人。 |n这个陷阱持续<A029,Dur5>秒。 震晕效果持续<A029,DataD5>秒。
+}
+
+STRING 743
+{
+鹰
+}
+
+STRING 744
+{
+(|cffffcc00T|r)静止陷阱 - [|cffffcc00等级 5|r]
+}
+
+STRING 745
+{
+迫击炮小队
+}
+
+STRING 746
+{
+国王
+}
+
+STRING 747
+{
+|cffff0000(天神下凡)|r
+}
+
+STRING 748
+{
+蜥蜴
+}
+
+STRING 749
+{
+巨型蜥蜴
+}
+
+STRING 750
+{
+巨魔
+}
+
+STRING 751
+{
+暗影猎手
+}
+
+STRING 752
+{
+|cffff0000(巫毒)|r
+}
+
+STRING 753
+{
+兽族战士
+}
+
+STRING 754
+{
+剑圣
+}
+
+STRING 755
+{
+|cffff0000(镜像)|r
+}
+
+STRING 756
+{
+狮鹫骑士
+}
+
+STRING 757
+{
+阿卡那瑟德
+}
+
+STRING 758
+{
+向目标投掷一巨大的魔法斧，对其造成<A00Q,DataA4> 点伤害并使其<A00Q,Dur4>秒内处于眩晕状态。
+}
+
+STRING 759
+{
+向目标投掷一巨大的魔法斧，对其造成<A00Q,DataA3> 点伤害并使其<A00Q,Dur3>秒内处于眩晕状态。
+}
+
+STRING 760
+{
+向目标投掷一巨大的魔法斧，对其造成<A00Q,DataA2> 点伤害并使其<A00Q,Dur2>秒内处于眩晕状态。
+}
+
+STRING 761
+{
+向目标投掷一巨大的魔法斧，对其造成<A00Q,DataA1> 点伤害并使其<A00Q,Dur1>秒内处于眩晕状态。
+}
+
+STRING 762
+{
+地精飞艇
+}
+
+STRING 763
+{
+|cffff0000(闪避)|r
+}
+
+STRING 764
+{
+召唤来一阵阵的火焰雨从天而降，每阵火焰雨会造成<A00T,DataB1>点的初始伤害，随后每秒造成<A00T,DataE1>点伤害，持续时间为<A00T,Dur1> 秒。 |n持续<A00T,DataA1> 波浪。
+}
+
+STRING 765
+{
+一个邪恶的德鲁伊准备逃走。快去杀了他。
+}
+
+STRING 766
+{
+召唤来一阵阵的火焰雨从天而降，每阵火焰雨会造成<A00T,DataB2>点的初始伤害，随后每秒造成<A00T,DataE2>点伤害，持续时间为<A00T,Dur2> 秒。 |n持续<A00T,DataA2> 波浪。
+}
+
+STRING 767
+{
+召唤来一阵阵的火焰雨从天而降，每阵火焰雨会造成<A00T,DataB3>点的初始伤害，随后每秒造成<A00T,DataE3>点伤害，持续时间为<A00T,Dur3> 秒。 |n持续<A00T,DataA3> 波浪。
+}
+
+STRING 768
+{
+|cffff0000(闪避)|r
+}
+
+STRING 769
+{
+召唤来一阵阵的火焰雨从天而降，每阵火焰雨会造成<A00T,DataB4>点的初始伤害，随后每秒造成<A00T,DataE4>点伤害，持续时间为<A00T,Dur4> 秒。 |n持续<A00T,DataA4> 波浪。
+}
+
+STRING 771
+{
+飞艇
+}
+
+STRING 772
+{
+|cffff0000(放下单位)|r
+}
+
+STRING 773
+{
+熊猫酒仙
+}
+
+STRING 774
+{
+|cffff0000(火土风暴)|r
+}
+
+STRING 776
+{
+减少周围单位的生命值。 (-20)
+}
+
+STRING 777
+{
+减慢周围单位 <A02I,DataA1,%>%的攻击速度和<A02I,DataB1,%>%的移动速度，持续时间 <A02I,Dur1> 秒。
+}
+
+STRING 778
+{
+高度机动的飞行单位。具有空中锁链功能。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 779
+{
+血鹰
+}
+
+STRING 780
+{
+|cffff0000(魔法护盾, 闪烁)|r
+}
+
+STRING 781
+{
+(可购买单位 2)
+}
+
+STRING 782
+{
+(|cffffcc00D|r)训练地狱龙
+}
+
+STRING 783
+{
+|cffff0000(虚无状态)|r
+}
+
+STRING 784
+{
+(|cffffcc00S|r)训练灵魂双足飞龙
+}
+
+STRING 785
+{
+ (48)
+}
+
+STRING 786
+{
+地狱龙
+}
+
+STRING 787
+{
+硬化皮肤
+}
+
+STRING 788
+{
+(地狱龙)
+}
+
+STRING 789
+{
+|cffff0000(生命再生, 魔法免疫)|r
+}
+
+STRING 790
+{
+减少周围单位的生命值。 (-35)
+}
+
+STRING 791
+{
+(49)
+}
+
+STRING 792
+{
+流亡者
+}
+
+STRING 793
+{
+(|cffffcc00N|r)霜冻新星 - [|cffffcc00等级 4|r]
+}
+
+STRING 794
+{
+用一阵霜冻来攻击目标单位，造成<A00M,DataB1> 点的常规伤害和<A00M,DataA1>点的霜冻新星伤害。并在<A00M,Dur1>秒内减慢被攻击单位的速度。
+}
+
+STRING 795
+{
+用一阵霜冻来攻击目标单位，造成<A00M,DataB2> 点的常规伤害和<A00M,DataA2>点的霜冻新星伤害。并在<A00M,Dur2>秒内减慢被攻击单位的速度。
+}
+
+STRING 796
+{
+用一阵霜冻来攻击目标单位，造成<A00M,DataB3> 点的常规伤害和<A00M,DataA3>点的霜冻新星伤害。并在<A00M,Dur3>秒内减慢被攻击单位的速度。
+}
+
+STRING 797
+{
+用一阵霜冻来攻击目标单位，造成<A00M,DataB4> 点的常规伤害和<A00M,DataA4>点的霜冻新星伤害。并在<A00M,Dur4>秒内减慢被攻击单位的速度。
+}
+
+STRING 798
+{
+骷髅
+}
+
+STRING 799
+{
+一个邪恶的守望者准备逃走。快去阻止他，但是要小心他的闪烁技能。
+}
+
+STRING 801
+{
+(|cffffcc00S|r)购买可召唤塔
+}
+
+STRING 802
+{
+|cffff0000(硬化皮肤)|r
+}
+
+STRING 804
+{
+鹰
+}
+
+STRING 805
+{
+规则 #1
+}
+
+STRING 806
+{
+(血元素)
+}
+
+STRING 807
+{
+一群奇美拉正在赶往传送门的路上。你必须建造很多冰霜之塔来阻止它们。
+}
+
+STRING 814
+{
+矮人力量
+}
+
+STRING 815
+{
+小奇美拉
+}
+
+STRING 819
+{
+|cffff0000(没有)|r
+}
+
+STRING 823
+{
+(鬼魂)
+}
+
+STRING 824
+{
+游戏的目的是阻止生物到达传送门。一旦有一个生物到达了传送门，那么你就会损失自己的部队。越是强大的生物让你损失的部队数量也就越多。观看任务记录来查看详细的信息。最终具有最多部队数量的玩家赢得比赛。
+}
+
+STRING 828
+{
+硬化皮肤
+}
+
+STRING 830
+{
+规则 #2
+}
+
+STRING 831
+{
+|cffff0000(没有)|r
+}
+
+STRING 832
+{
+|cffff0000(没有)|r
+}
+
+STRING 833
+{
+|cffff0000(没有)|r
+}
+
+STRING 834
+{
+|cffff0000(没有)|r
+}
+
+STRING 835
+{
+(|cffffcc00W|r)建造水塔 (水流)
+}
+
+STRING 836
+{
+|cffff0000(没有)|r
+}
+
+STRING 837
+{
+|cffff0000(没有)|r
+}
+
+STRING 839
+{
+|cffff0000选择英雄|r |n|n能学习到毒蛇守卫、静止陷阱和地震。|n|n|cff00ff00主要属性 - |cffff0000力量|r |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 844
+{
+ ==离开游戏 ==
+}
+
+STRING 845
+{
+ ==离开游戏 ==
+}
+
+STRING 848
+{
+敏捷之书 +2
+}
+
+STRING 849
+{
+智力之书 +2
+}
+
+STRING 850
+{
+力量之书 +2
+}
+
+STRING 851
+{
+月刃、巨石、加速和终级塔都能单独地进行升级。其他种类的塔和全面升级可以在兵工厂和元素车间进行研究。
+}
+
+STRING 852
+{
+(超级)
+}
+
+STRING 853
+{
+小财富
+}
+
+STRING 854
+{
+大财富
+}
+
+STRING 855
+{
+巫毒
+}
+
+STRING 856
+{
+知识之书 +2
+}
+
+STRING 857
+{
+规则 #3
+}
+
+STRING 858
+{
+守望者是对付那些逃跑者的一个关键因素。但是你必须谨慎地选择你的守望者。每个守望者都是不同的。
+
+英雄塔具有独特的进攻能力。
+}
+
+STRING 859
+{
+一群奇美拉可不是怎么好对付的。继续建造塔来阻止它们逃跑。
+}
+
+STRING 860
+{
+(失效的)
+}
+
+STRING 861
+{
+(|cffffcc00N|r)自然之力 - [|cffffcc00等级 1|r]
+}
+
+STRING 862
+{
+(|cffffcc00N|r)自然之力 - [|cffffcc00等级 2|r]
+}
+
+STRING 863
+{
+(|cffffcc00N|r)学习自然之力 - [|cffffcc00等级 %d|r]
+}
+
+STRING 864
+{
+N
+}
+
+STRING 865
+{
+大奇美拉
+}
+
+STRING 866
+{
+|cffff0000警告 -单位不能离开你的区域|r
+}
+
+STRING 867
+{
+|cffff0000警告 -单位不能离开你的区域|r
+}
+
+STRING 868
+{
+镜像
+}
+
+STRING 869
+{
+ ==离开游戏==
+}
+
+STRING 870
+{
+攻击利爪 +6
+}
+
+STRING 871
+{
+ ==离开游戏==
+}
+
+STRING 872
+{
+ == 离开游戏==
+}
+
+STRING 873
+{
+ == 离开游戏==
+}
+
+STRING 874
+{
+灵肉傀儡
+}
+
+STRING 875
+{
+岩石傀儡
+}
+
+STRING 876
+{
+|cffff0000(魔法免疫)|r
+}
+
+STRING 877
+{
+囚犯
+}
+
+STRING 878
+{
+巨型傀儡
+}
+
+STRING 879
+{
+|cffff0000(魔法免疫)|r
+}
+
+STRING 880
+{
+攻城傀儡
+}
+
+STRING 881
+{
+|cffff0000(魔法免疫)|r
+}
+
+STRING 882
+{
+天灾
+}
+
+STRING 883
+{
+死亡骑士
+}
+
+STRING 884
+{
+每个玩家开始有100个单位。
+}
+
+STRING 885
+{
+残废技能 (C)
+}
+
+STRING 886
+{
+减速光环 (S)
+}
+
+STRING 887
+{
+破坏光环 (D)
+}
+
+STRING 888
+{
+急速光环 (H)
+}
+
+STRING 894
+{
+(21)
+}
+
+STRING 896
+{
+|cffff0000警告 -单位不能离开你的区域|r
+}
+
+STRING 897
+{
+|cffff0000(邪恶光环)|r
+}
+
+STRING 898
+{
+天灾
+}
+
+STRING 899
+{
+深渊魔王
+}
+
+STRING 900
+{
+精灵龙
+}
+
+STRING 901
+{
+|cffff0000(变相移动)|r
+}
+
+STRING 902
+{
+虚无行者
+}
+
+STRING 903
+{
+ (等级 4)
+}
+
+STRING 904
+{
+月刃塔 等级 4
+}
+
+STRING 905
+{
+ (等级 5)
+}
+
+STRING 906
+{
+月刃塔 等级 5
+}
+
+STRING 907
+{
+巨石之塔 等级 4
+}
+
+STRING 908
+{
+巨石之塔 等级 5
+}
+
+STRING 909
+{
+|cffff0000(变相移动)|r
+}
+
+STRING 910
+{
+虚无行者
+}
+
+STRING 911
+{
+阿克蒙德
+}
+
+STRING 912
+{
+|cffff0000(分裂)|r
+}
+
+STRING 913
+{
+地狱火恶魔
+}
+
+STRING 914
+{
+|cffff0000(魔法免疫)|r
+}
+
+STRING 915
+{
+屏幕的右上方显示剩余多少单位。
+}
+
+STRING 916
+{
+ (按钮)
+}
+
+STRING 917
+{
+攻击利爪 +15
+}
+
+STRING 920
+{
+闪避
+}
+
+STRING 921
+{
+英雄塔
+}
+
+STRING 922
+{
+|cffff0000警告 -单位不能离开你的区域|r
+}
+
+STRING 923
+{
+如果你的单位数量为零，那么你就输了。
+}
+
+STRING 924
+{
+召唤出一个固定隐形的陷阱来击晕靠近的敌方地面单位。当有敌方的地点单位靠近陷阱的时候会自动激活守卫。 |n陷阱持续<A029,Dur1> 秒。 |n|n|cffffcc00等级 1|r - <A029,DataD1> 秒的震晕效果。 |n|cffffcc00等级 2|r - <A029,DataD2> 秒的震晕效果。 |n|cffffcc00等级 3|r - <A029,DataD3> 秒的震晕效果。 |n|cffffcc00等级 4|r - <A029,DataD4> 秒的震晕效果。 |n|cffffcc00等级 5|r - <A029,DataD5> 秒的震晕效果。
+}
+
+STRING 925
+{
+使得大地发生颤抖，让树木倒塌，并减慢敌人的速度。|n|n|cffffcc00等级 1|r - 减慢<A00K,DataC1,%>% 。 持续<A00K,Dur1> 秒。 |n|cffffcc00等级 2|r -  减慢<A00K,DataC2,%>% 。持续<A00K,Dur2> 秒。
+}
+
+STRING 926
+{
+建造英雄塔
+}
+
+STRING 927
+{
+|cffff0000警告 -单位不能离开你的区域|r
+}
+
+STRING 928
+{
+ (A1)
+}
+
+STRING 929
+{
+ (按钮1)
+}
+
+STRING 930
+{
+从周围单位吸取<A00V,DataA1>点护甲。
+}
+
+STRING 931
+{
+ (A2)
+}
+
+STRING 932
+{
+ (按钮2)
+}
+
+STRING 933
+{
+ (D1)
+}
+
+STRING 934
+{
+ (C1)
+}
+
+STRING 935
+{
+ (B1)
+}
+
+STRING 936
+{
+ (C2)
+}
+
+STRING 937
+{
+ (D2)
+}
+
+STRING 938
+{
+ (B2)
+}
+
+STRING 939
+{
+(1)
+}
+
+STRING 940
+{
+(假的1)
+}
+
+STRING 941
+{
+(假的地面纹理1)
+}
+
+STRING 942
+{
+(2)
+}
+
+STRING 943
+{
+(假的2)
+}
+
+STRING 944
+{
+(假的地面纹理2)
+}
+
+STRING 945
+{
+(假的地面纹理3)
+}
+
+STRING 946
+{
+(3)
+}
+
+STRING 947
+{
+(假的3)
+}
+
+STRING 948
+{
+你一开始的守卫能建造便宜、攻击力不高的防御塔。
+}
+
+STRING 950
+{
+放下单位
+}
+
+STRING 951
+{
+死亡光环 - [|cffffcc00等级 5|r]
+}
+
+STRING 952
+{
+|cffff0000警告 -单位不能离开你的区域|r
+}
+
+STRING 953
+{
+     
+}
+
+STRING 954
+{
+召唤出一个固定不动的毒蛇。|n持续<A00I,Dur1> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r |n|n|cffffcc00等级 1|r -  16-18点攻击力。|n|cffffcc00等级 2|r -  34-37点攻击力。|n|cffffcc00等级 3|r -  66-70点攻击力。|n|cffffcc00等级 4|r -  91-95 溅射伤害,具有致命一击技能。 |n|cffffcc00等级 5|r -  116-120 溅射伤害, 具有致命一击和重击技能。
+}
+
+STRING 955
+{
+大的地精飞艇
+}
+
+STRING 956
+{
+对敌人投掷出一道霹雳闪电将其击晕。
+}
+
+STRING 957
+{
+一个奇美拉之母已经集结了很多的大奇美拉。不要让它们逃走。
+}
+
+STRING 958
+{
+地精飞艇
+}
+
+STRING 960
+{
+能残忍地杀害敌人的单位或者猛烈地破坏敌人的建筑物。|n|n|cffffcc00等级 1|r - <A00L,DataC1> 攻击力。|n|cffffcc00等级 2|r - <A00L,DataC2> 攻击力。|n|cffffcc00等级 3|r - <A00L,DataC3> 攻击力。|n|cffffcc00等级 4|r - <A00L,DataC4> 攻击力。|n|cffffcc00等级 5|r - <A00L,DataC5> 攻击力。
+}
+
+STRING 962
+{
+召唤出多个地狱火恶魔 |n|n|cffffcc00等级 1|r - <A01G,DataB1> 地狱火恶魔。 |n|cffffcc00等级 2|r - <A01G,DataB2> 地狱火恶魔。
+}
+
+STRING 963
+{
+在栅栏那里为元素塔训练一个看守。
+}
+
+STRING 965
+{
+吸收周围单位的生命值。|n|n|cffffcc00等级 1|r - 15 生命值每秒|n|cffffcc00等级 2|r - 20 生命值每秒|n|cffffcc00等级 3|r - 30 生命值每秒|n|cffffcc00等级 4|r - 35 生命值每秒|n|cffffcc00等级 5|r - 40 生命值每秒
+}
+
+STRING 966
+{
+死亡光环
+}
+
+STRING 967
+{
+(|cffffcc00D|r)死亡光环 - [|cffffcc00等级 %d|r]
+}
+
+STRING 968
+{
+召唤来一阵阵的火焰雨从天而降从而对一定范围内的敌人造成伤害。  |n持续<A00T,DataA1> 波浪. |n|n|cffffcc00等级 1|r - <A00T,DataB1>初始伤害 ，之后每秒<A00T,DataE1>点伤害，持续 <A00T,Dur1> 秒。 |n|cffffcc00等级 2|r - <A00T,DataB2>初始伤害 ，之后每秒<A00T,DataE2>点伤害，持续 <A00T,Dur2> 秒。 |n|cffffcc00等级 3|r - <A00T,DataB3>初始伤害 ，之后每秒<A00T,DataE3> 点伤害，持续<A00T,Dur3> 秒。 |n|cffffcc00等级 4|r - <A00T,DataB4>初始伤害 ，之后每秒 <A00T,DataE4> 点伤害，持续<A00T,Dur4> 秒。 |n|cffffcc00等级 5|r - <A00T,DataB5>初始伤害 ，之后每秒<A00T,DataE5>点伤害，持续 <A00T,Dur5> 秒。
+}
+
+STRING 970
+{
+死亡光环 - [|cffffcc00等级 1|r]
+}
+
+STRING 971
+{
+死亡光环 - [|cffffcc00等级 2|r]
+}
+
+STRING 972
+{
+死亡光环 - [|cffffcc00等级 3|r]
+}
+
+STRING 973
+{
+一个自大的奇美拉之母正准备逃跑。快去消灭它。
+}
+
+STRING 974
+{
+(|cffffcc00F|r)学习霹雳闪电- [|cffffcc00等级 %d|r]
+}
+
+STRING 975
+{
+召唤一个火元素来进攻敌人。 |n持续<A02J,Dur1> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r |n|n|cffffcc00等级 1|r -  21-29点攻击力。|n|cffffcc00等级 2|r -  32-40点攻击力。|n|cffffcc00等级 3|r -  44-56点攻击力。|n|cffffcc00等级 4|r -  58-74点攻击力，具有燃烧汽油技能。 |n|cffffcc00等级 5|r -  74-90点攻击力，具有燃烧汽油技能。
+}
+
+STRING 976
+{
+召唤出一群蝗虫来攻击敌人。|n|n|cffffcc00等级 1|r - 小区域 |n|cffffcc00等级 2|r - 大区域
+}
+
+STRING 977
+{
+射出火焰箭。|n|n|cffffcc00等级 1|r - <A01L,DataA1>点攻击力。|n|cffffcc00等级 2|r - <A01L,DataA2>点攻击力。|n|cffffcc00等级 3|r - <A01L,DataA3>点攻击力。|n|cffffcc00等级 4|r - <A01L,DataA4>点攻击力。|n|cffffcc00等级 5|r - <A01L,DataA5> 攻击力。
+}
+
+STRING 978
+{
+召唤<A00D,DataB1>匹狼来攻击敌人。 |n持续<A00D,Dur1> 秒。 |n|n|cffffcc00等级 1|r - 14-22点攻击力。|n|cffffcc00等级 2|r - 27-37 点攻击力， 致命一击。|n|cffffcc00等级 3|r - 51-63 点攻击力， 致命一击。|n|cffffcc00等级 4|r - 77-91 点攻击力， 致命一击。|n|cffffcc00等级 5|r - 101-114 点攻击力， 致命一击。
+}
+
+STRING 979
+{
+守望者对周围的敌人发射出锋利的尖刀进行伤害。 |n|n|cffffcc00等级 1|r - 每个目标<A01I,DataA1> 点伤害。 |n|cffffcc00等级 2|r - 每个目标<A01I,DataA2> 点伤害。  |n|cffffcc00等级 3|r -每个目标 <A01I,DataA3>点伤害。  |n|cffffcc00等级 4|r - 每个目标<A01I,DataA4>点伤害。  |n|cffffcc00等级 5|r - 每个目标<A01I,DataA5> 点伤害。 
+}
+
+STRING 980
+{
+召唤一个圆球进行攻击。 |n持续<A02G,Dur1> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r |n|n|cffffcc00等级 1|r - 11-13 点攻击力，弹射1次。|n|cffffcc00等级 2|r - 23-26 点攻击力，弹射2次。 |n|cffffcc00等级 3|r - 41-45 点攻击力，弹射3次。 |n|cffffcc00等级 4|r - 81-85 点攻击力，弹射4次。|n|cffffcc00等级 5|r - 121-125 点攻击力，弹射5次。
+}
+
+STRING 983
+{
+地精飞艇
+}
+
+STRING 984
+{
+为终极塔训练一个刽子手。
+}
+
+STRING 985
+{
+地精飞艇
+}
+
+STRING 986
+{
+增加英雄<AImb,DataA1>点魔法值。
+}
+
+STRING 987
+{
+地穴恶魔
+}
+
+STRING 988
+{
+减少周围单位的生命值。 (-30)
+}
+
+STRING 989
+{
+减少周围单位的生命值。 (-40)
+}
+
+STRING 990
+{
+给友军单位恢复<APmg,DataA1>点魔法值。
+}
+
+STRING 991
+{
+大魔法符文
+}
+
+STRING 992
+{
+地狱火恶魔
+}
+
+STRING 993
+{
+(|cffffcc00n|r)建造刺客塔
+}
+
+STRING 994
+{
+(|cffffcc00n|r)升级到刺客塔等级 2
+}
+
+STRING 995
+{
+(|cffffcc00n|r)升级到刺客塔等级 3
+}
+
+STRING 996
+{
+一群大的地精飞艇正准备逃走。快去消灭他们。
+}
+
+STRING 997
+{
+大 阿卡那瑟德
+}
+
+STRING 998
+{
+火土风暴
+}
+
+STRING 999
+{
+大阿卡那瑟德
+}
+
+STRING 1000
+{
+|cffff0000(没有)|r
+}
+
+STRING 1010
+{
+这个强大的生物一定被杀死过了很多次。每次你杀死九头怪蛇之后，两个小的九头怪蛇会孵化出来。
+}
+
+STRING 1011
+{
+这是栅栏处3 个守望者 (英雄)中的一个。
+}
+
+STRING 1012
+{
+一个黑暗圣骑士，他试图使用自己的神圣之盾来保护自己，但是你必须消灭他。
+}
+
+STRING 1013
+{
+没有
+}
+
+STRING 1014
+{
+山丘之王的天神下凡技能可以让其变得非常难对付。但是足够数量的毒药之塔能将其阻止住。
+}
+
+STRING 1015
+{
+娜迦海妖
+}
+
+STRING 1016
+{
+在栅栏处训练5个雇佣兵。
+}
+
+STRING 1017
+{
+暴徒
+}
+
+STRING 1018
+{
+皇家守卫
+}
+
+STRING 1019
+{
+飞蛇
+}
+
+STRING 1020
+{
+女海巫
+}
+
+STRING 1021
+{
+|cffff0000(闪烁)|r
+}
+
+STRING 1022
+{
+火凤凰
+}
+
+STRING 1023
+{
+|cffff0000(变为蛋)|r
+}
+
+STRING 1024
+{
+小狗
+}
+
+STRING 1025
+{
+刺蛇
+}
+
+STRING 1026
+{
+巫师
+}
+
+STRING 1027
+{
+剑圣
+}
+
+STRING 1028
+{
+|cffff0000(镜像)|r
+}
+
+STRING 1029
+{
+女妖精
+}
+
+STRING 1030
+{
+巴罗格
+}
+
+STRING 1032
+{
+一群蜥蜴试图逃走。快去阻止它们。
+}
+
+STRING 1033
+{
+快去供给储备处购买英雄塔
+}
+
+STRING 1034
+{
+巨型蜥蜴是很难被击败的，足够多的火焰塔或许会有效。
+}
+
+STRING 1035
+{
+邪恶护甲
+}
+
+STRING 1036
+{
+暗影猎手会使用巫毒技能来保护他的奴仆。如果你能快速地杀死他，那么那些他的奴仆就容易解决了。
+}
+
+STRING 1037
+{
+狂暴野兽
+}
+
+STRING 1038
+{
+狂暴野兽
+}
+
+STRING 1039
+{
+没有
+}
+
+STRING 1040
+{
+剑圣会用镜像来迷惑你，但是你的塔能辨认出来。
+}
+
+STRING 1041
+{
+和领主一起的狂暴野兽
+}
+
+STRING 1042
+{
+(30)
+}
+
+STRING 1043
+{
+有毒的阿卡那瑟德是非常危险的。不要害怕他们的闪避技能。他们不是你的防御塔的对手。
+}
+
+STRING 1044
+{
+女妖
+}
+
+STRING 1045
+{
+(|cffffcc00W|r)毒蛇守卫 - [|cffffcc00等级 5|r]
+}
+
+STRING 1046
+{
+大阿卡那瑟德很善于躲避。赶快造足够多的防御塔。
+}
+
+STRING 1047
+{
+精灵龙
+}
+
+STRING 1048
+{
+一队飞艇从监狱里逃走了。摧毁飞艇。
+}
+
+STRING 1049
+{
+给予一定的概率提高攻击力。|n|n|cffffcc00等级 1|r - <A00P,DataA1>% 机会，<A00P,DataB1> 倍于原来的攻击力。|n|cffffcc00等级 2|r - <A00P,DataA2>% 机会，<A00P,DataB2>倍于原来的攻击力。|n|cffffcc00等级 3|r - <A00P,DataA3>%机会，<A00P,DataB3>倍于原来的攻击力。|n|cffffcc00等级 4|r - <A00P,DataA4>% 机会，<A00P,DataB4> 倍于原来的攻击力。|n|cffffcc00等级 5|r - <A00P,DataA5>% 机会，<A00P,DataB5>倍于原来的攻击力。
+}
+
+STRING 1050
+{
+熊猫们正在赶往传送门。快去消灭他们。
+}
+
+STRING 1051
+{
+技能
+}
+
+STRING 1052
+{
+灵肉傀儡长得非常丑陋。快去消灭他们。
+}
+
+STRING 1053
+{
+ = 
+}
+
+STRING 1054
+{
+狮鹫骑士
+}
+
+STRING 1055
+{
+岩石傀儡或许对于魔法攻击和冰霜之塔都是免疫的，但是毒药塔和火焰塔可以应付它们。
+}
+
+STRING 1056
+{
+魔法免疫
+}
+
+STRING 1057
+{
+狮鹫骑士
+}
+
+STRING 1058
+{
+虽然花岗岩傀儡和岩石傀儡有着相同的免疫性，但是它们也会快速地死去。继续建造更多的防御塔。
+}
+
+STRING 1059
+{
+魔法免疫
+}
+
+STRING 1060
+{
+攻城傀儡有很高的力量。
+}
+
+STRING 1061
+{
+没有
+}
+
+STRING 1062
+{
+死亡骑士不是容易对付的。集中火力来对付他。
+}
+
+STRING 1063
+{
+没有
+}
+
+STRING 1064
+{
+放置好防御塔的位置。在对付深渊魔王的时候，守望者的魔法会发挥很大的作用。
+}
+
+STRING 1065
+{
+没有
+}
+
+STRING 1066
+{
+虚无行者和精灵龙会用自己的变相移动技能来躲避防御塔。
+}
+
+STRING 1067
+{
+没有
+}
+
+STRING 1068
+{
+一群虚无行者是不容易处理的，他们的变相移动技能需要你建造更多的防御塔。
+}
+
+STRING 1069
+{
+没有
+}
+
+STRING 1070
+{
+强大的阿克蒙德并没有被完全摧毁。他变成了其他的形式。快去消灭他。
+}
+
+STRING 1071
+{
+没有
+}
+
+STRING 1072
+{
+地狱火恶魔——最为强大的傀儡。但是如果你有足够的防御塔，你还是能摧毁他们的。
+}
+
+STRING 1073
+{
+没有
+}
+
+STRING 1074
+{
+娜迦海妖的移动速度很快。你要建造更多的塔。
+}
+
+STRING 1075
+{
+没有
+}
+
+STRING 1076
+{
+娜迦召唤者要比娜迦海妖更为强大。但是你的防御塔可以阻止他们。
+}
+
+STRING 1077
+{
+没有
+}
+
+STRING 1078
+{
+娜迦皇家守卫和一群娜迦暴徒不是容易对付的。你应该知道自己该怎么做。
+}
+
+STRING 1079
+{
+没有
+}
+
+STRING 1080
+{
+一群女海巫会使用自己的闪烁技能来通过你的防御塔。
+}
+
+STRING 1081
+{
+没有
+}
+
+STRING 1082
+{
+火凤凰是非常狡猾的。如果你杀死了它，它会变成一个蛋。只有你消灭了蛋，火凤凰才算是被真正地杀死。
+}
+
+STRING 1083
+{
+第一波 : 
+}
+
+STRING 1084
+{
+这些巨大的刺蛇试图逃走。如果他们一旦成功的话，那么就会带着许多的同伴前来。你必须阻止这种情况的发生。
+}
+
+STRING 1085
+{
+放下单位
+}
+
+STRING 1086
+{
+一个剑圣是很难被杀死的。不仅仅是因为他的镜像技能能迷惑你，而且他还有自己的手下保护他。
+}
+
+STRING 1087
+{
+|r
+}
+
+STRING 1088
+{
+女妖试图来通过你的防御塔，注意她们拥有永恒的魔法值。
+}
+
+STRING 1089
+{
+变相移动
+}
+
+STRING 1090
+{
+巴罗格是恶魔的首领。他们的技能允许他们进入虚无状态。
+}
+
+STRING 1091
+{
+提高英雄<AItj,DataA1>点的攻击力。英雄的攻击还可以随后对敌人造成每秒 <AIsz,DataA1>的伤害，并减慢其速度。
+}
+
+STRING 1092
+{
+一个恶魔领主集结了很多的部队准备逃走。快去阻止他们。
+}
+
+STRING 1093
+{
+下蛋
+}
+
+STRING 1094
+{
+提高周围单位每秒 0.75点的魔法值恢复速度。
+}
+
+STRING 1095
+{
+     
+}
+
+STRING 1096
+{
+魔法免疫
+}
+
+STRING 1097
+{
+致命一击 - [|cffffcc00等级 5|r]
+}
+
+STRING 1098
+{
+给予<A00P,DataA5>%的机会来让攻击翻<A00P,DataB5>倍。
+}
+
+STRING 1099
+{
+剑圣
+}
+
+STRING 1100
+{
+小狗
+}
+
+STRING 1101
+{
+护甲 = 
+}
+
+STRING 1102
+{
+分裂
+}
+
+STRING 1105
+{
+变相移动
+}
+
+STRING 1106
+{
+变相移动
+}
+
+STRING 1107
+{
+(|cffffcc00F|r)火焰雨 - [|cffffcc00等级 5|r]
+}
+
+STRING 1108
+{
+召唤来一阵阵的火焰雨从天而降从而对一定范围内的敌人造成伤害。<A00T,DataB5>初始伤害， <A00T,DataE5>点每秒，持续<A00T,Dur5> 秒。 |n持续<A00T,DataA5> 波浪。
+}
+
+STRING 1109
+{
+没有
+}
+
+STRING 1110
+{
+落下物品 = 
+}
+
+STRING 1111
+{
+九头怪蛇
+}
+
+STRING 1112
+{
+(|cffffcc00D|r)死亡之球 - [|cffffcc00等级 5|r]
+}
+
+STRING 1113
+{
+魔法免疫
+}
+
+STRING 1114
+{
+没有
+}
+
+STRING 1115
+{
+九头怪蛇
+}
+
+STRING 1116
+{
+马
+}
+
+STRING 1117
+{
+专注光环
+}
+
+STRING 1119
+{
+
+}
+
+STRING 1120
+{
+没有
+}
+
+STRING 1121
+{
+没有
+}
+
+STRING 1122
+{
+没有
+}
+
+STRING 1123
+{
+没有
+}
+
+STRING 1124
+{
+步兵
+}
+
+STRING 1125
+{
+从地下伸出缠绕的根须将目标暂时固定,并造成持续伤害。|n|n|cffffcc00等级 1|r - <A02N,DataA1>点伤害每秒，持续<A02N,Dur1> 秒。 |n|cffffcc00等级 2|r - <A02N,DataA2> 点伤害每秒，持续 <A02N,Dur2> 秒。 |n|cffffcc00等级 3|r - <A02N,DataA3> 点伤害每秒，持续<A02N,Dur3> 秒。 |n|cffffcc00等级 4|r - <A02N,DataA4> 点伤害每秒，持续<A02N,Dur4> 秒。 |n|cffffcc00等级 5|r - <A02N,DataA5> 点伤害每秒，持续<A02N,Dur5> 秒。
+}
+
+STRING 1126
+{
+(|cffffcc00E|r)纠缠根须 - [|cffffcc00等级 5|r]
+}
+
+STRING 1127
+{
+从地下伸出缠绕的根须将目标暂时固定,并造成持续伤害。持续<A02N,Dur5>秒，每秒造成<A02N,DataA5>点伤害。
+}
+
+STRING 1128
+{
+
+}
+
+STRING 1129
+{
+要退出观看影片，所有的玩家都必须按下ESC键。
+}
+
+STRING 1130
+{
+提高周围单位的攻击力。|n持续<A02O,Dur1> 秒。 |n|n|cffffcc00等级 1|r - <A02O,DataA1>点攻击力。|n|cffffcc00等级 2|r - <A02O,DataA2>点攻击力。|n|cffffcc00等级 3|r - <A02O,DataA3>点攻击力。|n|cffffcc00等级 4|r - <A02O,DataA4>点攻击力。|n|cffffcc00等级 5|r - <A02O,DataA5> 攻击力。
+}
+
+STRING 1131
+{
+(|cffffcc00R|r)战嚎 - [|cffffcc00等级 5|r]
+}
+
+STRING 1132
+{
+|cffff0000(专注光环)|r
+}
+
+STRING 1133
+{
+提高周围单位<A02O,DataA5>点的攻击力。|n持续<A02O,Dur5> 秒。
+}
+
+STRING 1134
+{
+山丘之王
+}
+
+STRING 1135
+{
+闪烁
+}
+
+STRING 1136
+{
+(|cffffcc00w|r)召唤老鹰 - [|cffffcc00等级 5|r]
+}
+
+STRING 1137
+{
+召唤一头鹰来攻击你的敌人。  |n持续<A02Q,Dur5> 秒。
+}
+
+STRING 1139
+{
+变为蛋
+}
+
+STRING 1140
+{
+(|cffffcc00F|r)痛苦之指 - [|cffffcc00等级 5|r]
+}
+
+STRING 1141
+{
+残废敌人，具有<A00L,DataC5>点攻击力。
+}
+
+STRING 1142
+{
+没有
+}
+
+STRING 1143
+{
+震击地面，对周围的敌方地面单位造成伤害。 |n|n|cffffcc00等级 1|r - <A01N,DataA1> 点攻击力， <A01N,Dur1> 秒的震晕效果。 |n|cffffcc00等级 2|r - <A01N,DataA2> 点攻击力， <A01N,Dur2> 秒的震晕效果。 |n|cffffcc00等级 3|r - <A01N,DataA3> 点攻击力， <A01N,Dur3> 秒的震晕效果。 |n|cffffcc00等级 4|r - <A01N,DataA4> 点攻击力， <A01N,Dur4> 秒的震晕效果。 |n|cffffcc00等级 5|r - <A01N,DataA5> 点攻击力， <A01N,Dur5> 秒的震晕效果。
+}
+
+STRING 1144
+{
+(|cffffcc00t|r)战争践踏 - [|cffffcc00等级 5|r]
+}
+
+STRING 1145
+{
+镜像
+}
+
+STRING 1146
+{
+重击地面，对周围的单位造成<A01N,DataA5>点伤害并在<A01N,Dur5> 秒内让起处于昏晕状态。
+}
+
+STRING 1147
+{
+没有
+}
+
+STRING 1150
+{
+魔法护盾, 闪烁
+}
+
+STRING 1151
+{
+蛋
+}
+
+STRING 1153
+{
+召唤一头鹰来攻击你的敌人。|n持续<A02Q,Dur1> 秒。 |n|n|cffffcc00等级 1|r - 19-20点攻击力。|n|cffffcc00等级 2|r - 31-35点攻击力。|n|cffffcc00等级 3|r - 61-70点攻击力。|n|cffffcc00等级 4|r - 89-97点攻击力。|n|cffffcc00等级 5|r - 104-112点攻击力。
+}
+
+STRING 1155
+{
+龙卵
+}
+
+STRING 1156
+{
+虚无状态
+}
+
+STRING 1157
+{
+孩子
+}
+
+STRING 1158
+{
+召唤<A00D,DataB5>匹狼。每匹狼具有101-114点攻击力。|n持续<A00D,Dur5> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 1159
+{
+召唤一个毒蛇守卫来攻击你的敌人。守卫具有 91-95 点的攻击力。具有致命一击技能。 |n持续<A00I,Dur4> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 1160
+{
+生命恢复，魔法免疫
+}
+
+STRING 1161
+{
+召唤一个毒蛇守卫来攻击你的敌人。守卫具有 116-120 splash点攻击力。具有致命一击和重击技能。|n持续<A00I,Dur5> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 1163
+{
+在一小块区域内召唤出闪电风暴对敌人造成<A02P,DataA2> 点伤害。|n持续<A02P,Dur2> 秒。
+}
+
+STRING 1165
+{
+召唤一个圆球来攻击敌人。具有121-125点攻击力并能弹射5次。 |n持续<A02G,Dur5> 秒。 |n|n|cffffcc00能攻击地面和空中单位。|r
+}
+
+STRING 1168
+{
+在目标区域建造一座英雄塔。具有野兽幽魂、召唤鹰、战争践踏和混乱雨技能。|n|n|cff00ff00主要属性 - |cffff0000智力|r
+}
+
+STRING 1169
+{
+树妖
+}
+
+STRING 1170
+{
+女猎手
+}
+
+STRING 1171
+{
+龙海龟
+}
+
+STRING 1172
+{
+猛禽德鲁伊
+}
+
+STRING 1173
+{
+蝙蝠骑士
+}
+
+STRING 1174
+{
+巫医
+}
+
+STRING 1175
+{
+风骑士
+}
+
+STRING 1176
+{
+狼骑士
+}
+
+STRING 1177
+{
+亡灵巫师
+}
+
+STRING 1178
+{
+骷髅兵
+}
+
+STRING 1179
+{
+食尸鬼
+}
+
+STRING 1180
+{
+影子
+}
+
+STRING 1181
+{
+巫师
+}
+

@@ -1,0 +1,104 @@
+﻿{
+    "status":  "FAIL",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "e03bbd383426d6c81dc4174bf62f958972d719841b41d4e041521c13485b2c98",
+    "summary":  [
+                    {
+                        "event":  "summary",
+                        "scenario":  "allunits-tranquility-runtime",
+                        "map":  "Maps/SkillRegression/All-Units.w3x",
+                        "tick":  1547,
+                        "seconds":  77.35000115260482,
+                        "status":  "FAIL",
+                        "passed":  9,
+                        "failed":  1,
+                        "complete":  true,
+                        "error":  null,
+                        "flow":  "controlled",
+                        "interventions":  [
+                                              "ensure-mana",
+                                              "baseline-life",
+                                              "reset-before-channel",
+                                              "cast-tranquility",
+                                              "stop-channel",
+                                              "reset-after-stop"
+                                          ]
+                    }
+                ],
+    "failures":  [
+                     {
+                         "event":  "action",
+                         "scenario":  "allunits-tranquility-runtime",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  112,
+                         "seconds":  5.600000083446503,
+                         "id":  "healing-observed",
+                         "type":  "unit",
+                         "scheduledTick":  112,
+                         "controlled":  false,
+                         "request":  {
+                                         "id":  "healing-observed",
+                                         "type":  "unit",
+                                         "tick":  112,
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  },
+                                         "expect":  {
+                                                        "alive":  true,
+                                                        "life":  {
+                                                                     "gt":  130
+                                                                 }
+                                                    },
+                                         "screenshot":  true
+                                     },
+                         "actual":  {
+                                        "exists":  true,
+                                        "alive":  true,
+                                        "handle":  3413688,
+                                        "type":  "Ekee",
+                                        "owner":  15,
+                                        "life":  125.88018798828125,
+                                        "maxLife":  900,
+                                        "constructing":  false,
+                                        "x":  2368.0,
+                                        "y":  2180.800048828125,
+                                        "orderId":  852184
+                                    },
+                         "status":  "FAIL",
+                         "error":  "java.lang.IllegalStateException: Assertion failed at actual.life: actual=125.88018798828125, expect={\"gt\":130}",
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "ensure-mana",
+                                               "baseline-life",
+                                               "reset-before-channel",
+                                               "cast-tranquility"
+                                           ],
+                         "screenshot":  "healing-observed-tick-112.png",
+                         "captureTick":  1547,
+                         "width":  2310,
+                         "height":  1080
+                     },
+                     {
+                         "event":  "summary",
+                         "scenario":  "allunits-tranquility-runtime",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  1547,
+                         "seconds":  77.35000115260482,
+                         "status":  "FAIL",
+                         "passed":  9,
+                         "failed":  1,
+                         "complete":  true,
+                         "error":  null,
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "ensure-mana",
+                                               "baseline-life",
+                                               "reset-before-channel",
+                                               "cast-tranquility",
+                                               "stop-channel",
+                                               "reset-after-stop"
+                                           ]
+                     }
+                 ],
+    "evidence":  "files/diag/scenario/allunits-skills.json-1796398973264-18556905187190"
+}

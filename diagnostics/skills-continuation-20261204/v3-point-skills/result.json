@@ -1,0 +1,29 @@
+﻿{
+    "status":  "PASS",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "a362d1e4fc1e89bdeb8cd85723ab1e6f533433086dda9b3a9053e1c8172b94f8",
+    "summary":  [
+                    {
+                        "event":  "summary",
+                        "scenario":  "allunits-point-skills",
+                        "map":  "Maps/SkillRegression/All-Units.w3x",
+                        "tick":  1190,
+                        "seconds":  59.50000088661909,
+                        "status":  "PASS",
+                        "passed":  18,
+                        "failed":  0,
+                        "complete":  true,
+                        "error":  null,
+                        "flow":  "controlled",
+                        "interventions":  [
+                                              "seer-mana",
+                                              "brewmaster-mana",
+                                              "tinker-mana"
+                                          ]
+                    }
+                ],
+    "failures":  [
+
+                 ],
+    "evidence":  "files/diag/scenario/allunits-point-skills.json-1796403514861-23098502569728"
+}

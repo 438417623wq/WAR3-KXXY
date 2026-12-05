@@ -1,0 +1,13 @@
+﻿{
+    "status":  "FAIL",
+    "seconds":  211.6,
+    "exitCode":  0,
+    "map":  "E:\\deepseek-harness\\WAR3\\_maps\\All-Units.w3x",
+    "config":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\allunits-roots.json",
+    "sourceExitWhenDone":  false,
+    "hidden":  true,
+    "screenshotsStripped":  true,
+    "passed":  29,
+    "failed":  4,
+    "evidence":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\skills-continuation-20261204\\desktop-roots-3\\diag\\scenario\\scenario.json-1796407590394-106948594589400\\results.jsonl"
+}

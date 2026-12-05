@@ -1,0 +1,140 @@
+{
+    "version":  1,
+    "name":  "diag-batch1b-noorder",
+    "map":  "All-Units.w3x",
+    "exitWhenDone":  true,
+    "actions":  [
+                    {
+                        "id":  "rescue-nmag",
+                        "type":  "call",
+                        "tick":  10,
+                        "controlled":  true,
+                        "reason":  "Diagnostic: second Howl hero",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nmag"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "rescue-ewrd",
+                        "type":  "call",
+                        "tick":  12,
+                        "controlled":  true,
+                        "reason":  "Diagnostic: second Fan hero",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ewrd"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "nmag-move",
+                        "type":  "teleport",
+                        "tick":  14,
+                        "controlled":  true,
+                        "reason":  "open ground",
+                        "unit":  {
+                                     "type":  "Nmag"
+                                 },
+                        "x":  -4736,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "ewrd-move",
+                        "type":  "teleport",
+                        "tick":  16,
+                        "controlled":  true,
+                        "reason":  "open ground",
+                        "unit":  {
+                                     "type":  "Ewrd"
+                                 },
+                        "x":  -2048,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "nmag-mana",
+                        "type":  "call",
+                        "tick":  18,
+                        "controlled":  true,
+                        "reason":  "mana",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nmag"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "ewrd-mana",
+                        "type":  "call",
+                        "tick":  20,
+                        "controlled":  true,
+                        "reason":  "mana",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ewrd"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "nmag-cast",
+                        "type":  "order",
+                        "tick":  30,
+                        "unit":  {
+                                     "type":  "Nmag"
+                                 },
+                        "order":  "howlofterror",
+                        "x":  -4736,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "ewrd-cast",
+                        "type":  "order",
+                        "tick":  32,
+                        "unit":  {
+                                     "type":  "Ewrd"
+                                 },
+                        "order":  "fanofknives",
+                        "x":  -2048,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "nmag-snap",
+                        "type":  "unit",
+                        "tick":  40,
+                        "unit":  {
+                                     "type":  "Nmag"
+                                 }
+                    },
+                    {
+                        "id":  "ewrd-snap",
+                        "type":  "unit",
+                        "tick":  42,
+                        "unit":  {
+                                     "type":  "Ewrd"
+                                 }
+                    }
+                ]
+}

@@ -1,0 +1,729 @@
+﻿STRING 1
+{
+玩家 1
+}
+
+STRING 2
+{
+玩家 2
+}
+
+STRING 3
+{
+玩家 3
+}
+
+STRING 4
+{
+玩家 4
+}
+
+STRING 5
+{
+玩家 5
+}
+
+STRING 6
+{
+玩家 6
+}
+
+STRING 7
+{
+玩家 7
+}
+
+STRING 8
+{
+玩家 8
+}
+
+STRING 14
+// Units: U000 (儒虫), Propernames (Proper Names)
+{
+儒虫头
+}
+
+STRING 15
+{
+Worm War
+}
+
+STRING 16
+{
+4-12
+}
+
+STRING 17
+{
+每条儒虫宝宝都梦想着有一天能在战场上成为一个勇敢的决斗士.在那里,儒虫们能通过蚕食绵羊的方式来成长.
+}
+
+STRING 18
+{
+Blizzard Entertainment
+}
+
+STRING 19
+// Units: e000 (Segment), Name (Name)
+{
+节
+}
+
+STRING 227
+// Items: I000 (假孩子), Name (Name)
+{
+假孩子
+}
+
+STRING 230
+// Abilities: A001 (Stun Mine), Name (Name)
+{
+震晕矿石
+}
+
+STRING 231
+// Abilities: A001 (Stun Mine), Tip (Tooltip - Normal)
+{
+(|cffffcc00t|r)震晕矿石
+}
+
+STRING 235
+// Abilities: A001 (Stun Mine), Ubertip (Tooltip - Normal - Extended)
+{
+放下之后就赶快跑吧,要不你就会也被震晕的.
+}
+
+STRING 265
+// Items: I000 (假孩子), Description (Description)
+{
+跑过来,让假孩子都跳出来吧.你可不想陷入一团糟吧.
+}
+
+STRING 266
+// Abilities: A002 (假孩子), Tip (Tooltip - Normal)
+{
+(|cffffcc00F|r)假孩子
+}
+
+STRING 267
+// Abilities: A002 (假孩子), Hotkey (Hotkey - Normal)
+{
+F
+}
+
+STRING 270
+// Abilities: A003 (不死的饥饿), Name (Name)
+{
+不死的饥饿
+}
+
+STRING 290
+// Abilities: A004 (Kamikaze!), Name (Name)
+{
+神风队
+}
+
+STRING 291
+// Abilities: A004 (Kamikaze!), Ubertip (Tooltip - Normal - Extended)
+{
+如果你没有子弹了,那么你可以冲向儒虫做自杀行动.
+}
+
+STRING 292
+// Abilities: A004 (Kamikaze!), Tip (Tooltip - Normal)
+{
+(|cffffcc00a|r)神风队
+}
+
+STRING 293
+// Abilities: A004 (Kamikaze!), Hotkey (Hotkey - Normal)
+{
+A
+}
+
+STRING 296
+// Abilities: A002 (假孩子), Ubertip (Tooltip - Normal - Extended)
+{
+放下一个假孩子,如果别人攻击他.那么他们就会爆炸成三块.你必须在15秒内使用,要不假孩子就会自动消失的.
+}
+
+STRING 305
+{
+部队 1
+}
+
+STRING 318
+// Items: I001 (粘物), Name (Name)
+{
+粘物
+}
+
+STRING 345
+// Items: I001 (粘物), Description (Description)
+{
+快速过来吧,让粘物充满力量吧.
+}
+
+STRING 346
+// Abilities: A000 (粘物), Tip (Tooltip - Normal)
+{
+(|cffffcc00t|r)粘物
+}
+
+STRING 347
+// Abilities: A000 (粘物), Hotkey (Hotkey - Normal)
+{
+T
+}
+
+STRING 371
+// Abilities: A000 (粘物), Ubertip (Tooltip - Normal - Extended)
+{
+向其他儒虫扔出黏物,就可以在短时间内降低他们的速度.
+}
+
+STRING 378
+// Abilities: A002 (假孩子), Name (Name)
+{
+假孩子
+}
+
+STRING 380
+// Abilities: A000 (粘物), Name (Name)
+{
+粘物
+}
+
+STRING 403
+// Abilities: A003 (不死的饥饿), Tip (Tooltip - Normal)
+{
+不死的饥饿
+}
+
+STRING 404
+// Abilities: A004 (Kamikaze!), Unhotkey (Hotkey - Turn Off)
+{
+A
+}
+
+STRING 408
+// Units: n000 (食物), Name (Name)
+{
+食物
+}
+
+STRING 411
+// Units: n001 (超级食物), Name (Name)
+{
+超级食物
+}
+
+STRING 412
+// Units: U000 (儒虫), Name (Name)
+{
+儒虫
+}
+
+STRING 417
+{
+是儒虫大师!
+}
+
+STRING 419
+{
+击败!
+}
+
+STRING 421
+{
+ 自爆了!
+}
+
+STRING 423
+{
+ 被炸了
+}
+
+STRING 430
+// Buffs/Effects: B000 (Permanent Immolation Eating), EditorName (Name (Editor Only))
+{
+永久性的献祭
+}
+
+STRING 466
+{
+ 节.
+}
+
+STRING 467
+// Units: n000 (食物), EditorSuffix (Name - Editor Suffix)
+{
+小鸡
+}
+
+STRING 468
+// Units: n007 (食物), Name (Name)
+{
+食物
+}
+
+STRING 469
+// Units: n007 (食物), EditorSuffix (Name - Editor Suffix)
+{
+兔子
+}
+
+STRING 470
+// Units: n008 (食物), Name (Name)
+{
+食物
+}
+
+STRING 471
+// Units: n008 (食物), EditorSuffix (Name - Editor Suffix)
+{
+浣熊
+}
+
+STRING 472
+// Units: n009 (食物), Name (Name)
+{
+食物
+}
+
+STRING 474
+// Units: n009 (食物), EditorSuffix (Name - Editor Suffix)
+{
+绵羊
+}
+
+STRING 490
+// Units: e001 (Segment), Name (Name)
+{
+节
+}
+
+STRING 491
+// Units: e001 (Segment), EditorSuffix (Name - Editor Suffix)
+{
+备份
+}
+
+STRING 492
+// Units: n00A (火元素), Name (Name)
+{
+火元素
+}
+
+STRING 495
+// Abilities: A007 (转换), Name (Name)
+{
+转换
+}
+
+STRING 496
+// Abilities: A007 (转换), Tip (Tooltip - Normal)
+{
+转换 (|cffffcc00A|r)
+}
+
+STRING 498
+// Abilities: A007 (转换), Hotkey (Hotkey - Normal)
+{
+A
+}
+
+STRING 499
+// Abilities: A006 (地穴术), Name (Name)
+{
+地穴术
+}
+
+STRING 500
+// Abilities: A006 (地穴术), Tip (Tooltip - Normal)
+{
+地穴术 (|cffffcc00A|r)
+}
+
+STRING 502
+// Abilities: A006 (地穴术), Hotkey (Hotkey - Normal)
+{
+A
+}
+
+STRING 503
+// Abilities: A008 (假尾巴), Name (Name)
+{
+假尾巴
+}
+
+STRING 504
+// Abilities: A008 (假尾巴), Tip (Tooltip - Normal)
+{
+假尾巴 (|cffffcc00A|r)
+}
+
+STRING 506
+// Abilities: A008 (假尾巴), Hotkey (Hotkey - Normal)
+{
+A
+}
+
+STRING 507
+// Abilities: A009 (炸弹), Name (Name)
+{
+炸弹
+}
+
+STRING 508
+// Abilities: A009 (炸弹), Tip (Tooltip - Normal)
+{
+炸弹 (|cffffcc00A|r)
+}
+
+STRING 510
+// Abilities: A009 (炸弹), Hotkey (Hotkey - Normal)
+{
+A
+}
+
+STRING 514
+// Abilities: A00A (火夹), Hotkey (Hotkey - Normal)
+{
+A
+}
+
+STRING 515
+// Abilities: A00B (节点炸弹), Name (Name)
+{
+节点炸弹
+}
+
+STRING 516
+// Abilities: A00B (节点炸弹), Tip (Tooltip - Normal)
+{
+节点炸弹 (|cffffcc00A|r)
+}
+
+STRING 518
+// Abilities: A00B (节点炸弹), Hotkey (Hotkey - Normal)
+{
+A
+}
+
+STRING 520
+{
+儒虫 长度 (60 = 胜利!)
+}
+
+STRING 529
+{
+玩家 9
+}
+
+STRING 530
+{
+玩家 10
+}
+
+STRING 531
+{
+玩家 11
+}
+
+STRING 532
+{
+玩家 12
+}
+
+STRING 542
+{
+|cffffcc00地穴术|r
+}
+
+STRING 549
+{
+|cffffcc00炸弹|r
+}
+
+STRING 552
+{
+|cffffcc00节点炸弹|r
+}
+
+STRING 555
+{
+|cffffcc00转换|r
+}
+
+STRING 556
+// Units: U001 (加大力量), Name (Name)
+{
+加大力量
+}
+
+STRING 557
+// Units: U001 (加大力量), Propernames (Proper Names)
+{
+加大力量
+}
+
+STRING 562
+// Abilities: A003 (不死的饥饿), Ubertip (Tooltip - Normal - Extended)
+{
+走到动物旁边然后吃掉他们!每头绵羊能给你一个节点,每头野猪则能给你两个.
+}
+
+STRING 568
+{
+  刚刚触电!
+}
+
+STRING 570
+{
+你捡起了: 
+}
+
+STRING 588
+{
+ 需要10个以上的节点才能胜利!
+}
+
+STRING 598
+{
+ 只是使用一个|cff808080节点炸弹|r. 你就输了. 
+}
+
+STRING 606
+// Abilities: A007 (转换), Ubertip (Tooltip - Normal - Extended)
+{
+转换你的儒虫的方向-你的儒虫的头尾会颠倒.
+}
+
+STRING 607
+// Abilities: A008 (假尾巴), Ubertip (Tooltip - Normal - Extended)
+{
+我死了.
+}
+
+STRING 613
+{
+ 刚刚被一个|cff808080火元素|r给烤了.
+}
+
+STRING 615
+{
+ 只是吃了一个|cff808080火元素|r,并得到了5个节点.
+}
+
+STRING 621
+{
+|cffff0000警告|r "
+}
+
+STRING 624
+{
+你被一个|cff808080炸弹|r击中了 
+}
+
+STRING 628
+{
+|cffffcc00火夹|r
+}
+
+STRING 630
+// Abilities: A009 (炸弹), Ubertip (Tooltip - Normal - Extended)
+{
+很大程度地降低所有对手的移动速度. |n|n持续4 秒.
+}
+
+STRING 631
+// Abilities: A00A (火夹), Name (Name)
+{
+火夹
+}
+
+STRING 632
+// Abilities: A00A (火夹), Tip (Tooltip - Normal)
+{
+火夹 (|cffffcc00A|r)
+}
+
+STRING 634
+// Abilities: A00B (节点炸弹), Ubertip (Tooltip - Normal - Extended)
+{
+杀死所有人10%的尾巴.
+}
+
+STRING 637
+{
+ 有了更多的绵羊,让我们快去吃掉他们吧.哈哈.
+}
+
+STRING 640
+{
+! 
+}
+
+STRING 641
+{
+假孩子
+}
+
+STRING 642
+{
+在一个假孩子附近奔跑, 加大力量并捡起他.一旦被设置之后,在5秒之后他就会被激活.任何靠近的虫子就会被炸的粉碎. 假孩子们有褐色的头发,持续30秒.小心了!
+}
+
+STRING 643
+{
+|cffffcc00加大力量|r - 假孩子
+}
+
+STRING 644
+{
+炸弹
+}
+
+STRING 645
+{
+很大程度地降低所有对手的移动速度. |n|n持续4 秒.
+}
+
+STRING 647
+{
+欢迎!
+}
+
+STRING 648
+{
+- 吃掉尽可能多的绵羊!
+- 你的儒虫会慢慢成长!
+- 不要跑到墙壁旁边!
+- 压扁别人的儒虫会获得一个节点奖励(5%的儒虫).
+- 谁第一个到达长度60, 那么就将获得胜利!!
+
+- 按下A键来加大力量!
+
+}
+
+STRING 649
+{
+欢迎来到儒虫战争!
+}
+
+STRING 650
+{
+制作人员名单
+}
+
+STRING 651
+{
+地图由|cffffcc00Ben Brode|r制作 (alias NAGA_Bruce)
+游戏测试: Lee Sparks, Omar Gonzalez
+}
+
+STRING 654
+{
+ 压扁了好几个!!!
+}
+
+STRING 657
+{
+压扁!!! 
+}
+
+STRING 660
+{
+ 压扁了好几个!!!
+ }
+
+STRING 665
+{
+离开了游戏.
+}
+
+STRING 666
+// Abilities: A006 (地穴术), Ubertip (Tooltip - Normal - Extended)
+{
+将食物都放在儒虫的旁边,然后让他一口吞掉.
+}
+
+STRING 667
+// Abilities: A00A (火夹), Ubertip (Tooltip - Normal - Extended)
+{
+让你能吃掉火元素.你会获得5个节点. |n|n持续10秒.
+}
+
+STRING 669
+{
+地穴术
+}
+
+STRING 670
+{
+将食物都放在儒虫的旁边,然后让他一口吞掉.
+}
+
+STRING 671
+{
+假尾巴
+}
+
+STRING 672
+{
+将食物都放在儒虫的旁边,然后让他一口吞掉.
+}
+
+STRING 673
+{
+火夹
+}
+
+STRING 674
+{
+让你能吃掉火元素.你会获得5个节点. |n|n持续10秒.
+}
+
+STRING 675
+{
+转换
+}
+
+STRING 676
+{
+转换你的儒虫的方向-你的儒虫的头尾会颠倒.
+}
+
+STRING 677
+{
+节点炸弹
+}
+
+STRING 678
+{
+杀死每个对手10%的尾巴. 
+}
+
+STRING 679
+{
+地图信息
+}
+
+STRING 680
+{
+加大力量信息
+}
+
+STRING 681
+// Units: e002 (Item Holder), Name (Name)
+{
+物品持有者
+}
+
+STRING 682
+{
+点击|cffffcc00F9|r键来获得地图和加大力量的信息!
+}
+

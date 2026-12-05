@@ -1,0 +1,288 @@
+﻿{
+    "status":  "FAIL",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "9cb4ee07421f14ee8e25b53d2583b8a4edad64fb381b616132385baf953fc373",
+    "summary":  [
+                    {
+                        "event":  "summary",
+                        "scenario":  "allunits-roots-runtime",
+                        "map":  "Maps/SkillRegression/All-Units.w3x",
+                        "tick":  1370,
+                        "seconds":  68.50000102072954,
+                        "status":  "FAIL",
+                        "passed":  19,
+                        "failed":  4,
+                        "complete":  true,
+                        "error":  null,
+                        "flow":  "controlled",
+                        "interventions":  [
+                                              "rescue-caster",
+                                              "fill-caster-mana",
+                                              "move-caster-to-clearing",
+                                              "take-target",
+                                              "move-target-to-clearing",
+                                              "hold-target",
+                                              "make-target-hostile",
+                                              "set-target-life"
+                                          ]
+                    }
+                ],
+    "failures":  [
+                     {
+                         "event":  "action",
+                         "scenario":  "allunits-roots-runtime",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  80,
+                         "seconds":  4.000000059604645,
+                         "id":  "rooted-damage",
+                         "type":  "unit",
+                         "scheduledTick":  80,
+                         "controlled":  false,
+                         "request":  {
+                                         "id":  "rooted-damage",
+                                         "type":  "unit",
+                                         "tick":  80,
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  },
+                                         "expect":  {
+                                                        "alive":  true,
+                                                        "life":  {
+                                                                     "lt":  890
+                                                                 },
+                                                        "x":  {
+                                                                  "approx":  -4600,
+                                                                  "tolerance":  8
+                                                              },
+                                                        "y":  {
+                                                                  "approx":  -5632,
+                                                                  "tolerance":  8
+                                                              }
+                                                    }
+                                     },
+                         "actual":  {
+                                        "exists":  true,
+                                        "alive":  true,
+                                        "handle":  3413677,
+                                        "type":  "Edem",
+                                        "owner":  1,
+                                        "life":  852.0145874023438,
+                                        "maxLife":  1100,
+                                        "constructing":  false,
+                                        "x":  -4811.36572265625,
+                                        "y":  -5872.25927734375,
+                                        "orderId":  851993
+                                    },
+                         "status":  "FAIL",
+                         "error":  "java.lang.IllegalStateException: Assertion failed at actual.x: actual=-4811.36572265625, expect={\"approx\":-4600,\"tolerance\":8}",
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "rescue-caster",
+                                               "fill-caster-mana",
+                                               "move-caster-to-clearing",
+                                               "take-target",
+                                               "move-target-to-clearing",
+                                               "hold-target",
+                                               "make-target-hostile",
+                                               "set-target-life"
+                                           ]
+                     },
+                     {
+                         "event":  "action",
+                         "scenario":  "allunits-roots-runtime",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  100,
+                         "seconds":  5.000000074505806,
+                         "id":  "rooted-still-100",
+                         "type":  "unit",
+                         "scheduledTick":  100,
+                         "controlled":  false,
+                         "request":  {
+                                         "id":  "rooted-still-100",
+                                         "type":  "unit",
+                                         "tick":  100,
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  },
+                                         "expect":  {
+                                                        "alive":  true,
+                                                        "x":  {
+                                                                  "approx":  -4600,
+                                                                  "tolerance":  8
+                                                              },
+                                                        "y":  {
+                                                                  "approx":  -5632,
+                                                                  "tolerance":  8
+                                                              }
+                                                    }
+                                     },
+                         "actual":  {
+                                        "exists":  true,
+                                        "alive":  true,
+                                        "handle":  3413677,
+                                        "type":  "Edem",
+                                        "owner":  1,
+                                        "life":  806.4951171875,
+                                        "maxLife":  1100,
+                                        "constructing":  false,
+                                        "x":  -4811.36572265625,
+                                        "y":  -5872.25927734375,
+                                        "orderId":  851986
+                                    },
+                         "status":  "FAIL",
+                         "error":  "java.lang.IllegalStateException: Assertion failed at actual.x: actual=-4811.36572265625, expect={\"approx\":-4600,\"tolerance\":8}",
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "rescue-caster",
+                                               "fill-caster-mana",
+                                               "move-caster-to-clearing",
+                                               "take-target",
+                                               "move-target-to-clearing",
+                                               "hold-target",
+                                               "make-target-hostile",
+                                               "set-target-life"
+                                           ]
+                     },
+                     {
+                         "event":  "action",
+                         "scenario":  "allunits-roots-runtime",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  130,
+                         "seconds":  6.500000096857548,
+                         "id":  "rooted-still-130",
+                         "type":  "unit",
+                         "scheduledTick":  130,
+                         "controlled":  false,
+                         "request":  {
+                                         "id":  "rooted-still-130",
+                                         "type":  "unit",
+                                         "tick":  130,
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  },
+                                         "expect":  {
+                                                        "alive":  true,
+                                                        "x":  {
+                                                                  "approx":  -4600,
+                                                                  "tolerance":  8
+                                                              },
+                                                        "y":  {
+                                                                  "approx":  -5632,
+                                                                  "tolerance":  8
+                                                              }
+                                                    },
+                                         "screenshot":  true
+                                     },
+                         "actual":  {
+                                        "exists":  true,
+                                        "alive":  true,
+                                        "handle":  3413677,
+                                        "type":  "Edem",
+                                        "owner":  1,
+                                        "life":  751.527587890625,
+                                        "maxLife":  1100,
+                                        "constructing":  false,
+                                        "x":  -4811.36572265625,
+                                        "y":  -5872.25927734375,
+                                        "orderId":  851986
+                                    },
+                         "status":  "FAIL",
+                         "error":  "java.lang.IllegalStateException: Assertion failed at actual.x: actual=-4811.36572265625, expect={\"approx\":-4600,\"tolerance\":8}",
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "rescue-caster",
+                                               "fill-caster-mana",
+                                               "move-caster-to-clearing",
+                                               "take-target",
+                                               "move-target-to-clearing",
+                                               "hold-target",
+                                               "make-target-hostile",
+                                               "set-target-life"
+                                           ],
+                         "screenshot":  "rooted-still-130-tick-130.png",
+                         "captureTick":  1370,
+                         "width":  2310,
+                         "height":  1080
+                     },
+                     {
+                         "event":  "action",
+                         "scenario":  "allunits-roots-runtime",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  240,
+                         "seconds":  12.000000178813934,
+                         "id":  "movement-restored",
+                         "type":  "unit",
+                         "scheduledTick":  240,
+                         "controlled":  false,
+                         "request":  {
+                                         "id":  "movement-restored",
+                                         "type":  "unit",
+                                         "tick":  240,
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  },
+                                         "expect":  {
+                                                        "alive":  true,
+                                                        "x":  {
+                                                                  "gt":  -4450
+                                                              }
+                                                    },
+                                         "screenshot":  true
+                                     },
+                         "actual":  {
+                                        "exists":  true,
+                                        "alive":  true,
+                                        "handle":  3413677,
+                                        "type":  "Edem",
+                                        "owner":  1,
+                                        "life":  613.8734130859375,
+                                        "maxLife":  1100,
+                                        "constructing":  false,
+                                        "x":  -4583.4384765625,
+                                        "y":  -5630.07568359375,
+                                        "orderId":  0
+                                    },
+                         "status":  "FAIL",
+                         "error":  "java.lang.IllegalStateException: Assertion failed at actual.x: actual=-4583.4384765625, expect={\"gt\":-4450}",
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "rescue-caster",
+                                               "fill-caster-mana",
+                                               "move-caster-to-clearing",
+                                               "take-target",
+                                               "move-target-to-clearing",
+                                               "hold-target",
+                                               "make-target-hostile",
+                                               "set-target-life"
+                                           ],
+                         "screenshot":  "movement-restored-tick-240.png",
+                         "captureTick":  1370,
+                         "width":  2310,
+                         "height":  1080
+                     },
+                     {
+                         "event":  "summary",
+                         "scenario":  "allunits-roots-runtime",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  1370,
+                         "seconds":  68.50000102072954,
+                         "status":  "FAIL",
+                         "passed":  19,
+                         "failed":  4,
+                         "complete":  true,
+                         "error":  null,
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "rescue-caster",
+                                               "fill-caster-mana",
+                                               "move-caster-to-clearing",
+                                               "take-target",
+                                               "move-target-to-clearing",
+                                               "hold-target",
+                                               "make-target-hostile",
+                                               "set-target-life"
+                                           ]
+                     }
+                 ],
+    "evidence":  "files/diag/scenario/allunits-roots.json-1796405936657-25520298715836"
+}

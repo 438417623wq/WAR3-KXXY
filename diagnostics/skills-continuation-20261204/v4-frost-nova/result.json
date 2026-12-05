@@ -1,0 +1,12 @@
+﻿{
+    "status":  "FAIL",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "f1ee8b62aa1d25570842adbb656753943592ae7ef5144d0c563c80fd3dc245d1",
+    "summary":  [
+
+                ],
+    "failures":  [
+
+                 ],
+    "evidence":  "files/diag/scenario/allunits-frost-nova.json-1796404625784-24209425223992"
+}

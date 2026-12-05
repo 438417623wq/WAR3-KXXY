@@ -1,0 +1,165 @@
+﻿{
+    "status":  "FAIL",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "5730cbc03c48843d8b7ab812c82da4d9d62ee5e6f3561bca8953996c1e4099c6",
+    "summary":  [
+                    {
+                        "event":  "summary",
+                        "scenario":  "allunits-roots-runtime",
+                        "map":  "Maps/SkillRegression/All-Units.w3x",
+                        "tick":  1210,
+                        "seconds":  60.50000090152025,
+                        "status":  "FAIL",
+                        "passed":  24,
+                        "failed":  2,
+                        "complete":  true,
+                        "error":  null,
+                        "flow":  "controlled",
+                        "interventions":  [
+                                              "rescue-caster",
+                                              "fill-caster-mana",
+                                              "hold-target",
+                                              "reset-target-position",
+                                              "set-target-life",
+                                              "make-keeper-hostile"
+                                          ]
+                    }
+                ],
+    "failures":  [
+                     {
+                         "event":  "action",
+                         "scenario":  "allunits-roots-runtime",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  196,
+                         "seconds":  9.80000014603138,
+                         "id":  "rooted-still",
+                         "type":  "unit",
+                         "scheduledTick":  196,
+                         "controlled":  false,
+                         "request":  {
+                                         "id":  "rooted-still",
+                                         "type":  "unit",
+                                         "tick":  196,
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  },
+                                         "expect":  {
+                                                        "alive":  true,
+                                                        "x":  {
+                                                                  "approx":  2108.8,
+                                                                  "tolerance":  8
+                                                              },
+                                                        "y":  {
+                                                                  "approx":  2182.1,
+                                                                  "tolerance":  8
+                                                              }
+                                                    },
+                                         "screenshot":  true
+                                     },
+                         "actual":  {
+                                        "exists":  true,
+                                        "alive":  true,
+                                        "handle":  3413677,
+                                        "type":  "Edem",
+                                        "owner":  15,
+                                        "life":  358.3831787109375,
+                                        "maxLife":  1100,
+                                        "constructing":  false,
+                                        "x":  2124.800048828125,
+                                        "y":  2182.10009765625,
+                                        "orderId":  851986
+                                    },
+                         "status":  "FAIL",
+                         "error":  "java.lang.IllegalStateException: Assertion failed at actual.x: actual=2124.800048828125, expect={\"approx\":2108.8,\"tolerance\":8}",
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "rescue-caster",
+                                               "fill-caster-mana",
+                                               "hold-target",
+                                               "reset-target-position",
+                                               "set-target-life",
+                                               "make-keeper-hostile"
+                                           ],
+                         "screenshot":  "rooted-still-tick-196.png",
+                         "captureTick":  1210,
+                         "width":  2310,
+                         "height":  1080
+                     },
+                     {
+                         "event":  "action",
+                         "scenario":  "allunits-roots-runtime",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  320,
+                         "seconds":  16.00000023841858,
+                         "id":  "movement-restored",
+                         "type":  "unit",
+                         "scheduledTick":  320,
+                         "controlled":  false,
+                         "request":  {
+                                         "id":  "movement-restored",
+                                         "type":  "unit",
+                                         "tick":  320,
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  },
+                                         "expect":  {
+                                                        "alive":  true,
+                                                        "x":  {
+                                                                  "gt":  2150
+                                                              }
+                                                    },
+                                         "screenshot":  true
+                                     },
+                         "actual":  {
+                                        "exists":  true,
+                                        "alive":  false,
+                                        "handle":  3413677,
+                                        "type":  "Edem",
+                                        "owner":  15,
+                                        "life":  -34.15898895263672,
+                                        "maxLife":  1100,
+                                        "constructing":  false,
+                                        "x":  2111.525146484375,
+                                        "y":  1995.218017578125,
+                                        "orderId":  851986
+                                    },
+                         "status":  "FAIL",
+                         "error":  "java.lang.IllegalStateException: Assertion failed at actual.alive: actual=false, expect=true",
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "rescue-caster",
+                                               "fill-caster-mana",
+                                               "hold-target",
+                                               "reset-target-position",
+                                               "set-target-life",
+                                               "make-keeper-hostile"
+                                           ],
+                         "screenshot":  "movement-restored-tick-320.png",
+                         "captureTick":  1210,
+                         "width":  2310,
+                         "height":  1080
+                     },
+                     {
+                         "event":  "summary",
+                         "scenario":  "allunits-roots-runtime",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  1210,
+                         "seconds":  60.50000090152025,
+                         "status":  "FAIL",
+                         "passed":  24,
+                         "failed":  2,
+                         "complete":  true,
+                         "error":  null,
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "rescue-caster",
+                                               "fill-caster-mana",
+                                               "hold-target",
+                                               "reset-target-position",
+                                               "set-target-life",
+                                               "make-keeper-hostile"
+                                           ]
+                     }
+                 ],
+    "evidence":  "files/diag/scenario/allunits-roots.json-1796404470484-24054125856968"
+}

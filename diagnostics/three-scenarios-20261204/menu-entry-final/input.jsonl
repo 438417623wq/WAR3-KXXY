@@ -1,0 +1,26 @@
+{"action": "capture", "values": ["main-menu"], "pid": 23336, "time": 1796382223.063201}
+{"action": "click", "values": ["974", "170"], "pid": 23336, "time": 1796382223.4835913}
+{"action": "capture", "values": ["single-player"], "pid": 23336, "time": 1796382225.9774454}
+{"action": "click", "values": ["973", "457"], "pid": 23336, "time": 1796382226.4055407}
+{"action": "click", "values": ["714", "162"], "pid": 23336, "time": 1796382231.813003}
+{"action": "capture", "values": ["map-list"], "pid": 23336, "time": 1796382233.3055146}
+{"action": "click", "values": ["499", "106"], "pid": 23336, "time": 1796382233.7184176}
+{"action": "capture", "values": ["td-selected"], "pid": 23336, "time": 1796382237.2475488}
+{"action": "click", "values": ["979", "594"], "pid": 23336, "time": 1796382237.6620529}
+{"action": "click", "values": ["973", "457"], "pid": 23336, "time": 1796382366.5047128}
+{"action": "capture", "values": ["custom-ready"], "pid": 23336, "time": 1796382372.0150423}
+{"action": "click", "values": ["714", "162"], "pid": 23336, "time": 1796382412.238598}
+{"action": "capture", "values": ["td-list-ready"], "pid": 23336, "time": 1796382413.7529986}
+{"action": "click", "values": ["499", "106"], "pid": 23336, "time": 1796382450.1897237}
+{"action": "capture", "values": ["selected-final"], "pid": 23336, "time": 1796382455.6886988}
+{"action": "click", "values": ["979", "594"], "pid": 23336, "time": 1796382456.1131427}
+{"action": "click", "values": ["979", "594"], "pid": 23336, "time": 1796382532.8735285}
+{"action": "capture", "values": ["after-start"], "pid": 23336, "time": 1796382591.2049303}
+{"action": "key", "values": ["F10"], "pid": 23336, "time": 1796382628.9369838}
+{"action": "capture", "values": ["game-menu"], "pid": 23336, "time": 1796382630.4163556}
+{"action": "click", "values": ["640", "383"], "pid": 23336, "time": 1796382726.3607714}
+{"action": "capture", "values": ["end-game-menu"], "pid": 23336, "time": 1796382727.8632562}
+{"action": "click", "values": ["640", "206"], "pid": 23336, "time": 1796382762.7964091}
+{"action": "capture", "values": ["returned-menu"], "pid": 23336, "time": 1796382766.283399}
+{"action": "click", "values": ["979", "620"], "pid": 23336, "time": 1796382804.8989828}
+{"action": "click", "values": ["979", "620"], "pid": 23336, "time": 1796382808.5094113}

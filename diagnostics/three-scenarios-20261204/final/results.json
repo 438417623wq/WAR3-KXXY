@@ -1,0 +1,160 @@
+[
+  {
+    "map": "Maps/FrozenThrone/Scenario/(12)WormWar.w3x",
+    "status": "PASS",
+    "mapSha256": "78bdb766d05abba47ed40a3ea34bc9cf0f8d2243d256194d94d7d60519bbf63f",
+    "originalUnchanged": true,
+    "scenario": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\worm-gameplay.json",
+    "evidence": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\three-scenarios-20261204\\final\\worm",
+    "summary": [
+      {
+        "event": "summary",
+        "scenario": "worm-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(12)WormWar.w3x",
+        "tick": 503,
+        "seconds": 25.150000374764204,
+        "status": "PASS",
+        "passed": 17,
+        "failed": 0,
+        "complete": true,
+        "error": null,
+        "flow": "controlled",
+        "interventions": [
+          "food-fixture",
+          "death-event",
+          "victory-routine"
+        ]
+      }
+    ],
+    "failures": [],
+    "process": {
+      "exitCode": 0,
+      "timedOut": false,
+      "elapsedSeconds": 33.2,
+      "finishedAt": "2026-12-04T19:15:26"
+    },
+    "missingNatives": [
+      "EnableOcclusion",
+      "EnableWorldFogBoundary",
+      "PauseGame",
+      "SetAllyColorFilterState",
+      "SetSoundChannel",
+      "TerrainDeformRipple",
+      "VolumeGroupSetVolume"
+    ],
+    "missingAbilities": [
+      "Awan alias=Awan"
+    ]
+  },
+  {
+    "map": "Maps/FrozenThrone/Scenario/(6)BlizzardTD.w3x",
+    "status": "PASS",
+    "mapSha256": "42dab2fe98b0f9e147b61e5fc5d12117d5bc27c1f31303cf26cd0462a9a8e9ee",
+    "originalUnchanged": true,
+    "scenario": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\blizzardtd-gameplay.json",
+    "evidence": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\three-scenarios-20261204\\final\\td",
+    "summary": [
+      {
+        "event": "summary",
+        "scenario": "blizzardtd-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\FrozenThrone\\Scenario\\(6)BlizzardTD.w3x",
+        "tick": 3600,
+        "seconds": 180.00000268220901,
+        "status": "PASS",
+        "passed": 16,
+        "failed": 0,
+        "complete": true,
+        "error": null,
+        "flow": "natural",
+        "interventions": []
+      }
+    ],
+    "failures": [],
+    "process": {
+      "exitCode": 0,
+      "timedOut": false,
+      "elapsedSeconds": 193.8,
+      "finishedAt": "2026-12-04T19:18:41"
+    },
+    "missingNatives": [
+      "CameraSetSmoothingFactor",
+      "EnableOcclusion",
+      "EnableWorldFogBoundary",
+      "IsUnitIllusion",
+      "PingMinimap",
+      "RemoveGuardPosition",
+      "SetSkyModel",
+      "VolumeGroupReset",
+      "VolumeGroupSetVolume"
+    ],
+    "missingAbilities": [
+      "AAns alias=A014",
+      "ANef alias=A008",
+      "Aphx alias=A01J",
+      "Apsh alias=A00R",
+      "Asid alias=Asid",
+      "Assk alias=A022",
+      "Asud alias=Asud"
+    ]
+  },
+  {
+    "map": "Maps/Scenario/(4)WarChasers.w3m",
+    "status": "PASS",
+    "mapSha256": "2e20cc37f939bac5341520d6d1d10bf30dfbd57ac25c0b0a949d80d100b401c6",
+    "originalUnchanged": true,
+    "scenario": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\warchasers-gameplay.json",
+    "evidence": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\three-scenarios-20261204\\final\\chasers",
+    "summary": [
+      {
+        "event": "summary",
+        "scenario": "warchasers-gameplay",
+        "map": "E:\\deepseek-harness\\WAR3\\war3data\\Maps\\Scenario\\(4)WarChasers.w3m",
+        "tick": 1000,
+        "seconds": 50.00000074505806,
+        "status": "PASS",
+        "passed": 12,
+        "failed": 0,
+        "complete": true,
+        "error": null,
+        "flow": "natural",
+        "interventions": []
+      }
+    ],
+    "failures": [],
+    "process": {
+      "exitCode": 0,
+      "timedOut": false,
+      "elapsedSeconds": 59.1,
+      "finishedAt": "2026-12-04T19:19:40"
+    },
+    "missingNatives": [],
+    "missingAbilities": [
+      "ACad alias=ACad",
+      "AHfa alias=ACsa",
+      "AUfa alias=ACfa",
+      "Aadm alias=ACd2",
+      "Aams alias=ACam",
+      "Aapl alias=Aap3",
+      "Ablo alias=ACbl",
+      "Acri alias=Acri",
+      "Acyc alias=ACcy",
+      "Adda alias=Amnx",
+      "Adis alias=Adsm",
+      "Aens alias=ACen",
+      "Afrb alias=Afrb",
+      "Alit alias=Alit",
+      "Alsh alias=ACls",
+      "Amin alias=Amin",
+      "Anhe alias=Anh1",
+      "Aprg alias=ACpu",
+      "Aspa alias=Aspa",
+      "Aspd alias=Aspd",
+      "Aspi alias=Aspi",
+      "Aspo alias=Aspo",
+      "Assp alias=Assp",
+      "Auhf alias=Auhf",
+      "Aven alias=ACvs",
+      "Awan alias=Awan"
+    ]
+  }
+]

@@ -1,0 +1,159 @@
+﻿{
+    "status":  "FAIL",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "d0d5196211f0c03296e3649af00baa8630a2cee05f7f5b7fce4248d34c83fdfe",
+    "summary":  [
+                    {
+                        "event":  "summary",
+                        "scenario":  "allunits-point-skills",
+                        "map":  "Maps/SkillRegression/All-Units.w3x",
+                        "tick":  1171,
+                        "seconds":  58.55000087246299,
+                        "status":  "FAIL",
+                        "passed":  20,
+                        "failed":  2,
+                        "complete":  true,
+                        "error":  null,
+                        "flow":  "controlled",
+                        "interventions":  [
+                                              "lich-mana",
+                                              "seer-mana",
+                                              "brewmaster-mana",
+                                              "tinker-mana",
+                                              "cast-frost-nova"
+                                          ]
+                    }
+                ],
+    "failures":  [
+                     {
+                         "event":  "action",
+                         "scenario":  "allunits-point-skills",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  28,
+                         "seconds":  1.4000000208616257,
+                         "id":  "frost-nova-casting",
+                         "type":  "unit",
+                         "scheduledTick":  28,
+                         "controlled":  false,
+                         "request":  {
+                                         "id":  "frost-nova-casting",
+                                         "type":  "unit",
+                                         "tick":  28,
+                                         "unit":  {
+                                                      "type":  "Ulic"
+                                                  },
+                                         "expect":  {
+                                                        "alive":  true,
+                                                        "orderId":  {
+                                                                        "eq":  852226
+                                                                    }
+                                                    }
+                                     },
+                         "actual":  {
+                                        "exists":  true,
+                                        "alive":  true,
+                                        "handle":  3413730,
+                                        "type":  "Ulic",
+                                        "owner":  15,
+                                        "life":  925.0,
+                                        "maxLife":  925,
+                                        "constructing":  false,
+                                        "x":  -67.30000305175781,
+                                        "y":  2182.5,
+                                        "orderId":  0
+                                    },
+                         "status":  "FAIL",
+                         "error":  "java.lang.IllegalStateException: Assertion failed at actual.orderId: actual=0, expect={\"eq\":852226}",
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "lich-mana",
+                                               "seer-mana",
+                                               "brewmaster-mana",
+                                               "tinker-mana",
+                                               "cast-frost-nova"
+                                           ]
+                     },
+                     {
+                         "event":  "action",
+                         "scenario":  "allunits-point-skills",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  70,
+                         "seconds":  3.500000052154064,
+                         "id":  "cast-drunken-haze",
+                         "type":  "order",
+                         "scheduledTick":  70,
+                         "controlled":  false,
+                         "request":  {
+                                         "id":  "cast-drunken-haze",
+                                         "type":  "order",
+                                         "tick":  70,
+                                         "unit":  {
+                                                      "type":  "Npbm"
+                                                  },
+                                         "orderId":  852585,
+                                         "x":  -1790.6,
+                                         "y":  1106.5
+                                     },
+                         "before":  {
+                                        "exists":  true,
+                                        "alive":  true,
+                                        "handle":  3414336,
+                                        "type":  "Npbm",
+                                        "owner":  15,
+                                        "life":  1325.0,
+                                        "maxLife":  1325,
+                                        "constructing":  false,
+                                        "x":  -1790.5999755859375,
+                                        "y":  1406.5,
+                                        "orderId":  0
+                                    },
+                         "orderId":  852585,
+                         "accepted":  false,
+                         "verification":  "order_acceptance_only; assert subsequent position/life/count/globals separately",
+                         "actual":  {
+                                        "exists":  true,
+                                        "alive":  true,
+                                        "handle":  3414336,
+                                        "type":  "Npbm",
+                                        "owner":  15,
+                                        "life":  1325.0,
+                                        "maxLife":  1325,
+                                        "constructing":  false,
+                                        "x":  -1790.5999755859375,
+                                        "y":  1406.5,
+                                        "orderId":  0
+                                    },
+                         "status":  "FAIL",
+                         "error":  "java.lang.IllegalStateException: CUnit.order rejected order 852585 for handle 3414336",
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "lich-mana",
+                                               "seer-mana",
+                                               "brewmaster-mana",
+                                               "tinker-mana",
+                                               "cast-frost-nova"
+                                           ]
+                     },
+                     {
+                         "event":  "summary",
+                         "scenario":  "allunits-point-skills",
+                         "map":  "Maps/SkillRegression/All-Units.w3x",
+                         "tick":  1171,
+                         "seconds":  58.55000087246299,
+                         "status":  "FAIL",
+                         "passed":  20,
+                         "failed":  2,
+                         "complete":  true,
+                         "error":  null,
+                         "flow":  "controlled",
+                         "interventions":  [
+                                               "lich-mana",
+                                               "seer-mana",
+                                               "brewmaster-mana",
+                                               "tinker-mana",
+                                               "cast-frost-nova"
+                                           ]
+                     }
+                 ],
+    "evidence":  "files/diag/scenario/allunits-point-skills.json-1796402310581-21894221888209"
+}

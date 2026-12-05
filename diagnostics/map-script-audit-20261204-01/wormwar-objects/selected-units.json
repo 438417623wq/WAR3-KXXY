@@ -1,0 +1,204 @@
+{
+  "source": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\map-script-audit-20261204-01\\wormwar-02\\war3map.w3u",
+  "version": 2,
+  "units": {
+    "U000": {
+      "id": "U000",
+      "base": "Ucrl",
+      "table": "custom",
+      "fields": {
+        "umvs": {
+          "value": 400,
+          "byte_offset": 821
+        },
+        "uhab": {
+          "value": "",
+          "byte_offset": 837
+        },
+        "uabi": {
+          "value": "Avul,A003",
+          "byte_offset": 850
+        },
+        "unam": {
+          "value": "TRIGSTR_412",
+          "byte_offset": 872,
+          "resolved": "儒虫"
+        },
+        "upro": {
+          "value": "TRIGSTR_014",
+          "byte_offset": 896,
+          "resolved": "儒虫头"
+        },
+        "umpi": {
+          "value": 0,
+          "byte_offset": 920
+        },
+        "umpr": {
+          "value": 0.0,
+          "byte_offset": 936
+        },
+        "uhhd": {
+          "value": 1,
+          "byte_offset": 952
+        },
+        "urq1": {
+          "value": "",
+          "byte_offset": 968
+        },
+        "urq2": {
+          "value": "",
+          "byte_offset": 981
+        },
+        "upru": {
+          "value": 1,
+          "byte_offset": 994
+        },
+        "uaen": {
+          "value": 0,
+          "byte_offset": 1010
+        },
+        "ufoo": {
+          "value": 0,
+          "byte_offset": 1026
+        },
+        "ucol": {
+          "value": 64.0,
+          "byte_offset": 1042
+        }
+      }
+    },
+    "e000": {
+      "id": "e000",
+      "base": "ewsp",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_019",
+          "byte_offset": 116,
+          "resolved": "节"
+        },
+        "umvs": {
+          "value": 522,
+          "byte_offset": 140
+        },
+        "uabi": {
+          "value": "Avul",
+          "byte_offset": 156
+        },
+        "utyp": {
+          "value": "",
+          "byte_offset": 173
+        },
+        "urac": {
+          "value": "undead",
+          "byte_offset": 186
+        },
+        "ubui": {
+          "value": "",
+          "byte_offset": 205
+        },
+        "upgr": {
+          "value": "",
+          "byte_offset": 218
+        },
+        "umdl": {
+          "value": "units\\undead\\scarab\\scarab.mdl",
+          "byte_offset": 231
+        },
+        "ucol": {
+          "value": 32.0,
+          "byte_offset": 274
+        },
+        "ufoo": {
+          "value": 0,
+          "byte_offset": 290
+        },
+        "usca": {
+          "value": 1.2000000476837158,
+          "byte_offset": 306
+        }
+      }
+    },
+    "n001": {
+      "id": "n001",
+      "base": "nvl2",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_411",
+          "byte_offset": 591,
+          "resolved": "超级食物"
+        },
+        "umdl": {
+          "value": "units\\critters\\Felboar\\Felboar.mdl",
+          "byte_offset": 615
+        },
+        "usnd": {
+          "value": "QuillBeast",
+          "byte_offset": 662
+        },
+        "usca": {
+          "value": 1.7999999523162842,
+          "byte_offset": 685
+        },
+        "uabi": {
+          "value": "Awan",
+          "byte_offset": 701
+        },
+        "udea": {
+          "value": 0,
+          "byte_offset": 718
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNFelBoar.blp",
+          "byte_offset": 734
+        },
+        "unsf": {
+          "value": "",
+          "byte_offset": 796
+        }
+      }
+    },
+    "n009": {
+      "id": "n009",
+      "base": "nvlk",
+      "table": "custom",
+      "fields": {
+        "unam": {
+          "value": "TRIGSTR_472",
+          "byte_offset": 1561,
+          "resolved": "食物"
+        },
+        "uabi": {
+          "value": "Awan",
+          "byte_offset": 1585
+        },
+        "umdl": {
+          "value": "units\\critters\\Sheep\\Sheep.mdl",
+          "byte_offset": 1602
+        },
+        "usnd": {
+          "value": "Raccoon",
+          "byte_offset": 1645
+        },
+        "usca": {
+          "value": 1.7000000476837158,
+          "byte_offset": 1665
+        },
+        "udea": {
+          "value": 0,
+          "byte_offset": 1681
+        },
+        "uico": {
+          "value": "ReplaceableTextures\\CommandButtons\\BTNSheep.blp",
+          "byte_offset": 1697
+        },
+        "unsf": {
+          "value": "TRIGSTR_474",
+          "byte_offset": 1757,
+          "resolved": "绵羊"
+        }
+      }
+    }
+  }
+}

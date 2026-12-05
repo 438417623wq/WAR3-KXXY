@@ -1,0 +1,23 @@
+[
+  {
+    "case": "chasers-default",
+    "result": "PASS Maps/Scenario/(4)WarChasers.w3m visibility=0 checks=25 ticks=146",
+    "originalUnchanged": true,
+    "mapSha256": "2E20CC37F939BAC5341520D6D1D10BF30DFBD57AC25C0B0A949D80D100B401C6",
+    "elapsedSeconds": 29.4
+  },
+  {
+    "case": "chasers-explored",
+    "result": "PASS Maps/Scenario/(4)WarChasers.w3m visibility=2 checks=25 ticks=136",
+    "originalUnchanged": true,
+    "mapSha256": "2E20CC37F939BAC5341520D6D1D10BF30DFBD57AC25C0B0A949D80D100B401C6",
+    "elapsedSeconds": 28.5
+  },
+  {
+    "case": "chasers",
+    "result": "PASS Maps/Scenario/(4)WarChasers.w3m visibility=3 checks=426 ticks=138",
+    "originalUnchanged": true,
+    "mapSha256": "2E20CC37F939BAC5341520D6D1D10BF30DFBD57AC25C0B0A949D80D100B401C6",
+    "elapsedSeconds": 28.7
+  }
+]

@@ -1,0 +1,176 @@
+{
+    "version":  1,
+    "name":  "allunits-tranquility-runtime",
+    "map":  "All-Units.w3x",
+    "exitWhenDone":  true,
+    "actions":  [
+                    {
+                        "id":  "hero-present",
+                        "type":  "unit",
+                        "tick":  10,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "exists":  true,
+                                       "alive":  true,
+                                       "type":  "Ekee"
+                                   }
+                    },
+                    {
+                        "id":  "ensure-mana",
+                        "type":  "call",
+                        "tick":  12,
+                        "controlled":  true,
+                        "reason":  "Fill existing Keeper mana for skill verification",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "baseline-life",
+                        "type":  "call",
+                        "tick":  14,
+                        "controlled":  true,
+                        "reason":  "Establish no-spell regeneration control",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "baseline-regeneration",
+                        "type":  "unit",
+                        "tick":  54,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "min":  95,
+                                                    "lt":  120
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "reset-before-channel",
+                        "type":  "call",
+                        "tick":  56,
+                        "controlled":  true,
+                        "reason":  "Reset life before tranquility",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "cast-tranquility",
+                        "type":  "call",
+                        "tick":  60,
+                        "controlled":  true,
+                        "reason":  "Cast prelearned AEtq through defined BJ wrapper",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     "tranquility"
+                                 ]
+                    },
+                    {
+                        "id":  "healing-observed",
+                        "type":  "unit",
+                        "tick":  140,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "gt":  140
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "healing-continues",
+                        "type":  "unit",
+                        "tick":  180,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "gt":  180
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "stop-channel",
+                        "type":  "call",
+                        "tick":  184,
+                        "controlled":  true,
+                        "reason":  "Interrupt channel through real stop order",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     "stop"
+                                 ]
+                    },
+                    {
+                        "id":  "reset-after-stop",
+                        "type":  "call",
+                        "tick":  188,
+                        "controlled":  true,
+                        "reason":  "Reset life to detect any continued channel pulses",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "healing-stopped",
+                        "type":  "unit",
+                        "tick":  228,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "min":  95,
+                                                    "lt":  120
+                                                }
+                                   },
+                        "screenshot":  true
+                    }
+                ]
+}

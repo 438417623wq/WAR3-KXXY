@@ -1,0 +1,1 @@
+PASS Maps/FrozenThrone/Scenario/(6)BlizzardTD.w3x visibility=3 checks=360 ticks=231

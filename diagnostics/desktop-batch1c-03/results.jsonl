@@ -1,0 +1,1 @@
+{"event":"load","status":"FAIL","source":"E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\desktop-batch1c-03\\scenario.json","map":"E:\\deepseek-harness\\WAR3\\_maps\\All-Units.w3x","error":"java.lang.IllegalArgumentException: Unknown/duplicate field: reason"}

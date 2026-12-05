@@ -1,0 +1,86 @@
+--- SharedSpellEventsTest.before.java
++++ SharedSpellEventsTest.java
+@@ -12,2 +12,3 @@
+ import com.etheller.warsmash.parsers.jass.scope.CommonTriggerExecutionScope;
++import com.etheller.warsmash.parsers.jass.triggers.LocationJass;
+ import com.etheller.warsmash.units.*;
+@@ -185,3 +186,78 @@
+     }
+-    public static void main(String[] args)throws Exception{behaviors();reentrancy();extraCoverage();test("Jass2 ability level natives",SharedSpellEventsTest::natives);System.out.println("SharedSpellEventsTest: "+(failures==0?"PASS":"FAIL")+" cases="+cases+" failed="+failures+" checks="+checks);if(failures!=0)System.exit(1);}
++    static final String[] TARGET_NATIVES={"GetSpellTargetUnit","GetSpellTargetX","GetSpellTargetY","GetSpellTargetLoc","GetSpellTargetPoint"};
++    /** Invokes each native on its own so that one throwing native cannot hide what the others returned. */
++    static JassValue[] targetCalls(NativeCapture n,TriggerExecutionScope scope,Map<String,Throwable> errors){
++        JassValue[] values=new JassValue[TARGET_NATIVES.length];
++        for(int i=0;i<TARGET_NATIVES.length;i++)try{values[i]=n.functions.get(TARGET_NATIVES[i]).call(new ArrayList<>(),null,scope);}catch(Throwable t){errors.put(TARGET_NATIVES[i],t);}
++        return values;
++    }
++    static String describe(Map<String,Throwable> errors){StringBuilder text=new StringBuilder();for(Map.Entry<String,Throwable> e:errors.entrySet())text.append(e.getKey()).append(" -> ").append(e.getValue()).append("; ");return text.toString();}
++    /** A null handle (HandleJassType.getNullValue) and a Java null both mean "no handle". */
++    static Object payload(JassValue value){return value instanceof HandleJassValue?((HandleJassValue)value).getJavaValue():value;}
++    static void atLocation(JassValue value,AbilityPointTarget expected,String message){
++        Object location=payload(value);
++        if(expected==null){check(location==null,message+" actual="+location+" expected=null handle");return;}
++        check(location instanceof LocationJass,message+" actual="+location+" expected=LocationJass");
++        eq(((LocationJass)location).getX(),expected.getX(),message+" x");eq(((LocationJass)location).getY(),expected.getY(),message+" y");
++    }
++    /** Null expectedUnit/expectedPoint mean "no such target": Unit is a null handle, X/Y are 0, Loc/Point are null handles. */
++    static void targetValues(String label,NativeCapture n,TriggerExecutionScope scope,CUnit expectedUnit,AbilityPointTarget expectedPoint){
++        Map<String,Throwable> errors=new LinkedHashMap<>();JassValue[] v=targetCalls(n,scope,errors);
++        check(errors.isEmpty(),label+" native exceptions: "+describe(errors));
++        eq(payload(v[0]),expectedUnit,label+" GetSpellTargetUnit");
++        eq(v[1].visit(RealJassValueVisitor.getInstance()),(double)(expectedPoint==null?0:expectedPoint.getX()),label+" GetSpellTargetX");
++        eq(v[2].visit(RealJassValueVisitor.getInstance()),(double)(expectedPoint==null?0:expectedPoint.getY()),label+" GetSpellTargetY");
++        atLocation(v[3],expectedPoint,label+" GetSpellTargetLoc");atLocation(v[4],expectedPoint,label+" GetSpellTargetPoint");
++    }
++    /** Real event scopes built by the production factory methods; widgets sit away from the caster and from each other. */
++    static final class TargetScopes {
++        final Fixture f=new Fixture();final NativeCapture n=new NativeCapture();final Trigger trigger=new Trigger();final CAbility ability=new Spell();
++        final CUnit unit;final CItem item;final CDestructable destructable;final AbilityPointTarget point=new AbilityPointTarget(400.5f,-12.25f);
++        TargetScopes()throws Exception{
++            Jass2.registerSpellTargetNatives(n,new HandleJassType(null,"unit"),new HandleJassType(null,"location"),f.game);
++            unit=f.unit(120,-40,1);item=allocate(CItem.class);set(item,"x",310f);set(item,"y",77f);
++            destructable=allocate(CDestructable.class);set(destructable,"x",-55f);set(destructable,"y",260f);
++        }
++        CommonTriggerExecutionScope scope(String kind){
++            switch(kind){
++            case "unit":return CommonTriggerExecutionScope.unitSpellTargetUnitScope(EVENTS[2],trigger,ability,f.caster,unit,ability.getAlias());
++            case "item":return CommonTriggerExecutionScope.unitSpellTargetItemScope(EVENTS[2],trigger,ability,f.caster,item,ability.getAlias());
++            case "destructable":return CommonTriggerExecutionScope.unitSpellTargetDestructableScope(EVENTS[2],trigger,ability,f.caster,destructable,ability.getAlias());
++            case "point":return CommonTriggerExecutionScope.unitSpellPointScope(EVENTS[2],trigger,ability,f.caster,point,ability.getAlias());
++            default:return CommonTriggerExecutionScope.unitSpellNoTargetScope(EVENTS[2],trigger,ability,f.caster,ability.getAlias());
++            }
++        }
++    }
++    static void targetNatives(){
++        test("target natives registration",()->{TargetScopes t=new TargetScopes();eq(new HashSet<>(t.n.functions.keySet()),new HashSet<>(Arrays.asList(TARGET_NATIVES)),"exactly the five natives");});
++        test("target natives unit scope",()->{TargetScopes t=new TargetScopes();targetValues("unit",t.n,t.scope("unit"),t.unit,new AbilityPointTarget(120,-40));});
++        test("target natives unit scope reads current position",()->{TargetScopes t=new TargetScopes();set(t.unit,"x",133.5f);set(t.unit,"y",-7.25f);targetValues("unit moved",t.n,t.scope("unit"),t.unit,new AbilityPointTarget(133.5f,-7.25f));});
++        test("target natives item scope",()->{TargetScopes t=new TargetScopes();targetValues("item",t.n,t.scope("item"),null,new AbilityPointTarget(310,77));});
++        test("target natives destructable scope",()->{TargetScopes t=new TargetScopes();targetValues("destructable",t.n,t.scope("destructable"),null,new AbilityPointTarget(-55,260));});
++        test("target natives point scope",()->{TargetScopes t=new TargetScopes();targetValues("point",t.n,t.scope("point"),null,t.point);});
++        test("target natives no-target scope",()->{TargetScopes t=new TargetScopes();targetValues("no-target",t.n,t.scope("no-target"),null,null);});
++        test("target natives non-event EMPTY scope",()->{TargetScopes t=new TargetScopes();targetValues("EMPTY",t.n,TriggerExecutionScope.EMPTY,null,null);});
++        test("target natives non-event plain scope",()->{TargetScopes t=new TargetScopes();targetValues("plain",t.n,new TriggerExecutionScope(new Trigger()),null,null);});
++        test("target natives null scope",()->{TargetScopes t=new TargetScopes();targetValues("null",t.n,null,null,null);});
++        test("target natives fallback priority",()->{
++            TargetScopes t=new TargetScopes();CommonTriggerExecutionScope s=t.scope("unit");set(s,"spellTargetDestructable",t.destructable);set(s,"spellTargetItem",t.item);
++            targetValues("unit first",t.n,s,t.unit,new AbilityPointTarget(t.unit.getX(),t.unit.getY()));
++            set(s,"spellTargetUnit",null);targetValues("destructable second",t.n,s,null,new AbilityPointTarget(-55,260));
++            set(s,"spellTargetDestructable",null);targetValues("item third",t.n,s,null,new AbilityPointTarget(310,77));
++            set(s,"spellTargetPoint",t.point);targetValues("point beats item",t.n,s,null,t.point);
++        });
++        test("target natives live unit-target event",()->{
++            TargetScopes t=new TargetScopes();CUnit target=t.f.unit(50,0,1);Spell spell=new Spell();t.f.register(spell,target);Object[] seen=new Object[3];String[] phase={""};
++            Consumer<CommonTriggerExecutionScope> probe=s->{Map<String,Throwable> errors=new LinkedHashMap<>();JassValue[] v=targetCalls(t.n,s,errors);check(errors.isEmpty(),"live "+phase[0]+" native exceptions: "+describe(errors));seen[0]=payload(v[0]);seen[1]=v[1].visit(RealJassValueVisitor.getInstance());seen[2]=v[2].visit(RealJassValueVisitor.getInstance());};
++            for(String p:List.of("CHANNEL","CAST","EFFECT"))t.f.hooks.put("unit:"+p,s->{phase[0]=p;probe.accept(s);eq(seen[0],target,"live "+p+" target unit");eq(seen[1],50.0,"live "+p+" X");eq(seen[2],0.0,"live "+p+" Y");});
++            for(String p:List.of("FINISH","ENDCAST"))t.f.hooks.put("unit:"+p,s->{phase[0]=p;probe.accept(s);check(seen[0]==null,"live "+p+" has no target unit");eq(seen[1],0.0,"live "+p+" X");eq(seen[2],0.0,"live "+p+" Y");});
++            t.f.install(new CBehaviorTargetSpellBase(t.f.caster,spell).reset(t.f.game,target));t.f.step(10);t.f.normal();
++        });
++        test("target natives live point-target event",()->{
++            TargetScopes t=new TargetScopes();AbilityPointTarget point=new AbilityPointTarget(75,-25);Spell spell=new Spell();t.f.register(spell,point);Object[] seen=new Object[3];
++            for(String p:List.of("CHANNEL","CAST","EFFECT"))t.f.hooks.put("unit:"+p,s->{Map<String,Throwable> errors=new LinkedHashMap<>();JassValue[] v=targetCalls(t.n,s,errors);check(errors.isEmpty(),"live point "+p+" native exceptions: "+describe(errors));seen[0]=payload(v[0]);seen[1]=v[1].visit(RealJassValueVisitor.getInstance());seen[2]=v[2].visit(RealJassValueVisitor.getInstance());check(seen[0]==null,"live point "+p+" has no target unit");eq(seen[1],75.0,"live point "+p+" X");eq(seen[2],-25.0,"live point "+p+" Y");});
++            t.f.install(new CBehaviorTargetSpellBase(t.f.caster,spell).reset(t.f.game,point));t.f.step(10);t.f.normal();
++        });
++    }
++    public static void main(String[] args)throws Exception{behaviors();reentrancy();extraCoverage();test("Jass2 ability level natives",SharedSpellEventsTest::natives);targetNatives();System.out.println("SharedSpellEventsTest: "+(failures==0?"PASS":"FAIL")+" cases="+cases+" failed="+failures+" checks="+checks);if(failures!=0)System.exit(1);}
+ }

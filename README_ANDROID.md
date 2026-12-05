@@ -1,10 +1,26 @@
-# Warsmash Android 开发版 0.5.0
+# Warsmash Android 开发版 0.5.2
+
+**当前版本 `0.5.2-visuals-dev`（versionCode 18），素材基线为 1.27。**
+
+本版修复高级选项“总是可见”没有作用于游戏迷雾、血条覆盖菜单、地图封面缺失时显示黑块三个问题。Worm War、Blizzard TD、WarChasers 三张地图及默认/已探索对照共 5 个运行场景通过，封面回退 15 项检查通过。原图保持只读。
+
+APK：`dist/war3-native-0.5.2-visuals-dev.apk`，附 SHA-256 和版本清单。双端构建、58 组 shader 校验、APK v2 签名验证通过；已覆盖安装到连接的手机，验证了真实菜单选图、两类封面、总是可见开局、顶部菜单操作和退出任务。详见 [修复与验证记录](docs/CUSTOM_GAME_VISUAL_FIXES_0_5_2.md)。本轮不代表完整通关或所有地图兼容。
+
+## 0.5.1 历史记录
 
 本工程把 Warsmash 开源引擎移植到 Android，读取已有 Warcraft III 1.27 素材。它不执行 Windows 游戏二进制，不依赖 Wine / Box64 / Winlator。
 
-**当前版本 `0.5.0-rts-dev`（versionCode 16），素材基线为 1.27。**
+**历史版本 `0.5.1-scenarios-dev`（versionCode 17），素材基线为 1.27。**
 
-本轮用 Warsmash 上游 RTS 触屏覆盖层（`rts-overlay-src-0.5.138`，upstream PR #82）**替换了原来的自制悬浮球**：
+本版修复 WarChasers、Frozen Throne Blizzard TD、Worm War 使用到的单人槽位、计分板、倒计时、脚本文字、单位选择、范围事件、穿行、永久献祭及英雄复活接口。三张原图保持只读。
+
+同一最终构建的桌面玩法检查 45/45 通过：WarChasers 选英雄、区域推进与击杀计分；TD 建造完成、倒计时与第二波；Worm 移动进食、身体增长、分数同步，并以受控事件回归死亡复活与胜利分支。实际菜单另验证了单人→自定义游戏→塔防开局→退出任务返回菜单。证据在 `diagnostics/three-scenarios-20261204/final/` 和 `menu-entry-final/`。
+
+APK：`dist/war3-native-0.5.1-scenarios-dev.apk`，附 `.sha256` 和版本清单。双端构建、58 组 shader 校验、APK v2 签名验证通过。设备在工作期间断连，新 APK 未安装到真机。当前仍有 33 个不同技能代码未实现及部分资源/native 告警；未验收三图自然完整通关，不代表全部自定义地图兼容。
+
+以下为 0.5.0 及更早版本记录。
+
+0.5.0 用 Warsmash 上游 RTS 触屏覆盖层（`rts-overlay-src-0.5.138`，upstream PR #82）**替换了原来的自制悬浮球**：
 旧 `com.war3.mobile.controls`（`ControlOverlayManager` / `FloatingHubView` / `HubDrawerPanel` / `ControlOverlayView` / `LayoutEditorView`）
 整包删除，改为 `com.etheller.warsmash.input.touch`（逻辑，27 个类）+ `com.etheller.warsmash.android.Rts*`（视图，12 个类）+ `RtsOverlayHost` 接线。
 真机已验收悬浮球、控制台面板、按键层、单指平移、双指缩放、长按框选、HUD 点击。详见 [交付说明](ANDROID_NATIVE_DELIVERY.md) 的 `0.5.0-rts-dev` 一节。

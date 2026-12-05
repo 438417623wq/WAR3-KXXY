@@ -1,0 +1,1235 @@
+{
+    "version":  1,
+    "name":  "allunits-batch1c",
+    "map":  "All-Units.w3x",
+    "exitWhenDone":  true,
+    "actions":  [
+                    {
+                        "id":  "rescue-lich",
+                        "type":  "call",
+                        "tick":  10,
+                        "controlled":  true,
+                        "reason":  "Take the placed Lich as the Frost Armor caster",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ulic"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "rescue-keeper",
+                        "type":  "call",
+                        "tick":  12,
+                        "controlled":  true,
+                        "reason":  "Friendly non-hero target for Frost Armor and the cleave bystander",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "rescue-pitlord",
+                        "type":  "call",
+                        "tick":  14,
+                        "controlled":  true,
+                        "reason":  "The Pit Lord is the melee attacker that gets chilled and the cleaving attacker",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nplh"
+                                                  }
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "rescue-priestess",
+                        "type":  "call",
+                        "tick":  16,
+                        "controlled":  true,
+                        "reason":  "Take the placed Priestess as the Searing Arrows caster",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Emoo"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "rescue-ranger",
+                        "type":  "call",
+                        "tick":  18,
+                        "controlled":  true,
+                        "reason":  "Take the placed Dark Ranger as the Black Arrow caster",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nbrn"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "rescue-alchemist",
+                        "type":  "call",
+                        "tick":  20,
+                        "controlled":  true,
+                        "reason":  "The Alchemist is the Black Arrow victim; batch 1B already used it this way",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nalc"
+                                                  }
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "rescue-demon",
+                        "type":  "call",
+                        "tick":  22,
+                        "controlled":  true,
+                        "reason":  "The Demon Hunter is the cleave victim; cleave is physical so its magic immunity is irrelevant",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "start-hostile",
+                        "type":  "call",
+                        "tick":  24,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "start-hostile-back",
+                        "type":  "call",
+                        "tick":  25,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "lich-clearing",
+                        "type":  "teleport",
+                        "tick":  30,
+                        "controlled":  true,
+                        "reason":  "The clearing batch 1B proved visible to player zero",
+                        "unit":  {
+                                     "type":  "Ulic"
+                                 },
+                        "x":  -4736,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "keeper-clearing",
+                        "type":  "teleport",
+                        "tick":  32,
+                        "controlled":  true,
+                        "reason":  "300 units east: inside the 800 cast range",
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "x":  -4436,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "pitlord-approach",
+                        "type":  "teleport",
+                        "tick":  34,
+                        "controlled":  true,
+                        "reason":  "500 units east of the shield, so the attack order walks it into melee",
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "x":  -3936,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "keeper-holds",
+                        "type":  "call",
+                        "tick":  36,
+                        "controlled":  true,
+                        "reason":  "Keep the unit still so the reading covers the skill and nothing else",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     "holdposition"
+                                 ]
+                    },
+                    {
+                        "id":  "lich-mana",
+                        "type":  "call",
+                        "tick":  38,
+                        "controlled":  true,
+                        "reason":  "Ensure the Lich can cast",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ulic"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "keeper-before-armor",
+                        "type":  "unit",
+                        "tick":  44,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "alive":  true
+                                   }
+                    },
+                    {
+                        "id":  "cast-frost-armor",
+                        "type":  "order",
+                        "tick":  50,
+                        "unit":  {
+                                     "type":  "Ulic"
+                                 },
+                        "order":  "frostarmor",
+                        "targetUnit":  {
+                                           "type":  "Ekee"
+                                       }
+                    },
+                    {
+                        "id":  "armor-calm",
+                        "type":  "call",
+                        "tick":  62,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "armor-calm-back",
+                        "type":  "call",
+                        "tick":  63,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "keeper-armor-on",
+                        "type":  "unit",
+                        "tick":  90,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "since":  "keeper-before-armor",
+                        "delta":  {
+                                      "buffCount":  {
+                                                        "gt":  0
+                                                    }
+                                  }
+                    },
+                    {
+                        "id":  "pitlord-before-hit",
+                        "type":  "unit",
+                        "tick":  92,
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "expect":  {
+                                       "alive":  true
+                                   }
+                    },
+                    {
+                        "id":  "hit-hostile",
+                        "type":  "call",
+                        "tick":  100,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "hit-hostile-back",
+                        "type":  "call",
+                        "tick":  101,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "pitlord-attacks-keeper",
+                        "type":  "order",
+                        "tick":  104,
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "order":  "attack",
+                        "targetUnit":  {
+                                           "type":  "Ekee"
+                                       }
+                    },
+                    {
+                        "id":  "hit-calm",
+                        "type":  "call",
+                        "tick":  140,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "hit-calm-back",
+                        "type":  "call",
+                        "tick":  141,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "pitlord-chilled",
+                        "type":  "unit",
+                        "tick":  150,
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "since":  "pitlord-before-hit",
+                        "delta":  {
+                                      "buffCount":  {
+                                                        "gt":  0
+                                                    }
+                                  }
+                    },
+                    {
+                        "id":  "keeper-still-shielded",
+                        "type":  "unit",
+                        "tick":  152,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "since":  "keeper-before-armor",
+                        "delta":  {
+                                      "buffCount":  {
+                                                        "gt":  0
+                                                    }
+                                  }
+                    },
+                    {
+                        "id":  "priestess-clearing",
+                        "type":  "teleport",
+                        "tick":  220,
+                        "controlled":  true,
+                        "reason":  "Same proven clearing",
+                        "unit":  {
+                                     "type":  "Emoo"
+                                 },
+                        "x":  -4736,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "pitlord-arrow-target",
+                        "type":  "teleport",
+                        "tick":  222,
+                        "controlled":  true,
+                        "reason":  "600 units east, inside the 700 range and outside melee",
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "x":  -4136,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "keeper-parked",
+                        "type":  "teleport",
+                        "tick":  224,
+                        "controlled":  true,
+                        "reason":  "Park the Keeper so it cannot join the arrow readings",
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "x":  -3136,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "pitlord-holds",
+                        "type":  "call",
+                        "tick":  226,
+                        "controlled":  true,
+                        "reason":  "Keep the unit still so the reading covers the skill and nothing else",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nplh"
+                                                  }
+                                     },
+                                     "holdposition"
+                                 ]
+                    },
+                    {
+                        "id":  "pitlord-life",
+                        "type":  "call",
+                        "tick":  228,
+                        "controlled":  true,
+                        "reason":  "A known starting life makes the arrow bonus readable",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nplh"
+                                                  }
+                                     },
+                                     500
+                                 ]
+                    },
+                    {
+                        "id":  "priestess-mana",
+                        "type":  "call",
+                        "tick":  230,
+                        "controlled":  true,
+                        "reason":  "Ensure the Priestess can pay for the shots",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Emoo"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "arrows-off",
+                        "type":  "order",
+                        "tick":  236,
+                        "unit":  {
+                                     "type":  "Emoo"
+                                 },
+                        "order":  "unflamingarrows",
+                        "noTarget":  true
+                    },
+                    {
+                        "id":  "pitlord-plain-before",
+                        "type":  "unit",
+                        "tick":  244,
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "expect":  {
+                                       "alive":  true
+                                   }
+                    },
+                    {
+                        "id":  "plain-hostile",
+                        "type":  "call",
+                        "tick":  250,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "plain-hostile-back",
+                        "type":  "call",
+                        "tick":  251,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "plain-shot",
+                        "type":  "order",
+                        "tick":  254,
+                        "unit":  {
+                                     "type":  "Emoo"
+                                 },
+                        "order":  "attack",
+                        "targetUnit":  {
+                                           "type":  "Nplh"
+                                       }
+                    },
+                    {
+                        "id":  "plain-calm",
+                        "type":  "call",
+                        "tick":  290,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "plain-calm-back",
+                        "type":  "call",
+                        "tick":  291,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "pitlord-plain-damage",
+                        "type":  "unit",
+                        "tick":  330,
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "since":  "pitlord-plain-before",
+                        "delta":  {
+                                      "life":  {
+                                                   "lt":  0
+                                               }
+                                  }
+                    },
+                    {
+                        "id":  "arrows-on",
+                        "type":  "order",
+                        "tick":  340,
+                        "unit":  {
+                                     "type":  "Emoo"
+                                 },
+                        "order":  "flamingarrows",
+                        "noTarget":  true
+                    },
+                    {
+                        "id":  "pitlord-life-2",
+                        "type":  "call",
+                        "tick":  344,
+                        "controlled":  true,
+                        "reason":  "Reset the life so the empowered shot is measured on its own",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nplh"
+                                                  }
+                                     },
+                                     500
+                                 ]
+                    },
+                    {
+                        "id":  "priestess-mana-2",
+                        "type":  "call",
+                        "tick":  346,
+                        "controlled":  true,
+                        "reason":  "Reset the mana so the per shot cost is visible",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Emoo"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "pitlord-searing-before",
+                        "type":  "unit",
+                        "tick":  352,
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "expect":  {
+                                       "alive":  true
+                                   }
+                    },
+                    {
+                        "id":  "priestess-mana-before",
+                        "type":  "unit",
+                        "tick":  354,
+                        "unit":  {
+                                     "type":  "Emoo"
+                                 },
+                        "expect":  {
+                                       "alive":  true
+                                   }
+                    },
+                    {
+                        "id":  "searing-hostile",
+                        "type":  "call",
+                        "tick":  356,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "searing-hostile-back",
+                        "type":  "call",
+                        "tick":  357,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "searing-shot",
+                        "type":  "order",
+                        "tick":  360,
+                        "unit":  {
+                                     "type":  "Emoo"
+                                 },
+                        "order":  "attack",
+                        "targetUnit":  {
+                                           "type":  "Nplh"
+                                       }
+                    },
+                    {
+                        "id":  "searing-calm",
+                        "type":  "call",
+                        "tick":  396,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "searing-calm-back",
+                        "type":  "call",
+                        "tick":  397,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "priestess-mana-spent",
+                        "type":  "unit",
+                        "tick":  400,
+                        "unit":  {
+                                     "type":  "Emoo"
+                                 },
+                        "since":  "priestess-mana-before",
+                        "delta":  {
+                                      "mana":  {
+                                                   "lt":  0
+                                               }
+                                  }
+                    },
+                    {
+                        "id":  "pitlord-searing-damage",
+                        "type":  "unit",
+                        "tick":  410,
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "since":  "pitlord-searing-before",
+                        "delta":  {
+                                      "life":  {
+                                                   "lt":  0
+                                               }
+                                  }
+                    },
+                    {
+                        "id":  "ranger-clearing",
+                        "type":  "teleport",
+                        "tick":  520,
+                        "controlled":  true,
+                        "reason":  "Same proven clearing",
+                        "unit":  {
+                                     "type":  "Nbrn"
+                                 },
+                        "x":  -4736,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "alchemist-black-target",
+                        "type":  "teleport",
+                        "tick":  522,
+                        "controlled":  true,
+                        "reason":  "600 units east, inside the 700 range",
+                        "unit":  {
+                                     "type":  "Nalc"
+                                 },
+                        "x":  -4136,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "priestess-parked",
+                        "type":  "teleport",
+                        "tick":  524,
+                        "controlled":  true,
+                        "reason":  "Park the Priestess so it cannot shoot during the reading",
+                        "unit":  {
+                                     "type":  "Emoo"
+                                 },
+                        "x":  -3136,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "alchemist-holds",
+                        "type":  "call",
+                        "tick":  526,
+                        "controlled":  true,
+                        "reason":  "Keep the unit still so the reading covers the skill and nothing else",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nalc"
+                                                  }
+                                     },
+                                     "holdposition"
+                                 ]
+                    },
+                    {
+                        "id":  "alchemist-life",
+                        "type":  "call",
+                        "tick":  528,
+                        "controlled":  true,
+                        "reason":  "A known starting life keeps the kill inside the mark window",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nalc"
+                                                  }
+                                     },
+                                     500
+                                 ]
+                    },
+                    {
+                        "id":  "ranger-mana",
+                        "type":  "call",
+                        "tick":  530,
+                        "controlled":  true,
+                        "reason":  "Ensure the Dark Ranger can pay for the shot",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nbrn"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "black-arrow-on",
+                        "type":  "order",
+                        "tick":  536,
+                        "unit":  {
+                                     "type":  "Nbrn"
+                                 },
+                        "order":  "blackarrowon",
+                        "noTarget":  true
+                    },
+                    {
+                        "id":  "alchemist-black-before",
+                        "type":  "unit",
+                        "tick":  542,
+                        "unit":  {
+                                     "type":  "Nalc"
+                                 },
+                        "expect":  {
+                                       "alive":  true
+                                   }
+                    },
+                    {
+                        "id":  "black-hostile",
+                        "type":  "call",
+                        "tick":  546,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "black-hostile-back",
+                        "type":  "call",
+                        "tick":  547,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "black-shot",
+                        "type":  "order",
+                        "tick":  550,
+                        "unit":  {
+                                     "type":  "Nbrn"
+                                 },
+                        "order":  "attack",
+                        "targetUnit":  {
+                                           "type":  "Nalc"
+                                       }
+                    },
+                    {
+                        "id":  "black-calm",
+                        "type":  "call",
+                        "tick":  586,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "black-calm-back",
+                        "type":  "call",
+                        "tick":  587,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "alchemist-marked",
+                        "type":  "unit",
+                        "tick":  600,
+                        "unit":  {
+                                     "type":  "Nalc"
+                                 },
+                        "since":  "alchemist-black-before",
+                        "delta":  {
+                                      "buffCount":  {
+                                                        "gt":  0
+                                                    }
+                                  }
+                    },
+                    {
+                        "id":  "kill-marked",
+                        "type":  "kill",
+                        "tick":  606,
+                        "controlled":  true,
+                        "reason":  "A marked non-hero corpse raises the Dark Minion",
+                        "unit":  {
+                                     "type":  "Nalc"
+                                 }
+                    },
+                    {
+                        "id":  "minion-raised",
+                        "type":  "unit",
+                        "tick":  620,
+                        "unit":  {
+                                     "type":  "ndr1"
+                                 },
+                        "expect":  {
+                                       "alive":  true
+                                   }
+                    },
+                    {
+                        "id":  "pitlord-cleave",
+                        "type":  "teleport",
+                        "tick":  760,
+                        "controlled":  true,
+                        "reason":  "Same proven clearing",
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "x":  -4736,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "demon-cleave-victim",
+                        "type":  "teleport",
+                        "tick":  762,
+                        "controlled":  true,
+                        "reason":  "100 units east: the unit the Pit Lord actually hits",
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "x":  -4636,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "keeper-cleave-bystander",
+                        "type":  "teleport",
+                        "tick":  764,
+                        "controlled":  true,
+                        "reason":  "150 units from the victim, inside the 200 cleave radius",
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "x":  -4486,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "demon-holds",
+                        "type":  "call",
+                        "tick":  766,
+                        "controlled":  true,
+                        "reason":  "Keep the unit still so the reading covers the skill and nothing else",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     "holdposition"
+                                 ]
+                    },
+                    {
+                        "id":  "keeper-holds-2",
+                        "type":  "call",
+                        "tick":  768,
+                        "controlled":  true,
+                        "reason":  "Keep the unit still so the reading covers the skill and nothing else",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     "holdposition"
+                                 ]
+                    },
+                    {
+                        "id":  "demon-life",
+                        "type":  "call",
+                        "tick":  770,
+                        "controlled":  true,
+                        "reason":  "A known starting life makes the shared damage readable",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     500
+                                 ]
+                    },
+                    {
+                        "id":  "demon-before",
+                        "type":  "unit",
+                        "tick":  776,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true
+                                   }
+                    },
+                    {
+                        "id":  "keeper-cleave-before",
+                        "type":  "unit",
+                        "tick":  778,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "alive":  true
+                                   }
+                    },
+                    {
+                        "id":  "cleave-hostile",
+                        "type":  "call",
+                        "tick":  782,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "cleave-hostile-back",
+                        "type":  "call",
+                        "tick":  783,
+                        "controlled":  true,
+                        "reason":  "Restore hostility so the next skill has a legal enemy target",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "pitlord-cleave-hit",
+                        "type":  "order",
+                        "tick":  786,
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "order":  "attack",
+                        "targetUnit":  {
+                                           "type":  "Edem"
+                                       }
+                    },
+                    {
+                        "id":  "cleave-calm",
+                        "type":  "call",
+                        "tick":  822,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "cleave-calm-back",
+                        "type":  "call",
+                        "tick":  823,
+                        "controlled":  true,
+                        "reason":  "ALLIED sets ALLIANCE_PASSIVE, so neither unit auto attacks during the reading",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  1
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     2
+                                 ]
+                    },
+                    {
+                        "id":  "keeper-cleaved",
+                        "type":  "unit",
+                        "tick":  862,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "since":  "keeper-cleave-before",
+                        "delta":  {
+                                      "life":  {
+                                                   "lt":  0
+                                               }
+                                  }
+                    },
+                    {
+                        "id":  "pitlord-survived",
+                        "type":  "unit",
+                        "tick":  864,
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "expect":  {
+                                       "alive":  true
+                                   }
+                    }
+                ]
+}

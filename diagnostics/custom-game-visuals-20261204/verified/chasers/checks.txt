@@ -1,0 +1,16 @@
+PASS map selected through lobby listener: Maps/Scenario/(4)WarChasers.w3m
+PASS preview is real artwork, not transparent placeholder
+PASS visibility menu 0 sets MAP_FOG_HIDE_TERRAIN
+PASS visibility menu 0 sets MAP_FOG_MAP_EXPLORED
+PASS visibility menu 0 sets MAP_FOG_ALWAYS_VISIBLE
+PASS visibility menu 1 sets MAP_FOG_HIDE_TERRAIN
+PASS visibility menu 1 sets MAP_FOG_MAP_EXPLORED
+PASS visibility menu 1 sets MAP_FOG_ALWAYS_VISIBLE
+PASS visibility menu 2 sets MAP_FOG_HIDE_TERRAIN
+PASS visibility menu 2 sets MAP_FOG_MAP_EXPLORED
+PASS visibility menu 2 sets MAP_FOG_ALWAYS_VISIBLE
+PASS visibility menu 3 sets MAP_FOG_HIDE_TERRAIN
+PASS visibility menu 3 sets MAP_FOG_MAP_EXPLORED
+PASS visibility menu 3 sets MAP_FOG_ALWAYS_VISIBLE
+PASS advanced pane roundtrip preserves selected config
+PASS advanced pane roundtrip preserves always-visible choice

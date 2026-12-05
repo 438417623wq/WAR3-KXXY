@@ -1,0 +1,16 @@
+[
+  {
+    "case": "worm",
+    "result": "PASS Maps/FrozenThrone/Scenario/(12)WormWar.w3x visibility=3 checks=172 ticks=176",
+    "originalUnchanged": true,
+    "mapSha256": "78BDB766D05ABBA47ED40A3EA34BC9CF0F8D2243D256194D94D7D60519BBF63F",
+    "elapsedSeconds": 27.0
+  },
+  {
+    "case": "td",
+    "result": "PASS Maps/FrozenThrone/Scenario/(6)BlizzardTD.w3x visibility=3 checks=346 ticks=148",
+    "originalUnchanged": true,
+    "mapSha256": "42DAB2FE98B0F9E147B61E5FC5D12117D5BC27C1F31303CF26CD0462A9A8E9EE",
+    "elapsedSeconds": 33.2
+  }
+]

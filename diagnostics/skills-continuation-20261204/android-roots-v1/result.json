@@ -1,0 +1,12 @@
+﻿{
+    "status":  "FAIL",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "d8416c6a12d45d1b3683c3b7b38ec2150f8a551ed81006110cff2fe565cf40be",
+    "summary":  [
+
+                ],
+    "failures":  [
+
+                 ],
+    "evidence":  "files/diag/scenario/allunits-roots.json-1796400493755-20077395946818"
+}

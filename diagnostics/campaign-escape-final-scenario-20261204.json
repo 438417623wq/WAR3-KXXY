@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "campaign-escape-final",
+  "map": "Maps/FrozenThrone/Campaign/nightelfX01.w3x",
+  "exitWhenDone": false,
+  "actions": [
+    { "id": "intro-active-before-escape", "type": "assert", "at": 5, "global": "udg_InCinematic", "expect": true, "screenshot": true },
+    { "id": "intro-not-yet-skipped", "type": "assert", "at": 5, "global": "udg_IntroSkipped", "expect": false },
+    { "id": "intro-skipped-by-escape", "type": "assert", "at": 20, "global": "udg_IntroSkipped", "expect": true },
+    { "id": "gameplay-restored-after-escape", "type": "assert", "at": 20, "global": "udg_InCinematic", "expect": false, "screenshot": true }
+  ]
+}

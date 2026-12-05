@@ -1,0 +1,12 @@
+﻿{
+    "status":  "FAIL",
+    "mapSha256":  "42dab2fe98b0f9e147b61e5fc5d12117d5bc27c1f31303cf26cd0462a9a8e9ee",
+    "configSha256":  "7314d781df4a3f6271f16f66ae3a6c2bf11577400a5010bae56bd001b62a9b39",
+    "summary":  [
+
+                ],
+    "failures":  [
+
+                 ],
+    "evidence":  "files/diag/scenario/blizzardtd-gameplay.json-1796442086959-61670600858244"
+}

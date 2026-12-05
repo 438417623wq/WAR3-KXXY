@@ -1,0 +1,12 @@
+﻿{
+    "status":  "FAIL",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "3192c7f702725bb56bf039cb14ff24142b9da439077e7e46378364834b3482d3",
+    "summary":  [
+
+                ],
+    "failures":  [
+
+                 ],
+    "evidence":  null
+}

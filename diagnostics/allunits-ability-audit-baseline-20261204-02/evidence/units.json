@@ -1,0 +1,8365 @@
+[
+  {
+    "unitId": "Ecen",
+    "name": "赛纳留斯",
+    "count": 1,
+    "firstScriptLine": 1538,
+    "uabi": [
+      "AInv",
+      "SCc1"
+    ],
+    "uhab": [
+      "AEer",
+      "AEfn",
+      "AEah",
+      "AEtq"
+    ]
+  },
+  {
+    "unitId": "Edem",
+    "name": "恶魔猎手",
+    "count": 1,
+    "firstScriptLine": 1301,
+    "uabi": [
+      "AInv",
+      "Ault"
+    ],
+    "uhab": [
+      "AEmb",
+      "AEim",
+      "AEev",
+      "AEme"
+    ]
+  },
+  {
+    "unitId": "Eevi",
+    "name": "尤迪安 (邪恶的)",
+    "count": 1,
+    "firstScriptLine": 1525,
+    "uabi": [
+      "AInv",
+      "Ault",
+      "ANcl"
+    ],
+    "uhab": [
+      "AEmb",
+      "AEim",
+      "AEev",
+      "AEvi"
+    ]
+  },
+  {
+    "unitId": "Efur",
+    "name": "法里奥",
+    "count": 1,
+    "firstScriptLine": 1591,
+    "uabi": [
+      "AInv",
+      "Ault"
+    ],
+    "uhab": [
+      "AEer",
+      "AEfn",
+      "AEah",
+      "AEtq"
+    ]
+  },
+  {
+    "unitId": "Eill",
+    "name": "尤迪安",
+    "count": 1,
+    "firstScriptLine": 1512,
+    "uabi": [
+      "AInv",
+      "Ault"
+    ],
+    "uhab": [
+      "AEmb",
+      "AEim",
+      "AEev",
+      "AEIl"
+    ]
+  },
+  {
+    "unitId": "Ekee",
+    "name": "丛林守护者",
+    "count": 1,
+    "firstScriptLine": 1314,
+    "uabi": [
+      "AInv",
+      "Ault"
+    ],
+    "uhab": [
+      "AEer",
+      "AEfn",
+      "AEah",
+      "AEtq"
+    ]
+  },
+  {
+    "unitId": "Ekgg",
+    "name": "幽灵",
+    "count": 1,
+    "firstScriptLine": 1551,
+    "uabi": [
+      "AInv",
+      "Ault"
+    ],
+    "uhab": [
+      "AEer",
+      "AEfn",
+      "AEah",
+      "AEtq"
+    ]
+  },
+  {
+    "unitId": "Emfr",
+    "name": "玛尔法里奥",
+    "count": 1,
+    "firstScriptLine": 1578,
+    "uabi": [
+      "AInv",
+      "Ault"
+    ],
+    "uhab": [
+      "AEer",
+      "AEfn",
+      "AEah",
+      "AEtq"
+    ]
+  },
+  {
+    "unitId": "Emns",
+    "name": "玛尔法里奥 (没有鹿角)",
+    "count": 1,
+    "firstScriptLine": 1604,
+    "uabi": [
+      "AInv",
+      "Ault"
+    ],
+    "uhab": [
+      "AEer",
+      "AEfn",
+      "AEah",
+      "AEtq"
+    ]
+  },
+  {
+    "unitId": "Emoo",
+    "name": "月之女祭司",
+    "count": 1,
+    "firstScriptLine": 1327,
+    "uabi": [
+      "Ashm",
+      "AInv",
+      "Ault"
+    ],
+    "uhab": [
+      "AHfa",
+      "AEst",
+      "AEar",
+      "AEsf"
+    ]
+  },
+  {
+    "unitId": "Etyr",
+    "name": "泰兰德",
+    "count": 1,
+    "firstScriptLine": 1564,
+    "uabi": [
+      "AInv",
+      "Ashm",
+      "Ault"
+    ],
+    "uhab": [
+      "AHfa",
+      "AEst",
+      "AEar",
+      "AEsf"
+    ]
+  },
+  {
+    "unitId": "Ewar",
+    "name": "守望者",
+    "count": 1,
+    "firstScriptLine": 1341,
+    "uabi": [
+      "Ashm",
+      "AInv",
+      "Ault"
+    ],
+    "uhab": [
+      "AEbl",
+      "AEfk",
+      "AEsh",
+      "AEsv"
+    ]
+  },
+  {
+    "unitId": "Ewrd",
+    "name": "玛维",
+    "count": 1,
+    "firstScriptLine": 1617,
+    "uabi": [
+      "Ashm",
+      "AInv",
+      "Ault"
+    ],
+    "uhab": [
+      "AEbl",
+      "AEfk",
+      "AEsh",
+      "AEsv"
+    ]
+  },
+  {
+    "unitId": "Hamg",
+    "name": "大魔法师",
+    "count": 1,
+    "firstScriptLine": 1473,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHbz",
+      "AHab",
+      "AHwe",
+      "AHmt"
+    ]
+  },
+  {
+    "unitId": "Hant",
+    "name": "安东尼达斯",
+    "count": 1,
+    "firstScriptLine": 1999,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHbz",
+      "AHab",
+      "AHwe",
+      "AHmt"
+    ]
+  },
+  {
+    "unitId": "Hapm",
+    "name": "海军上将普洛德摩尔",
+    "count": 1,
+    "firstScriptLine": 2051,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "Harf",
+    "name": "阿尔塞斯 (挥舞着霜之哀伤宝剑)",
+    "count": 1,
+    "firstScriptLine": 2106,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHhb",
+      "AHds",
+      "AHre",
+      "AHad"
+    ]
+  },
+  {
+    "unitId": "Hart",
+    "name": "阿尔塞斯",
+    "count": 1,
+    "firstScriptLine": 2093,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHhb",
+      "AHds",
+      "AHre",
+      "AHad"
+    ]
+  },
+  {
+    "unitId": "Hblm",
+    "name": "血魔法师",
+    "count": 1,
+    "firstScriptLine": 1499,
+    "uabi": [
+      "AInv",
+      "Asph"
+    ],
+    "uhab": [
+      "AHfs",
+      "AHbn",
+      "AHdr",
+      "AHpx"
+    ]
+  },
+  {
+    "unitId": "Hdgo",
+    "name": "达贡兽族屠杀者",
+    "count": 1,
+    "firstScriptLine": 2080,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHhb",
+      "AHds",
+      "AHre",
+      "AHad"
+    ]
+  },
+  {
+    "unitId": "Hgam",
+    "name": "安东尼达斯",
+    "count": 1,
+    "firstScriptLine": 2012,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHbz",
+      "AHab",
+      "AHwe",
+      "AHmt"
+    ]
+  },
+  {
+    "unitId": "Hhkl",
+    "name": "哈拉生命使者",
+    "count": 1,
+    "firstScriptLine": 1986,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHhb",
+      "AHds",
+      "AHre",
+      "AHad"
+    ]
+  },
+  {
+    "unitId": "Hjai",
+    "name": "吉安娜",
+    "count": 1,
+    "firstScriptLine": 1973,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHbz",
+      "AHab",
+      "AHwe",
+      "AHmt"
+    ]
+  },
+  {
+    "unitId": "Hkal",
+    "name": "卡尔",
+    "count": 1,
+    "firstScriptLine": 1947,
+    "uabi": [
+      "AInv",
+      "Asph"
+    ],
+    "uhab": [
+      "AHfs",
+      "AHbn",
+      "AHdr",
+      "AHpx"
+    ]
+  },
+  {
+    "unitId": "Hlgr",
+    "name": "加理瑟斯",
+    "count": 1,
+    "firstScriptLine": 1960,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANsh",
+      "AHhb",
+      "AHad",
+      "ANav"
+    ]
+  },
+  {
+    "unitId": "Hmbr",
+    "name": "穆拉丁",
+    "count": 1,
+    "firstScriptLine": 2067,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHtc",
+      "AHtb",
+      "AHbh",
+      "AHav"
+    ]
+  },
+  {
+    "unitId": "Hmgd",
+    "name": "马格罗斯守御者",
+    "count": 1,
+    "firstScriptLine": 2119,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHhb",
+      "AHds",
+      "AHre",
+      "AHad"
+    ]
+  },
+  {
+    "unitId": "Hmkg",
+    "name": "山丘之王",
+    "count": 1,
+    "firstScriptLine": 1486,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHtc",
+      "AHtb",
+      "AHbh",
+      "AHav"
+    ]
+  },
+  {
+    "unitId": "Hpal",
+    "name": "圣骑士",
+    "count": 1,
+    "firstScriptLine": 1460,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHhb",
+      "AHds",
+      "AHre",
+      "AHad"
+    ]
+  },
+  {
+    "unitId": "Hpb1",
+    "name": "尼科拉斯大人",
+    "count": 1,
+    "firstScriptLine": 2025,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHhb",
+      "AHds",
+      "AHre",
+      "AHad"
+    ]
+  },
+  {
+    "unitId": "Hpb2",
+    "name": "格雷戈里爵士",
+    "count": 1,
+    "firstScriptLine": 2054,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHhb",
+      "AHds",
+      "AHre",
+      "AHad"
+    ]
+  },
+  {
+    "unitId": "Huth",
+    "name": "乌瑟尔",
+    "count": 1,
+    "firstScriptLine": 1934,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AHhb",
+      "AHds",
+      "AHre",
+      "AHad"
+    ]
+  },
+  {
+    "unitId": "Hvsh",
+    "name": "法斯琪",
+    "count": 1,
+    "firstScriptLine": 1273,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANfl",
+      "ANfa",
+      "ANms",
+      "ANto"
+    ]
+  },
+  {
+    "unitId": "Hvwd",
+    "name": "追风之西尔瓦娜斯",
+    "count": 1,
+    "firstScriptLine": 2038,
+    "uabi": [
+      "AInv",
+      "Ault"
+    ],
+    "uhab": [
+      "AHca",
+      "AEst",
+      "AEar",
+      "AEsf"
+    ]
+  },
+  {
+    "unitId": "Naka",
+    "name": "阿卡玛",
+    "count": 1,
+    "firstScriptLine": 2230,
+    "uabi": [
+      "AInv",
+      "Apiv",
+      "Ahid"
+    ],
+    "uhab": [
+      "ACs7",
+      "AOcl",
+      "AEsh",
+      "ANr2"
+    ]
+  },
+  {
+    "unitId": "Nalc",
+    "name": "炼金术士",
+    "count": 1,
+    "firstScriptLine": 2203,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANhs",
+      "ANab",
+      "ANcr",
+      "ANtm"
+    ]
+  },
+  {
+    "unitId": "Nbbc",
+    "name": "黑岩氏族的剑圣",
+    "count": 1,
+    "firstScriptLine": 1827,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOwk",
+      "AOcr",
+      "AOmi",
+      "AOww"
+    ]
+  },
+  {
+    "unitId": "Nbrn",
+    "name": "黑暗游侠",
+    "count": 1,
+    "firstScriptLine": 2150,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANsi",
+      "ANba",
+      "ANdr",
+      "ANch"
+    ]
+  },
+  {
+    "unitId": "Nbst",
+    "name": "驯兽师",
+    "count": 1,
+    "firstScriptLine": 2190,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANsg",
+      "ANsq",
+      "ANsw",
+      "ANst"
+    ]
+  },
+  {
+    "unitId": "Nfir",
+    "name": "火焰巨魔",
+    "count": 1,
+    "firstScriptLine": 2132,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANia",
+      "ANso",
+      "ANlm",
+      "ANvc"
+    ]
+  },
+  {
+    "unitId": "Nkjx",
+    "name": "基尔加丹 (过场动画)",
+    "count": 1,
+    "firstScriptLine": 1811,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "Nklj",
+    "name": "基尔加丹",
+    "count": 1,
+    "firstScriptLine": 1654,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "Nmag",
+    "name": "麦哥瑟里登",
+    "count": 1,
+    "firstScriptLine": 1657,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANrf",
+      "ANht",
+      "ANca",
+      "ANdo"
+    ]
+  },
+  {
+    "unitId": "Nman",
+    "name": "玛诺洛斯",
+    "count": 1,
+    "firstScriptLine": 1630,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOsh",
+      "AHtc",
+      "AOeq",
+      "ANrn"
+    ]
+  },
+  {
+    "unitId": "Nngs",
+    "name": "娜迦女海巫",
+    "count": 1,
+    "firstScriptLine": 1287,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANfl",
+      "ANfa",
+      "ANms",
+      "ANto"
+    ]
+  },
+  {
+    "unitId": "Npbm",
+    "name": "熊猫酒仙",
+    "count": 1,
+    "firstScriptLine": 2177,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANbf",
+      "ANdh",
+      "ANdb",
+      "ANef"
+    ]
+  },
+  {
+    "unitId": "Npld",
+    "name": "阿哥勒尔",
+    "count": 1,
+    "firstScriptLine": 1670,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOsh",
+      "AHtc",
+      "AOeq",
+      "ANrn"
+    ]
+  },
+  {
+    "unitId": "Nplh",
+    "name": "深渊魔王",
+    "count": 1,
+    "firstScriptLine": 2164,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANrf",
+      "ANht",
+      "ANca",
+      "ANdo"
+    ]
+  },
+  {
+    "unitId": "Nsjs",
+    "name": "陈-风暴烈酒",
+    "count": 1,
+    "firstScriptLine": 1924,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANcf",
+      "Acdh",
+      "Acdb",
+      "Acef",
+      "Aamk"
+    ]
+  },
+  {
+    "unitId": "Ntin",
+    "name": "修补匠",
+    "count": 1,
+    "firstScriptLine": 2216,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANsy",
+      "ANcs",
+      "ANeg",
+      "ANrg"
+    ]
+  },
+  {
+    "unitId": "Obla",
+    "name": "剑圣",
+    "count": 1,
+    "firstScriptLine": 1434,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOwk",
+      "AOcr",
+      "AOmi",
+      "AOww"
+    ]
+  },
+  {
+    "unitId": "Ocbh",
+    "name": "卡林-血蹄",
+    "count": 1,
+    "firstScriptLine": 1840,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOsh",
+      "AOae",
+      "AOre",
+      "AOws"
+    ]
+  },
+  {
+    "unitId": "Odrt",
+    "name": "德雷克萨尔",
+    "count": 1,
+    "firstScriptLine": 1856,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOfs",
+      "AOsf",
+      "AOcl",
+      "AOeq"
+    ]
+  },
+  {
+    "unitId": "Ofar",
+    "name": "先知",
+    "count": 1,
+    "firstScriptLine": 1447,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOfs",
+      "AOsf",
+      "AOcl",
+      "AOeq"
+    ]
+  },
+  {
+    "unitId": "Ogld",
+    "name": "古尔丹",
+    "count": 1,
+    "firstScriptLine": 1853,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "Ogrh",
+    "name": "格罗姆-地狱咆哮",
+    "count": 1,
+    "firstScriptLine": 1869,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOwk",
+      "AOcr",
+      "AOmi",
+      "AOww"
+    ]
+  },
+  {
+    "unitId": "Opgh",
+    "name": "格罗姆-地狱咆哮 (着磨的)",
+    "count": 1,
+    "firstScriptLine": 1882,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOwk",
+      "AOcr",
+      "AOmi",
+      "AOww"
+    ]
+  },
+  {
+    "unitId": "Orex",
+    "name": "雷克萨",
+    "count": 1,
+    "firstScriptLine": 1927,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "Arsg",
+      "Arsq",
+      "ANsb",
+      "Arsp",
+      "Aamk"
+    ]
+  },
+  {
+    "unitId": "Orkn",
+    "name": "洛克汗",
+    "count": 1,
+    "firstScriptLine": 1895,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANhw",
+      "ANhx",
+      "Arsw",
+      "AOls",
+      "Aamk"
+    ]
+  },
+  {
+    "unitId": "Osam",
+    "name": "萨穆罗",
+    "count": 1,
+    "firstScriptLine": 1911,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOwk",
+      "AOcr",
+      "AOmi",
+      "AOww"
+    ]
+  },
+  {
+    "unitId": "Oshd",
+    "name": "暗影猎手",
+    "count": 1,
+    "firstScriptLine": 1408,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOhw",
+      "AOhx",
+      "AOsw",
+      "AOvd"
+    ]
+  },
+  {
+    "unitId": "Otch",
+    "name": "牛头人酋长",
+    "count": 1,
+    "firstScriptLine": 1421,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOsh",
+      "AOae",
+      "AOre",
+      "AOws"
+    ]
+  },
+  {
+    "unitId": "Othr",
+    "name": "萨尔",
+    "count": 1,
+    "firstScriptLine": 1898,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AOfs",
+      "AOsf",
+      "AOcl",
+      "AOeq"
+    ]
+  },
+  {
+    "unitId": "Uanb",
+    "name": "阿诺拉克",
+    "count": 1,
+    "firstScriptLine": 1784,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUim",
+      "AUts",
+      "AUcb",
+      "AUls"
+    ]
+  },
+  {
+    "unitId": "Ubal",
+    "name": "巴那泽尔",
+    "count": 1,
+    "firstScriptLine": 1695,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUsl",
+      "AUav",
+      "ANr3",
+      "AOeq",
+      "ACf3"
+    ]
+  },
+  {
+    "unitId": "Uclc",
+    "name": "克尔苏加德 (巫妖，过场动画)",
+    "count": 1,
+    "firstScriptLine": 1813,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUfn",
+      "AUfu",
+      "AUdr",
+      "AUdd"
+    ]
+  },
+  {
+    "unitId": "Ucrl",
+    "name": "地穴领主",
+    "count": 1,
+    "firstScriptLine": 1394,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUim",
+      "AUts",
+      "AUcb",
+      "AUls"
+    ]
+  },
+  {
+    "unitId": "Udea",
+    "name": "死亡骑士",
+    "count": 1,
+    "firstScriptLine": 1381,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUdc",
+      "AUdp",
+      "AUau",
+      "AUan"
+    ]
+  },
+  {
+    "unitId": "Udre",
+    "name": "恐惧魔王",
+    "count": 1,
+    "firstScriptLine": 1354,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUav",
+      "AUsl",
+      "AUcs",
+      "AUin"
+    ]
+  },
+  {
+    "unitId": "Udth",
+    "name": "德赛洛克",
+    "count": 1,
+    "firstScriptLine": 1721,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUsl",
+      "AEsh",
+      "AUcs",
+      "AUdd"
+    ]
+  },
+  {
+    "unitId": "Uear",
+    "name": "阿尔塞斯 (邪恶的)",
+    "count": 1,
+    "firstScriptLine": 1798,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUdc",
+      "AUdp",
+      "AUau",
+      "AUan"
+    ]
+  },
+  {
+    "unitId": "Uktl",
+    "name": "克尔苏加德 (巫妖)",
+    "count": 1,
+    "firstScriptLine": 1681,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUfn",
+      "AUfu",
+      "AUdr",
+      "AUdd"
+    ]
+  },
+  {
+    "unitId": "Ulic",
+    "name": "巫妖",
+    "count": 1,
+    "firstScriptLine": 1367,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUfn",
+      "AUfu",
+      "AUdr",
+      "AUdd"
+    ]
+  },
+  {
+    "unitId": "Umal",
+    "name": "麦尔盖尼斯",
+    "count": 1,
+    "firstScriptLine": 1760,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUsl",
+      "AUcs",
+      "ANsl",
+      "ANdc"
+    ]
+  },
+  {
+    "unitId": "Usyl",
+    "name": "西尔瓦娜斯",
+    "count": 1,
+    "firstScriptLine": 1707,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "ANsi",
+      "ANba",
+      "ANdr",
+      "ANch"
+    ]
+  },
+  {
+    "unitId": "Utic",
+    "name": "提克迪奥斯",
+    "count": 1,
+    "firstScriptLine": 1747,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUsl",
+      "AUcs",
+      "ANrc",
+      "ANfd"
+    ]
+  },
+  {
+    "unitId": "Uvar",
+    "name": "法理玛瑟斯",
+    "count": 1,
+    "firstScriptLine": 1771,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUsl",
+      "AUav",
+      "ANrf",
+      "ANdo"
+    ]
+  },
+  {
+    "unitId": "Uvng",
+    "name": "戴尔维恩格尔",
+    "count": 1,
+    "firstScriptLine": 1734,
+    "uabi": [
+      "AInv"
+    ],
+    "uhab": [
+      "AUav",
+      "AUsl",
+      "AUcs",
+      "AUin"
+    ]
+  },
+  {
+    "unitId": "Uwar",
+    "name": "阿克蒙德",
+    "count": 1,
+    "firstScriptLine": 1641,
+    "uabi": [
+      "AInv",
+      "ACm2"
+    ],
+    "uhab": [
+      "ANrc",
+      "ANdp",
+      "ANfd",
+      "AHbh"
+    ]
+  },
+  {
+    "unitId": "e000",
+    "name": "魔法制成的神奇小团团",
+    "count": 1,
+    "firstScriptLine": 1200,
+    "uabi": [
+      "Avul",
+      "A000",
+      "A001",
+      "A004",
+      "A003"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "e001",
+    "name": "测试伤害用的红气球",
+    "count": 1,
+    "firstScriptLine": 1240,
+    "uabi": [
+      "A002"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "e002",
+    "name": "测试伤害用的紫气球",
+    "count": 1,
+    "firstScriptLine": 1246,
+    "uabi": [
+      "A002"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "e003",
+    "name": "测试伤害用的黄气球",
+    "count": 1,
+    "firstScriptLine": 1249,
+    "uabi": [
+      "A002"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "e004",
+    "name": "测试伤害用的橙气球",
+    "count": 1,
+    "firstScriptLine": 1252,
+    "uabi": [
+      "A002"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "e005",
+    "name": "测试伤害用的绿气球",
+    "count": 1,
+    "firstScriptLine": 1255,
+    "uabi": [
+      "A002"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "e006",
+    "name": "测试伤害用的粉气球",
+    "count": 1,
+    "firstScriptLine": 1258,
+    "uabi": [
+      "A002"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "e007",
+    "name": "测试伤害用的蓝气球",
+    "count": 1,
+    "firstScriptLine": 1243,
+    "uabi": [
+      "A002"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "e008",
+    "name": "测试伤害用的白气球",
+    "count": 1,
+    "firstScriptLine": 1261,
+    "uabi": [
+      "A002"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "eaoe",
+    "name": "知识古树",
+    "count": 1,
+    "firstScriptLine": 358,
+    "uabi": [
+      "Abds",
+      "Aeat",
+      "Aro1"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "eaom",
+    "name": "战争古树",
+    "count": 1,
+    "firstScriptLine": 357,
+    "uabi": [
+      "Abds",
+      "Aeat",
+      "Aro1"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "eaow",
+    "name": "风之古树",
+    "count": 1,
+    "firstScriptLine": 359,
+    "uabi": [
+      "Abds",
+      "Aeat",
+      "Aro1"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "earc",
+    "name": "弓箭手",
+    "count": 1,
+    "firstScriptLine": 605,
+    "uabi": [
+      "Aco2",
+      "Ashm",
+      "Aien",
+      "Ault",
+      "Aegr"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "eate",
+    "name": "长者祭坛",
+    "count": 1,
+    "firstScriptLine": 356,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ebal",
+    "name": "投刃车",
+    "count": 1,
+    "firstScriptLine": 609,
+    "uabi": [
+      "Aimp",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ebsh",
+    "name": "暗夜精灵族战舰",
+    "count": 1,
+    "firstScriptLine": 701,
+    "uabi": [
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "echm",
+    "name": "奇美拉",
+    "count": 1,
+    "firstScriptLine": 612,
+    "uabi": [
+      "Acor",
+      "Alit",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "edcm",
+    "name": "利爪德鲁伊 (变熊)",
+    "count": 1,
+    "firstScriptLine": 622,
+    "uabi": [
+      "Abrf",
+      "Ara2",
+      "Aien",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "eden",
+    "name": "奇迹古树",
+    "count": 1,
+    "firstScriptLine": 363,
+    "uabi": [
+      "Abds",
+      "Aall",
+      "Aeat",
+      "Aro1",
+      "Apit"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "edes",
+    "name": "暗夜精灵族护卫舰",
+    "count": 1,
+    "firstScriptLine": 700,
+    "uabi": [
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "edob",
+    "name": "猎手大厅",
+    "count": 1,
+    "firstScriptLine": 360,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "edoc",
+    "name": "利爪德鲁伊 (暗夜精灵族形态)",
+    "count": 1,
+    "firstScriptLine": 615,
+    "uabi": [
+      "Abrf",
+      "Arej",
+      "Aroa",
+      "Aien",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "edos",
+    "name": "奇美拉栖木",
+    "count": 1,
+    "firstScriptLine": 362,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "edot",
+    "name": "猛禽德鲁伊 (暗夜精灵族形态)",
+    "count": 1,
+    "firstScriptLine": 613,
+    "uabi": [
+      "Acyc",
+      "Arav",
+      "Afae",
+      "Aien",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "edry",
+    "name": "树妖",
+    "count": 1,
+    "firstScriptLine": 607,
+    "uabi": [
+      "Aadm",
+      "Amim",
+      "Aspo",
+      "Aien",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "edtm",
+    "name": "猛禽德鲁伊 (风暴之鸦形态)",
+    "count": 1,
+    "firstScriptLine": 620,
+    "uabi": [
+      "Arav",
+      "Afa2",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "efdr",
+    "name": "精灵龙",
+    "count": 1,
+    "firstScriptLine": 618,
+    "uabi": [
+      "Amim",
+      "Amfl",
+      "Apsh",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "efon",
+    "name": "树人",
+    "count": 1,
+    "firstScriptLine": 624,
+    "uabi": [
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "egol",
+    "name": "被缠绕的金矿",
+    "count": 1,
+    "firstScriptLine": 389,
+    "uabi": [
+      "Abds",
+      "Aenc",
+      "Slo2",
+      "Adri",
+      "Aegm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ehip",
+    "name": "角鹰兽",
+    "count": 1,
+    "firstScriptLine": 610,
+    "uabi": [
+      "Aco3",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ehpr",
+    "name": "角鹰兽骑士",
+    "count": 1,
+    "firstScriptLine": 611,
+    "uabi": [
+      "Adec",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "eilw",
+    "name": "囚车",
+    "count": 1,
+    "firstScriptLine": 573,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "emow",
+    "name": "月亮井",
+    "count": 1,
+    "firstScriptLine": 354,
+    "uabi": [
+      "Abds",
+      "Ambt"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "emtg",
+    "name": "山岭巨人",
+    "count": 1,
+    "firstScriptLine": 617,
+    "uabi": [
+      "Atau",
+      "Agra",
+      "Arsk",
+      "Assk",
+      "Aien"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "enec",
+    "name": "暗夜精灵信使",
+    "count": 1,
+    "firstScriptLine": 572,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ensh",
+    "name": "娜萨",
+    "count": 1,
+    "firstScriptLine": 599,
+    "uabi": [
+      "Aesr",
+      "Ashm",
+      "Amgr"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "esen",
+    "name": "女猎手",
+    "count": 1,
+    "firstScriptLine": 606,
+    "uabi": [
+      "Aesn",
+      "Ashm",
+      "Amgl",
+      "Aien",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "eshd",
+    "name": "塞恩德里斯",
+    "count": 1,
+    "firstScriptLine": 703,
+    "uabi": [
+      "Ashm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "eshy",
+    "name": "暗夜精灵族船坞",
+    "count": 1,
+    "firstScriptLine": 445,
+    "uabi": [
+      "Abds",
+      "Ane2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "espv",
+    "name": "复仇天神",
+    "count": 1,
+    "firstScriptLine": 626,
+    "uabi": [
+      "ACmi",
+      "Asp1",
+      "ACrk",
+      "Avng"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "etoa",
+    "name": "远古之树",
+    "count": 1,
+    "firstScriptLine": 352,
+    "uabi": [
+      "Aent",
+      "Aeat",
+      "Aro1",
+      "Abdl",
+      "Atol",
+      "Arlm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "etoe",
+    "name": "永恒之树",
+    "count": 1,
+    "firstScriptLine": 353,
+    "uabi": [
+      "Aent",
+      "Aeat",
+      "Aro1",
+      "Abdl",
+      "Atol",
+      "Arlm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "etol",
+    "name": "生命之树",
+    "count": 1,
+    "firstScriptLine": 350,
+    "uabi": [
+      "Aent",
+      "Aeat",
+      "Aro1",
+      "Abdl",
+      "Atol",
+      "Arlm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "etrp",
+    "name": "远古守护者",
+    "count": 1,
+    "firstScriptLine": 361,
+    "uabi": [
+      "Abds",
+      "Aeat",
+      "Aro2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "etrs",
+    "name": "暗夜精灵族运输船",
+    "count": 1,
+    "firstScriptLine": 699,
+    "uabi": [
+      "Sch5",
+      "Slo3",
+      "Sdro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "even",
+    "name": "复仇之魂",
+    "count": 1,
+    "firstScriptLine": 628,
+    "uabi": [
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ewsp",
+    "name": "小精灵",
+    "count": 1,
+    "firstScriptLine": 604,
+    "uabi": [
+      "Adtn",
+      "Aren",
+      "Awha",
+      "Ault"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "halt",
+    "name": "国王祭坛",
+    "count": 1,
+    "firstScriptLine": 313,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "harm",
+    "name": "车间",
+    "count": 1,
+    "firstScriptLine": 317,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "haro",
+    "name": "神秘了望台",
+    "count": 1,
+    "firstScriptLine": 475,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hars",
+    "name": "神秘圣地",
+    "count": 1,
+    "firstScriptLine": 318,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hatw",
+    "name": "神秘之塔",
+    "count": 1,
+    "firstScriptLine": 323,
+    "uabi": [
+      "Abds",
+      "Afbt",
+      "AHta",
+      "Adts"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hbar",
+    "name": "兵营",
+    "count": 1,
+    "firstScriptLine": 314,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hbew",
+    "name": "车",
+    "count": 1,
+    "firstScriptLine": 754,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "hbla",
+    "name": "铁匠铺",
+    "count": 1,
+    "firstScriptLine": 316,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hbot",
+    "name": "人族运输船",
+    "count": 1,
+    "firstScriptLine": 600,
+    "uabi": [
+      "Sch5",
+      "Slo3",
+      "Sdro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hbsh",
+    "name": "人族战舰",
+    "count": 1,
+    "firstScriptLine": 602,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "hcas",
+    "name": "城堡",
+    "count": 1,
+    "firstScriptLine": 311,
+    "uabi": [
+      "Abdl",
+      "Amic",
+      "Argl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hcth",
+    "name": "船长",
+    "count": 1,
+    "firstScriptLine": 736,
+    "uabi": [
+      "Adef"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hctw",
+    "name": "炮塔",
+    "count": 1,
+    "firstScriptLine": 322,
+    "uabi": [
+      "Abds",
+      "Adts"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hdes",
+    "name": "人族护卫舰",
+    "count": 1,
+    "firstScriptLine": 601,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "hdhw",
+    "name": "龙鹰骑士",
+    "count": 1,
+    "firstScriptLine": 688,
+    "uabi": [
+      "Aclf",
+      "Amls"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hfoo",
+    "name": "步兵",
+    "count": 1,
+    "firstScriptLine": 675,
+    "uabi": [
+      "Adef",
+      "Aihn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hgra",
+    "name": "狮鹫笼",
+    "count": 1,
+    "firstScriptLine": 319,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hgry",
+    "name": "狮鹫骑士",
+    "count": 1,
+    "firstScriptLine": 680,
+    "uabi": [
+      "Asth"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hgtw",
+    "name": "防御塔",
+    "count": 1,
+    "firstScriptLine": 321,
+    "uabi": [
+      "Abds",
+      "Adts"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hgyr",
+    "name": "飞行机器",
+    "count": 1,
+    "firstScriptLine": 679,
+    "uabi": [
+      "Agyb",
+      "Agyv",
+      "Aflk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hhdl",
+    "name": "无人之马",
+    "count": 1,
+    "firstScriptLine": 750,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "hhes",
+    "name": "剑士",
+    "count": 1,
+    "firstScriptLine": 735,
+    "uabi": [
+      "Adef"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hhou",
+    "name": "农场",
+    "count": 1,
+    "firstScriptLine": 312,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hkee",
+    "name": "主城",
+    "count": 1,
+    "firstScriptLine": 310,
+    "uabi": [
+      "Abdl",
+      "Amic",
+      "Argl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hkni",
+    "name": "骑士",
+    "count": 1,
+    "firstScriptLine": 676,
+    "uabi": [
+      "Aihn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hlum",
+    "name": "伐木场",
+    "count": 1,
+    "firstScriptLine": 315,
+    "uabi": [
+      "Abds",
+      "Arlm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hmpr",
+    "name": "牧师",
+    "count": 1,
+    "firstScriptLine": 681,
+    "uabi": [
+      "Ahea",
+      "Ainf",
+      "Adis",
+      "Aihn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hmtm",
+    "name": "迫击炮小队",
+    "count": 1,
+    "firstScriptLine": 678,
+    "uabi": [
+      "Afla",
+      "Afsh"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hmtt",
+    "name": "蒸汽机车",
+    "count": 1,
+    "firstScriptLine": 685,
+    "uabi": [
+      "Srtt",
+      "Aroc"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hpea",
+    "name": "农民",
+    "count": 1,
+    "firstScriptLine": 674,
+    "uabi": [
+      "Ahar",
+      "Amil",
+      "Ahrp"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hphx",
+    "name": "火凤凰",
+    "count": 1,
+    "firstScriptLine": 692,
+    "uabi": [
+      "Aphx",
+      "ACmi",
+      "ACrk",
+      "Apxf"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hprt",
+    "name": "传送门",
+    "count": 1,
+    "firstScriptLine": 1214,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "hrdh",
+    "name": "背负背包的马",
+    "count": 1,
+    "firstScriptLine": 752,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "hrif",
+    "name": "矮人火枪手",
+    "count": 1,
+    "firstScriptLine": 677,
+    "uabi": [
+      "Aihn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hshy",
+    "name": "人族船坞",
+    "count": 1,
+    "firstScriptLine": 443,
+    "uabi": [
+      "Ane2",
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hsor",
+    "name": "女巫",
+    "count": 1,
+    "firstScriptLine": 683,
+    "uabi": [
+      "Aivs",
+      "Aply",
+      "Aslo",
+      "Aihn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hspt",
+    "name": "魔法破坏者",
+    "count": 1,
+    "firstScriptLine": 686,
+    "uabi": [
+      "Asps",
+      "Acmg",
+      "Amim",
+      "Afbk",
+      "Aihn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "htow",
+    "name": "城镇大厅",
+    "count": 1,
+    "firstScriptLine": 307,
+    "uabi": [
+      "Abdl",
+      "Argl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hvlt",
+    "name": "神秘藏宝室",
+    "count": 1,
+    "firstScriptLine": 324,
+    "uabi": [
+      "Abds",
+      "Aall",
+      "Apit"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "hwt3",
+    "name": "水元素 (等级 3)",
+    "count": 1,
+    "firstScriptLine": 691,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "hwtw",
+    "name": "哨塔",
+    "count": 1,
+    "firstScriptLine": 320,
+    "uabi": [
+      "Abds",
+      "Adts"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nadk",
+    "name": "蓝蜉蝣",
+    "count": 1,
+    "firstScriptLine": 1188,
+    "uabi": [
+      "Afrb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nadr",
+    "name": "蓝龙",
+    "count": 1,
+    "firstScriptLine": 1187,
+    "uabi": [
+      "Advc",
+      "ACdv",
+      "Afrb",
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nadw",
+    "name": "蓝幼龙",
+    "count": 1,
+    "firstScriptLine": 1189,
+    "uabi": [
+      "Afrb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nahy",
+    "name": "远古九头怪蛇",
+    "count": 1,
+    "firstScriptLine": 902,
+    "uabi": [
+      "Aspo",
+      "Awrh",
+      "ACdv",
+      "Advc",
+      "Aspy"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nalb",
+    "name": "信天翁",
+    "count": 1,
+    "firstScriptLine": 589,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nanb",
+    "name": "阿卡那瑟德刺人",
+    "count": 1,
+    "firstScriptLine": 1090,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nanc",
+    "name": "水晶阿卡那瑟德",
+    "count": 1,
+    "firstScriptLine": 1091,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nane",
+    "name": "阿卡那瑟德掘地者",
+    "count": 1,
+    "firstScriptLine": 1087,
+    "uabi": [
+      "ACvs",
+      "ACss"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nano",
+    "name": "阿卡那瑟德领主",
+    "count": 1,
+    "firstScriptLine": 1086,
+    "uabi": [
+      "ACac"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nanw",
+    "name": "阿卡那瑟德战士",
+    "count": 1,
+    "firstScriptLine": 1089,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "narg",
+    "name": "傀儡战士",
+    "count": 1,
+    "firstScriptLine": 846,
+    "uabi": [
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nass",
+    "name": "刺客",
+    "count": 1,
+    "firstScriptLine": 1164,
+    "uabi": [
+      "Ashm",
+      "ACvs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nba2",
+    "name": "毁灭守卫 (召唤的)",
+    "count": 1,
+    "firstScriptLine": 766,
+    "uabi": [
+      "ACcr",
+      "Adsm",
+      "Awrs",
+      "ACrf",
+      "ACsk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbal",
+    "name": "毁灭守卫 (标准)",
+    "count": 1,
+    "firstScriptLine": 827,
+    "uabi": [
+      "ACcr",
+      "Adsm",
+      "Awrs",
+      "ACrf",
+      "ACsk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nban",
+    "name": "强盗",
+    "count": 1,
+    "firstScriptLine": 1167,
+    "uabi": [
+      "Ashm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbda",
+    "name": "龙卵学徒",
+    "count": 1,
+    "firstScriptLine": 1097,
+    "uabi": [
+      "ACrj",
+      "ACev"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbdk",
+    "name": "黑蜉蝣",
+    "count": 1,
+    "firstScriptLine": 1185,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nbdm",
+    "name": "龙卵盗贼",
+    "count": 1,
+    "firstScriptLine": 1099,
+    "uabi": [
+      "ACev"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbdo",
+    "name": "龙卵领主",
+    "count": 1,
+    "firstScriptLine": 1092,
+    "uabi": [
+      "ACev",
+      "ACav",
+      "ACbf"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbdr",
+    "name": "红幼龙",
+    "count": 1,
+    "firstScriptLine": 1186,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nbds",
+    "name": "龙之男巫",
+    "count": 1,
+    "firstScriptLine": 1094,
+    "uabi": [
+      "ACfn",
+      "ACev"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbdw",
+    "name": "龙卵战士",
+    "count": 1,
+    "firstScriptLine": 1096,
+    "uabi": [
+      "ACev"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbee",
+    "name": "血精灵工程师",
+    "count": 1,
+    "firstScriptLine": 753,
+    "uabi": [
+      "Ahar",
+      "Ahrp"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbel",
+    "name": "血精灵中尉",
+    "count": 1,
+    "firstScriptLine": 755,
+    "uabi": [
+      "Asps",
+      "Amim",
+      "Aiun"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbfl",
+    "name": "血浴之泉",
+    "count": 1,
+    "firstScriptLine": 440,
+    "uabi": [
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbld",
+    "name": "强盗领主",
+    "count": 1,
+    "firstScriptLine": 1161,
+    "uabi": [
+      "Ashm",
+      "ACav",
+      "ACds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbot",
+    "name": "运输船",
+    "count": 1,
+    "firstScriptLine": 780,
+    "uabi": [
+      "Sch5",
+      "Slo3",
+      "Sdro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbrg",
+    "name": "土匪",
+    "count": 1,
+    "firstScriptLine": 1166,
+    "uabi": [
+      "Ashm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbse",
+    "name": "复活石 (面向东南的)",
+    "count": 1,
+    "firstScriptLine": 534,
+    "uabi": [
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbsm",
+    "name": "召唤底座之书",
+    "count": 1,
+    "firstScriptLine": 497,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nbsp",
+    "name": "船只",
+    "count": 1,
+    "firstScriptLine": 1216,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nbsw",
+    "name": "复活石 (面向西南的)",
+    "count": 1,
+    "firstScriptLine": 535,
+    "uabi": [
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbt1",
+    "name": "巨石之塔",
+    "count": 1,
+    "firstScriptLine": 478,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nbt2",
+    "name": "高级巨石之塔",
+    "count": 1,
+    "firstScriptLine": 483,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nbwd",
+    "name": "兽穴",
+    "count": 1,
+    "firstScriptLine": 504,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nbwm",
+    "name": "黑龙",
+    "count": 1,
+    "firstScriptLine": 1184,
+    "uabi": [
+      "Advc",
+      "ACdv",
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbzd",
+    "name": "青龙",
+    "count": 1,
+    "firstScriptLine": 1190,
+    "uabi": [
+      "Advc",
+      "ACdv",
+      "Alit",
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbzk",
+    "name": "青蜉蝣",
+    "count": 1,
+    "firstScriptLine": 1191,
+    "uabi": [
+      "Alit"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nbzw",
+    "name": "青幼龙",
+    "count": 1,
+    "firstScriptLine": 1192,
+    "uabi": [
+      "Alit"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncap",
+    "name": "远古守护者",
+    "count": 1,
+    "firstScriptLine": 501,
+    "uabi": [
+      "Aeat",
+      "Aro2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncat",
+    "name": "达拉内尔粉碎者",
+    "count": 1,
+    "firstScriptLine": 795,
+    "uabi": [
+      "Abof"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncaw",
+    "name": "战争古树",
+    "count": 1,
+    "firstScriptLine": 502,
+    "uabi": [
+      "Aeat",
+      "Aro1"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncb0",
+    "name": "城市建筑物 0",
+    "count": 1,
+    "firstScriptLine": 516,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncb1",
+    "name": "城市建筑物 1",
+    "count": 1,
+    "firstScriptLine": 517,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncb2",
+    "name": "城市建筑物 2",
+    "count": 1,
+    "firstScriptLine": 518,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncb3",
+    "name": "城市建筑物 3",
+    "count": 1,
+    "firstScriptLine": 519,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncb4",
+    "name": "城市建筑物 4",
+    "count": 1,
+    "firstScriptLine": 520,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncb5",
+    "name": "城市建筑物 5",
+    "count": 1,
+    "firstScriptLine": 521,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncb6",
+    "name": "城市建筑物 6",
+    "count": 1,
+    "firstScriptLine": 522,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncb7",
+    "name": "城市建筑物 7",
+    "count": 1,
+    "firstScriptLine": 523,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncb8",
+    "name": "城市建筑物 8",
+    "count": 1,
+    "firstScriptLine": 524,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncb9",
+    "name": "城市建筑物 9",
+    "count": 1,
+    "firstScriptLine": 525,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncba",
+    "name": "城市建筑物 10",
+    "count": 1,
+    "firstScriptLine": 526,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncbb",
+    "name": "城市建筑物 11",
+    "count": 1,
+    "firstScriptLine": 527,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncbc",
+    "name": "城市建筑物 12",
+    "count": 1,
+    "firstScriptLine": 529,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncbd",
+    "name": "城市建筑物 13",
+    "count": 1,
+    "firstScriptLine": 530,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncbe",
+    "name": "城市建筑物 14",
+    "count": 1,
+    "firstScriptLine": 531,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncbf",
+    "name": "城市建筑物 15",
+    "count": 1,
+    "firstScriptLine": 528,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncea",
+    "name": "半人马弓箭手",
+    "count": 1,
+    "firstScriptLine": 1143,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncen",
+    "name": "半人马先行者",
+    "count": 1,
+    "firstScriptLine": 1141,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncer",
+    "name": "半人马苦工",
+    "count": 1,
+    "firstScriptLine": 1142,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncfs",
+    "name": "水奴",
+    "count": 1,
+    "firstScriptLine": 571,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncg2",
+    "name": "人工地精",
+    "count": 1,
+    "firstScriptLine": 776,
+    "uabi": [
+      "Asd3"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nchg",
+    "name": "邪恶的兽族步兵",
+    "count": 1,
+    "firstScriptLine": 717,
+    "uabi": [
+      "Asal"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nchp",
+    "name": "牧师",
+    "count": 1,
+    "firstScriptLine": 744,
+    "uabi": [
+      "Anh2",
+      "ACif",
+      "Adsm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nchr",
+    "name": "邪恶的掠夺者",
+    "count": 1,
+    "firstScriptLine": 718,
+    "uabi": [
+      "Aens",
+      "Asal"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nchw",
+    "name": "邪恶的巫师",
+    "count": 1,
+    "firstScriptLine": 715,
+    "uabi": [
+      "Awfb",
+      "Suhf",
+      "Scri"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncim",
+    "name": "半人马刺客",
+    "count": 1,
+    "firstScriptLine": 1139,
+    "uabi": [
+      "ACsa"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nckb",
+    "name": "邪恶的科多兽",
+    "count": 1,
+    "firstScriptLine": 719,
+    "uabi": [
+      "Aakb",
+      "Advc",
+      "Adev"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncks",
+    "name": "半人马巫师",
+    "count": 1,
+    "firstScriptLine": 1137,
+    "uabi": [
+      "ACbl",
+      "ACdm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncmw",
+    "name": "月亮井",
+    "count": 1,
+    "firstScriptLine": 452,
+    "uabi": [
+      "Ambt"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncnk",
+    "name": "半人马可汗",
+    "count": 1,
+    "firstScriptLine": 1135,
+    "uabi": [
+      "SCae",
+      "ACrn",
+      "Awrs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncnt",
+    "name": "半人马帐篷",
+    "count": 1,
+    "firstScriptLine": 371,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncop",
+    "name": "能量圈",
+    "count": 1,
+    "firstScriptLine": 536,
+    "uabi": [
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncp2",
+    "name": "能量圈 (中型)",
+    "count": 1,
+    "firstScriptLine": 538,
+    "uabi": [
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncp3",
+    "name": "能量圈 (大型的)",
+    "count": 1,
+    "firstScriptLine": 537,
+    "uabi": [
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncpn",
+    "name": "邪恶的苦工",
+    "count": 1,
+    "firstScriptLine": 720,
+    "uabi": [
+      "Ahar",
+      "Arep",
+      "Asal"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncrb",
+    "name": "螃蟹",
+    "count": 1,
+    "firstScriptLine": 591,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nct1",
+    "name": "半人马帐篷 (2)",
+    "count": 1,
+    "firstScriptLine": 372,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nct2",
+    "name": "半人马帐篷 (3)",
+    "count": 1,
+    "firstScriptLine": 373,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ncta",
+    "name": "远古之树",
+    "count": 1,
+    "firstScriptLine": 499,
+    "uabi": [
+      "Aent",
+      "Aeat",
+      "Aro1",
+      "Atol"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ncte",
+    "name": "永恒之树",
+    "count": 1,
+    "firstScriptLine": 500,
+    "uabi": [
+      "Aent",
+      "Aeat",
+      "Aro1",
+      "Atol"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nctl",
+    "name": "生命之树",
+    "count": 1,
+    "firstScriptLine": 498,
+    "uabi": [
+      "Aent",
+      "Aeat",
+      "Aro1",
+      "Atol"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndch",
+    "name": "达拉内尔酋长之屋",
+    "count": 1,
+    "firstScriptLine": 379,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nder",
+    "name": "雄鹿",
+    "count": 1,
+    "firstScriptLine": 577,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndfl",
+    "name": "被污染的生命之泉",
+    "count": 1,
+    "firstScriptLine": 441,
+    "uabi": [
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndgt",
+    "name": "达拉然守卫塔",
+    "count": 1,
+    "firstScriptLine": 462,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndh0",
+    "name": "达拉内尔小屋",
+    "count": 1,
+    "firstScriptLine": 377,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndh1",
+    "name": "达拉内尔小屋",
+    "count": 1,
+    "firstScriptLine": 378,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndh2",
+    "name": "达拉内尔港口",
+    "count": 1,
+    "firstScriptLine": 453,
+    "uabi": [
+      "Abdl",
+      "Argl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndh3",
+    "name": "达拉内尔兵营",
+    "count": 1,
+    "firstScriptLine": 514,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndh4",
+    "name": "先知洞穴",
+    "count": 1,
+    "firstScriptLine": 515,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndke",
+    "name": "异次元大门 (面向最南方)",
+    "count": 1,
+    "firstScriptLine": 532,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndkw",
+    "name": "异次元大门 (面向最南方)",
+    "count": 1,
+    "firstScriptLine": 533,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndmg",
+    "name": "恶魔之门",
+    "count": 1,
+    "firstScriptLine": 494,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndmu",
+    "name": "达拉然之变种怪物",
+    "count": 1,
+    "firstScriptLine": 941,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndog",
+    "name": "野狗",
+    "count": 1,
+    "firstScriptLine": 583,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndqn",
+    "name": "女妖精",
+    "count": 1,
+    "firstScriptLine": 818,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndqp",
+    "name": "痛苦少女",
+    "count": 1,
+    "firstScriptLine": 813,
+    "uabi": [
+      "ACdr",
+      "ACss"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndqs",
+    "name": "苦难女王",
+    "count": 1,
+    "firstScriptLine": 811,
+    "uabi": [
+      "ACdc",
+      "ACua",
+      "ACch"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndqt",
+    "name": "恶妇",
+    "count": 1,
+    "firstScriptLine": 815,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndqv",
+    "name": "恶男",
+    "count": 1,
+    "firstScriptLine": 816,
+    "uabi": [
+      "ACsi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndr3",
+    "name": "大黑暗之奴",
+    "count": 1,
+    "firstScriptLine": 765,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrb",
+    "name": "龙之栖木",
+    "count": 1,
+    "firstScriptLine": 488,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrd",
+    "name": "达拉内尔暗黑屠杀者",
+    "count": 1,
+    "firstScriptLine": 788,
+    "uabi": [
+      "ACim"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrf",
+    "name": "达拉内尔守卫",
+    "count": 1,
+    "firstScriptLine": 603,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrg",
+    "name": "绿龙巢穴",
+    "count": 1,
+    "firstScriptLine": 406,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrh",
+    "name": "达拉内尔先驱",
+    "count": 1,
+    "firstScriptLine": 786,
+    "uabi": [
+      "Ache",
+      "ACbb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrj",
+    "name": "达拉然之孤胆怪物",
+    "count": 1,
+    "firstScriptLine": 942,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrk",
+    "name": "黑龙巢穴",
+    "count": 1,
+    "firstScriptLine": 403,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrl",
+    "name": "达拉内尔工人",
+    "count": 1,
+    "firstScriptLine": 792,
+    "uabi": [
+      "Ahar",
+      "Arep"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrm",
+    "name": "达拉内尔信徒",
+    "count": 1,
+    "firstScriptLine": 782,
+    "uabi": [
+      "Anh1"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrn",
+    "name": "达拉内尔辩护者",
+    "count": 1,
+    "firstScriptLine": 794,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndro",
+    "name": "耐瑟龙栖木",
+    "count": 1,
+    "firstScriptLine": 402,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrp",
+    "name": "达拉内尔护卫",
+    "count": 1,
+    "firstScriptLine": 784,
+    "uabi": [
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrr",
+    "name": "红龙巢穴",
+    "count": 1,
+    "firstScriptLine": 404,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrs",
+    "name": "达拉内尔先知",
+    "count": 1,
+    "firstScriptLine": 790,
+    "uabi": [
+      "ACsw",
+      "ACba",
+      "AChv"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrt",
+    "name": "达拉内尔漫步者",
+    "count": 1,
+    "firstScriptLine": 793,
+    "uabi": [
+      "Apiv",
+      "ACev",
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndru",
+    "name": "蓝龙巢穴",
+    "count": 1,
+    "firstScriptLine": 405,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrv",
+    "name": "深渊幽灵",
+    "count": 1,
+    "firstScriptLine": 951,
+    "uabi": [
+      "ACwe"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrw",
+    "name": "达拉内尔哨兵",
+    "count": 1,
+    "firstScriptLine": 785,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndrz",
+    "name": "青龙巢穴",
+    "count": 1,
+    "firstScriptLine": 407,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndt1",
+    "name": "冰霜之塔",
+    "count": 1,
+    "firstScriptLine": 477,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndt2",
+    "name": "高级冰霜之塔",
+    "count": 1,
+    "firstScriptLine": 482,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndtb",
+    "name": "黑魔狂战士",
+    "count": 1,
+    "firstScriptLine": 987,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndth",
+    "name": "黑魔高级牧师",
+    "count": 1,
+    "firstScriptLine": 984,
+    "uabi": [
+      "Anh2",
+      "ACsl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndtp",
+    "name": "黑魔影子牧师",
+    "count": 1,
+    "firstScriptLine": 989,
+    "uabi": [
+      "Anh1"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndtr",
+    "name": "黑暗巨魔",
+    "count": 1,
+    "firstScriptLine": 992,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ndtt",
+    "name": "黑魔猎手",
+    "count": 1,
+    "firstScriptLine": 988,
+    "uabi": [
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndtw",
+    "name": "黑魔首领",
+    "count": 1,
+    "firstScriptLine": 983,
+    "uabi": [
+      "ACat"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ndwm",
+    "name": "沙丘之虫",
+    "count": 1,
+    "firstScriptLine": 580,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nech",
+    "name": "小鸡",
+    "count": 1,
+    "firstScriptLine": 575,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "necr",
+    "name": "兔子",
+    "count": 1,
+    "firstScriptLine": 550,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nef0",
+    "name": "高等精灵农场 1",
+    "count": 1,
+    "firstScriptLine": 465,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nef1",
+    "name": "高等精灵农场 2",
+    "count": 1,
+    "firstScriptLine": 466,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nef2",
+    "name": "高等精灵农场 3",
+    "count": 1,
+    "firstScriptLine": 467,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nef3",
+    "name": "高等精灵农场 4",
+    "count": 1,
+    "firstScriptLine": 468,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nef4",
+    "name": "高等精灵农场 5",
+    "count": 1,
+    "firstScriptLine": 469,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nef5",
+    "name": "高等精灵农场 6",
+    "count": 1,
+    "firstScriptLine": 470,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nef6",
+    "name": "高等精灵农场 7",
+    "count": 1,
+    "firstScriptLine": 471,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nef7",
+    "name": "高等精灵农场 8",
+    "count": 1,
+    "firstScriptLine": 472,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nefm",
+    "name": "高等精灵农场",
+    "count": 1,
+    "firstScriptLine": 464,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "negf",
+    "name": "地怒之塔",
+    "count": 1,
+    "firstScriptLine": 460,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "negm",
+    "name": "天怒之塔",
+    "count": 1,
+    "firstScriptLine": 459,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "negt",
+    "name": "高等精灵防御塔",
+    "count": 1,
+    "firstScriptLine": 461,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "negz",
+    "name": "工程师加兹劳",
+    "count": 1,
+    "firstScriptLine": 733,
+    "uabi": [
+      "Asds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nehy",
+    "name": "九头怪蛇长者",
+    "count": 1,
+    "firstScriptLine": 904,
+    "uabi": [
+      "ACff"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nelb",
+    "name": "狂暴元素",
+    "count": 1,
+    "firstScriptLine": 882,
+    "uabi": [
+      "ACmi",
+      "ACfn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nele",
+    "name": "狂怒元素",
+    "count": 1,
+    "firstScriptLine": 884,
+    "uabi": [
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nemi",
+    "name": "使者",
+    "count": 1,
+    "firstScriptLine": 737,
+    "uabi": [
+      "Ahea",
+      "Ainf",
+      "Adis"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nenc",
+    "name": "堕落树人",
+    "count": 1,
+    "firstScriptLine": 969,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nenf",
+    "name": "强制者",
+    "count": 1,
+    "firstScriptLine": 1163,
+    "uabi": [
+      "Ashm",
+      "ACev"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nenp",
+    "name": "毒性树人",
+    "count": 1,
+    "firstScriptLine": 967,
+    "uabi": [
+      "Aenr",
+      "ACvs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nepl",
+    "name": "灾祸树人",
+    "count": 1,
+    "firstScriptLine": 965,
+    "uabi": [
+      "Aenr",
+      "Aap3"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nerd",
+    "name": "埃瑞达-信魔者",
+    "count": 1,
+    "firstScriptLine": 798,
+    "uabi": [
+      "ACpa",
+      "ANfb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ners",
+    "name": "埃瑞达男巫",
+    "count": 1,
+    "firstScriptLine": 800,
+    "uabi": [
+      "ACdm",
+      "ACsl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nerw",
+    "name": "埃瑞达法师",
+    "count": 1,
+    "firstScriptLine": 796,
+    "uabi": [
+      "ACbh",
+      "ACfd",
+      "ACmf"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "net1",
+    "name": "能量之塔",
+    "count": 1,
+    "firstScriptLine": 481,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "net2",
+    "name": "高级能量之塔",
+    "count": 1,
+    "firstScriptLine": 486,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfa2",
+    "name": "口袋工厂 (Level 3)",
+    "count": 1,
+    "firstScriptLine": 775,
+    "uabi": [
+      "ARal"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfbr",
+    "name": "野猪",
+    "count": 1,
+    "firstScriptLine": 581,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfel",
+    "name": "邪恶漫步者",
+    "count": 1,
+    "firstScriptLine": 831,
+    "uabi": [
+      "Ambb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfgb",
+    "name": "血恶魔",
+    "count": 1,
+    "firstScriptLine": 809,
+    "uabi": [
+      "ACce"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfgl",
+    "name": "灵肉傀儡",
+    "count": 1,
+    "firstScriptLine": 849,
+    "uabi": [
+      "ACsh",
+      "ACcr"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfgo",
+    "name": "遗忘者",
+    "count": 1,
+    "firstScriptLine": 308,
+    "uabi": [
+      "ACfb",
+      "ACch",
+      "ACtn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfgt",
+    "name": "触须",
+    "count": 4,
+    "firstScriptLine": 850,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfgu",
+    "name": "狂暴守卫",
+    "count": 1,
+    "firstScriptLine": 810,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfh0",
+    "name": "森林巨魔小屋",
+    "count": 1,
+    "firstScriptLine": 382,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfh1",
+    "name": "森林巨魔小屋",
+    "count": 1,
+    "firstScriptLine": 381,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfnp",
+    "name": "威力之泉",
+    "count": 1,
+    "firstScriptLine": 442,
+    "uabi": [
+      "ACnr",
+      "ANre",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfod",
+    "name": "无名死灵",
+    "count": 1,
+    "firstScriptLine": 854,
+    "uabi": [
+      "ACad",
+      "ACsi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfoh",
+    "name": "生命之泉",
+    "count": 1,
+    "firstScriptLine": 392,
+    "uabi": [
+      "Avul",
+      "ACnr"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfor",
+    "name": "无名骗士",
+    "count": 1,
+    "firstScriptLine": 858,
+    "uabi": [
+      "ACcs",
+      "ACpu"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfot",
+    "name": "无名恐怖者",
+    "count": 1,
+    "firstScriptLine": 856,
+    "uabi": [
+      "ACsl",
+      "ACmf"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfov",
+    "name": "领主",
+    "count": 1,
+    "firstScriptLine": 807,
+    "uabi": [
+      "Acht",
+      "ACce",
+      "ACvp"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfpc",
+    "name": "北极熊怪战士",
+    "count": 1,
+    "firstScriptLine": 1052,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfpe",
+    "name": "北极熊怪萨满长者",
+    "count": 1,
+    "firstScriptLine": 1050,
+    "uabi": [
+      "AChv",
+      "ACfn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfpl",
+    "name": "北极熊怪",
+    "count": 1,
+    "firstScriptLine": 1057,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfps",
+    "name": "北极熊怪萨满",
+    "count": 1,
+    "firstScriptLine": 1055,
+    "uabi": [
+      "ACf2",
+      "ACdm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfpt",
+    "name": "北极熊怪追踪者",
+    "count": 1,
+    "firstScriptLine": 1053,
+    "uabi": [
+      "ACsw"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfpu",
+    "name": "北极熊怪乌萨战士",
+    "count": 1,
+    "firstScriptLine": 1048,
+    "uabi": [
+      "Awrs",
+      "ACac"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfr1",
+    "name": "熊怪小屋",
+    "count": 1,
+    "firstScriptLine": 369,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfr2",
+    "name": "熊怪小屋",
+    "count": 1,
+    "firstScriptLine": 370,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfra",
+    "name": "熊怪乌萨战士",
+    "count": 1,
+    "firstScriptLine": 1058,
+    "uabi": [
+      "Awrs",
+      "ACac"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfrb",
+    "name": "熊怪追踪者",
+    "count": 1,
+    "firstScriptLine": 1063,
+    "uabi": [
+      "ACff"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfre",
+    "name": "熊怪萨满长者",
+    "count": 1,
+    "firstScriptLine": 1060,
+    "uabi": [
+      "ACr2",
+      "ACls"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfrg",
+    "name": "熊怪战士",
+    "count": 1,
+    "firstScriptLine": 1062,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfrl",
+    "name": "熊怪",
+    "count": 1,
+    "firstScriptLine": 1067,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfrm",
+    "name": "霜之哀伤底座",
+    "count": 1,
+    "firstScriptLine": 496,
+    "uabi": [
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfro",
+    "name": "青蛙",
+    "count": 1,
+    "firstScriptLine": 578,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfrp",
+    "name": "熊猫",
+    "count": 1,
+    "firstScriptLine": 1068,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfrs",
+    "name": "熊怪萨满",
+    "count": 1,
+    "firstScriptLine": 1065,
+    "uabi": [
+      "ACr2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfrt",
+    "name": "水果店",
+    "count": 1,
+    "firstScriptLine": 474,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfsh",
+    "name": "树魔高级牧师",
+    "count": 1,
+    "firstScriptLine": 1004,
+    "uabi": [
+      "Anh2",
+      "ACif",
+      "ACd2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfsp",
+    "name": "树魔影子牧师",
+    "count": 1,
+    "firstScriptLine": 1009,
+    "uabi": [
+      "Anh1",
+      "ACdm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nft1",
+    "name": "火焰之塔",
+    "count": 1,
+    "firstScriptLine": 480,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nft2",
+    "name": "高级火焰之塔",
+    "count": 1,
+    "firstScriptLine": 485,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nftb",
+    "name": "树魔狂战士",
+    "count": 1,
+    "firstScriptLine": 1007,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nftk",
+    "name": "树魔首领",
+    "count": 1,
+    "firstScriptLine": 1003,
+    "uabi": [
+      "ACat"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nftr",
+    "name": "森林巨魔",
+    "count": 1,
+    "firstScriptLine": 1012,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nftt",
+    "name": "树魔猎手",
+    "count": 1,
+    "firstScriptLine": 1008,
+    "uabi": [
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nfv0",
+    "name": "暗夜精灵族渔村 (双层的,面向西南面)",
+    "count": 1,
+    "firstScriptLine": 506,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfv1",
+    "name": "暗夜精灵族渔村 (顶层有装饰的,面向西南面)",
+    "count": 1,
+    "firstScriptLine": 511,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfv2",
+    "name": "暗夜精灵族渔村 (一层的)",
+    "count": 1,
+    "firstScriptLine": 505,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfv3",
+    "name": "暗夜精灵族渔村 (双层的,面向东南面)",
+    "count": 1,
+    "firstScriptLine": 507,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nfv4",
+    "name": "暗夜精灵族渔村 (顶层有装饰的,面向东南面)",
+    "count": 1,
+    "firstScriptLine": 512,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ngad",
+    "name": "地精实验室",
+    "count": 1,
+    "firstScriptLine": 394,
+    "uabi": [
+      "Ane2",
+      "Andt",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngbl",
+    "name": "地精爆破工",
+    "count": 1,
+    "firstScriptLine": 1215,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ngdk",
+    "name": "绿蜉蝣",
+    "count": 1,
+    "firstScriptLine": 1197,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nggr",
+    "name": "花岗岩傀儡",
+    "count": 1,
+    "firstScriptLine": 838,
+    "uabi": [
+      "ACmi",
+      "ACtb",
+      "ACtc"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngh1",
+    "name": "幽灵",
+    "count": 1,
+    "firstScriptLine": 981,
+    "uabi": [
+      "ACps"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngh2",
+    "name": "幽魂",
+    "count": 1,
+    "firstScriptLine": 979,
+    "uabi": [
+      "ACps",
+      "ACcs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngir",
+    "name": "地精撕裂者",
+    "count": 1,
+    "firstScriptLine": 777,
+    "uabi": [
+      "Ahr3"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nglm",
+    "name": "地精地雷",
+    "count": 1,
+    "firstScriptLine": 781,
+    "uabi": [
+      "Amnx",
+      "Amin"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngme",
+    "name": "地精商店",
+    "count": 1,
+    "firstScriptLine": 391,
+    "uabi": [
+      "Aneu",
+      "Avul",
+      "Apit"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngna",
+    "name": "豺狼偷猎者",
+    "count": 1,
+    "firstScriptLine": 1111,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ngnb",
+    "name": "豺狼野兽",
+    "count": 1,
+    "firstScriptLine": 1106,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ngnh",
+    "name": "豺狼人小屋",
+    "count": 1,
+    "firstScriptLine": 383,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ngni",
+    "name": "腐烂谷仓",
+    "count": 1,
+    "firstScriptLine": 495,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ngno",
+    "name": "豺狼",
+    "count": 1,
+    "firstScriptLine": 1109,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ngns",
+    "name": "豺狼刺客",
+    "count": 1,
+    "firstScriptLine": 1110,
+    "uabi": [
+      "ACvs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngnv",
+    "name": "豺狼首领",
+    "count": 1,
+    "firstScriptLine": 1105,
+    "uabi": [
+      "ACac"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngnw",
+    "name": "豺狼守望者",
+    "count": 1,
+    "firstScriptLine": 1107,
+    "uabi": [
+      "ACpu"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngob",
+    "name": "魔法宝石塔",
+    "count": 1,
+    "firstScriptLine": 513,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ngol",
+    "name": "金矿",
+    "count": 1,
+    "firstScriptLine": 456,
+    "uabi": [
+      "Agld",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngrd",
+    "name": "绿龙",
+    "count": 1,
+    "firstScriptLine": 1196,
+    "uabi": [
+      "Advc",
+      "ACdv",
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngrk",
+    "name": "泥潭傀儡",
+    "count": 1,
+    "firstScriptLine": 842,
+    "uabi": [
+      "ACmi",
+      "ACsw"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngrw",
+    "name": "绿幼龙",
+    "count": 1,
+    "firstScriptLine": 1198,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ngsp",
+    "name": "地精工兵",
+    "count": 1,
+    "firstScriptLine": 778,
+    "uabi": [
+      "Asds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngst",
+    "name": "岩石傀儡",
+    "count": 1,
+    "firstScriptLine": 840,
+    "uabi": [
+      "ACmi",
+      "ACtb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngt2",
+    "name": "豺狼人小屋 2",
+    "count": 1,
+    "firstScriptLine": 384,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ngwr",
+    "name": "谷仓",
+    "count": 1,
+    "firstScriptLine": 458,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ngz3",
+    "name": "灵魂之熊 (等级 3)",
+    "count": 1,
+    "firstScriptLine": 772,
+    "uabi": [
+      "ANbh",
+      "ANbl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ngz4",
+    "name": "米纱 (等级 4)",
+    "count": 1,
+    "firstScriptLine": 734,
+    "uabi": [
+      "ANb2",
+      "ACrk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhar",
+    "name": "女妖侦察者",
+    "count": 1,
+    "firstScriptLine": 1160,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nhcn",
+    "name": "半神赛纳留斯之角",
+    "count": 1,
+    "firstScriptLine": 503,
+    "uabi": [
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhdc",
+    "name": "欺骗者",
+    "count": 1,
+    "firstScriptLine": 1177,
+    "uabi": [
+      "ACcs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhea",
+    "name": "弓箭手",
+    "count": 1,
+    "firstScriptLine": 741,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nheb",
+    "name": "高等精灵兵营",
+    "count": 1,
+    "firstScriptLine": 463,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nhef",
+    "name": "高等精灵 (女性)",
+    "count": 1,
+    "firstScriptLine": 739,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nhem",
+    "name": "高等精灵 (男性)",
+    "count": 1,
+    "firstScriptLine": 740,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nhew",
+    "name": "工人 (血精灵)",
+    "count": 1,
+    "firstScriptLine": 749,
+    "uabi": [
+      "Ahar",
+      "Ahrp"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhfp",
+    "name": "堕落牧师",
+    "count": 1,
+    "firstScriptLine": 1179,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nhhr",
+    "name": "异教徒",
+    "count": 1,
+    "firstScriptLine": 1175,
+    "uabi": [
+      "ACrd",
+      "ACca"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhmc",
+    "name": "螃蟹隐士",
+    "count": 1,
+    "firstScriptLine": 592,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhns",
+    "name": "女妖巢穴",
+    "count": 1,
+    "firstScriptLine": 374,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nhrh",
+    "name": "女妖风暴巫师",
+    "count": 1,
+    "firstScriptLine": 1155,
+    "uabi": [
+      "ACcs",
+      "ACsl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhrq",
+    "name": "女妖女皇",
+    "count": 1,
+    "firstScriptLine": 1153,
+    "uabi": [
+      "ACr2",
+      "ACcy"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhrr",
+    "name": "鹰身女妖流氓",
+    "count": 1,
+    "firstScriptLine": 1157,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nhrw",
+    "name": "鹰身女妖巫婆",
+    "count": 1,
+    "firstScriptLine": 1158,
+    "uabi": [
+      "ACff"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhyc",
+    "name": "龙龟",
+    "count": 1,
+    "firstScriptLine": 567,
+    "uabi": [
+      "Advc",
+      "ACdv",
+      "ANth",
+      "Ansk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhyd",
+    "name": "九头怪蛇",
+    "count": 1,
+    "firstScriptLine": 906,
+    "uabi": [
+      "Aspo",
+      "Aspt"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhyh",
+    "name": "小九头怪蛇",
+    "count": 1,
+    "firstScriptLine": 907,
+    "uabi": [
+      "Aspo"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nhym",
+    "name": "术士",
+    "count": 1,
+    "firstScriptLine": 746,
+    "uabi": [
+      "ACsw",
+      "ACpy",
+      "ACc3"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nico",
+    "name": "寒冰王座方尖塔",
+    "count": 1,
+    "firstScriptLine": 539,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nina",
+    "name": "地狱战舰",
+    "count": 1,
+    "firstScriptLine": 802,
+    "uabi": [
+      "ANin"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ninc",
+    "name": "地狱火机关人",
+    "count": 1,
+    "firstScriptLine": 806,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ninf",
+    "name": "地狱火",
+    "count": 2,
+    "firstScriptLine": 653,
+    "uabi": [
+      "ACmi",
+      "ANpi",
+      "ACrk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ninm",
+    "name": "地狱火机械人",
+    "count": 1,
+    "firstScriptLine": 804,
+    "uabi": [
+      "ACbc"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nitb",
+    "name": "冰之宝盒",
+    "count": 1,
+    "firstScriptLine": 473,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nith",
+    "name": "冰魔高级牧师",
+    "count": 1,
+    "firstScriptLine": 994,
+    "uabi": [
+      "Anh2",
+      "ACf2",
+      "ACd2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nitp",
+    "name": "冰魔牧师",
+    "count": 1,
+    "firstScriptLine": 999,
+    "uabi": [
+      "Anh1"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nitr",
+    "name": "冰之巨魔",
+    "count": 1,
+    "firstScriptLine": 1002,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nits",
+    "name": "冰魔狂战士",
+    "count": 1,
+    "firstScriptLine": 997,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nitt",
+    "name": "冰魔猎手",
+    "count": 1,
+    "firstScriptLine": 998,
+    "uabi": [
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nitw",
+    "name": "冰魔首领",
+    "count": 1,
+    "firstScriptLine": 993,
+    "uabi": [
+      "ACat"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "njg1",
+    "name": "丛林漫步者",
+    "count": 1,
+    "firstScriptLine": 926,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "njga",
+    "name": "丛林漫步者长老",
+    "count": 1,
+    "firstScriptLine": 925,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "njgb",
+    "name": "怒之丛林漫步者",
+    "count": 1,
+    "firstScriptLine": 923,
+    "uabi": [
+      "ACtc"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "njks",
+    "name": "监狱小卒",
+    "count": 1,
+    "firstScriptLine": 751,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nkob",
+    "name": "狗头人",
+    "count": 1,
+    "firstScriptLine": 1104,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nkog",
+    "name": "狗头人占卜者",
+    "count": 1,
+    "firstScriptLine": 1101,
+    "uabi": [
+      "ACsw",
+      "ACdm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nkol",
+    "name": "狗头人首领",
+    "count": 1,
+    "firstScriptLine": 1100,
+    "uabi": [
+      "ACac",
+      "ACbh"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nkot",
+    "name": "地穴狗头人",
+    "count": 1,
+    "firstScriptLine": 1103,
+    "uabi": [
+      "ACbh"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nlds",
+    "name": "马库拉先知",
+    "count": 1,
+    "firstScriptLine": 887,
+    "uabi": [
+      "Aenw",
+      "Aslp"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nlkl",
+    "name": "马库拉潮汐领主",
+    "count": 1,
+    "firstScriptLine": 885,
+    "uabi": [
+      "ACce",
+      "ACav"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nlpd",
+    "name": "马库拉池人",
+    "count": 1,
+    "firstScriptLine": 891,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nlpr",
+    "name": "巨虾",
+    "count": 1,
+    "firstScriptLine": 892,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nlrv",
+    "name": "深渊领主幽灵",
+    "count": 1,
+    "firstScriptLine": 949,
+    "uabi": [
+      "ACcv",
+      "ACf2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nlsn",
+    "name": "马库拉甲鱼",
+    "count": 1,
+    "firstScriptLine": 886,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nltc",
+    "name": "马库拉潮汐召唤者",
+    "count": 1,
+    "firstScriptLine": 889,
+    "uabi": [
+      "Anh1",
+      "ACf2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nltl",
+    "name": "闪电蜥蜴",
+    "count": 1,
+    "firstScriptLine": 1126,
+    "uabi": [
+      "Alit",
+      "ACpu"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nlur",
+    "name": "怪兽诱捕守卫",
+    "count": 1,
+    "firstScriptLine": 1217,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nlv3",
+    "name": "炎魔 (等级 3)",
+    "count": 1,
+    "firstScriptLine": 764,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmam",
+    "name": "猛犸",
+    "count": 1,
+    "firstScriptLine": 1071,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmbg",
+    "name": "穆格尔血女巫",
+    "count": 1,
+    "firstScriptLine": 877,
+    "uabi": [
+      "Anh1"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmcf",
+    "name": "穆格尔岩人",
+    "count": 1,
+    "firstScriptLine": 879,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmdm",
+    "name": "麦迪文 (血乌鸦形态)",
+    "count": 1,
+    "firstScriptLine": 757,
+    "uabi": [
+      "Amrf"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmdr",
+    "name": "恐怖猛犸",
+    "count": 1,
+    "firstScriptLine": 1069,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmed",
+    "name": "麦迪文",
+    "count": 1,
+    "firstScriptLine": 742,
+    "uabi": [
+      "Amrf"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmer",
+    "name": "雇佣兵营地 (洛丹伦的夏天)",
+    "count": 1,
+    "firstScriptLine": 426,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmfs",
+    "name": "两栖食肉者",
+    "count": 1,
+    "firstScriptLine": 866,
+    "uabi": [
+      "ACcn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmg0",
+    "name": "穆格尔小屋 0",
+    "count": 1,
+    "firstScriptLine": 387,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmg1",
+    "name": "穆格尔小屋 1",
+    "count": 1,
+    "firstScriptLine": 388,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmgd",
+    "name": "玛格娜托破坏者",
+    "count": 1,
+    "firstScriptLine": 1072,
+    "uabi": [
+      "ACmi",
+      "ACcb",
+      "ACtc"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmgr",
+    "name": "玛格娜托撕裂者",
+    "count": 1,
+    "firstScriptLine": 1074,
+    "uabi": [
+      "ACmi",
+      "ACcb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmgv",
+    "name": "魔法宝箱",
+    "count": 1,
+    "firstScriptLine": 476,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmgw",
+    "name": "玛格娜托战士",
+    "count": 1,
+    "firstScriptLine": 1076,
+    "uabi": [
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmh0",
+    "name": "两栖鱼人小屋 0",
+    "count": 1,
+    "firstScriptLine": 365,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmh1",
+    "name": "两栖鱼人小屋 1",
+    "count": 1,
+    "firstScriptLine": 366,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmit",
+    "name": "冰牙猛犸",
+    "count": 1,
+    "firstScriptLine": 1070,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmmu",
+    "name": "变异两栖人",
+    "count": 1,
+    "firstScriptLine": 864,
+    "uabi": [
+      "ACcr"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmoo",
+    "name": "魔法之泉",
+    "count": 1,
+    "firstScriptLine": 393,
+    "uabi": [
+      "Avul",
+      "ANre"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmpe",
+    "name": "穆格尔奴隶",
+    "count": 1,
+    "firstScriptLine": 559,
+    "uabi": [
+      "ANha",
+      "Arep"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmpg",
+    "name": "两栖苦难者",
+    "count": 1,
+    "firstScriptLine": 867,
+    "uabi": [
+      "Aap3"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmr0",
+    "name": "雇佣兵营地 (村庄)",
+    "count": 1,
+    "firstScriptLine": 438,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmr2",
+    "name": "雇佣兵营地 (洛丹伦的秋天)",
+    "count": 1,
+    "firstScriptLine": 424,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmr3",
+    "name": "雇佣兵营地 (洛丹伦的冬日)",
+    "count": 1,
+    "firstScriptLine": 428,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmr4",
+    "name": "雇佣兵营地 (荒地)",
+    "count": 1,
+    "firstScriptLine": 410,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmr5",
+    "name": "雇佣兵营地 (白杨谷)",
+    "count": 1,
+    "firstScriptLine": 408,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmr6",
+    "name": "雇佣兵营地 (费尔伍德)",
+    "count": 1,
+    "firstScriptLine": 420,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmr7",
+    "name": "雇佣兵营地 (诺森德)",
+    "count": 1,
+    "firstScriptLine": 430,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmr8",
+    "name": "雇佣兵营地 (城邦)",
+    "count": 1,
+    "firstScriptLine": 414,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmr9",
+    "name": "雇佣兵营地 (达拉然)",
+    "count": 1,
+    "firstScriptLine": 416,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmra",
+    "name": "雇佣兵营地 (地牢)",
+    "count": 1,
+    "firstScriptLine": 418,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmrb",
+    "name": "雇佣兵营地 (地下)",
+    "count": 1,
+    "firstScriptLine": 436,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmrc",
+    "name": "雇佣兵营地 (下沉的废墟)",
+    "count": 1,
+    "firstScriptLine": 434,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmrd",
+    "name": "雇佣兵营地 (寒冰皇冠冰川)",
+    "count": 1,
+    "firstScriptLine": 422,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmre",
+    "name": "雇佣兵营地 (边缘之地)",
+    "count": 1,
+    "firstScriptLine": 432,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmrf",
+    "name": "雇佣兵营地 (黑色城堡)",
+    "count": 1,
+    "firstScriptLine": 412,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmrk",
+    "name": "市场",
+    "count": 1,
+    "firstScriptLine": 399,
+    "uabi": [
+      "Aneu",
+      "Asid",
+      "Avul",
+      "Asud",
+      "Apit"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmrl",
+    "name": "两栖追随者",
+    "count": 1,
+    "firstScriptLine": 870,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmrm",
+    "name": "两栖夜行者",
+    "count": 1,
+    "firstScriptLine": 868,
+    "uabi": [
+      "ACvs",
+      "Ashm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmrr",
+    "name": "两栖人猎手",
+    "count": 1,
+    "firstScriptLine": 869,
+    "uabi": [
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmrv",
+    "name": "穆格尔掠夺者",
+    "count": 1,
+    "firstScriptLine": 873,
+    "uabi": [
+      "ACac"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmsc",
+    "name": "穆格尔影子法师",
+    "count": 1,
+    "firstScriptLine": 871,
+    "uabi": [
+      "AChx",
+      "ACcs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmsn",
+    "name": "穆格尔猎人",
+    "count": 1,
+    "firstScriptLine": 874,
+    "uabi": [
+      "ACsw",
+      "ACdm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nmtw",
+    "name": "穆格尔潮汐战士",
+    "count": 1,
+    "firstScriptLine": 876,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nmyr",
+    "name": "娜迦暴徒",
+    "count": 1,
+    "firstScriptLine": 566,
+    "uabi": [
+      "ANen",
+      "Asb1"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnad",
+    "name": "深渊祭坛",
+    "count": 1,
+    "firstScriptLine": 447,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nndk",
+    "name": "耐瑟蜉蝣",
+    "count": 1,
+    "firstScriptLine": 1182,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nndr",
+    "name": "耐瑟龙",
+    "count": 1,
+    "firstScriptLine": 1180,
+    "uabi": [
+      "ACmi",
+      "ACcr"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnfm",
+    "name": "珊瑚礁",
+    "count": 1,
+    "firstScriptLine": 449,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnht",
+    "name": "耐瑟幼龙",
+    "count": 1,
+    "firstScriptLine": 1183,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nnmg",
+    "name": "穆格尔掠夺者",
+    "count": 1,
+    "firstScriptLine": 560,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nnrg",
+    "name": "娜迦皇家卫兵",
+    "count": 1,
+    "firstScriptLine": 564,
+    "uabi": [
+      "Asb2",
+      "ACcv",
+      "ACcb",
+      "ACwe",
+      "ACsk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnsa",
+    "name": "艾萨拉女王神殿",
+    "count": 1,
+    "firstScriptLine": 450,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnsg",
+    "name": "产卵之地",
+    "count": 1,
+    "firstScriptLine": 446,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnsu",
+    "name": "召唤者",
+    "count": 1,
+    "firstScriptLine": 555,
+    "uabi": [
+      "Acny",
+      "ACfu",
+      "ANpa",
+      "Ahnl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnsw",
+    "name": "娜迦海妖",
+    "count": 1,
+    "firstScriptLine": 557,
+    "uabi": [
+      "Acny",
+      "ACfu",
+      "ANpa"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nntg",
+    "name": "守护者",
+    "count": 1,
+    "firstScriptLine": 451,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nntt",
+    "name": "潮汐神庙",
+    "count": 1,
+    "firstScriptLine": 448,
+    "uabi": [
+      "Argl",
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnwa",
+    "name": "蛛网怪战士",
+    "count": 1,
+    "firstScriptLine": 1020,
+    "uabi": [
+      "Assp"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnwl",
+    "name": "蛛网怪织网者",
+    "count": 1,
+    "firstScriptLine": 1018,
+    "uabi": [
+      "ACwb",
+      "ACrd",
+      "Aspa"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnwq",
+    "name": "蛛网怪女皇",
+    "count": 1,
+    "firstScriptLine": 1013,
+    "uabi": [
+      "ACua",
+      "ACca",
+      "ACrd",
+      "Aspa"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnwr",
+    "name": "蛛网怪预言者",
+    "count": 1,
+    "firstScriptLine": 1016,
+    "uabi": [
+      "ACrd",
+      "ACdm",
+      "Aspa"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnws",
+    "name": "蛛网怪首领",
+    "count": 1,
+    "firstScriptLine": 1015,
+    "uabi": [
+      "Assp"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nnzg",
+    "name": "通灵塔",
+    "count": 1,
+    "firstScriptLine": 380,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "noga",
+    "name": "石槌酋长",
+    "count": 1,
+    "firstScriptLine": 1118,
+    "uabi": [
+      "SCae",
+      "ANta",
+      "ACbh"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nogl",
+    "name": "食人鬼首领",
+    "count": 1,
+    "firstScriptLine": 1112,
+    "uabi": [
+      "ACav",
+      "ACsh"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nogm",
+    "name": "食人鬼拳手",
+    "count": 1,
+    "firstScriptLine": 1116,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nogn",
+    "name": "石槌法师",
+    "count": 1,
+    "firstScriptLine": 1119,
+    "uabi": [
+      "ACro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nogo",
+    "name": "石槌食人魔",
+    "count": 1,
+    "firstScriptLine": 1121,
+    "uabi": [
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nogr",
+    "name": "食人鬼战士",
+    "count": 1,
+    "firstScriptLine": 1117,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nomg",
+    "name": "食人鬼魔法师",
+    "count": 1,
+    "firstScriptLine": 1114,
+    "uabi": [
+      "ACbb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "now3",
+    "name": "猫头鹰侦察者 (等级 3)",
+    "count": 1,
+    "firstScriptLine": 625,
+    "uabi": [
+      "Avul",
+      "ACmi",
+      "Adtg"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nowb",
+    "name": "迅猛野兽",
+    "count": 1,
+    "firstScriptLine": 1031,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nowe",
+    "name": "暴怒野兽",
+    "count": 1,
+    "firstScriptLine": 1030,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nowk",
+    "name": "狂性野兽",
+    "count": 1,
+    "firstScriptLine": 1028,
+    "uabi": [
+      "ACbh",
+      "Awrs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "npfl",
+    "name": "狂暴野兽",
+    "count": 1,
+    "firstScriptLine": 833,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "npfm",
+    "name": "狂暴洗劫者",
+    "count": 1,
+    "firstScriptLine": 829,
+    "uabi": [
+      "ACbk",
+      "ACde"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "npgf",
+    "name": "猪圈农场",
+    "count": 1,
+    "firstScriptLine": 487,
+    "uabi": [
+      "Aspi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "npgr",
+    "name": "能量产生器",
+    "count": 1,
+    "firstScriptLine": 492,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "npig",
+    "name": "野猪",
+    "count": 1,
+    "firstScriptLine": 579,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nplb",
+    "name": "北极熊",
+    "count": 1,
+    "firstScriptLine": 1047,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nplg",
+    "name": "巨型北极熊",
+    "count": 1,
+    "firstScriptLine": 1046,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "npn1",
+    "name": "火焰",
+    "count": 1,
+    "firstScriptLine": 770,
+    "uabi": [
+      "Apig",
+      "ACrk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "npn2",
+    "name": "风暴",
+    "count": 1,
+    "firstScriptLine": 768,
+    "uabi": [
+      "Adsm",
+      "ACcy",
+      "ACrk",
+      "ANwk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "npn3",
+    "name": "大地",
+    "count": 1,
+    "firstScriptLine": 771,
+    "uabi": [
+      "ACmi",
+      "ACpv",
+      "ANta",
+      "ACrk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "npng",
+    "name": "企鹅",
+    "count": 1,
+    "firstScriptLine": 586,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "npnw",
+    "name": "企鹅 (水生的)",
+    "count": 1,
+    "firstScriptLine": 596,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nqb3",
+    "name": "影子豪猪 (等级 3)",
+    "count": 1,
+    "firstScriptLine": 774,
+    "uabi": [
+      "Afzy"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nqbh",
+    "name": "豪猪猎手",
+    "count": 1,
+    "firstScriptLine": 1148,
+    "uabi": [
+      "ACev"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrac",
+    "name": "浣熊",
+    "count": 1,
+    "firstScriptLine": 576,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrat",
+    "name": "老鼠",
+    "count": 1,
+    "firstScriptLine": 584,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrdk",
+    "name": "红幼龙",
+    "count": 1,
+    "firstScriptLine": 1195,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nrdr",
+    "name": "红蜉蝣",
+    "count": 1,
+    "firstScriptLine": 1194,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nrel",
+    "name": "暗礁元素",
+    "count": 1,
+    "firstScriptLine": 881,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nrog",
+    "name": "流氓",
+    "count": 1,
+    "firstScriptLine": 1165,
+    "uabi": [
+      "Ashm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrvd",
+    "name": "死亡幽魂",
+    "count": 1,
+    "firstScriptLine": 955,
+    "uabi": [
+      "ACrd",
+      "ACdc",
+      "ACad"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrvf",
+    "name": "火焰幽魂",
+    "count": 1,
+    "firstScriptLine": 959,
+    "uabi": [
+      "ACim"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrvi",
+    "name": "冰之幽魂",
+    "count": 1,
+    "firstScriptLine": 961,
+    "uabi": [
+      "ACvp",
+      "ACfn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrvl",
+    "name": "闪电幽魂",
+    "count": 1,
+    "firstScriptLine": 957,
+    "uabi": [
+      "ACpu",
+      "ACcl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrvs",
+    "name": "霜冻幽魂",
+    "count": 1,
+    "firstScriptLine": 963,
+    "uabi": [
+      "ACbz"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrwm",
+    "name": "红龙",
+    "count": 1,
+    "firstScriptLine": 1193,
+    "uabi": [
+      "Advc",
+      "ACdv",
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrzb",
+    "name": "尖毛兽野蛮人",
+    "count": 1,
+    "firstScriptLine": 1149,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nrzg",
+    "name": "尖毛兽酋长",
+    "count": 1,
+    "firstScriptLine": 1144,
+    "uabi": [
+      "ACah",
+      "ACtb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrzm",
+    "name": "尖毛兽医生",
+    "count": 1,
+    "firstScriptLine": 1146,
+    "uabi": [
+      "AChw",
+      "ACs9"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nrzs",
+    "name": "尖毛兽侦察兵",
+    "count": 1,
+    "firstScriptLine": 1151,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nrzt",
+    "name": "豪猪",
+    "count": 1,
+    "firstScriptLine": 1150,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nsat",
+    "name": "赛特斯之魔法师",
+    "count": 1,
+    "firstScriptLine": 976,
+    "uabi": [
+      "ACpu"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsbm",
+    "name": "血浴之母",
+    "count": 1,
+    "firstScriptLine": 1034,
+    "uabi": [
+      "ACvs",
+      "ACen",
+      "Aspd"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsc2",
+    "name": "蜘蛛螃蟹肢体撕裂者",
+    "count": 1,
+    "firstScriptLine": 894,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nsc3",
+    "name": "蜘蛛螃蟹巨兽",
+    "count": 1,
+    "firstScriptLine": 893,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nscb",
+    "name": "蜘蛛螃蟹",
+    "count": 1,
+    "firstScriptLine": 895,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nsea",
+    "name": "海豹",
+    "count": 1,
+    "firstScriptLine": 587,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsel",
+    "name": "海元素",
+    "count": 1,
+    "firstScriptLine": 880,
+    "uabi": [
+      "ACbh"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nser",
+    "name": "西里诺克斯",
+    "count": 1,
+    "firstScriptLine": 1218,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nsgb",
+    "name": "深海巨兽",
+    "count": 1,
+    "firstScriptLine": 908,
+    "uabi": [
+      "ACpv",
+      "Awrs",
+      "ACtb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsgg",
+    "name": "攻城傀儡",
+    "count": 1,
+    "firstScriptLine": 844,
+    "uabi": [
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsgh",
+    "name": "深海巨猎人",
+    "count": 1,
+    "firstScriptLine": 910,
+    "uabi": [
+      "ACpv",
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsgn",
+    "name": "海巨人",
+    "count": 1,
+    "firstScriptLine": 911,
+    "uabi": [
+      "ACpv"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsgt",
+    "name": "巨型蜘蛛",
+    "count": 1,
+    "firstScriptLine": 1035,
+    "uabi": [
+      "ACvs",
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsha",
+    "name": "绵羊 (两栖的)",
+    "count": 1,
+    "firstScriptLine": 594,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nshe",
+    "name": "绵羊",
+    "count": 1,
+    "firstScriptLine": 582,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nshf",
+    "name": "乳羊",
+    "count": 1,
+    "firstScriptLine": 593,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nshp",
+    "name": "地精船坞",
+    "count": 1,
+    "firstScriptLine": 401,
+    "uabi": [
+      "Ane2",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nshr",
+    "name": "神殿",
+    "count": 1,
+    "firstScriptLine": 493,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nshw",
+    "name": "绵羊 (水生的)",
+    "count": 1,
+    "firstScriptLine": 595,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nska",
+    "name": "骷髅弓箭手",
+    "count": 1,
+    "firstScriptLine": 938,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nske",
+    "name": "骷髅战士",
+    "count": 1,
+    "firstScriptLine": 935,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nskf",
+    "name": "火焰弓箭手",
+    "count": 1,
+    "firstScriptLine": 936,
+    "uabi": [
+      "ACsa"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nskg",
+    "name": "巨型骷髅战士",
+    "count": 1,
+    "firstScriptLine": 934,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nskk",
+    "name": "小蜥蜴",
+    "count": 1,
+    "firstScriptLine": 590,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nskm",
+    "name": "骷髅射手",
+    "count": 1,
+    "firstScriptLine": 939,
+    "uabi": [
+      "ACcw"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsko",
+    "name": "兽族骷髅",
+    "count": 1,
+    "firstScriptLine": 922,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nslf",
+    "name": "淤泥投手",
+    "count": 1,
+    "firstScriptLine": 945,
+    "uabi": [
+      "ACsw"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nslh",
+    "name": "小蜥蜴",
+    "count": 1,
+    "firstScriptLine": 1134,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nsll",
+    "name": "蜥蜴领主",
+    "count": 1,
+    "firstScriptLine": 1128,
+    "uabi": [
+      "ACim",
+      "ACrf",
+      "Advc",
+      "ACdv"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nslm",
+    "name": "淤泥战士",
+    "count": 1,
+    "firstScriptLine": 947,
+    "uabi": [
+      "ACsw"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsln",
+    "name": "淤泥怪物",
+    "count": 1,
+    "firstScriptLine": 943,
+    "uabi": [
+      "ACsw"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nslr",
+    "name": "蜥蜴怪物",
+    "count": 1,
+    "firstScriptLine": 1132,
+    "uabi": [
+      "ACim",
+      "ACfb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nslv",
+    "name": "大型蜥蜴怪物",
+    "count": 1,
+    "firstScriptLine": 1130,
+    "uabi": [
+      "ACbl",
+      "Ambd",
+      "ACdm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsno",
+    "name": "雪鹰",
+    "count": 1,
+    "firstScriptLine": 588,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsnp",
+    "name": "飞龙",
+    "count": 1,
+    "firstScriptLine": 563,
+    "uabi": [
+      "Aspo",
+      "Asb3"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsns",
+    "name": "水奴",
+    "count": 1,
+    "firstScriptLine": 568,
+    "uabi": [
+      "ACsw",
+      "ACdm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsoc",
+    "name": "兽族战士骷髅",
+    "count": 1,
+    "firstScriptLine": 919,
+    "uabi": [
+      "ACdc"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsog",
+    "name": "兽族步兵骷髅",
+    "count": 1,
+    "firstScriptLine": 921,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nspb",
+    "name": "黑蜘蛛",
+    "count": 1,
+    "firstScriptLine": 1033,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nspc",
+    "name": "支柱",
+    "count": 1,
+    "firstScriptLine": 721,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nspd",
+    "name": "小蜘蛛",
+    "count": 1,
+    "firstScriptLine": 1021,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nspg",
+    "name": "森林蜘蛛",
+    "count": 1,
+    "firstScriptLine": 1032,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nspp",
+    "name": "灵魂之猪",
+    "count": 1,
+    "firstScriptLine": 1152,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nspr",
+    "name": "蜘蛛",
+    "count": 1,
+    "firstScriptLine": 1037,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nsqa",
+    "name": "古代野人",
+    "count": 1,
+    "firstScriptLine": 927,
+    "uabi": [
+      "ACtc",
+      "ACfr",
+      "ACrn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsqe",
+    "name": "野人长者",
+    "count": 1,
+    "firstScriptLine": 931,
+    "uabi": [
+      "ACbh",
+      "ACfr"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsqo",
+    "name": "野人神使",
+    "count": 1,
+    "firstScriptLine": 929,
+    "uabi": [
+      "ACrj",
+      "ACro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsqt",
+    "name": "野人",
+    "count": 1,
+    "firstScriptLine": 933,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nsra",
+    "name": "风暴撕裂者学徒",
+    "count": 1,
+    "firstScriptLine": 918,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nsrh",
+    "name": "风暴撕裂者隐士",
+    "count": 1,
+    "firstScriptLine": 916,
+    "uabi": [
+      "ACpu"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsrn",
+    "name": "风暴撕裂者术士",
+    "count": 1,
+    "firstScriptLine": 914,
+    "uabi": [
+      "ACbl",
+      "ACcl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsrv",
+    "name": "海之幽灵",
+    "count": 1,
+    "firstScriptLine": 953,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nsrw",
+    "name": "风暴撕裂者巫师",
+    "count": 1,
+    "firstScriptLine": 912,
+    "uabi": [
+      "ACmo",
+      "ACad"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nssn",
+    "name": "守望者",
+    "count": 1,
+    "firstScriptLine": 702,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nssp",
+    "name": "毒液蜘蛛",
+    "count": 1,
+    "firstScriptLine": 1036,
+    "uabi": [
+      "ACvs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsth",
+    "name": "赛特斯之地狱使者",
+    "count": 1,
+    "firstScriptLine": 970,
+    "uabi": [
+      "ACbl",
+      "ACua",
+      "ACad"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nstl",
+    "name": "赛特斯之灵魂盗贼",
+    "count": 1,
+    "firstScriptLine": 972,
+    "uabi": [
+      "Ambd",
+      "ACrd"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsts",
+    "name": "赛特斯之黑暗舞者",
+    "count": 1,
+    "firstScriptLine": 974,
+    "uabi": [
+      "ACcs",
+      "Ashm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nstw",
+    "name": "风暴巨龙",
+    "count": 1,
+    "firstScriptLine": 1122,
+    "uabi": [
+      "Alit",
+      "ACls",
+      "ACcl",
+      "Advc",
+      "ACdv"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsty",
+    "name": "赛特斯",
+    "count": 1,
+    "firstScriptLine": 978,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nsw1",
+    "name": "小型灵兽 (等级 1)",
+    "count": 1,
+    "firstScriptLine": 837,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nsw2",
+    "name": "灵兽 (等级 2)",
+    "count": 1,
+    "firstScriptLine": 836,
+    "uabi": [
+      "Afbb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nsw3",
+    "name": "大型灵兽 (等级 3)",
+    "count": 1,
+    "firstScriptLine": 834,
+    "uabi": [
+      "Afbb",
+      "Ambb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ntav",
+    "name": "小酒馆",
+    "count": 1,
+    "firstScriptLine": 397,
+    "uabi": [
+      "Ane2",
+      "Avul",
+      "Aawa"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nten",
+    "name": "帐篷",
+    "count": 1,
+    "firstScriptLine": 367,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nth0",
+    "name": "冰之巨魔小屋",
+    "count": 1,
+    "firstScriptLine": 385,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nth1",
+    "name": "冰之巨魔小屋",
+    "count": 1,
+    "firstScriptLine": 386,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nthl",
+    "name": "雷霆蜥蜴",
+    "count": 1,
+    "firstScriptLine": 1124,
+    "uabi": [
+      "Alit",
+      "ACt2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nthr",
+    "name": "萨里法斯",
+    "count": 1,
+    "firstScriptLine": 1220,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ntka",
+    "name": "图斯卡尔枪兵",
+    "count": 1,
+    "firstScriptLine": 1085,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ntkc",
+    "name": "图斯卡尔酋长",
+    "count": 1,
+    "firstScriptLine": 1077,
+    "uabi": [
+      "ACac"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ntkf",
+    "name": "图斯卡尔格斗者",
+    "count": 1,
+    "firstScriptLine": 1084,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ntkh",
+    "name": "图斯卡尔巫师",
+    "count": 1,
+    "firstScriptLine": 1082,
+    "uabi": [
+      "ACdm",
+      "Anh1"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ntks",
+    "name": "图斯卡尔男巫",
+    "count": 1,
+    "firstScriptLine": 1078,
+    "uabi": [
+      "ACif"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ntkt",
+    "name": "图斯卡尔猎人",
+    "count": 1,
+    "firstScriptLine": 1080,
+    "uabi": [
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ntkw",
+    "name": "图斯卡尔战士",
+    "count": 1,
+    "firstScriptLine": 1081,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ntn2",
+    "name": "帐篷 2",
+    "count": 1,
+    "firstScriptLine": 368,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ntnt",
+    "name": "牛头人帐篷",
+    "count": 1,
+    "firstScriptLine": 376,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ntor",
+    "name": "龙卷风",
+    "count": 1,
+    "firstScriptLine": 2149,
+    "uabi": [
+      "Atdg",
+      "Atsp",
+      "Atwa",
+      "Aasl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ntrd",
+    "name": "龙龟",
+    "count": 1,
+    "firstScriptLine": 896,
+    "uabi": [
+      "ACc2",
+      "ACdv",
+      "Advc",
+      "ANt2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ntrg",
+    "name": "大海龟",
+    "count": 1,
+    "firstScriptLine": 898,
+    "uabi": [
+      "ANth"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ntrh",
+    "name": "小海龟",
+    "count": 1,
+    "firstScriptLine": 901,
+    "uabi": [
+      "ANth"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ntrs",
+    "name": "海龟",
+    "count": 1,
+    "firstScriptLine": 900,
+    "uabi": [
+      "ANth"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ntrt",
+    "name": "大海龟",
+    "count": 1,
+    "firstScriptLine": 899,
+    "uabi": [
+      "ANth"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ntrv",
+    "name": "潮汐幽灵",
+    "count": 1,
+    "firstScriptLine": 954,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ntt1",
+    "name": "死亡之塔",
+    "count": 1,
+    "firstScriptLine": 479,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ntt2",
+    "name": "牛头人帐篷",
+    "count": 1,
+    "firstScriptLine": 375,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ntws",
+    "name": "水奴",
+    "count": 1,
+    "firstScriptLine": 570,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ntx2",
+    "name": "高级死亡之塔",
+    "count": 1,
+    "firstScriptLine": 484,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nubk",
+    "name": "无敌黑暗猎人",
+    "count": 1,
+    "firstScriptLine": 863,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nubr",
+    "name": "无敌狂暴者",
+    "count": 1,
+    "firstScriptLine": 862,
+    "uabi": [
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nubw",
+    "name": "无敌黑暗舞者",
+    "count": 1,
+    "firstScriptLine": 860,
+    "uabi": [
+      "ACuf"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nvde",
+    "name": "虚无行者长老",
+    "count": 1,
+    "firstScriptLine": 819,
+    "uabi": [
+      "ACfl",
+      "ACde"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nvdg",
+    "name": "巨大虚无行者长老",
+    "count": 1,
+    "firstScriptLine": 821,
+    "uabi": [
+      "ACf2",
+      "ACcl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nvdl",
+    "name": "小型虚无行者",
+    "count": 1,
+    "firstScriptLine": 825,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nvdw",
+    "name": "虚无行者",
+    "count": 1,
+    "firstScriptLine": 823,
+    "uabi": [
+      "ACcw"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nvil",
+    "name": "村民 (男性)",
+    "count": 1,
+    "firstScriptLine": 763,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nvk2",
+    "name": "小孩 (2)",
+    "count": 1,
+    "firstScriptLine": 760,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nvl2",
+    "name": "村民 (男性 2)",
+    "count": 1,
+    "firstScriptLine": 762,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nvlk",
+    "name": "小孩",
+    "count": 1,
+    "firstScriptLine": 759,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nvlw",
+    "name": "村民 (女性)",
+    "count": 1,
+    "firstScriptLine": 761,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nvr0",
+    "name": "暗夜精灵族渔村 (被毁坏的)",
+    "count": 1,
+    "firstScriptLine": 510,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nvr1",
+    "name": "暗夜精灵族渔村 (被毁坏的)",
+    "count": 1,
+    "firstScriptLine": 509,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nvr2",
+    "name": "暗夜精灵族渔村 (被毁坏的)",
+    "count": 1,
+    "firstScriptLine": 508,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nvul",
+    "name": "秃鹰",
+    "count": 1,
+    "firstScriptLine": 585,
+    "uabi": [
+      "Awan"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nw2w",
+    "name": "兽族巫师",
+    "count": 1,
+    "firstScriptLine": 713,
+    "uabi": [
+      "ACfb",
+      "ACuf",
+      "ACcr"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwad",
+    "name": "观察守卫",
+    "count": 12,
+    "firstScriptLine": 574,
+    "uabi": [
+      "Adt1",
+      "Aeth",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwat",
+    "name": "岗哨",
+    "count": 1,
+    "firstScriptLine": 597,
+    "uabi": [
+      "ACbl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwc1",
+    "name": "双足飞龙牢笼 (1)",
+    "count": 1,
+    "firstScriptLine": 490,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nwc2",
+    "name": "双足飞龙牢笼 (2)",
+    "count": 1,
+    "firstScriptLine": 491,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nwe3",
+    "name": "影子战鹰 (等级 3)",
+    "count": 1,
+    "firstScriptLine": 773,
+    "uabi": [
+      "ANtr",
+      "Alit",
+      "Apiv"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwen",
+    "name": "雪怪",
+    "count": 1,
+    "firstScriptLine": 1027,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nwgs",
+    "name": "飞蛇",
+    "count": 1,
+    "firstScriptLine": 561,
+    "uabi": [
+      "Andm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwgt",
+    "name": "传送门",
+    "count": 1,
+    "firstScriptLine": 395,
+    "uabi": [
+      "Awrp",
+      "Avul"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwiz",
+    "name": "巫师学徒",
+    "count": 1,
+    "firstScriptLine": 1174,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nwld",
+    "name": "恐怖之狼",
+    "count": 1,
+    "firstScriptLine": 1042,
+    "uabi": [
+      "ACct",
+      "ACro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwlg",
+    "name": "巨狼",
+    "count": 1,
+    "firstScriptLine": 1044,
+    "uabi": [
+      "ACct"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwlt",
+    "name": "大灰狼",
+    "count": 1,
+    "firstScriptLine": 1045,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nwna",
+    "name": "远古雪怪",
+    "count": 1,
+    "firstScriptLine": 1022,
+    "uabi": [
+      "Awrs",
+      "ACbh",
+      "ACrn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwnr",
+    "name": "雪怪长者",
+    "count": 1,
+    "firstScriptLine": 1026,
+    "uabi": [
+      "ACbh"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwns",
+    "name": "雪怪萨满祭司",
+    "count": 1,
+    "firstScriptLine": 1024,
+    "uabi": [
+      "ACrj",
+      "ACro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwrg",
+    "name": "战争傀儡",
+    "count": 1,
+    "firstScriptLine": 845,
+    "uabi": [
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nws1",
+    "name": "龙鹰",
+    "count": 1,
+    "firstScriptLine": 748,
+    "uabi": [
+      "ACen"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwwd",
+    "name": "恐怖霜冻之狼",
+    "count": 1,
+    "firstScriptLine": 1038,
+    "uabi": [
+      "ACct",
+      "ACro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwwf",
+    "name": "霜冻之狼",
+    "count": 1,
+    "firstScriptLine": 1041,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nwwg",
+    "name": "巨型霜冻之狼",
+    "count": 1,
+    "firstScriptLine": 1040,
+    "uabi": [
+      "ACct"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwzd",
+    "name": "黑暗巫师",
+    "count": 1,
+    "firstScriptLine": 1168,
+    "uabi": [
+      "ACrd",
+      "ACba",
+      "ACpy"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwzg",
+    "name": "巫师变节者",
+    "count": 1,
+    "firstScriptLine": 1170,
+    "uabi": [
+      "ACpu",
+      "ACls"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nwzr",
+    "name": "流氓巫师",
+    "count": 1,
+    "firstScriptLine": 1172,
+    "uabi": [
+      "ACf2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nzep",
+    "name": "地精飞艇",
+    "count": 1,
+    "firstScriptLine": 779,
+    "uabi": [
+      "Sch3",
+      "Achd",
+      "Aloa",
+      "Adro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "nzlc",
+    "name": "巫妖王 (过场动画战役单位)",
+    "count": 1,
+    "firstScriptLine": 1205,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "nzom",
+    "name": "僵尸",
+    "count": 1,
+    "firstScriptLine": 704,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "o000",
+    "name": "【作者生日：1996年7月23日】",
+    "count": 1,
+    "firstScriptLine": 1204,
+    "uabi": [
+      "Avul",
+      "Adt1",
+      "Aeth"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "o001",
+    "name": "【作者QQ号：1547573144】",
+    "count": 1,
+    "firstScriptLine": 1221,
+    "uabi": [
+      "Avul",
+      "Adt1",
+      "Aeth"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "o002",
+    "name": "飞行机器（单旋翼直升机） （混乱之治模型）",
+    "count": 1,
+    "firstScriptLine": 1222,
+    "uabi": [
+      "Avul",
+      "A006"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "o003",
+    "name": "高等精灵牧师 （混乱之治模型）",
+    "count": 1,
+    "firstScriptLine": 1223,
+    "uabi": [
+      "Avul",
+      "A006"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "o004",
+    "name": "高等精灵女巫 （混乱之治模型）",
+    "count": 1,
+    "firstScriptLine": 1224,
+    "uabi": [
+      "Avul",
+      "A006"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "o005",
+    "name": "蒸汽战车 （混乱之治模型）",
+    "count": 1,
+    "firstScriptLine": 1225,
+    "uabi": [
+      "Avul",
+      "A006"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "o006",
+    "name": "巨魔猎头者 （混乱之治模型）",
+    "count": 1,
+    "firstScriptLine": 1226,
+    "uabi": [
+      "Avul",
+      "A006"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "o007",
+    "name": "投石车 （混乱之治模型）",
+    "count": 1,
+    "firstScriptLine": 1227,
+    "uabi": [
+      "Avul",
+      "A006"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "o008",
+    "name": "巫妖 （混乱之治模型）",
+    "count": 1,
+    "firstScriptLine": 1228,
+    "uabi": [
+      "Avul",
+      "A006"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "o009",
+    "name": "弩车 （混乱之治模型）",
+    "count": 1,
+    "firstScriptLine": 1229,
+    "uabi": [
+      "Avul",
+      "A006"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "oalt",
+    "name": "风暴祭坛",
+    "count": 1,
+    "firstScriptLine": 328,
+    "uabi": [
+      "Abds",
+      "Aspi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "obar",
+    "name": "兵营",
+    "count": 1,
+    "firstScriptLine": 329,
+    "uabi": [
+      "Abds",
+      "Aspi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "obea",
+    "name": "兽栏",
+    "count": 1,
+    "firstScriptLine": 333,
+    "uabi": [
+      "Abds",
+      "Aspi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "obot",
+    "name": "兽族运输船",
+    "count": 1,
+    "firstScriptLine": 690,
+    "uabi": [
+      "Sch5",
+      "Slo3",
+      "Sdro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ocat",
+    "name": "粉碎者",
+    "count": 1,
+    "firstScriptLine": 659,
+    "uabi": [
+      "Abof"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ocbw",
+    "name": "邪恶兽族地洞 (混乱的)",
+    "count": 1,
+    "firstScriptLine": 489,
+    "uabi": [
+      "Abds",
+      "Aspi",
+      "Abun",
+      "Sbtl",
+      "Astd",
+      "Arbr"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "odes",
+    "name": "兽族护卫舰",
+    "count": 1,
+    "firstScriptLine": 693,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "odkt",
+    "name": "德拉克苏尔",
+    "count": 1,
+    "firstScriptLine": 727,
+    "uabi": [
+      "ACmo",
+      "ACad"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "odoc",
+    "name": "巨魔巫医",
+    "count": 1,
+    "firstScriptLine": 663,
+    "uabi": [
+      "Aeye",
+      "Ahwd",
+      "Asta",
+      "Aion"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "oeye",
+    "name": "岗哨守卫",
+    "count": 1,
+    "firstScriptLine": 669,
+    "uabi": [
+      "Adt1",
+      "Aeth"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ofor",
+    "name": "战争磨坊",
+    "count": 1,
+    "firstScriptLine": 330,
+    "uabi": [
+      "Abds",
+      "Aspi",
+      "Arlm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ofrt",
+    "name": "堡垒",
+    "count": 1,
+    "firstScriptLine": 327,
+    "uabi": [
+      "Abdl",
+      "Aspi",
+      "Argl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ogre",
+    "name": "大厅",
+    "count": 1,
+    "firstScriptLine": 325,
+    "uabi": [
+      "Abdl",
+      "Aspi",
+      "Argl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ogrk",
+    "name": "加索克",
+    "count": 1,
+    "firstScriptLine": 724,
+    "uabi": [
+      "Asal",
+      "Aion"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ogru",
+    "name": "兽族步兵",
+    "count": 1,
+    "firstScriptLine": 655,
+    "uabi": [
+      "Asal",
+      "Aion"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ohun",
+    "name": "巨魔猎头者",
+    "count": 1,
+    "firstScriptLine": 658,
+    "uabi": [
+      "Sbsk",
+      "Aion"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ohwd",
+    "name": "治疗守卫",
+    "count": 1,
+    "firstScriptLine": 671,
+    "uabi": [
+      "Aoar"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ojgn",
+    "name": "兽族魔力战舰",
+    "count": 1,
+    "firstScriptLine": 694,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "okod",
+    "name": "科多兽",
+    "count": 1,
+    "firstScriptLine": 660,
+    "uabi": [
+      "Aakb",
+      "Advc",
+      "Adev",
+      "Apak"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "omtg",
+    "name": "马索格",
+    "count": 1,
+    "firstScriptLine": 731,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "onzg",
+    "name": "那滋盖尔",
+    "count": 1,
+    "firstScriptLine": 732,
+    "uabi": [
+      "Aens",
+      "Asal",
+      "Aion"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "oosc",
+    "name": "科多兽 (不需要分配驾驭者)",
+    "count": 1,
+    "firstScriptLine": 722,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "opeo",
+    "name": "苦工",
+    "count": 1,
+    "firstScriptLine": 654,
+    "uabi": [
+      "Ahar",
+      "Arep",
+      "Asal"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "orai",
+    "name": "掠夺者",
+    "count": 1,
+    "firstScriptLine": 656,
+    "uabi": [
+      "Aens",
+      "Asal",
+      "Aion"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "oshm",
+    "name": "萨满祭司",
+    "count": 1,
+    "firstScriptLine": 665,
+    "uabi": [
+      "Ablo",
+      "Alsh",
+      "Apg2",
+      "Aion"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "oshy",
+    "name": "兽族船坞",
+    "count": 1,
+    "firstScriptLine": 444,
+    "uabi": [
+      "Abds"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "osld",
+    "name": "灵魂归宿",
+    "count": 1,
+    "firstScriptLine": 332,
+    "uabi": [
+      "Abds",
+      "Aspi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "osp4",
+    "name": "毒蛇守卫 (等级 4)",
+    "count": 1,
+    "firstScriptLine": 673,
+    "uabi": [
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ospm",
+    "name": "灵魂行者 (虚无状态)",
+    "count": 1,
+    "firstScriptLine": 847,
+    "uabi": [
+      "Acpf",
+      "Aspl",
+      "Adcn",
+      "Aast",
+      "Aion",
+      "ACsk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ospw",
+    "name": "灵魂行者",
+    "count": 1,
+    "firstScriptLine": 667,
+    "uabi": [
+      "Acpf",
+      "Aspl",
+      "Adcn",
+      "Aast",
+      "Aion",
+      "ACsk"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ostr",
+    "name": "要塞",
+    "count": 1,
+    "firstScriptLine": 326,
+    "uabi": [
+      "Abdl",
+      "Aspi",
+      "Argl"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "osw3",
+    "name": "阴影之狼 (等级 3)",
+    "count": 1,
+    "firstScriptLine": 672,
+    "uabi": [
+      "ACct",
+      "Apiv"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "oswy",
+    "name": "灵魂飞龙",
+    "count": 1,
+    "firstScriptLine": 726,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "otau",
+    "name": "牛头人",
+    "count": 1,
+    "firstScriptLine": 657,
+    "uabi": [
+      "Awar",
+      "Aion"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "otbr",
+    "name": "巨魔蝙蝠骑士",
+    "count": 1,
+    "firstScriptLine": 662,
+    "uabi": [
+      "Aliq",
+      "Auco"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "otot",
+    "name": "静止陷阱",
+    "count": 1,
+    "firstScriptLine": 670,
+    "uabi": [
+      "Aeth"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "otrb",
+    "name": "兽族地洞",
+    "count": 1,
+    "firstScriptLine": 334,
+    "uabi": [
+      "Abds",
+      "Aspi",
+      "Abun",
+      "Abtl",
+      "Astd",
+      "Arbr"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "otto",
+    "name": "牛头人图腾",
+    "count": 1,
+    "firstScriptLine": 331,
+    "uabi": [
+      "Abds",
+      "Aspi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ovlj",
+    "name": "沃尔京",
+    "count": 1,
+    "firstScriptLine": 729,
+    "uabi": [
+      "Aeye",
+      "Ahwd",
+      "Asta",
+      "Aion"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ovln",
+    "name": "巫毒商店",
+    "count": 1,
+    "firstScriptLine": 336,
+    "uabi": [
+      "Abds",
+      "Aall",
+      "Aspi",
+      "Apit"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "owar",
+    "name": "兽族战争首领",
+    "count": 1,
+    "firstScriptLine": 723,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ownr",
+    "name": "双足飞龙 (不需要分配驾驭者)",
+    "count": 1,
+    "firstScriptLine": 725,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "owtw",
+    "name": "了望塔",
+    "count": 1,
+    "firstScriptLine": 335,
+    "uabi": [
+      "Abds",
+      "Arbr",
+      "Aspi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "owyv",
+    "name": "风骑士",
+    "count": 1,
+    "firstScriptLine": 661,
+    "uabi": [
+      "Aven"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uabc",
+    "name": "憎恶 (过场动画)",
+    "count": 1,
+    "firstScriptLine": 712,
+    "uabi": [
+      "Aap1"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uabo",
+    "name": "憎恶",
+    "count": 1,
+    "firstScriptLine": 632,
+    "uabi": [
+      "Aap1",
+      "Aiun",
+      "Acn2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uaco",
+    "name": "侍僧",
+    "count": 1,
+    "firstScriptLine": 629,
+    "uabi": [
+      "Aaha",
+      "Arst",
+      "Alam",
+      "Auns"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uaod",
+    "name": "黑暗祭坛",
+    "count": 1,
+    "firstScriptLine": 343,
+    "uabi": [
+      "Abgs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uarb",
+    "name": "飞艇",
+    "count": 1,
+    "firstScriptLine": 698,
+    "uabi": [
+      "Sch3",
+      "Achd",
+      "Aloa",
+      "Adro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uban",
+    "name": "女妖",
+    "count": 1,
+    "firstScriptLine": 636,
+    "uabi": [
+      "Aam2",
+      "Acrs",
+      "Aps2",
+      "Aiun"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ubdd",
+    "name": "萨皮洛恩 (不死族的)",
+    "count": 1,
+    "firstScriptLine": 711,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ubdr",
+    "name": "萨皮洛恩 (活着的)",
+    "count": 1,
+    "firstScriptLine": 1219,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ubon",
+    "name": "埋骨地",
+    "count": 1,
+    "firstScriptLine": 349,
+    "uabi": [
+      "Abgs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ubot",
+    "name": "不死族运输船",
+    "count": 1,
+    "firstScriptLine": 695,
+    "uabi": [
+      "Sch5",
+      "Slo3",
+      "Sdro"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ubsp",
+    "name": "破坏者",
+    "count": 1,
+    "firstScriptLine": 648,
+    "uabi": [
+      "Advm",
+      "Afak",
+      "Aave",
+      "Aabs",
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ucrm",
+    "name": "钻入地下的穴居恶魔",
+    "count": 1,
+    "firstScriptLine": 644,
+    "uabi": [
+      "Aspa",
+      "Abur",
+      "Aiun"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ucry",
+    "name": "穴居恶魔",
+    "count": 1,
+    "firstScriptLine": 634,
+    "uabi": [
+      "Aweb",
+      "Aspa",
+      "Abur",
+      "Aiun"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ucs3",
+    "name": "腐尸甲虫 (等级 3)",
+    "count": 1,
+    "firstScriptLine": 650,
+    "uabi": [
+      "Abu3"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ucsC",
+    "name": "钻入地下的腐尸甲虫 (等级 3)",
+    "count": 1,
+    "firstScriptLine": 651,
+    "uabi": [
+      "Abu3"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "udes",
+    "name": "不死族族护卫舰",
+    "count": 1,
+    "firstScriptLine": 696,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "ufro",
+    "name": "冰霜巨龙",
+    "count": 1,
+    "firstScriptLine": 643,
+    "uabi": [
+      "Afrz",
+      "Afrb"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ugar",
+    "name": "石像鬼",
+    "count": 1,
+    "firstScriptLine": 635,
+    "uabi": [
+      "Astn"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ugho",
+    "name": "食尸鬼",
+    "count": 1,
+    "firstScriptLine": 631,
+    "uabi": [
+      "Acan",
+      "Ahrl",
+      "Aiun"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ugrm",
+    "name": "石像形态下的石像鬼",
+    "count": 1,
+    "firstScriptLine": 645,
+    "uabi": [
+      "Astn",
+      "ACmi"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ugrv",
+    "name": "坟场",
+    "count": 1,
+    "firstScriptLine": 346,
+    "uabi": [
+      "Abgs",
+      "Agyd",
+      "Arlm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uktg",
+    "name": "克尔苏加德 (幽灵)",
+    "count": 1,
+    "firstScriptLine": 707,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "uktn",
+    "name": "克尔苏加德 (不死族巫师)",
+    "count": 1,
+    "firstScriptLine": 705,
+    "uabi": [
+      "Acri",
+      "Arai",
+      "Auhf"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "umtw",
+    "name": "绞肉车",
+    "count": 1,
+    "firstScriptLine": 633,
+    "uabi": [
+      "Sch2",
+      "Amel",
+      "Amed",
+      "Apts",
+      "Aexh"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "unec",
+    "name": "不死族巫师",
+    "count": 1,
+    "firstScriptLine": 638,
+    "uabi": [
+      "Acri",
+      "Arai",
+      "Auhf",
+      "Aiun"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "unp1",
+    "name": "亡者大厅",
+    "count": 1,
+    "firstScriptLine": 338,
+    "uabi": [
+      "Abgl",
+      "Arlm",
+      "Afr2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "unp2",
+    "name": "黑色城堡",
+    "count": 1,
+    "firstScriptLine": 339,
+    "uabi": [
+      "Abgl",
+      "Arlm",
+      "Afr2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "unpl",
+    "name": "大墓地",
+    "count": 1,
+    "firstScriptLine": 337,
+    "uabi": [
+      "Abgl",
+      "Arlm"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uobs",
+    "name": "十胜石雕像",
+    "count": 1,
+    "firstScriptLine": 641,
+    "uabi": [
+      "Arpl",
+      "Arpm",
+      "Aave"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uplg",
+    "name": "疾病云雾",
+    "count": 1,
+    "firstScriptLine": 652,
+    "uabi": [
+      "Aap2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "usap",
+    "name": "牺牲深渊",
+    "count": 1,
+    "firstScriptLine": 345,
+    "uabi": [
+      "Abgs",
+      "Asac"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "usep",
+    "name": "地穴",
+    "count": 1,
+    "firstScriptLine": 344,
+    "uabi": [
+      "Abgs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ushd",
+    "name": "阴影",
+    "count": 1,
+    "firstScriptLine": 630,
+    "uabi": [
+      "Atru",
+      "Agho"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "ushp",
+    "name": "不死族船坞",
+    "count": 1,
+    "firstScriptLine": 364,
+    "uabi": [
+      "Abgs",
+      "Ane2"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uske",
+    "name": "骷髅战士",
+    "count": 1,
+    "firstScriptLine": 646,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "uskm",
+    "name": "骷髅魔法师",
+    "count": 1,
+    "firstScriptLine": 647,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "uslh",
+    "name": "屠宰场",
+    "count": 1,
+    "firstScriptLine": 347,
+    "uabi": [
+      "Abgs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uswb",
+    "name": "追风之西尔瓦娜斯 (女妖)",
+    "count": 1,
+    "firstScriptLine": 709,
+    "uabi": [
+      "ACam",
+      "Acrs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "utod",
+    "name": "诅咒神庙",
+    "count": 1,
+    "firstScriptLine": 348,
+    "uabi": [
+      "Abgs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "utom",
+    "name": "古墓废墟",
+    "count": 1,
+    "firstScriptLine": 351,
+    "uabi": [
+      "Aall",
+      "Abgs",
+      "Apit"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uubs",
+    "name": "不死族战舰",
+    "count": 1,
+    "firstScriptLine": 697,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "uzg1",
+    "name": "幽魂之塔",
+    "count": 1,
+    "firstScriptLine": 341,
+    "uabi": [
+      "Abgs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uzg2",
+    "name": "蛛网怪塔",
+    "count": 1,
+    "firstScriptLine": 342,
+    "uabi": [
+      "Abgs",
+      "Afra"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "uzig",
+    "name": "通灵塔",
+    "count": 1,
+    "firstScriptLine": 340,
+    "uabi": [
+      "Abgs"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "zcso",
+    "name": "空间邪恶兽族",
+    "count": 1,
+    "firstScriptLine": 551,
+    "uabi": [
+      "Arng"
+    ],
+    "uhab": []
+  },
+  {
+    "unitId": "zhyd",
+    "name": "刺蛇",
+    "count": 1,
+    "firstScriptLine": 552,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "zmar",
+    "name": "马里恩",
+    "count": 1,
+    "firstScriptLine": 553,
+    "uabi": [],
+    "uhab": []
+  },
+  {
+    "unitId": "zzrg",
+    "name": "小狗",
+    "count": 1,
+    "firstScriptLine": 554,
+    "uabi": [],
+    "uhab": []
+  }
+]

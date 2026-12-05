@@ -1,0 +1,7 @@
+﻿Starting: Intent { cmp=com.war3.mobile/.AndroidLauncher (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: com.war3.mobile/.AndroidLauncher
+TotalTime: 4279
+WaitTime: 4295
+Complete

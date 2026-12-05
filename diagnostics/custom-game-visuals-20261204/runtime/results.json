@@ -1,0 +1,7 @@
+{
+  "case": "worm",
+  "result": "FAIL stage=2 java.lang.AssertionError: map selected through lobby listener: Maps/FrozenThrone/Scenario/(12)WormWar.w3x",
+  "originalUnchanged": true,
+  "mapSha256": "78BDB766D05ABBA47ED40A3EA34BC9CF0F8D2243D256194D94D7D60519BBF63F",
+  "elapsedSeconds": 10.7
+}

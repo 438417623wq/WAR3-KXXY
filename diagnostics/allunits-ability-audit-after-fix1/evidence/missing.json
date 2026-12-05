@@ -1,0 +1,8913 @@
+[
+  {
+    "alias": "A003",
+    "customParent": "AUds",
+    "resolvedCode": "AUds",
+    "name": "召唤 （小团团）",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "e000",
+        "scriptLine": 1200
+      },
+      {
+        "kind": "custom-w3a",
+        "owner": "AUds",
+        "scriptLine": 0
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AUds",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "1.5",
+      "Rng1": "99999",
+      "Area1": "100.0",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "1",
+      "DataB1": "1",
+      "DataC1": "1",
+      "targs1": "air,ground,vuln,invu,player"
+    }
+  },
+  {
+    "alias": "ACad",
+    "resolvedCode": "ACad",
+    "name": "操纵死尸 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nfod",
+        "scriptLine": 854
+      },
+      {
+        "kind": "uabi",
+        "owner": "nrvd",
+        "scriptLine": 955
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsrw",
+        "scriptLine": 912
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsth",
+        "scriptLine": 970
+      },
+      {
+        "kind": "uabi",
+        "owner": "odkt",
+        "scriptLine": 727
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ACad",
+      "levels": "1",
+      "Cost1": "250",
+      "Cool1": "240",
+      "Rng1": "400",
+      "Area1": "900",
+      "Cast1": "0",
+      "Dur1": "120",
+      "HeroDur1": "120",
+      "DataA1": "6",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "air,ground,dead"
+    }
+  },
+  {
+    "alias": "ACam",
+    "resolvedCode": "Aams",
+    "name": "反魔法外壳 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "uswb",
+        "scriptLine": 709
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aams",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "90",
+      "HeroDur1": "90",
+      "DataA1": "0",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "air,ground,vuln,invu"
+    }
+  },
+  {
+    "alias": "ACbb",
+    "resolvedCode": "Ablo",
+    "name": "嗜血术 (中立但是带有敌意 2)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ndrh",
+        "scriptLine": 786
+      },
+      {
+        "kind": "uabi",
+        "owner": "nomg",
+        "scriptLine": 1114
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Ablo",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "8",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "40",
+      "HeroDur1": "40",
+      "DataA1": "0.4",
+      "DataB1": "0.25",
+      "DataC1": "0.3",
+      "targs1": "air,ground,friend,organic,self,neutral"
+    }
+  },
+  {
+    "alias": "ACbc",
+    "resolvedCode": "ANbf",
+    "name": "火焰呼吸 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ninm",
+        "scriptLine": 804
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANbf",
+      "levels": "1",
+      "Cost1": "125",
+      "Cool1": "10",
+      "Rng1": "700",
+      "Area1": "150",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "150",
+      "DataB1": "99999",
+      "DataC1": "800",
+      "targs1": "ground,air"
+    }
+  },
+  {
+    "alias": "ACbf",
+    "resolvedCode": "ACbf",
+    "name": "霜冻闪电",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nbdo",
+        "scriptLine": 1092
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ACbf",
+      "levels": "1",
+      "Cost1": "125",
+      "Cool1": "10",
+      "Rng1": "700",
+      "Area1": "150",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "50",
+      "DataB1": "99999",
+      "DataC1": "800",
+      "targs1": "ground,air"
+    }
+  },
+  {
+    "alias": "ACbk",
+    "resolvedCode": "ANba",
+    "name": "黑暗之箭 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "npfm",
+        "scriptLine": 829
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANba",
+      "levels": "1",
+      "Cost1": "6",
+      "Cool1": "2",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "2",
+      "HeroDur1": "2",
+      "DataA1": "2",
+      "DataB1": "1",
+      "DataC1": "80",
+      "targs1": "air,ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "ACbl",
+    "resolvedCode": "Ablo",
+    "name": "嗜血术 (中立但是带有敌意 1)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ncks",
+        "scriptLine": 1137
+      },
+      {
+        "kind": "uabi",
+        "owner": "nslv",
+        "scriptLine": 1130
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsrn",
+        "scriptLine": 914
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsth",
+        "scriptLine": 970
+      },
+      {
+        "kind": "uabi",
+        "owner": "nwat",
+        "scriptLine": 597
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Ablo",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "8",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "40",
+      "HeroDur1": "40",
+      "DataA1": "0.4",
+      "DataB1": "0.25",
+      "DataC1": "0.3",
+      "targs1": "air,ground,friend,organic,self,neutral"
+    }
+  },
+  {
+    "alias": "ACce",
+    "resolvedCode": "ANca",
+    "name": "分裂攻击 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nfgb",
+        "scriptLine": 809
+      },
+      {
+        "kind": "uabi",
+        "owner": "nfov",
+        "scriptLine": 807
+      },
+      {
+        "kind": "uabi",
+        "owner": "nlkl",
+        "scriptLine": 885
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANca",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "150",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0.25",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,enemy,neutral"
+    }
+  },
+  {
+    "alias": "ACcr",
+    "resolvedCode": "Acri",
+    "name": "残废 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nba2",
+        "scriptLine": 766
+      },
+      {
+        "kind": "uabi",
+        "owner": "nbal",
+        "scriptLine": 827
+      },
+      {
+        "kind": "uabi",
+        "owner": "nfgl",
+        "scriptLine": 849
+      },
+      {
+        "kind": "uabi",
+        "owner": "nmmu",
+        "scriptLine": 864
+      },
+      {
+        "kind": "uabi",
+        "owner": "nndr",
+        "scriptLine": 1180
+      },
+      {
+        "kind": "uabi",
+        "owner": "nw2w",
+        "scriptLine": 713
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Acri",
+      "levels": "1",
+      "Cost1": "175",
+      "Cool1": "10",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "60",
+      "HeroDur1": "10",
+      "DataA1": "0.75",
+      "DataB1": "0.5",
+      "DataC1": "0.5",
+      "targs1": "air,ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "ACcy",
+    "resolvedCode": "Acyc",
+    "name": "飓风 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nhrq",
+        "scriptLine": 1153
+      },
+      {
+        "kind": "uabi",
+        "owner": "npn2",
+        "scriptLine": 768
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Acyc",
+      "levels": "1",
+      "Cost1": "150",
+      "Cool1": "8",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "20",
+      "HeroDur1": "6",
+      "DataA1": "1",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,enemy,neutral,organic"
+    }
+  },
+  {
+    "alias": "ACd2",
+    "resolvedCode": "Aadm",
+    "name": "驱逐魔法 (中立的单位但是是敌对的，第二位置)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nfsh",
+        "scriptLine": 1004
+      },
+      {
+        "kind": "uabi",
+        "owner": "nith",
+        "scriptLine": 994
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aadm",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0",
+      "DataB1": "300",
+      "DataC1": "1",
+      "targs1": "air,ground,ward,invu,vuln,tree"
+    }
+  },
+  {
+    "alias": "ACde",
+    "resolvedCode": "Advm",
+    "name": "吞噬魔法 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "npfm",
+        "scriptLine": 829
+      },
+      {
+        "kind": "uabi",
+        "owner": "nvde",
+        "scriptLine": 819
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Advm",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "6",
+      "Rng1": "600",
+      "Area1": "250",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "50",
+      "DataB1": "75",
+      "DataC1": "0",
+      "targs1": "air,ground,ward,invu,vuln,tree"
+    }
+  },
+  {
+    "alias": "ACdm",
+    "resolvedCode": "Aadm",
+    "name": "驱逐魔法 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ncks",
+        "scriptLine": 1137
+      },
+      {
+        "kind": "uabi",
+        "owner": "ners",
+        "scriptLine": 800
+      },
+      {
+        "kind": "uabi",
+        "owner": "nfps",
+        "scriptLine": 1055
+      },
+      {
+        "kind": "uabi",
+        "owner": "nfsp",
+        "scriptLine": 1009
+      },
+      {
+        "kind": "uabi",
+        "owner": "nkog",
+        "scriptLine": 1101
+      },
+      {
+        "kind": "uabi",
+        "owner": "nmsn",
+        "scriptLine": 874
+      },
+      {
+        "kind": "uabi",
+        "owner": "nnwr",
+        "scriptLine": 1016
+      },
+      {
+        "kind": "uabi",
+        "owner": "nslv",
+        "scriptLine": 1130
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsns",
+        "scriptLine": 568
+      },
+      {
+        "kind": "uabi",
+        "owner": "ntkh",
+        "scriptLine": 1082
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aadm",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0",
+      "DataB1": "300",
+      "DataC1": "1",
+      "targs1": "air,ground,ward,invu,vuln,tree"
+    }
+  },
+  {
+    "alias": "ACdr",
+    "resolvedCode": "AHdr",
+    "name": "生命汲取 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ndqp",
+        "scriptLine": 813
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AHdr",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "8",
+      "Rng1": "500",
+      "Area1": "950",
+      "Cast1": "0",
+      "Dur1": "8",
+      "HeroDur1": "8",
+      "DataA1": "55",
+      "DataB1": "0",
+      "DataC1": "1",
+      "targs1": "air,ground,organic"
+    }
+  },
+  {
+    "alias": "ACdv",
+    "resolvedCode": "ACdv",
+    "name": "吞噬 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nadr",
+        "scriptLine": 1187
+      },
+      {
+        "kind": "uabi",
+        "owner": "nahy",
+        "scriptLine": 902
+      },
+      {
+        "kind": "uabi",
+        "owner": "nbwm",
+        "scriptLine": 1184
+      },
+      {
+        "kind": "uabi",
+        "owner": "nbzd",
+        "scriptLine": 1190
+      },
+      {
+        "kind": "uabi",
+        "owner": "ngrd",
+        "scriptLine": 1196
+      },
+      {
+        "kind": "uabi",
+        "owner": "nhyc",
+        "scriptLine": 567
+      },
+      {
+        "kind": "uabi",
+        "owner": "nrwm",
+        "scriptLine": 1193
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsll",
+        "scriptLine": 1128
+      },
+      {
+        "kind": "uabi",
+        "owner": "nstw",
+        "scriptLine": 1122
+      },
+      {
+        "kind": "uabi",
+        "owner": "ntrd",
+        "scriptLine": 896
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ACdv",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "100",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "5",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,nonhero,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "ACen",
+    "resolvedCode": "Aens",
+    "name": "诱捕 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ndrp",
+        "scriptLine": 784
+      },
+      {
+        "kind": "uabi",
+        "owner": "ndrt",
+        "scriptLine": 793
+      },
+      {
+        "kind": "uabi",
+        "owner": "ndtt",
+        "scriptLine": 988
+      },
+      {
+        "kind": "uabi",
+        "owner": "nftt",
+        "scriptLine": 1008
+      },
+      {
+        "kind": "uabi",
+        "owner": "nitt",
+        "scriptLine": 998
+      },
+      {
+        "kind": "uabi",
+        "owner": "nmrr",
+        "scriptLine": 869
+      },
+      {
+        "kind": "uabi",
+        "owner": "nogo",
+        "scriptLine": 1121
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsbm",
+        "scriptLine": 1034
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsgh",
+        "scriptLine": 910
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsgt",
+        "scriptLine": 1035
+      },
+      {
+        "kind": "uabi",
+        "owner": "ntkt",
+        "scriptLine": 1080
+      },
+      {
+        "kind": "uabi",
+        "owner": "nubr",
+        "scriptLine": 862
+      },
+      {
+        "kind": "uabi",
+        "owner": "nws1",
+        "scriptLine": 748
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aens",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "10",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "10",
+      "HeroDur1": "5",
+      "DataA1": "0.6",
+      "DataB1": "200",
+      "DataC1": "128",
+      "targs1": "ground,air,enemy,nonhero,neutral"
+    }
+  },
+  {
+    "alias": "ACf2",
+    "resolvedCode": "AUfu",
+    "name": "霜冻护甲 (自动施放) (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nfps",
+        "scriptLine": 1055
+      },
+      {
+        "kind": "uabi",
+        "owner": "nith",
+        "scriptLine": 994
+      },
+      {
+        "kind": "uabi",
+        "owner": "nlrv",
+        "scriptLine": 949
+      },
+      {
+        "kind": "uabi",
+        "owner": "nltc",
+        "scriptLine": 889
+      },
+      {
+        "kind": "uabi",
+        "owner": "nvdg",
+        "scriptLine": 821
+      },
+      {
+        "kind": "uabi",
+        "owner": "nwzr",
+        "scriptLine": 1172
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AUfu",
+      "levels": "1",
+      "Cost1": "40",
+      "Cool1": "5",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "45",
+      "DataB1": "3",
+      "DataC1": "-",
+      "targs1": "air,ground,friend,self,neutral"
+    }
+  },
+  {
+    "alias": "ACf3",
+    "resolvedCode": "ANfd",
+    "name": "痛苦之指 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uhab",
+        "owner": "Ubal",
+        "scriptLine": 1695
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANfd",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "5",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0.25",
+      "DataB1": "1",
+      "DataC1": "250",
+      "targs1": "air,ground,nonhero,structure,ancient,nonancient"
+    }
+  },
+  {
+    "alias": "ACfd",
+    "resolvedCode": "ANfd",
+    "name": "痛苦之指 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nerw",
+        "scriptLine": 796
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANfd",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "5",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0.25",
+      "DataB1": "1",
+      "DataC1": "250",
+      "targs1": "air,ground,nonhero,structure,ancient,nonancient"
+    }
+  },
+  {
+    "alias": "ACfl",
+    "resolvedCode": "ANfl",
+    "name": "叉状闪电 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nvde",
+        "scriptLine": 819
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANfl",
+      "levels": "1",
+      "Cost1": "110",
+      "Cool1": "11",
+      "Rng1": "600",
+      "Area1": "125",
+      "Cast1": "0",
+      "Dur1": "0.7",
+      "HeroDur1": "0",
+      "DataA1": "175",
+      "DataB1": "3",
+      "DataC1": "900",
+      "targs1": "air,ground,enemy,neutral,organic"
+    }
+  },
+  {
+    "alias": "ACfn",
+    "resolvedCode": "AUfn",
+    "name": "霜冻新星 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nbds",
+        "scriptLine": 1094
+      },
+      {
+        "kind": "uabi",
+        "owner": "nelb",
+        "scriptLine": 882
+      },
+      {
+        "kind": "uabi",
+        "owner": "nfpe",
+        "scriptLine": 1050
+      },
+      {
+        "kind": "uabi",
+        "owner": "nrvi",
+        "scriptLine": 961
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AUfn",
+      "levels": "1",
+      "Cost1": "125",
+      "Cool1": "8",
+      "Rng1": "800",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "4",
+      "HeroDur1": "4",
+      "DataA1": "50",
+      "DataB1": "50",
+      "DataC1": "-",
+      "targs1": "ground,enemy,air,neutral,organic"
+    }
+  },
+  {
+    "alias": "ACfu",
+    "resolvedCode": "AUfu",
+    "name": "霜冻护甲 (自动施放) (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nnsu",
+        "scriptLine": 555
+      },
+      {
+        "kind": "uabi",
+        "owner": "nnsw",
+        "scriptLine": 557
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AUfu",
+      "levels": "1",
+      "Cost1": "40",
+      "Cool1": "2",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "45",
+      "DataB1": "3",
+      "DataC1": "-",
+      "targs1": "air,ground,friend,self,neutral"
+    }
+  },
+  {
+    "alias": "AChv",
+    "resolvedCode": "AOhw",
+    "name": "医疗波 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ndrs",
+        "scriptLine": 790
+      },
+      {
+        "kind": "uabi",
+        "owner": "nfpe",
+        "scriptLine": 1050
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOhw",
+      "levels": "1",
+      "Cost1": "90",
+      "Cool1": "9",
+      "Rng1": "700",
+      "Area1": "500",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "215",
+      "DataB1": "4",
+      "DataC1": "0.25",
+      "targs1": "air,ground,friend,self,vuln,invu,organic"
+    }
+  },
+  {
+    "alias": "AChw",
+    "resolvedCode": "Ahwd",
+    "name": "治疗守卫 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nrzm",
+        "scriptLine": 1146
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Ahwd",
+      "levels": "1",
+      "Cost1": "200",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "30",
+      "HeroDur1": "30",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "AChx",
+    "resolvedCode": "AOhx",
+    "name": "妖术 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nmsc",
+        "scriptLine": 871
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOhx",
+      "levels": "1",
+      "Cost1": "100",
+      "Cool1": "17",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "15",
+      "HeroDur1": "5",
+      "DataA1": "99",
+      "DataB1": "npig,nsea,ncrb,nhmc,nrat",
+      "DataC1": "nalb,nvul,nsno",
+      "targs1": "air,ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "ACls",
+    "resolvedCode": "Alsh",
+    "name": "闪电护盾 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nfre",
+        "scriptLine": 1060
+      },
+      {
+        "kind": "uabi",
+        "owner": "nstw",
+        "scriptLine": 1122
+      },
+      {
+        "kind": "uabi",
+        "owner": "nwzg",
+        "scriptLine": 1170
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Alsh",
+      "levels": "1",
+      "Cost1": "100",
+      "Cool1": "8",
+      "Rng1": "600",
+      "Area1": "160",
+      "Cast1": "0",
+      "Dur1": "20",
+      "HeroDur1": "20",
+      "DataA1": "20",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,friend,enemy,neutral"
+    }
+  },
+  {
+    "alias": "ACmo",
+    "resolvedCode": "ANmo",
+    "name": "季风",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nsrw",
+        "scriptLine": 912
+      },
+      {
+        "kind": "uabi",
+        "owner": "odkt",
+        "scriptLine": 727
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANmo",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "10",
+      "Rng1": "500",
+      "Area1": "300",
+      "Cast1": "0",
+      "Dur1": "15",
+      "HeroDur1": "15",
+      "DataA1": "20",
+      "DataB1": "1.5",
+      "DataC1": "0.35",
+      "targs1": "air,ground,structure,enemy,neutral"
+    }
+  },
+  {
+    "alias": "ACpa",
+    "resolvedCode": "ANpa",
+    "name": "寄生虫",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nerd",
+        "scriptLine": 798
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANpa",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "5",
+      "Rng1": "700",
+      "Area1": "-",
+      "Cast1": "90",
+      "Dur1": "30",
+      "HeroDur1": "0",
+      "DataA1": "5",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "air,ground,enemy,organic,neutral,nonhero"
+    }
+  },
+  {
+    "alias": "ACps",
+    "resolvedCode": "Apos",
+    "name": "占据 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ngh1",
+        "scriptLine": 981
+      },
+      {
+        "kind": "uabi",
+        "owner": "ngh2",
+        "scriptLine": 979
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Apos",
+      "levels": "1",
+      "Cost1": "250",
+      "Cool1": "0",
+      "Rng1": "200",
+      "Area1": "-",
+      "Cast1": "1",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "5",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,nonhero,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "ACpu",
+    "resolvedCode": "Aprg",
+    "name": "净化 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nfor",
+        "scriptLine": 858
+      },
+      {
+        "kind": "uabi",
+        "owner": "ngnw",
+        "scriptLine": 1107
+      },
+      {
+        "kind": "uabi",
+        "owner": "nltl",
+        "scriptLine": 1126
+      },
+      {
+        "kind": "uabi",
+        "owner": "nrvl",
+        "scriptLine": 957
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsat",
+        "scriptLine": 976
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsrh",
+        "scriptLine": 916
+      },
+      {
+        "kind": "uabi",
+        "owner": "nwzg",
+        "scriptLine": 1170
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aprg",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "5",
+      "Rng1": "700",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "5",
+      "DataB1": "0",
+      "DataC1": "400",
+      "targs1": "air,ground,ward,vuln,invu,tree"
+    }
+  },
+  {
+    "alias": "ACpv",
+    "resolvedCode": "Awar",
+    "name": "粉碎 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "npn3",
+        "scriptLine": 771
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsgb",
+        "scriptLine": 908
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsgh",
+        "scriptLine": 910
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsgn",
+        "scriptLine": 911
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Awar",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "20",
+      "DataB1": "40",
+      "DataC1": "150",
+      "targs1": "ground,enemy,neutral"
+    }
+  },
+  {
+    "alias": "ACpy",
+    "resolvedCode": "Aply",
+    "name": "变形术 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nhym",
+        "scriptLine": 746
+      },
+      {
+        "kind": "uabi",
+        "owner": "nwzd",
+        "scriptLine": 1168
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aply",
+      "levels": "1",
+      "Cost1": "220",
+      "Cool1": "10",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "25",
+      "HeroDur1": "25",
+      "DataA1": "5",
+      "DataB1": "nshe",
+      "DataC1": "nshf",
+      "targs1": "air,ground,nonhero,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "ACrf",
+    "resolvedCode": "ANrf",
+    "name": "火焰雨 (中立但是带有敌意 2)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nba2",
+        "scriptLine": 766
+      },
+      {
+        "kind": "uabi",
+        "owner": "nbal",
+        "scriptLine": 827
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsll",
+        "scriptLine": 1128
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANrf",
+      "levels": "1",
+      "Cost1": "125",
+      "Cool1": "12",
+      "Rng1": "800",
+      "Area1": "200",
+      "Cast1": "1",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "6",
+      "DataB1": "25",
+      "DataC1": "6",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "ACsa",
+    "resolvedCode": "AHfa",
+    "name": "灼热之箭 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ncim",
+        "scriptLine": 1139
+      },
+      {
+        "kind": "uabi",
+        "owner": "nskf",
+        "scriptLine": 936
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AHfa",
+      "levels": "1",
+      "Cost1": "8",
+      "Cool1": "0",
+      "Rng1": "700",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "10",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "air,ground,structure,enemy,neutral"
+    }
+  },
+  {
+    "alias": "ACtn",
+    "resolvedCode": "AOwd",
+    "name": "产卵触角",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nfgo",
+        "scriptLine": 308
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOwd",
+      "levels": "1",
+      "Cost1": "5",
+      "Cool1": "1",
+      "Rng1": "900",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "180",
+      "HeroDur1": "180",
+      "DataA1": "1",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "ACuf",
+    "resolvedCode": "Auhf",
+    "name": "邪恶狂热 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nubw",
+        "scriptLine": 860
+      },
+      {
+        "kind": "uabi",
+        "owner": "nw2w",
+        "scriptLine": 713
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Auhf",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "5",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "45",
+      "HeroDur1": "45",
+      "DataA1": "0.75",
+      "DataB1": "4",
+      "DataC1": "-",
+      "targs1": "air,ground,organic"
+    }
+  },
+  {
+    "alias": "ACvs",
+    "resolvedCode": "Aven",
+    "name": "浸毒武器 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nane",
+        "scriptLine": 1087
+      },
+      {
+        "kind": "uabi",
+        "owner": "nass",
+        "scriptLine": 1164
+      },
+      {
+        "kind": "uabi",
+        "owner": "nenp",
+        "scriptLine": 967
+      },
+      {
+        "kind": "uabi",
+        "owner": "ngns",
+        "scriptLine": 1110
+      },
+      {
+        "kind": "uabi",
+        "owner": "nmrm",
+        "scriptLine": 868
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsbm",
+        "scriptLine": 1034
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsgt",
+        "scriptLine": 1035
+      },
+      {
+        "kind": "uabi",
+        "owner": "nssp",
+        "scriptLine": 1036
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aven",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "20",
+      "HeroDur1": "10",
+      "DataA1": "2",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "air,ground,organic"
+    }
+  },
+  {
+    "alias": "ACwb",
+    "resolvedCode": "Aweb",
+    "name": "蛛网 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nnwl",
+        "scriptLine": 1018
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aweb",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "12",
+      "Rng1": "400",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "12",
+      "HeroDur1": "7",
+      "DataA1": "0.6",
+      "DataB1": "200",
+      "DataC1": "128",
+      "targs1": "air,enemy,neutral"
+    }
+  },
+  {
+    "alias": "AEer",
+    "resolvedCode": "AEer",
+    "name": "纠缠根须",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ekee",
+        "scriptLine": 1317
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ekee",
+        "scriptLine": 1318
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ekee",
+        "scriptLine": 1319
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ecen",
+        "scriptLine": 1541
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ecen",
+        "scriptLine": 1542
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ecen",
+        "scriptLine": 1543
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ekgg",
+        "scriptLine": 1554
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ekgg",
+        "scriptLine": 1555
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ekgg",
+        "scriptLine": 1556
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emfr",
+        "scriptLine": 1581
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emfr",
+        "scriptLine": 1582
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emfr",
+        "scriptLine": 1583
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Efur",
+        "scriptLine": 1594
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Efur",
+        "scriptLine": 1595
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Efur",
+        "scriptLine": 1596
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emns",
+        "scriptLine": 1607
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emns",
+        "scriptLine": 1608
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emns",
+        "scriptLine": 1609
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ecen",
+        "scriptLine": 1538
+      },
+      {
+        "kind": "uhab",
+        "owner": "Efur",
+        "scriptLine": 1591
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ekee",
+        "scriptLine": 1314
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ekgg",
+        "scriptLine": 1551
+      },
+      {
+        "kind": "uhab",
+        "owner": "Emfr",
+        "scriptLine": 1578
+      },
+      {
+        "kind": "uhab",
+        "owner": "Emns",
+        "scriptLine": 1604
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AEer",
+      "levels": "3",
+      "Cost1": "75",
+      "Cool1": "8",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "9",
+      "HeroDur1": "3",
+      "DataA1": "15",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,enemy,neutral,organic"
+    }
+  },
+  {
+    "alias": "AEfk",
+    "resolvedCode": "AEfk",
+    "name": "刀阵旋风",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ewar",
+        "scriptLine": 1344
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ewar",
+        "scriptLine": 1345
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ewar",
+        "scriptLine": 1346
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ewrd",
+        "scriptLine": 1620
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ewrd",
+        "scriptLine": 1621
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ewrd",
+        "scriptLine": 1622
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ewar",
+        "scriptLine": 1341
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ewrd",
+        "scriptLine": 1617
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AEfk",
+      "levels": "3",
+      "Cost1": "100",
+      "Cool1": "9",
+      "Rng1": "-",
+      "Area1": "400",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "75",
+      "DataB1": "300",
+      "DataC1": "0",
+      "targs1": "air,ground,enemy,organic"
+    }
+  },
+  {
+    "alias": "AEsf",
+    "resolvedCode": "AEsf",
+    "name": "群星坠落",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emoo",
+        "scriptLine": 1340
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Etyr",
+        "scriptLine": 1577
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Hvwd",
+        "scriptLine": 2050
+      },
+      {
+        "kind": "uhab",
+        "owner": "Emoo",
+        "scriptLine": 1327
+      },
+      {
+        "kind": "uhab",
+        "owner": "Etyr",
+        "scriptLine": 1564
+      },
+      {
+        "kind": "uhab",
+        "owner": "Hvwd",
+        "scriptLine": 2038
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AEsf",
+      "levels": "1",
+      "Cost1": "200",
+      "Cool1": "180",
+      "Rng1": " - ",
+      "Area1": "1000",
+      "Cast1": "0",
+      "Dur1": "45",
+      "HeroDur1": "30",
+      "DataA1": "50",
+      "DataB1": "1.5",
+      "DataC1": "0.35",
+      "targs1": "air,ground,structure,enemy,neutral"
+    }
+  },
+  {
+    "alias": "AEsv",
+    "resolvedCode": "AEsv",
+    "name": "复仇之魂",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ewar",
+        "scriptLine": 1353
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ewrd",
+        "scriptLine": 1629
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ewar",
+        "scriptLine": 1341
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ewrd",
+        "scriptLine": 1617
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AEsv",
+      "levels": "1",
+      "Cost1": "150",
+      "Cool1": "180",
+      "Rng1": "-",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "180",
+      "HeroDur1": "180",
+      "DataA1": "1",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "AEtq",
+    "resolvedCode": "AEtq",
+    "name": "宁静",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ekee",
+        "scriptLine": 1326
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ecen",
+        "scriptLine": 1550
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ekgg",
+        "scriptLine": 1563
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emfr",
+        "scriptLine": 1590
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Efur",
+        "scriptLine": 1603
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emns",
+        "scriptLine": 1616
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ecen",
+        "scriptLine": 1538
+      },
+      {
+        "kind": "uhab",
+        "owner": "Efur",
+        "scriptLine": 1591
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ekee",
+        "scriptLine": 1314
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ekgg",
+        "scriptLine": 1551
+      },
+      {
+        "kind": "uhab",
+        "owner": "Emfr",
+        "scriptLine": 1578
+      },
+      {
+        "kind": "uhab",
+        "owner": "Emns",
+        "scriptLine": 1604
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AEtq",
+      "levels": "1",
+      "Cost1": "125",
+      "Cool1": "60",
+      "Rng1": " - ",
+      "Area1": "900",
+      "Cast1": "0",
+      "Dur1": "30",
+      "HeroDur1": "30",
+      "DataA1": "20",
+      "DataB1": "1",
+      "DataC1": "1",
+      "targs1": "air,ground,friend,self,vuln,invu,neutral"
+    }
+  },
+  {
+    "alias": "AHdr",
+    "resolvedCode": "AHdr",
+    "name": "魔法吸吮",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Hblm",
+        "scriptLine": 1508
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Hblm",
+        "scriptLine": 1509
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Hblm",
+        "scriptLine": 1510
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Hkal",
+        "scriptLine": 1956
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Hkal",
+        "scriptLine": 1957
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Hkal",
+        "scriptLine": 1958
+      },
+      {
+        "kind": "uhab",
+        "owner": "Hblm",
+        "scriptLine": 1499
+      },
+      {
+        "kind": "uhab",
+        "owner": "Hkal",
+        "scriptLine": 1947
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AHdr",
+      "levels": "3",
+      "Cost1": "10",
+      "Cool1": "6",
+      "Rng1": "600",
+      "Area1": "800",
+      "Cast1": "0",
+      "Dur1": "6",
+      "HeroDur1": "6",
+      "DataA1": "0",
+      "DataB1": "15",
+      "DataC1": "1",
+      "targs1": "air,ground,organic,notself"
+    }
+  },
+  {
+    "alias": "AHfa",
+    "resolvedCode": "AHfa",
+    "name": "灼热之箭",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emoo",
+        "scriptLine": 1333
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emoo",
+        "scriptLine": 1334
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Emoo",
+        "scriptLine": 1335
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Etyr",
+        "scriptLine": 1570
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Etyr",
+        "scriptLine": 1571
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Etyr",
+        "scriptLine": 1572
+      },
+      {
+        "kind": "uhab",
+        "owner": "Emoo",
+        "scriptLine": 1327
+      },
+      {
+        "kind": "uhab",
+        "owner": "Etyr",
+        "scriptLine": 1564
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AHfa",
+      "levels": "3",
+      "Cost1": "8",
+      "Cool1": "0",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "10",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "air,ground,structure,enemy,neutral"
+    }
+  },
+  {
+    "alias": "AHta",
+    "resolvedCode": "AIta",
+    "name": "显示",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hatw",
+        "scriptLine": 323
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AIta",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "180",
+      "Rng1": "99999",
+      "Area1": "900",
+      "Cast1": "0",
+      "Dur1": "15",
+      "HeroDur1": "15",
+      "DataA1": "3",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "ANab",
+    "resolvedCode": "ANab",
+    "name": "酸性炸弹",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nalc",
+        "scriptLine": 2212
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nalc",
+        "scriptLine": 2213
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nalc",
+        "scriptLine": 2214
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nalc",
+        "scriptLine": 2203
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANab",
+      "levels": "3",
+      "Cost1": "75",
+      "Cool1": "12",
+      "Rng1": "700",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "15",
+      "HeroDur1": "15",
+      "DataA1": "0",
+      "DataB1": "0",
+      "DataC1": "3",
+      "targs1": "ground,enemy,neutral,organic,air"
+    }
+  },
+  {
+    "alias": "ANba",
+    "resolvedCode": "ANba",
+    "name": "黑暗之箭",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Usyl",
+        "scriptLine": 1713
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Usyl",
+        "scriptLine": 1714
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Usyl",
+        "scriptLine": 1715
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nbrn",
+        "scriptLine": 2156
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nbrn",
+        "scriptLine": 2157
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nbrn",
+        "scriptLine": 2158
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nbrn",
+        "scriptLine": 2150
+      },
+      {
+        "kind": "uhab",
+        "owner": "Usyl",
+        "scriptLine": 1707
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANba",
+      "levels": "3",
+      "Cost1": "6",
+      "Cool1": "0",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "2",
+      "HeroDur1": "0",
+      "DataA1": "2",
+      "DataB1": "1",
+      "DataC1": "80",
+      "targs1": "air,ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "ANbf",
+    "resolvedCode": "ANbf",
+    "name": "火焰呼吸",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Npbm",
+        "scriptLine": 2180
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Npbm",
+        "scriptLine": 2181
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Npbm",
+        "scriptLine": 2182
+      },
+      {
+        "kind": "uhab",
+        "owner": "Npbm",
+        "scriptLine": 2177
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANbf",
+      "levels": "3",
+      "Cost1": "70",
+      "Cool1": "10",
+      "Rng1": "375",
+      "Area1": "125",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "65",
+      "DataB1": "520",
+      "DataC1": "375",
+      "targs1": "ground,air,structure"
+    }
+  },
+  {
+    "alias": "ANca",
+    "resolvedCode": "ANca",
+    "name": "分裂攻击",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nmag",
+        "scriptLine": 1666
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nmag",
+        "scriptLine": 1667
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nmag",
+        "scriptLine": 1668
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nplh",
+        "scriptLine": 2173
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nplh",
+        "scriptLine": 2174
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nplh",
+        "scriptLine": 2175
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nmag",
+        "scriptLine": 1657
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nplh",
+        "scriptLine": 2164
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANca",
+      "levels": "3",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0.3",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,enemy,neutral"
+    }
+  },
+  {
+    "alias": "ANcf",
+    "resolvedCode": "ANbf",
+    "name": "火焰呼吸 (陈)",
+    "references": [
+      {
+        "kind": "uhab",
+        "owner": "Nsjs",
+        "scriptLine": 1924
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANbf",
+      "levels": "4",
+      "Cost1": "75",
+      "Cool1": "10",
+      "Rng1": "500",
+      "Area1": "150",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "50",
+      "DataB1": "99999",
+      "DataC1": "500",
+      "targs1": "ground,air,structure"
+    }
+  },
+  {
+    "alias": "ANcr",
+    "resolvedCode": "ANcr",
+    "name": "化学风暴",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nalc",
+        "scriptLine": 2209
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nalc",
+        "scriptLine": 2210
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nalc",
+        "scriptLine": 2211
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nalc",
+        "scriptLine": 2203
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANcr",
+      "levels": "3",
+      "Cost1": "25",
+      "Cool1": "30",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0.35",
+      "HeroDur1": "15",
+      "DataA1": "Nalc",
+      "DataB1": "1",
+      "DataC1": "0",
+      "targs1": "self"
+    }
+  },
+  {
+    "alias": "ANdc",
+    "resolvedCode": "ANdc",
+    "name": "黑暗转换 (马哥尼斯)",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Umal",
+        "scriptLine": 1769
+      },
+      {
+        "kind": "uhab",
+        "owner": "Umal",
+        "scriptLine": 1760
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANdc",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0.1",
+      "Rng1": "1000",
+      "Area1": "-",
+      "Cast1": "5",
+      "Dur1": "6",
+      "HeroDur1": "6",
+      "DataA1": "commoner",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "air,ground,organic,nonhero"
+    }
+  },
+  {
+    "alias": "ANdh",
+    "resolvedCode": "ANdh",
+    "name": "醉酒云雾",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Npbm",
+        "scriptLine": 2183
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Npbm",
+        "scriptLine": 2184
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Npbm",
+        "scriptLine": 2185
+      },
+      {
+        "kind": "uhab",
+        "owner": "Npbm",
+        "scriptLine": 2177
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANdh",
+      "levels": "3",
+      "Cost1": "70",
+      "Cool1": "12",
+      "Rng1": "550",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "12",
+      "HeroDur1": "5",
+      "DataA1": "0",
+      "DataB1": "0.45",
+      "DataC1": "0.15",
+      "targs1": "air,ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "ANdo",
+    "resolvedCode": "ANdo",
+    "name": "魔鬼缠身",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nmag",
+        "scriptLine": 1669
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uvar",
+        "scriptLine": 1783
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nplh",
+        "scriptLine": 2176
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nmag",
+        "scriptLine": 1657
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nplh",
+        "scriptLine": 2164
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uvar",
+        "scriptLine": 1771
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANdo",
+      "levels": "1",
+      "Cost1": "150",
+      "Cool1": "120",
+      "Rng1": "650",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "40",
+      "DataB1": "1",
+      "DataC1": "120",
+      "targs1": "air,ground,nonhero,organic"
+    }
+  },
+  {
+    "alias": "ANdp",
+    "resolvedCode": "ANdp",
+    "name": "黑暗之门 (阿克蒙德)",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uwar",
+        "scriptLine": 1644
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uwar",
+        "scriptLine": 1645
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uwar",
+        "scriptLine": 1646
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uwar",
+        "scriptLine": 1641
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANdp",
+      "levels": "3",
+      "Cost1": "0",
+      "Cool1": "100",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "1",
+      "HeroDur1": "0",
+      "DataA1": "nbal,nfel",
+      "DataB1": "3",
+      "DataC1": "5",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "ANdr",
+    "resolvedCode": "AHdr",
+    "name": "生命汲取",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Usyl",
+        "scriptLine": 1717
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Usyl",
+        "scriptLine": 1718
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Usyl",
+        "scriptLine": 1719
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nbrn",
+        "scriptLine": 2160
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nbrn",
+        "scriptLine": 2161
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nbrn",
+        "scriptLine": 2162
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nbrn",
+        "scriptLine": 2150
+      },
+      {
+        "kind": "uhab",
+        "owner": "Usyl",
+        "scriptLine": 1707
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AHdr",
+      "levels": "3",
+      "Cost1": "75",
+      "Cool1": "8",
+      "Rng1": "500",
+      "Area1": "800",
+      "Cast1": "0",
+      "Dur1": "8",
+      "HeroDur1": "8",
+      "DataA1": "25",
+      "DataB1": "0",
+      "DataC1": "1",
+      "targs1": "air,ground,organic"
+    }
+  },
+  {
+    "alias": "ANef",
+    "resolvedCode": "ANef",
+    "name": "火土风暴",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Npbm",
+        "scriptLine": 2189
+      },
+      {
+        "kind": "uhab",
+        "owner": "Npbm",
+        "scriptLine": 2177
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANef",
+      "levels": "1",
+      "Cost1": "150",
+      "Cool1": "180",
+      "Rng1": "-",
+      "Area1": "128",
+      "Cast1": "0",
+      "Dur1": "45",
+      "HeroDur1": "45",
+      "DataA1": "npn1,npn2,npn3",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "ANeg",
+    "resolvedCode": "ANeg",
+    "name": "工程升级",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ntin",
+        "scriptLine": 2225
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ntin",
+        "scriptLine": 2226
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ntin",
+        "scriptLine": 2227
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ntin",
+        "scriptLine": 2216
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANeg",
+      "levels": "3",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0.1",
+      "DataB1": "2",
+      "DataC1": "ANsy,ANs1",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "ANen",
+    "resolvedCode": "Aens",
+    "name": "诱捕",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nmyr",
+        "scriptLine": 566
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aens",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "12",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "15",
+      "HeroDur1": "12",
+      "DataA1": "0.6",
+      "DataB1": "200",
+      "DataC1": "128",
+      "targs1": "ground,air,enemy,neutral"
+    }
+  },
+  {
+    "alias": "ANfd",
+    "resolvedCode": "ANfd",
+    "name": "死亡之指 (阿克蒙德)",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uwar",
+        "scriptLine": 1653
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Utic",
+        "scriptLine": 1759
+      },
+      {
+        "kind": "uhab",
+        "owner": "Utic",
+        "scriptLine": 1747
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uwar",
+        "scriptLine": 1641
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANfd",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "15",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0.25",
+      "DataB1": "1",
+      "DataC1": "500",
+      "targs1": "air,ground,nonhero,structure,ancient,nonancient"
+    }
+  },
+  {
+    "alias": "ANfl",
+    "resolvedCode": "ANfl",
+    "name": "叉状闪电",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Hvsh",
+        "scriptLine": 1276
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Hvsh",
+        "scriptLine": 1277
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Hvsh",
+        "scriptLine": 1278
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nngs",
+        "scriptLine": 1290
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nngs",
+        "scriptLine": 1291
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nngs",
+        "scriptLine": 1292
+      },
+      {
+        "kind": "uhab",
+        "owner": "Hvsh",
+        "scriptLine": 1273
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nngs",
+        "scriptLine": 1287
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANfl",
+      "levels": "3",
+      "Cost1": "110",
+      "Cool1": "11",
+      "Rng1": "600",
+      "Area1": "125",
+      "Cast1": "0",
+      "Dur1": "0.7",
+      "HeroDur1": "0",
+      "DataA1": "85",
+      "DataB1": "3",
+      "DataC1": "900",
+      "targs1": "air,ground,enemy,neutral,organic"
+    }
+  },
+  {
+    "alias": "ANhs",
+    "resolvedCode": "ANhs",
+    "name": "医疗气雾",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nalc",
+        "scriptLine": 2206
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nalc",
+        "scriptLine": 2207
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nalc",
+        "scriptLine": 2208
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nalc",
+        "scriptLine": 2203
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANhs",
+      "levels": "3",
+      "Cost1": "75",
+      "Cool1": "0",
+      "Rng1": "800",
+      "Area1": "250",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "40",
+      "DataB1": "1",
+      "DataC1": "6",
+      "targs1": "ground,air,organic"
+    }
+  },
+  {
+    "alias": "ANht",
+    "resolvedCode": "ANht",
+    "name": "恐怖嚎叫",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nmag",
+        "scriptLine": 1663
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nmag",
+        "scriptLine": 1664
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nmag",
+        "scriptLine": 1665
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nplh",
+        "scriptLine": 2170
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nplh",
+        "scriptLine": 2171
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nplh",
+        "scriptLine": 2172
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nmag",
+        "scriptLine": 1657
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nplh",
+        "scriptLine": 2164
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANht",
+      "levels": "3",
+      "Cost1": "75",
+      "Cool1": "12",
+      "Rng1": "-",
+      "Area1": "500",
+      "Cast1": "0",
+      "Dur1": "15",
+      "HeroDur1": "15",
+      "DataA1": "0.3",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "air,ground,enemy,neutral"
+    }
+  },
+  {
+    "alias": "ANhw",
+    "resolvedCode": "AOhw",
+    "name": "医疗波 (洛克汗)",
+    "references": [
+      {
+        "kind": "uhab",
+        "owner": "Orkn",
+        "scriptLine": 1895
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOhw",
+      "levels": "4",
+      "Cost1": "90",
+      "Cool1": "9",
+      "Rng1": "700",
+      "Area1": "500",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "130",
+      "DataB1": "3",
+      "DataC1": "0.25",
+      "targs1": "air,ground,friend,self,vuln,invu,organic"
+    }
+  },
+  {
+    "alias": "ANhx",
+    "resolvedCode": "AOhx",
+    "name": "妖术 (洛克汗)",
+    "references": [
+      {
+        "kind": "uhab",
+        "owner": "Orkn",
+        "scriptLine": 1895
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOhx",
+      "levels": "4",
+      "Cost1": "70",
+      "Cool1": "7",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "15",
+      "HeroDur1": "4",
+      "DataA1": "99",
+      "DataB1": "npig,nsea,ncrb,nhmc,nrat,nfro,nech,necr,nrac",
+      "DataC1": "nalb,nvul,nsno",
+      "targs1": "air,ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "ANia",
+    "resolvedCode": "ANia",
+    "name": "燃灰 (箭矢)",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2145
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2146
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2147
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nfir",
+        "scriptLine": 2132
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANia",
+      "levels": "3",
+      "Cost1": "6",
+      "Cool1": "0",
+      "Rng1": "550",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "2",
+      "HeroDur1": "2",
+      "DataA1": "1",
+      "DataB1": "30",
+      "DataC1": "90",
+      "targs1": "enemy,neutral,organic,nonancient"
+    }
+  },
+  {
+    "alias": "ANic",
+    "resolvedCode": "ANic",
+    "name": "燃灰",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2141
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2142
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2143
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANic",
+      "levels": "3",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "2",
+      "HeroDur1": "2",
+      "DataA1": "1",
+      "DataB1": "30",
+      "DataC1": "90",
+      "targs1": "enemy,neutral,organic,nonancient"
+    }
+  },
+  {
+    "alias": "ANin",
+    "resolvedCode": "ANin",
+    "name": "地狱火 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nina",
+        "scriptLine": 802
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANin",
+      "levels": "1",
+      "Cost1": "175",
+      "Cool1": "180",
+      "Rng1": "900",
+      "Area1": "250",
+      "Cast1": "0",
+      "Dur1": "4",
+      "HeroDur1": "2",
+      "DataA1": "50",
+      "DataB1": "360",
+      "DataC1": "1",
+      "targs1": "ground,structure,debris,enemy,neutral"
+    }
+  },
+  {
+    "alias": "ANlm",
+    "resolvedCode": "ANlm",
+    "name": "召唤炎魔",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2138
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2139
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2140
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nfir",
+        "scriptLine": 2132
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANlm",
+      "levels": "3",
+      "Cost1": "150",
+      "Cool1": "32",
+      "Rng1": "-",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "70",
+      "HeroDur1": "70",
+      "DataA1": "1",
+      "DataB1": "5",
+      "DataC1": "15",
+      "targs1": "enemy,neutral,air,ground,ward"
+    }
+  },
+  {
+    "alias": "ANpa",
+    "resolvedCode": "ANpa",
+    "name": "寄生虫",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nnsu",
+        "scriptLine": 555
+      },
+      {
+        "kind": "uabi",
+        "owner": "nnsw",
+        "scriptLine": 557
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANpa",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "5",
+      "Rng1": "700",
+      "Area1": "-",
+      "Cast1": "90",
+      "Dur1": "30",
+      "HeroDur1": "0",
+      "DataA1": "5",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "air,ground,enemy,organic,neutral,nonhero"
+    }
+  },
+  {
+    "alias": "ANr3",
+    "resolvedCode": "ANrc",
+    "name": "混乱之雨 (巴那泽尔)",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ubal",
+        "scriptLine": 1698
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ubal",
+        "scriptLine": 1699
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ubal",
+        "scriptLine": 1700
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ubal",
+        "scriptLine": 1695
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANrc",
+      "levels": "3",
+      "Cost1": "0",
+      "Cool1": "120",
+      "Rng1": "1000",
+      "Area1": "900",
+      "Cast1": "0",
+      "Dur1": "1",
+      "HeroDur1": "0",
+      "DataA1": "ANin",
+      "DataB1": "2",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "ANrc",
+    "resolvedCode": "ANrc",
+    "name": "混乱之雨 (阿克蒙德)",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uwar",
+        "scriptLine": 1647
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uwar",
+        "scriptLine": 1648
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uwar",
+        "scriptLine": 1649
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Utic",
+        "scriptLine": 1753
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Utic",
+        "scriptLine": 1754
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Utic",
+        "scriptLine": 1755
+      },
+      {
+        "kind": "uhab",
+        "owner": "Utic",
+        "scriptLine": 1747
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uwar",
+        "scriptLine": 1641
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANrc",
+      "levels": "3",
+      "Cost1": "0",
+      "Cool1": "120",
+      "Rng1": "1000",
+      "Area1": "900",
+      "Cast1": "0",
+      "Dur1": "1",
+      "HeroDur1": "0",
+      "DataA1": "ANin",
+      "DataB1": "2",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "ANrf",
+    "resolvedCode": "ANrf",
+    "name": "火焰雨",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nmag",
+        "scriptLine": 1660
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nmag",
+        "scriptLine": 1661
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nmag",
+        "scriptLine": 1662
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uvar",
+        "scriptLine": 1774
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uvar",
+        "scriptLine": 1775
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uvar",
+        "scriptLine": 1776
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nplh",
+        "scriptLine": 2167
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nplh",
+        "scriptLine": 2168
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nplh",
+        "scriptLine": 2169
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nmag",
+        "scriptLine": 1657
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nplh",
+        "scriptLine": 2164
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uvar",
+        "scriptLine": 1771
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANrf",
+      "levels": "3",
+      "Cost1": "85",
+      "Cool1": "8",
+      "Rng1": "800",
+      "Area1": "200",
+      "Cast1": "1",
+      "Dur1": "3",
+      "HeroDur1": "3",
+      "DataA1": "6",
+      "DataB1": "25",
+      "DataC1": "6",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "ANrg",
+    "resolvedCode": "ANrg",
+    "name": "机器人地精",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ntin",
+        "scriptLine": 2228
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ntin",
+        "scriptLine": 2216
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANrg",
+      "levels": "1",
+      "Cost1": "25",
+      "Cool1": "1",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "1.5",
+      "HeroDur1": "0",
+      "DataA1": "Ntin",
+      "DataB1": "1",
+      "DataC1": "0",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "ANsl",
+    "resolvedCode": "ANsl",
+    "name": "灵魂保存 (马哥尼斯)",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Umal",
+        "scriptLine": 1770
+      },
+      {
+        "kind": "uhab",
+        "owner": "Umal",
+        "scriptLine": 1760
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANsl",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0.1",
+      "Rng1": "1000",
+      "Area1": "-",
+      "Cast1": "0.5",
+      "Dur1": "3",
+      "HeroDur1": "3",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "air,ground,organic,nonhero"
+    }
+  },
+  {
+    "alias": "ANso",
+    "resolvedCode": "ANso",
+    "name": "灵魂燃烧",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2135
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2136
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2137
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nfir",
+        "scriptLine": 2132
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANso",
+      "levels": "3",
+      "Cost1": "85",
+      "Cool1": "12",
+      "Rng1": "700",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "14",
+      "HeroDur1": "6",
+      "DataA1": "7.14",
+      "DataB1": "1",
+      "DataC1": "0.5",
+      "targs1": "air,ground,enemy,neutral,organic"
+    }
+  },
+  {
+    "alias": "ANst",
+    "resolvedCode": "ANst",
+    "name": "惊吓",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nbst",
+        "scriptLine": 2202
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nbst",
+        "scriptLine": 2190
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANst",
+      "levels": "1",
+      "Cost1": "150",
+      "Cool1": "180",
+      "Rng1": "300",
+      "Area1": "1000",
+      "Cast1": "0",
+      "Dur1": "30",
+      "HeroDur1": "30",
+      "DataA1": "2",
+      "DataB1": "55",
+      "DataC1": "60",
+      "targs1": "ground,structure,debris,enemy,neutral"
+    }
+  },
+  {
+    "alias": "ANta",
+    "resolvedCode": "Atau",
+    "name": "嘲讽 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "noga",
+        "scriptLine": 1118
+      },
+      {
+        "kind": "uabi",
+        "owner": "npn3",
+        "scriptLine": 771
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Atau",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "15",
+      "Rng1": "-",
+      "Area1": "450",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "10",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "air,ground,enemy,vuln,invu"
+    }
+  },
+  {
+    "alias": "ANtm",
+    "resolvedCode": "ANtm",
+    "name": "点金术",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nalc",
+        "scriptLine": 2215
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nalc",
+        "scriptLine": 2203
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANtm",
+      "levels": "1",
+      "Cost1": "150",
+      "Cool1": "45",
+      "Rng1": "650",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0.8",
+      "DataB1": "0",
+      "DataC1": "5",
+      "targs1": "air,ground,enemy,neutral,nonhero"
+    }
+  },
+  {
+    "alias": "ANto",
+    "resolvedCode": "ANto",
+    "name": "龙卷风",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Hvsh",
+        "scriptLine": 1286
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nngs",
+        "scriptLine": 1300
+      },
+      {
+        "kind": "uhab",
+        "owner": "Hvsh",
+        "scriptLine": 1273
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nngs",
+        "scriptLine": 1287
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANto",
+      "levels": "1",
+      "Cost1": "200",
+      "Cool1": "120",
+      "Rng1": "700",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "40",
+      "HeroDur1": "40",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "ANvc",
+    "resolvedCode": "ANvc",
+    "name": "火山爆发",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nfir",
+        "scriptLine": 2144
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nfir",
+        "scriptLine": 2132
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANvc",
+      "levels": "1",
+      "Cost1": "200",
+      "Cool1": "180",
+      "Rng1": "800",
+      "Area1": "500",
+      "Cast1": "0",
+      "Dur1": "2",
+      "HeroDur1": "1",
+      "DataA1": "3",
+      "DataB1": "8",
+      "DataC1": "5",
+      "targs1": "ground,structure,notself,tree,debris"
+    }
+  },
+  {
+    "alias": "AOeq",
+    "resolvedCode": "AOeq",
+    "name": "地震",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ofar",
+        "scriptLine": 1459
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nman",
+        "scriptLine": 1640
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Npld",
+        "scriptLine": 1680
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Odrt",
+        "scriptLine": 1868
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Othr",
+        "scriptLine": 1910
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nman",
+        "scriptLine": 1630
+      },
+      {
+        "kind": "uhab",
+        "owner": "Npld",
+        "scriptLine": 1670
+      },
+      {
+        "kind": "uhab",
+        "owner": "Odrt",
+        "scriptLine": 1856
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ofar",
+        "scriptLine": 1447
+      },
+      {
+        "kind": "uhab",
+        "owner": "Othr",
+        "scriptLine": 1898
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ubal",
+        "scriptLine": 1695
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOeq",
+      "levels": "1",
+      "Cost1": "150",
+      "Cool1": "90",
+      "Rng1": "1000",
+      "Area1": "250",
+      "Cast1": "0",
+      "Dur1": "25",
+      "HeroDur1": "20",
+      "DataA1": "0.5",
+      "DataB1": "50",
+      "DataC1": "0.75",
+      "targs1": "ground,structure,debris,tree"
+    }
+  },
+  {
+    "alias": "AOfs",
+    "resolvedCode": "AOfs",
+    "name": "透视",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ofar",
+        "scriptLine": 1453
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ofar",
+        "scriptLine": 1454
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ofar",
+        "scriptLine": 1455
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Odrt",
+        "scriptLine": 1862
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Odrt",
+        "scriptLine": 1863
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Odrt",
+        "scriptLine": 1864
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Othr",
+        "scriptLine": 1904
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Othr",
+        "scriptLine": 1905
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Othr",
+        "scriptLine": 1906
+      },
+      {
+        "kind": "uhab",
+        "owner": "Odrt",
+        "scriptLine": 1856
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ofar",
+        "scriptLine": 1447
+      },
+      {
+        "kind": "uhab",
+        "owner": "Othr",
+        "scriptLine": 1898
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOfs",
+      "levels": "3",
+      "Cost1": "75",
+      "Cool1": "0",
+      "Rng1": "99999",
+      "Area1": "600",
+      "Cast1": "0",
+      "Dur1": "8",
+      "HeroDur1": "8",
+      "DataA1": "3",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "AOhw",
+    "resolvedCode": "AOhw",
+    "name": "医疗波",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Oshd",
+        "scriptLine": 1411
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Oshd",
+        "scriptLine": 1412
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Oshd",
+        "scriptLine": 1413
+      },
+      {
+        "kind": "uhab",
+        "owner": "Oshd",
+        "scriptLine": 1408
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOhw",
+      "levels": "3",
+      "Cost1": "90",
+      "Cool1": "9",
+      "Rng1": "700",
+      "Area1": "500",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "130",
+      "DataB1": "3",
+      "DataC1": "0.25",
+      "targs1": "air,ground,friend,self,vuln,invu,organic"
+    }
+  },
+  {
+    "alias": "AOhx",
+    "resolvedCode": "AOhx",
+    "name": "妖术",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Oshd",
+        "scriptLine": 1414
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Oshd",
+        "scriptLine": 1415
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Oshd",
+        "scriptLine": 1416
+      },
+      {
+        "kind": "uhab",
+        "owner": "Oshd",
+        "scriptLine": 1408
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOhx",
+      "levels": "3",
+      "Cost1": "70",
+      "Cool1": "7",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "15",
+      "HeroDur1": "4",
+      "DataA1": "99",
+      "DataB1": "npig,nsea,ncrb,nhmc,nrat,nfro,nech,necr,nrac",
+      "DataC1": "nalb,nvul,nsno",
+      "targs1": "air,ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "AOls",
+    "resolvedCode": "AUls",
+    "name": "巫毒幽魂",
+    "references": [
+      {
+        "kind": "uhab",
+        "owner": "Orkn",
+        "scriptLine": 1895
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AUls",
+      "levels": "2",
+      "Cost1": "150",
+      "Cool1": "180",
+      "Rng1": "-",
+      "Area1": "800",
+      "Cast1": "0",
+      "Dur1": "30",
+      "HeroDur1": "30",
+      "DataA1": "20",
+      "DataB1": "0.2",
+      "DataC1": "7",
+      "targs1": "air,ground,structure,neutral,enemy"
+    }
+  },
+  {
+    "alias": "AOmi",
+    "resolvedCode": "AOmi",
+    "name": "镜像",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Obla",
+        "scriptLine": 1440
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Obla",
+        "scriptLine": 1441
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Obla",
+        "scriptLine": 1442
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nbbc",
+        "scriptLine": 1833
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nbbc",
+        "scriptLine": 1834
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Nbbc",
+        "scriptLine": 1835
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ogrh",
+        "scriptLine": 1875
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ogrh",
+        "scriptLine": 1876
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ogrh",
+        "scriptLine": 1877
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Opgh",
+        "scriptLine": 1888
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Opgh",
+        "scriptLine": 1889
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Opgh",
+        "scriptLine": 1890
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Osam",
+        "scriptLine": 1917
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Osam",
+        "scriptLine": 1918
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Osam",
+        "scriptLine": 1919
+      },
+      {
+        "kind": "uhab",
+        "owner": "Nbbc",
+        "scriptLine": 1827
+      },
+      {
+        "kind": "uhab",
+        "owner": "Obla",
+        "scriptLine": 1434
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ogrh",
+        "scriptLine": 1869
+      },
+      {
+        "kind": "uhab",
+        "owner": "Opgh",
+        "scriptLine": 1882
+      },
+      {
+        "kind": "uhab",
+        "owner": "Osam",
+        "scriptLine": 1911
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOmi",
+      "levels": "3",
+      "Cost1": "125",
+      "Cool1": "3",
+      "Rng1": "128",
+      "Area1": "1000",
+      "Cast1": "0",
+      "Dur1": "60",
+      "HeroDur1": "60",
+      "DataA1": "1",
+      "DataB1": "0",
+      "DataC1": "2",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "AOsw",
+    "resolvedCode": "AOwd",
+    "name": "毒蛇守卫",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Oshd",
+        "scriptLine": 1417
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Oshd",
+        "scriptLine": 1418
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Oshd",
+        "scriptLine": 1419
+      },
+      {
+        "kind": "uhab",
+        "owner": "Oshd",
+        "scriptLine": 1408
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOwd",
+      "levels": "3",
+      "Cost1": "30",
+      "Cool1": "6.5",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "40",
+      "HeroDur1": "40",
+      "DataA1": "1",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "AOvd",
+    "resolvedCode": "AOvd",
+    "name": "巫毒",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Oshd",
+        "scriptLine": 1420
+      },
+      {
+        "kind": "uhab",
+        "owner": "Oshd",
+        "scriptLine": 1408
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOvd",
+      "levels": "1",
+      "Cost1": "200",
+      "Cool1": "180",
+      "Rng1": "-",
+      "Area1": "800",
+      "Cast1": "0",
+      "Dur1": "30",
+      "HeroDur1": "30",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "air,ground,friend,vuln,invu"
+    }
+  },
+  {
+    "alias": "AUan",
+    "resolvedCode": "AUan",
+    "name": "操纵死尸",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Udea",
+        "scriptLine": 1393
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uear",
+        "scriptLine": 1810
+      },
+      {
+        "kind": "uhab",
+        "owner": "Udea",
+        "scriptLine": 1381
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uear",
+        "scriptLine": 1798
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AUan",
+      "levels": "1",
+      "Cost1": "175",
+      "Cool1": "180",
+      "Rng1": "400",
+      "Area1": "900",
+      "Cast1": "0",
+      "Dur1": "40",
+      "HeroDur1": "40",
+      "DataA1": "6",
+      "DataB1": "1",
+      "DataC1": "0",
+      "targs1": "air,ground,dead"
+    }
+  },
+  {
+    "alias": "AUdd",
+    "resolvedCode": "AUdd",
+    "name": "死亡凋零",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ulic",
+        "scriptLine": 1380
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uktl",
+        "scriptLine": 1694
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Udth",
+        "scriptLine": 1733
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uclc",
+        "scriptLine": 1826
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uclc",
+        "scriptLine": 1813
+      },
+      {
+        "kind": "uhab",
+        "owner": "Udth",
+        "scriptLine": 1721
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uktl",
+        "scriptLine": 1681
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ulic",
+        "scriptLine": 1367
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AUdd",
+      "levels": "1",
+      "Cost1": "250",
+      "Cool1": "150",
+      "Rng1": "1000",
+      "Area1": "300",
+      "Cast1": "0",
+      "Dur1": "35",
+      "HeroDur1": "35",
+      "DataA1": "0.04",
+      "DataB1": "1",
+      "DataC1": "-",
+      "targs1": "air,ground,structure,ward"
+    }
+  },
+  {
+    "alias": "AUfn",
+    "resolvedCode": "AUfn",
+    "name": "霜冻新星",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ulic",
+        "scriptLine": 1370
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ulic",
+        "scriptLine": 1371
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ulic",
+        "scriptLine": 1372
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uktl",
+        "scriptLine": 1684
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uktl",
+        "scriptLine": 1685
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uktl",
+        "scriptLine": 1686
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uclc",
+        "scriptLine": 1816
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uclc",
+        "scriptLine": 1817
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uclc",
+        "scriptLine": 1818
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uclc",
+        "scriptLine": 1813
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uktl",
+        "scriptLine": 1681
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ulic",
+        "scriptLine": 1367
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AUfn",
+      "levels": "3",
+      "Cost1": "125",
+      "Cool1": "8",
+      "Rng1": "800",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "4",
+      "HeroDur1": "2",
+      "DataA1": "50",
+      "DataB1": "100",
+      "DataC1": "-",
+      "targs1": "ground,enemy,air,neutral,organic"
+    }
+  },
+  {
+    "alias": "AUfu",
+    "resolvedCode": "AUfu",
+    "name": "霜冻护甲 (自动施放)",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ulic",
+        "scriptLine": 1373
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ulic",
+        "scriptLine": 1374
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ulic",
+        "scriptLine": 1375
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uktl",
+        "scriptLine": 1687
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uktl",
+        "scriptLine": 1688
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uktl",
+        "scriptLine": 1689
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uclc",
+        "scriptLine": 1819
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uclc",
+        "scriptLine": 1820
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uclc",
+        "scriptLine": 1821
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uclc",
+        "scriptLine": 1813
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uktl",
+        "scriptLine": 1681
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ulic",
+        "scriptLine": 1367
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AUfu",
+      "levels": "3",
+      "Cost1": "40",
+      "Cool1": "2",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "45",
+      "DataB1": "3",
+      "DataC1": "-",
+      "targs1": "air,ground,friend,self,neutral"
+    }
+  },
+  {
+    "alias": "AUin",
+    "resolvedCode": "AUin",
+    "name": "地狱火",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Udre",
+        "scriptLine": 1366
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uvng",
+        "scriptLine": 1746
+      },
+      {
+        "kind": "uhab",
+        "owner": "Udre",
+        "scriptLine": 1354
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uvng",
+        "scriptLine": 1734
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AUin",
+      "levels": "1",
+      "Cost1": "175",
+      "Cool1": "180",
+      "Rng1": "900",
+      "Area1": "250",
+      "Cast1": "0",
+      "Dur1": "4",
+      "HeroDur1": "2",
+      "DataA1": "50",
+      "DataB1": "180",
+      "DataC1": "1",
+      "targs1": "ground,structure,debris,enemy,neutral"
+    }
+  },
+  {
+    "alias": "AUls",
+    "resolvedCode": "AUls",
+    "name": "蝗虫群",
+    "references": [
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Ucrl",
+        "scriptLine": 1407
+      },
+      {
+        "kind": "SelectHeroSkill",
+        "owner": "Uanb",
+        "scriptLine": 1797
+      },
+      {
+        "kind": "uhab",
+        "owner": "Uanb",
+        "scriptLine": 1784
+      },
+      {
+        "kind": "uhab",
+        "owner": "Ucrl",
+        "scriptLine": 1394
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AUls",
+      "levels": "1",
+      "Cost1": "150",
+      "Cool1": "180",
+      "Rng1": "-",
+      "Area1": "800",
+      "Cast1": "0",
+      "Dur1": "30",
+      "HeroDur1": "30",
+      "DataA1": "20",
+      "DataB1": "0.2",
+      "DataC1": "7",
+      "targs1": "air,ground,enemy"
+    }
+  },
+  {
+    "alias": "Aabs",
+    "resolvedCode": "Aabs",
+    "name": "吸收魔法",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ubsp",
+        "scriptLine": 648
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aabs",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "900",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0",
+      "DataB1": "99999",
+      "DataC1": "-",
+      "targs1": "player,vuln,invu"
+    }
+  },
+  {
+    "alias": "Aadm",
+    "resolvedCode": "Aadm",
+    "name": "驱逐魔法",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "edry",
+        "scriptLine": 607
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aadm",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0",
+      "DataB1": "300",
+      "DataC1": "1",
+      "targs1": "air,ground,ward,invu,vuln,tree"
+    }
+  },
+  {
+    "alias": "Aam2",
+    "resolvedCode": "Aams",
+    "name": "反魔法外壳 (魔法抗性)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "uban",
+        "scriptLine": 636
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aams",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "90",
+      "HeroDur1": "90",
+      "DataA1": "0",
+      "DataB1": "0",
+      "DataC1": "300",
+      "targs1": "air,ground,vuln,invu,friend,self"
+    }
+  },
+  {
+    "alias": "Aamk",
+    "resolvedCode": "Aamk",
+    "name": "属性附加",
+    "references": [
+      {
+        "kind": "uhab",
+        "owner": "Nsjs",
+        "scriptLine": 1924
+      },
+      {
+        "kind": "uhab",
+        "owner": "Orex",
+        "scriptLine": 1927
+      },
+      {
+        "kind": "uhab",
+        "owner": "Orkn",
+        "scriptLine": 1895
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aamk",
+      "levels": "4",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "3",
+      "DataB1": "3",
+      "DataC1": "3",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Aap1",
+    "resolvedCode": "Aapl",
+    "name": "疾病云雾 (憎恶)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "uabc",
+        "scriptLine": 712
+      },
+      {
+        "kind": "uabi",
+        "owner": "uabo",
+        "scriptLine": 632
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aapl",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "176",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "120",
+      "DataB1": "1",
+      "DataC1": "10",
+      "targs1": "ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "Aap2",
+    "resolvedCode": "Aapl",
+    "name": "疾病云雾 (瘟疫守卫)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "uplg",
+        "scriptLine": 652
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aapl",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "250",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "120",
+      "DataB1": "1",
+      "DataC1": "-1",
+      "targs1": "ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "Aap3",
+    "resolvedCode": "Aapl",
+    "name": "疾病云雾 (中立敌对)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nepl",
+        "scriptLine": 965
+      },
+      {
+        "kind": "uabi",
+        "owner": "nmpg",
+        "scriptLine": 867
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aapl",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "250",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "120",
+      "DataB1": "1",
+      "DataC1": "10",
+      "targs1": "ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "Aast",
+    "resolvedCode": "Aast",
+    "name": "先祖幽灵",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ospm",
+        "scriptLine": 847
+      },
+      {
+        "kind": "uabi",
+        "owner": "ospw",
+        "scriptLine": 667
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aast",
+      "levels": "1",
+      "Cost1": "250",
+      "Cool1": "30",
+      "Rng1": "350",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "1",
+      "DataB1": "0.25",
+      "DataC1": "-",
+      "targs1": "ground,player,dead"
+    }
+  },
+  {
+    "alias": "Aawa",
+    "resolvedCode": "Aawa",
+    "name": "立刻复活英雄",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ntav",
+        "scriptLine": 397
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aawa",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Ablo",
+    "resolvedCode": "Ablo",
+    "name": "嗜血术",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "oshm",
+        "scriptLine": 665
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Ablo",
+      "levels": "1",
+      "Cost1": "40",
+      "Cool1": "1",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "60",
+      "HeroDur1": "60",
+      "DataA1": "0.4",
+      "DataB1": "0.25",
+      "DataC1": "0.3",
+      "targs1": "air,ground,friend,organic,self,neutral"
+    }
+  },
+  {
+    "alias": "Abof",
+    "resolvedCode": "Abof",
+    "name": "燃烧之油",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ncat",
+        "scriptLine": 795
+      },
+      {
+        "kind": "uabi",
+        "owner": "ocat",
+        "scriptLine": 659
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Abof",
+      "levels": "1",
+      "Cost1": "125",
+      "Cool1": "10",
+      "Rng1": "800",
+      "Area1": "150",
+      "Cast1": "0",
+      "Dur1": "2.51",
+      "HeroDur1": "1.01",
+      "DataA1": "6",
+      "DataB1": "0.5",
+      "DataC1": "3",
+      "targs1": "ground,enemy,neutral,friend,structure,self"
+    }
+  },
+  {
+    "alias": "Abtl",
+    "resolvedCode": "Abtl",
+    "name": "战斗位置",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "otrb",
+        "scriptLine": 334
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Abtl",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "2000",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "",
+      "DataB1": "1",
+      "DataC1": "-",
+      "targs1": "ground,player,vuln,invu"
+    }
+  },
+  {
+    "alias": "Acdh",
+    "resolvedCode": "ANdh",
+    "name": "醉酒云雾 (陈)",
+    "references": [
+      {
+        "kind": "uhab",
+        "owner": "Nsjs",
+        "scriptLine": 1924
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANdh",
+      "levels": "4",
+      "Cost1": "75",
+      "Cool1": "12",
+      "Rng1": "550",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "12",
+      "HeroDur1": "5",
+      "DataA1": "0",
+      "DataB1": "0.45",
+      "DataC1": "0.5",
+      "targs1": "air,ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "Acef",
+    "resolvedCode": "ANef",
+    "name": "火土风暴 (陈)",
+    "references": [
+      {
+        "kind": "uhab",
+        "owner": "Nsjs",
+        "scriptLine": 1924
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANef",
+      "levels": "2",
+      "Cost1": "150",
+      "Cool1": "180",
+      "Rng1": "-",
+      "Area1": "128",
+      "Cast1": "0",
+      "Dur1": "60",
+      "HeroDur1": "60",
+      "DataA1": "npn1,npn2,npn3",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Achd",
+    "resolvedCode": "Achd",
+    "name": "运输船保持原位 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nzep",
+        "scriptLine": 779
+      },
+      {
+        "kind": "uabi",
+        "owner": "uarb",
+        "scriptLine": 698
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Achd",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "60",
+      "HeroDur1": "30",
+      "DataA1": "10",
+      "DataB1": "10",
+      "DataC1": "0",
+      "targs1": "air,ground,ward,vuln,invu"
+    }
+  },
+  {
+    "alias": "Ache",
+    "resolvedCode": "AIdc",
+    "name": "瓦解光线",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ndrh",
+        "scriptLine": 786
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AIdc",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "15",
+      "Rng1": "700",
+      "Area1": "400",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0",
+      "DataB1": "0",
+      "DataC1": "8",
+      "targs1": "air,ground,friend,self,enemy,invu,vuln"
+    }
+  },
+  {
+    "alias": "Acht",
+    "resolvedCode": "ANht",
+    "name": "恐怖嚎叫 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nfov",
+        "scriptLine": 807
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANht",
+      "levels": "1",
+      "Cost1": "100",
+      "Cool1": "12",
+      "Rng1": "-",
+      "Area1": "800",
+      "Cast1": "0",
+      "Dur1": "10",
+      "HeroDur1": "10",
+      "DataA1": "0.25",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "air,ground,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Aclf",
+    "resolvedCode": "Aclf",
+    "name": "乌云技能",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hdhw",
+        "scriptLine": 688
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aclf",
+      "levels": "1",
+      "Cost1": "100",
+      "Cool1": "20",
+      "Rng1": "1000",
+      "Area1": "300",
+      "Cast1": "0",
+      "Dur1": "30",
+      "HeroDur1": "30",
+      "DataA1": "2",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "vuln,invu,structure"
+    }
+  },
+  {
+    "alias": "Acmg",
+    "resolvedCode": "Acmg",
+    "name": "控制魔法",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hspt",
+        "scriptLine": 686
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Acmg",
+      "levels": "1",
+      "Cost1": "25",
+      "Cool1": "5",
+      "Rng1": "700",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "60",
+      "HeroDur1": "60",
+      "DataA1": "5",
+      "DataB1": "0.45",
+      "DataC1": "1",
+      "targs1": "air,ground,enemy,neutral,ward,organic"
+    }
+  },
+  {
+    "alias": "Acny",
+    "resolvedCode": "Acyc",
+    "name": "飓风",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nnsu",
+        "scriptLine": 555
+      },
+      {
+        "kind": "uabi",
+        "owner": "nnsw",
+        "scriptLine": 557
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Acyc",
+      "levels": "1",
+      "Cost1": "150",
+      "Cool1": "5",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "20",
+      "HeroDur1": "6",
+      "DataA1": "1",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,enemy,neutral,organic"
+    }
+  },
+  {
+    "alias": "Acor",
+    "resolvedCode": "Acor",
+    "name": "腐蚀喷吐",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "echm",
+        "scriptLine": 612
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Acor",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "50",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "structure"
+    }
+  },
+  {
+    "alias": "Acri",
+    "resolvedCode": "Acri",
+    "name": "残废",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "uktn",
+        "scriptLine": 705
+      },
+      {
+        "kind": "uabi",
+        "owner": "unec",
+        "scriptLine": 638
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Acri",
+      "levels": "1",
+      "Cost1": "175",
+      "Cool1": "10",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "60",
+      "HeroDur1": "10",
+      "DataA1": "0.75",
+      "DataB1": "0.5",
+      "DataC1": "0.5",
+      "targs1": "air,ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "Acyc",
+    "resolvedCode": "Acyc",
+    "name": "飓风",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "edot",
+        "scriptLine": 613
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Acyc",
+      "levels": "1",
+      "Cost1": "150",
+      "Cool1": "5",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "20",
+      "HeroDur1": "6",
+      "DataA1": "1",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,enemy,neutral,organic"
+    }
+  },
+  {
+    "alias": "Adcn",
+    "resolvedCode": "Adis",
+    "name": "消魔",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ospm",
+        "scriptLine": 847
+      },
+      {
+        "kind": "uabi",
+        "owner": "ospw",
+        "scriptLine": 667
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Adis",
+      "levels": "1",
+      "Cost1": "100",
+      "Cool1": "0",
+      "Rng1": "650",
+      "Area1": "250",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0",
+      "DataB1": "250",
+      "DataC1": "-",
+      "targs1": "air,ground,ward,invu,vuln,tree"
+    }
+  },
+  {
+    "alias": "Adec",
+    "resolvedCode": "Adec",
+    "name": "卸载",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ehpr",
+        "scriptLine": 611
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Adec",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "30",
+      "Rng1": "-",
+      "Area1": "-1",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "earc",
+      "DataB1": "ehip",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Adev",
+    "resolvedCode": "Adev",
+    "name": "吞噬",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nckb",
+        "scriptLine": 719
+      },
+      {
+        "kind": "uabi",
+        "owner": "okod",
+        "scriptLine": 660
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Adev",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "100",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "5",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,nonhero,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "Adis",
+    "resolvedCode": "Adis",
+    "name": "驱逐魔法",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hmpr",
+        "scriptLine": 681
+      },
+      {
+        "kind": "uabi",
+        "owner": "nemi",
+        "scriptLine": 737
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Adis",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0",
+      "DataB1": "200",
+      "DataC1": "-",
+      "targs1": "air,ground,ward,invu,vuln,tree"
+    }
+  },
+  {
+    "alias": "Adsm",
+    "resolvedCode": "Adis",
+    "name": "驱逐魔法 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nba2",
+        "scriptLine": 766
+      },
+      {
+        "kind": "uabi",
+        "owner": "nbal",
+        "scriptLine": 827
+      },
+      {
+        "kind": "uabi",
+        "owner": "nchp",
+        "scriptLine": 744
+      },
+      {
+        "kind": "uabi",
+        "owner": "npn2",
+        "scriptLine": 768
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Adis",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "8",
+      "Rng1": "500",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0",
+      "DataB1": "200",
+      "DataC1": "-",
+      "targs1": "air,ground,ward,invu,vuln,tree"
+    }
+  },
+  {
+    "alias": "Adtn",
+    "resolvedCode": "Adtn",
+    "name": "爆炸",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ewsp",
+        "scriptLine": 604
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Adtn",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "100",
+      "Area1": "300",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "50",
+      "DataB1": "225",
+      "DataC1": "-",
+      "targs1": "air,ground,ward,invu,vuln,tree"
+    }
+  },
+  {
+    "alias": "Advc",
+    "resolvedCode": "Advc",
+    "name": "吞噬货物",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nadr",
+        "scriptLine": 1187
+      },
+      {
+        "kind": "uabi",
+        "owner": "nahy",
+        "scriptLine": 902
+      },
+      {
+        "kind": "uabi",
+        "owner": "nbwm",
+        "scriptLine": 1184
+      },
+      {
+        "kind": "uabi",
+        "owner": "nbzd",
+        "scriptLine": 1190
+      },
+      {
+        "kind": "uabi",
+        "owner": "nckb",
+        "scriptLine": 719
+      },
+      {
+        "kind": "uabi",
+        "owner": "ngrd",
+        "scriptLine": 1196
+      },
+      {
+        "kind": "uabi",
+        "owner": "nhyc",
+        "scriptLine": 567
+      },
+      {
+        "kind": "uabi",
+        "owner": "nrwm",
+        "scriptLine": 1193
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsll",
+        "scriptLine": 1128
+      },
+      {
+        "kind": "uabi",
+        "owner": "nstw",
+        "scriptLine": 1122
+      },
+      {
+        "kind": "uabi",
+        "owner": "ntrd",
+        "scriptLine": 896
+      },
+      {
+        "kind": "uabi",
+        "owner": "okod",
+        "scriptLine": 660
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Advc",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "120",
+      "Area1": "250",
+      "Cast1": "0",
+      "Dur1": "0.5",
+      "HeroDur1": "0.5",
+      "DataA1": "2",
+      "DataB1": "5",
+      "DataC1": "5",
+      "targs1": "ground,enemy,neutral,vuln,invu"
+    }
+  },
+  {
+    "alias": "Advm",
+    "resolvedCode": "Advm",
+    "name": "吞噬魔法",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ubsp",
+        "scriptLine": 648
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Advm",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "7",
+      "Rng1": "600",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "50",
+      "DataB1": "75",
+      "DataC1": "0",
+      "targs1": "air,ground,ward,invu,vuln,tree"
+    }
+  },
+  {
+    "alias": "Aenr",
+    "resolvedCode": "AEer",
+    "name": "纠缠根须 (中立但是带有敌意 1)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nenp",
+        "scriptLine": 967
+      },
+      {
+        "kind": "uabi",
+        "owner": "nepl",
+        "scriptLine": 965
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AEer",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "8",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "10",
+      "HeroDur1": "3",
+      "DataA1": "10",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,enemy,neutral,nonhero,organic"
+    }
+  },
+  {
+    "alias": "Aens",
+    "resolvedCode": "Aens",
+    "name": "诱捕",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nchr",
+        "scriptLine": 718
+      },
+      {
+        "kind": "uabi",
+        "owner": "onzg",
+        "scriptLine": 732
+      },
+      {
+        "kind": "uabi",
+        "owner": "orai",
+        "scriptLine": 656
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aens",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "16",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "12",
+      "HeroDur1": "3",
+      "DataA1": "0.6",
+      "DataB1": "200",
+      "DataC1": "128",
+      "targs1": "ground,air,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Aenw",
+    "resolvedCode": "AEer",
+    "name": "纠缠根须 (中立但是带有敌意 2)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nlds",
+        "scriptLine": 887
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AEer",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "8",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "10",
+      "HeroDur1": "3",
+      "DataA1": "10",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,enemy,neutral,nonhero,organic"
+    }
+  },
+  {
+    "alias": "Aesn",
+    "resolvedCode": "Aesn",
+    "name": "哨兵",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "esen",
+        "scriptLine": 606
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aesn",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "120",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "100",
+      "DataB1": "900",
+      "DataC1": "275",
+      "targs1": "tree,vuln,invu"
+    }
+  },
+  {
+    "alias": "Aesr",
+    "resolvedCode": "Aesn",
+    "name": "哨兵 (娜萨)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ensh",
+        "scriptLine": 599
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aesn",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "60",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "100",
+      "DataB1": "900",
+      "DataC1": "275",
+      "targs1": "tree,vuln,invu"
+    }
+  },
+  {
+    "alias": "Aexh",
+    "resolvedCode": "Aexh",
+    "name": "挖掘尸体",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "umtw",
+        "scriptLine": 633
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aexh",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "15",
+      "HeroDur1": "0",
+      "DataA1": "5",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Aeye",
+    "resolvedCode": "Aeye",
+    "name": "岗哨守卫",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "odoc",
+        "scriptLine": 663
+      },
+      {
+        "kind": "uabi",
+        "owner": "ovlj",
+        "scriptLine": 729
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aeye",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "600",
+      "HeroDur1": "600",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Afak",
+    "resolvedCode": "Afak",
+    "name": "毁灭之球",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ubsp",
+        "scriptLine": 648
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Afak",
+      "levels": "1",
+      "Cost1": "25",
+      "Cool1": "0",
+      "Rng1": "450",
+      "Area1": "150",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "20",
+      "DataB1": "0.45",
+      "DataC1": "0.25",
+      "targs1": "air,ground,structure,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Afbb",
+    "resolvedCode": "Afbk",
+    "name": "反馈 (魔法破坏者)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nsw2",
+        "scriptLine": 836
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsw3",
+        "scriptLine": 834
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Afbk",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "20",
+      "DataB1": "1",
+      "DataC1": "6",
+      "targs1": "air,ground,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Afbk",
+    "resolvedCode": "Afbk",
+    "name": "魔法回应 (魔法破坏者)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hspt",
+        "scriptLine": 686
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Afbk",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "20",
+      "DataB1": "1",
+      "DataC1": "4",
+      "targs1": "air,ground,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Afbt",
+    "resolvedCode": "Afbk",
+    "name": "魔法回应 (神秘之塔)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hatw",
+        "scriptLine": 323
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Afbk",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "24",
+      "DataB1": "1",
+      "DataC1": "12",
+      "targs1": "air,ground,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Afla",
+    "resolvedCode": "Afla",
+    "name": "照明弹",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hmtm",
+        "scriptLine": 678
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Afla",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "120",
+      "Rng1": "99999",
+      "Area1": "1800",
+      "Cast1": "0",
+      "Dur1": "15",
+      "HeroDur1": "15",
+      "DataA1": "3",
+      "DataB1": "0.8",
+      "DataC1": "0",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Aflk",
+    "resolvedCode": "Aflk",
+    "name": "高射炮火",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hgyr",
+        "scriptLine": 679
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aflk",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "75",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "150",
+      "DataB1": "325",
+      "DataC1": "7",
+      "targs1": "air,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Afr2",
+    "resolvedCode": "Afra",
+    "name": "霜冻攻击",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "unp1",
+        "scriptLine": 338
+      },
+      {
+        "kind": "uabi",
+        "owner": "unp2",
+        "scriptLine": 339
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Afra",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "air,ground"
+    }
+  },
+  {
+    "alias": "Afra",
+    "resolvedCode": "Afra",
+    "name": "霜之攻击",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "uzg2",
+        "scriptLine": 342
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Afra",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "air,ground"
+    }
+  },
+  {
+    "alias": "Afrb",
+    "resolvedCode": "Afrb",
+    "name": "霜冻呼吸",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nadk",
+        "scriptLine": 1188
+      },
+      {
+        "kind": "uabi",
+        "owner": "nadr",
+        "scriptLine": 1187
+      },
+      {
+        "kind": "uabi",
+        "owner": "nadw",
+        "scriptLine": 1189
+      },
+      {
+        "kind": "uabi",
+        "owner": "ufro",
+        "scriptLine": 643
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Afrb",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "10",
+      "HeroDur1": "10",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "air,ground"
+    }
+  },
+  {
+    "alias": "Afrz",
+    "resolvedCode": "Afrz",
+    "name": "冰冻喷吐",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ufro",
+        "scriptLine": 643
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Afrz",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "100",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "5",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "structure,enemy"
+    }
+  },
+  {
+    "alias": "Afsh",
+    "resolvedCode": "Afsh",
+    "name": "碎片攻击",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hmtm",
+        "scriptLine": 678
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Afsh",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "100",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "275",
+      "DataB1": "250",
+      "DataC1": "25",
+      "targs1": "ground,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Afzy",
+    "resolvedCode": "Afzy",
+    "name": "狂热",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nqb3",
+        "scriptLine": 774
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Afzy",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "30",
+      "Rng1": "800",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "20",
+      "HeroDur1": "20",
+      "DataA1": "0.4",
+      "DataB1": "0.25",
+      "DataC1": "0.3",
+      "targs1": "air,ground,self"
+    }
+  },
+  {
+    "alias": "Agra",
+    "resolvedCode": "Agra",
+    "name": "战棍",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "emtg",
+        "scriptLine": 617
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Agra",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "5",
+      "Rng1": "32",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0.8",
+      "DataB1": "2.5",
+      "DataC1": "0",
+      "targs1": "tree"
+    }
+  },
+  {
+    "alias": "Agyb",
+    "resolvedCode": "Agyb",
+    "name": "飞行机器炸弹",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hgyr",
+        "scriptLine": 679
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Agyb",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Agyd",
+    "resolvedCode": "Agyd",
+    "name": "创建尸体",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ugrv",
+        "scriptLine": 346
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Agyd",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "15",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "5",
+      "DataB1": "200",
+      "DataC1": "250",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Ahwd",
+    "resolvedCode": "Ahwd",
+    "name": "治疗守卫 (巨魔巫医)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "odoc",
+        "scriptLine": 663
+      },
+      {
+        "kind": "uabi",
+        "owner": "ovlj",
+        "scriptLine": 729
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Ahwd",
+      "levels": "1",
+      "Cost1": "200",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "30",
+      "HeroDur1": "30",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Aimp",
+    "resolvedCode": "Aimp",
+    "name": "未知的 'Aimp'",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ebal",
+        "scriptLine": 609
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aimp",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Aliq",
+    "resolvedCode": "Aliq",
+    "name": "液体炸弹",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "otbr",
+        "scriptLine": 662
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aliq",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "0",
+      "Cast1": "0",
+      "Dur1": "3",
+      "HeroDur1": "3",
+      "DataA1": "8",
+      "DataB1": "0",
+      "DataC1": "0.8",
+      "targs1": "structure,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Alit",
+    "resolvedCode": "Alit",
+    "name": "闪电攻击",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "echm",
+        "scriptLine": 612
+      },
+      {
+        "kind": "uabi",
+        "owner": "nbzd",
+        "scriptLine": 1190
+      },
+      {
+        "kind": "uabi",
+        "owner": "nbzk",
+        "scriptLine": 1191
+      },
+      {
+        "kind": "uabi",
+        "owner": "nbzw",
+        "scriptLine": 1192
+      },
+      {
+        "kind": "uabi",
+        "owner": "nltl",
+        "scriptLine": 1126
+      },
+      {
+        "kind": "uabi",
+        "owner": "nstw",
+        "scriptLine": 1122
+      },
+      {
+        "kind": "uabi",
+        "owner": "nthl",
+        "scriptLine": 1124
+      },
+      {
+        "kind": "uabi",
+        "owner": "nwe3",
+        "scriptLine": 773
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Alit",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0.25",
+      "DataB1": "0.25",
+      "DataC1": "-",
+      "targs1": "air,ground,structure,ward,item,debris"
+    }
+  },
+  {
+    "alias": "Alsh",
+    "resolvedCode": "Alsh",
+    "name": "闪电护盾",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "oshm",
+        "scriptLine": 665
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Alsh",
+      "levels": "1",
+      "Cost1": "100",
+      "Cool1": "3",
+      "Rng1": "600",
+      "Area1": "160",
+      "Cast1": "0",
+      "Dur1": "20",
+      "HeroDur1": "20",
+      "DataA1": "20",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,friend,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Amed",
+    "resolvedCode": "Amed",
+    "name": "卸载尸体",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "umtw",
+        "scriptLine": 633
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Amed",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Amel",
+    "resolvedCode": "Amel",
+    "name": "得到尸体",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "umtw",
+        "scriptLine": 633
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Amel",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "100",
+      "Area1": "600",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,dead,nonhero"
+    }
+  },
+  {
+    "alias": "Amfl",
+    "resolvedCode": "Amfl",
+    "name": "魔力之焰",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "efdr",
+        "scriptLine": 618
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Amfl",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "20",
+      "Rng1": "200",
+      "Area1": "750",
+      "Cast1": "0.75",
+      "Dur1": "30",
+      "HeroDur1": "30",
+      "DataA1": "3",
+      "DataB1": "1",
+      "DataC1": "90",
+      "targs1": "air,ground,enemy"
+    }
+  },
+  {
+    "alias": "Amgl",
+    "resolvedCode": "Amgl",
+    "name": "月刃",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "esen",
+        "scriptLine": 606
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Amgl",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Amgr",
+    "resolvedCode": "Amgl",
+    "name": "月刃 (娜萨)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ensh",
+        "scriptLine": 599
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Amgl",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Amin",
+    "resolvedCode": "Amin",
+    "name": "金矿 - 爆炸了 (地精地雷)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nglm",
+        "scriptLine": 781
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Amin",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "200",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "10",
+      "DataB1": "2",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Amnx",
+    "resolvedCode": "Adda",
+    "name": "范围性攻击伤害 (地精地雷)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nglm",
+        "scriptLine": 781
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Adda",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0.3",
+      "HeroDur1": "0.3",
+      "DataA1": "150",
+      "DataB1": "700",
+      "DataC1": "400",
+      "targs1": "ground,structure,debris,enemy"
+    }
+  },
+  {
+    "alias": "Andm",
+    "resolvedCode": "Aadm",
+    "name": "驱逐魔法",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nwgs",
+        "scriptLine": 561
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aadm",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0",
+      "DataB1": "300",
+      "DataC1": "1",
+      "targs1": "air,ground,ward,invu,vuln,tree"
+    }
+  },
+  {
+    "alias": "Andt",
+    "resolvedCode": "Andt",
+    "name": "显示",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ngad",
+        "scriptLine": 394
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Andt",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "900",
+      "Cast1": "0",
+      "Dur1": "6",
+      "HeroDur1": "6",
+      "DataA1": "50",
+      "DataB1": "0",
+      "DataC1": "3",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Anh1",
+    "resolvedCode": "Anhe",
+    "name": "医疗 (中立但是带有敌意 2)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ndrm",
+        "scriptLine": 782
+      },
+      {
+        "kind": "uabi",
+        "owner": "ndtp",
+        "scriptLine": 989
+      },
+      {
+        "kind": "uabi",
+        "owner": "nfsp",
+        "scriptLine": 1009
+      },
+      {
+        "kind": "uabi",
+        "owner": "nitp",
+        "scriptLine": 999
+      },
+      {
+        "kind": "uabi",
+        "owner": "nltc",
+        "scriptLine": 889
+      },
+      {
+        "kind": "uabi",
+        "owner": "nmbg",
+        "scriptLine": 877
+      },
+      {
+        "kind": "uabi",
+        "owner": "ntkh",
+        "scriptLine": 1082
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Anhe",
+      "levels": "1",
+      "Cost1": "5",
+      "Cool1": "1",
+      "Rng1": "250",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "12",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "air,ground,friend,vuln,invu,self,organic,nonancient,neutral"
+    }
+  },
+  {
+    "alias": "Anh2",
+    "resolvedCode": "Anhe",
+    "name": "医疗 (中立但是带有敌意  3)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nchp",
+        "scriptLine": 744
+      },
+      {
+        "kind": "uabi",
+        "owner": "ndth",
+        "scriptLine": 984
+      },
+      {
+        "kind": "uabi",
+        "owner": "nfsh",
+        "scriptLine": 1004
+      },
+      {
+        "kind": "uabi",
+        "owner": "nith",
+        "scriptLine": 994
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Anhe",
+      "levels": "1",
+      "Cost1": "5",
+      "Cool1": "1",
+      "Rng1": "250",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "25",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "air,ground,friend,vuln,invu,self,organic,nonancient,neutral"
+    }
+  },
+  {
+    "alias": "Ansk",
+    "resolvedCode": "Assk",
+    "name": "硬化皮肤",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nhyc",
+        "scriptLine": 567
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Assk",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "100",
+      "DataB1": "3",
+      "DataC1": "12",
+      "targs1": "enemy,ally"
+    }
+  },
+  {
+    "alias": "Apg2",
+    "resolvedCode": "Aprg",
+    "name": "净化",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "oshm",
+        "scriptLine": 665
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aprg",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "1",
+      "Rng1": "700",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "15",
+      "HeroDur1": "5",
+      "DataA1": "5",
+      "DataB1": "0",
+      "DataC1": "400",
+      "targs1": "air,ground,ward,vuln,invu,tree"
+    }
+  },
+  {
+    "alias": "Aphx",
+    "resolvedCode": "Aphx",
+    "name": "火凤凰变形(和凤凰蛋有关的)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hphx",
+        "scriptLine": 692
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aphx",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-1",
+      "Cast1": "0.7",
+      "Dur1": "0.5",
+      "HeroDur1": "10",
+      "DataA1": "hphx",
+      "DataB1": "7",
+      "DataC1": "0.5",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Apig",
+    "resolvedCode": "Apig",
+    "name": "永久的献祭 (中立但是带有敌意 2)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "npn1",
+        "scriptLine": 770
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Apig",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "220",
+      "Cast1": "0",
+      "Dur1": "1",
+      "HeroDur1": "1",
+      "DataA1": "10",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "ground,enemy,neutral,organic"
+    }
+  },
+  {
+    "alias": "Aply",
+    "resolvedCode": "Aply",
+    "name": "变形术",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hsor",
+        "scriptLine": 683
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aply",
+      "levels": "1",
+      "Cost1": "220",
+      "Cool1": "3",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "60",
+      "HeroDur1": "60",
+      "DataA1": "5",
+      "DataB1": "nshe",
+      "DataC1": "nshf",
+      "targs1": "air,ground,nonhero,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "Aps2",
+    "resolvedCode": "Aps2",
+    "name": "占据 (通魔)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "uban",
+        "scriptLine": 636
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aps2",
+      "levels": "1",
+      "Cost1": "250",
+      "Cool1": "0",
+      "Rng1": "350",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "4.5",
+      "HeroDur1": "4.5",
+      "DataA1": "5",
+      "DataB1": "1.66",
+      "DataC1": "1",
+      "targs1": "ground,nonhero,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "Apsh",
+    "resolvedCode": "Apsh",
+    "name": "变相移动",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "efdr",
+        "scriptLine": 618
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Apsh",
+      "levels": "1",
+      "Cost1": "20",
+      "Cool1": "6.5",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "1.5",
+      "HeroDur1": "1.5",
+      "DataA1": "0",
+      "DataB1": "0",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Apts",
+    "resolvedCode": "Apts",
+    "name": "疾病云雾 (绞肉车)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "umtw",
+        "scriptLine": 633
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Apts",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "10",
+      "HeroDur1": "10",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,enemy,structure,debris,tree,wall,organic,neutral"
+    }
+  },
+  {
+    "alias": "Arbr",
+    "resolvedCode": "Arbr",
+    "name": "加强型地洞升级",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ocbw",
+        "scriptLine": 489
+      },
+      {
+        "kind": "uabi",
+        "owner": "otrb",
+        "scriptLine": 334
+      },
+      {
+        "kind": "uabi",
+        "owner": "owtw",
+        "scriptLine": 335
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Arbr",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Arng",
+    "resolvedCode": "Arng",
+    "name": "复仇",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "zcso",
+        "scriptLine": 551
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Arng",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Aroc",
+    "resolvedCode": "Aroc",
+    "name": "弹幕攻击",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hmtt",
+        "scriptLine": 685
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aroc",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "2",
+      "Rng1": "-",
+      "Area1": "500",
+      "Cast1": "0",
+      "Dur1": "1",
+      "HeroDur1": "1",
+      "DataA1": "25",
+      "DataB1": "630",
+      "DataC1": "9",
+      "targs1": "air,enemy"
+    }
+  },
+  {
+    "alias": "Arsp",
+    "resolvedCode": "ANst",
+    "name": "惊吓 (雷克萨)",
+    "references": [
+      {
+        "kind": "uhab",
+        "owner": "Orex",
+        "scriptLine": 1927
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANst",
+      "levels": "2",
+      "Cost1": "150",
+      "Cool1": "180",
+      "Rng1": "300",
+      "Area1": "1000",
+      "Cast1": "0",
+      "Dur1": "30",
+      "HeroDur1": "30",
+      "DataA1": "2",
+      "DataB1": "55",
+      "DataC1": "80",
+      "targs1": "ground,structure,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Arsw",
+    "resolvedCode": "AOwd",
+    "name": "毒蛇守卫 (洛克汗)",
+    "references": [
+      {
+        "kind": "uhab",
+        "owner": "Orkn",
+        "scriptLine": 1895
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "AOwd",
+      "levels": "4",
+      "Cost1": "30",
+      "Cool1": "6.5",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "40",
+      "HeroDur1": "40",
+      "DataA1": "1",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Asal",
+    "resolvedCode": "Asal",
+    "name": "掠夺",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nchg",
+        "scriptLine": 717
+      },
+      {
+        "kind": "uabi",
+        "owner": "nchr",
+        "scriptLine": 718
+      },
+      {
+        "kind": "uabi",
+        "owner": "ncpn",
+        "scriptLine": 720
+      },
+      {
+        "kind": "uabi",
+        "owner": "ogrk",
+        "scriptLine": 724
+      },
+      {
+        "kind": "uabi",
+        "owner": "ogru",
+        "scriptLine": 655
+      },
+      {
+        "kind": "uabi",
+        "owner": "onzg",
+        "scriptLine": 732
+      },
+      {
+        "kind": "uabi",
+        "owner": "opeo",
+        "scriptLine": 654
+      },
+      {
+        "kind": "uabi",
+        "owner": "orai",
+        "scriptLine": 656
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Asal",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0.5",
+      "DataB1": "1",
+      "DataC1": "-",
+      "targs1": "structure,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Asb1",
+    "resolvedCode": "ANsu",
+    "name": "潜水 (暴徒)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nmyr",
+        "scriptLine": 566
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANsu",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0.67",
+      "HeroDur1": "0",
+      "DataA1": "nmyr",
+      "DataB1": "1",
+      "DataC1": "0",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Asb2",
+    "resolvedCode": "ANsu",
+    "name": "潜水 (皇家卫兵)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nnrg",
+        "scriptLine": 564
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANsu",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0.7",
+      "HeroDur1": "0",
+      "DataA1": "nnrg",
+      "DataB1": "1",
+      "DataC1": "0",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Asb3",
+    "resolvedCode": "ANsu",
+    "name": "潜水 (飞龙)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nsnp",
+        "scriptLine": 563
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANsu",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0.6",
+      "HeroDur1": "0",
+      "DataA1": "nsnp",
+      "DataB1": "1",
+      "DataC1": "0",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Asid",
+    "resolvedCode": "Asid",
+    "name": "出售物品",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nmrk",
+        "scriptLine": 399
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Asid",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Aslp",
+    "resolvedCode": "ANwm",
+    "name": "召唤巨虾",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nlds",
+        "scriptLine": 887
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "ANwm",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "30",
+      "Rng1": "-",
+      "Area1": "200",
+      "Cast1": "0",
+      "Dur1": "60",
+      "HeroDur1": "60",
+      "DataA1": "2",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Aspa",
+    "resolvedCode": "Aspa",
+    "name": "蜘蛛攻击",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nnwl",
+        "scriptLine": 1018
+      },
+      {
+        "kind": "uabi",
+        "owner": "nnwq",
+        "scriptLine": 1013
+      },
+      {
+        "kind": "uabi",
+        "owner": "nnwr",
+        "scriptLine": 1016
+      },
+      {
+        "kind": "uabi",
+        "owner": "ucrm",
+        "scriptLine": 644
+      },
+      {
+        "kind": "uabi",
+        "owner": "ucry",
+        "scriptLine": 634
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aspa",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "1",
+      "HeroDur1": "1",
+      "DataA1": "3",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,ward,item,structure,debris,enemy"
+    }
+  },
+  {
+    "alias": "Aspd",
+    "resolvedCode": "Aspd",
+    "name": "小蜘蛛 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nsbm",
+        "scriptLine": 1034
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aspd",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "2",
+      "DataB1": "nspr",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Aspi",
+    "resolvedCode": "Aspi",
+    "name": "尖形路障",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "npgf",
+        "scriptLine": 487
+      },
+      {
+        "kind": "uabi",
+        "owner": "oalt",
+        "scriptLine": 328
+      },
+      {
+        "kind": "uabi",
+        "owner": "obar",
+        "scriptLine": 329
+      },
+      {
+        "kind": "uabi",
+        "owner": "obea",
+        "scriptLine": 333
+      },
+      {
+        "kind": "uabi",
+        "owner": "ocbw",
+        "scriptLine": 489
+      },
+      {
+        "kind": "uabi",
+        "owner": "ofor",
+        "scriptLine": 330
+      },
+      {
+        "kind": "uabi",
+        "owner": "ofrt",
+        "scriptLine": 327
+      },
+      {
+        "kind": "uabi",
+        "owner": "ogre",
+        "scriptLine": 325
+      },
+      {
+        "kind": "uabi",
+        "owner": "osld",
+        "scriptLine": 332
+      },
+      {
+        "kind": "uabi",
+        "owner": "ostr",
+        "scriptLine": 326
+      },
+      {
+        "kind": "uabi",
+        "owner": "otrb",
+        "scriptLine": 334
+      },
+      {
+        "kind": "uabi",
+        "owner": "otto",
+        "scriptLine": 331
+      },
+      {
+        "kind": "uabi",
+        "owner": "ovln",
+        "scriptLine": 336
+      },
+      {
+        "kind": "uabi",
+        "owner": "owtw",
+        "scriptLine": 335
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aspi",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "enemy"
+    }
+  },
+  {
+    "alias": "Aspl",
+    "resolvedCode": "Aspl",
+    "name": "灵魂锁链",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ospm",
+        "scriptLine": 847
+      },
+      {
+        "kind": "uabi",
+        "owner": "ospw",
+        "scriptLine": 667
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aspl",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "0",
+      "Rng1": "750",
+      "Area1": "500",
+      "Cast1": "0",
+      "Dur1": "75",
+      "HeroDur1": "75",
+      "DataA1": "0.5",
+      "DataB1": "4",
+      "DataC1": "-",
+      "targs1": "air,ground,friend,self,organic"
+    }
+  },
+  {
+    "alias": "Aspo",
+    "resolvedCode": "Aspo",
+    "name": "慢性毒药",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "edry",
+        "scriptLine": 607
+      },
+      {
+        "kind": "uabi",
+        "owner": "nahy",
+        "scriptLine": 902
+      },
+      {
+        "kind": "uabi",
+        "owner": "nhyd",
+        "scriptLine": 906
+      },
+      {
+        "kind": "uabi",
+        "owner": "nhyh",
+        "scriptLine": 907
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsnp",
+        "scriptLine": 563
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aspo",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "5",
+      "HeroDur1": "1",
+      "DataA1": "4",
+      "DataB1": "0.5",
+      "DataC1": "0.25",
+      "targs1": "air,ground,organic"
+    }
+  },
+  {
+    "alias": "Asps",
+    "resolvedCode": "Asps",
+    "name": "魔法盗取",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hspt",
+        "scriptLine": 686
+      },
+      {
+        "kind": "uabi",
+        "owner": "nbel",
+        "scriptLine": 755
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Asps",
+      "levels": "1",
+      "Cost1": "75",
+      "Cool1": "3",
+      "Rng1": "700",
+      "Area1": "700",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "air,ground,friend,enemy,neutral,self,vuln,invu"
+    }
+  },
+  {
+    "alias": "Aspt",
+    "resolvedCode": "Aspd",
+    "name": "诞生刺蛇幼虫 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nhyd",
+        "scriptLine": 906
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aspd",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "2",
+      "DataB1": "nhyh",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Aspy",
+    "resolvedCode": "Aspd",
+    "name": "诞生刺蛇 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nahy",
+        "scriptLine": 902
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aspd",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "2",
+      "DataB1": "nhyd",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Assk",
+    "resolvedCode": "Assk",
+    "name": "硬化皮肤",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "emtg",
+        "scriptLine": 617
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Assk",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "100",
+      "DataB1": "3",
+      "DataC1": "12",
+      "targs1": "enemy,ally"
+    }
+  },
+  {
+    "alias": "Assp",
+    "resolvedCode": "Assp",
+    "name": "小蜘蛛 (中立但是带有敌意)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nnwa",
+        "scriptLine": 1020
+      },
+      {
+        "kind": "uabi",
+        "owner": "nnws",
+        "scriptLine": 1015
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Assp",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "2",
+      "DataB1": "nspd",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Asta",
+    "resolvedCode": "Asta",
+    "name": "静止陷阱",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "odoc",
+        "scriptLine": 663
+      },
+      {
+        "kind": "uabi",
+        "owner": "ovlj",
+        "scriptLine": 729
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Asta",
+      "levels": "1",
+      "Cost1": "100",
+      "Cool1": "0",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "150",
+      "HeroDur1": "2.5",
+      "DataA1": "10",
+      "DataB1": "250",
+      "DataC1": "400",
+      "targs1": "ground,neutral,enemy"
+    }
+  },
+  {
+    "alias": "Asth",
+    "resolvedCode": "Asth",
+    "name": "风暴战锤",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "hgry",
+        "scriptLine": 680
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Asth",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Asud",
+    "resolvedCode": "Asud",
+    "name": "出售单位",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nmrk",
+        "scriptLine": 399
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Asud",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Atau",
+    "resolvedCode": "Atau",
+    "name": "嘲讽",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "emtg",
+        "scriptLine": 617
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Atau",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "15",
+      "Rng1": "-",
+      "Area1": "450",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "10",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "air,ground,enemy,vuln,invu"
+    }
+  },
+  {
+    "alias": "Atdg",
+    "resolvedCode": "Atdg",
+    "name": "建筑物破坏光环 (龙卷风)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ntor",
+        "scriptLine": 2149
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Atdg",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "",
+      "Area1": "650",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "7",
+      "DataB1": "125",
+      "DataC1": "50",
+      "targs1": "structure,enemy"
+    }
+  },
+  {
+    "alias": "Atol",
+    "resolvedCode": "Atol",
+    "name": "生命之树升级技能",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "etoa",
+        "scriptLine": 352
+      },
+      {
+        "kind": "uabi",
+        "owner": "etoe",
+        "scriptLine": 353
+      },
+      {
+        "kind": "uabi",
+        "owner": "etol",
+        "scriptLine": 350
+      },
+      {
+        "kind": "uabi",
+        "owner": "ncta",
+        "scriptLine": 499
+      },
+      {
+        "kind": "uabi",
+        "owner": "ncte",
+        "scriptLine": 500
+      },
+      {
+        "kind": "uabi",
+        "owner": "nctl",
+        "scriptLine": 498
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Atol",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Atsp",
+    "resolvedCode": "Atsp",
+    "name": "龙卷旋风 (龙卷风)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ntor",
+        "scriptLine": 2149
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Atsp",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "",
+      "Area1": "275",
+      "Cast1": "0",
+      "Dur1": "12",
+      "HeroDur1": "6",
+      "DataA1": "22",
+      "DataB1": "3",
+      "DataC1": "",
+      "targs1": "ground,enemy"
+    }
+  },
+  {
+    "alias": "Atwa",
+    "resolvedCode": "Atwa",
+    "name": "龙卷风漫步者 (龙卷风)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ntor",
+        "scriptLine": 2149
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Atwa",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "1400",
+      "Area1": "1500",
+      "Cast1": "0",
+      "Dur1": "2",
+      "HeroDur1": "2",
+      "DataA1": "",
+      "DataB1": "",
+      "DataC1": "",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Auco",
+    "resolvedCode": "Auco",
+    "name": "不稳定化合物",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "otbr",
+        "scriptLine": 662
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Auco",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "400",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0",
+      "DataB1": "600",
+      "DataC1": "200",
+      "targs1": "air,neutral,enemy"
+    }
+  },
+  {
+    "alias": "Auhf",
+    "resolvedCode": "Auhf",
+    "name": "邪恶狂热",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "uktn",
+        "scriptLine": 705
+      },
+      {
+        "kind": "uabi",
+        "owner": "unec",
+        "scriptLine": 638
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Auhf",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "1",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "45",
+      "HeroDur1": "45",
+      "DataA1": "0.75",
+      "DataB1": "4",
+      "DataC1": "-",
+      "targs1": "air,ground,organic"
+    }
+  },
+  {
+    "alias": "Ault",
+    "resolvedCode": "Ault",
+    "name": "夜视能力",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "Edem",
+        "scriptLine": 1301
+      },
+      {
+        "kind": "uabi",
+        "owner": "Eevi",
+        "scriptLine": 1525
+      },
+      {
+        "kind": "uabi",
+        "owner": "Efur",
+        "scriptLine": 1591
+      },
+      {
+        "kind": "uabi",
+        "owner": "Eill",
+        "scriptLine": 1512
+      },
+      {
+        "kind": "uabi",
+        "owner": "Ekee",
+        "scriptLine": 1314
+      },
+      {
+        "kind": "uabi",
+        "owner": "Ekgg",
+        "scriptLine": 1551
+      },
+      {
+        "kind": "uabi",
+        "owner": "Emfr",
+        "scriptLine": 1578
+      },
+      {
+        "kind": "uabi",
+        "owner": "Emns",
+        "scriptLine": 1604
+      },
+      {
+        "kind": "uabi",
+        "owner": "Emoo",
+        "scriptLine": 1327
+      },
+      {
+        "kind": "uabi",
+        "owner": "Etyr",
+        "scriptLine": 1564
+      },
+      {
+        "kind": "uabi",
+        "owner": "Ewar",
+        "scriptLine": 1341
+      },
+      {
+        "kind": "uabi",
+        "owner": "Ewrd",
+        "scriptLine": 1617
+      },
+      {
+        "kind": "uabi",
+        "owner": "Hvwd",
+        "scriptLine": 2038
+      },
+      {
+        "kind": "uabi",
+        "owner": "earc",
+        "scriptLine": 605
+      },
+      {
+        "kind": "uabi",
+        "owner": "ebal",
+        "scriptLine": 609
+      },
+      {
+        "kind": "uabi",
+        "owner": "ebsh",
+        "scriptLine": 701
+      },
+      {
+        "kind": "uabi",
+        "owner": "echm",
+        "scriptLine": 612
+      },
+      {
+        "kind": "uabi",
+        "owner": "edcm",
+        "scriptLine": 622
+      },
+      {
+        "kind": "uabi",
+        "owner": "edes",
+        "scriptLine": 700
+      },
+      {
+        "kind": "uabi",
+        "owner": "edoc",
+        "scriptLine": 615
+      },
+      {
+        "kind": "uabi",
+        "owner": "edot",
+        "scriptLine": 613
+      },
+      {
+        "kind": "uabi",
+        "owner": "edry",
+        "scriptLine": 607
+      },
+      {
+        "kind": "uabi",
+        "owner": "edtm",
+        "scriptLine": 620
+      },
+      {
+        "kind": "uabi",
+        "owner": "efdr",
+        "scriptLine": 618
+      },
+      {
+        "kind": "uabi",
+        "owner": "efon",
+        "scriptLine": 624
+      },
+      {
+        "kind": "uabi",
+        "owner": "ehip",
+        "scriptLine": 610
+      },
+      {
+        "kind": "uabi",
+        "owner": "ehpr",
+        "scriptLine": 611
+      },
+      {
+        "kind": "uabi",
+        "owner": "esen",
+        "scriptLine": 606
+      },
+      {
+        "kind": "uabi",
+        "owner": "ewsp",
+        "scriptLine": 604
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Ault",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Auns",
+    "resolvedCode": "Auns",
+    "name": "反召唤建筑",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "uaco",
+        "scriptLine": 629
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Auns",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "0.5",
+      "DataB1": "50",
+      "DataC1": "-",
+      "targs1": "structure,player"
+    }
+  },
+  {
+    "alias": "Aven",
+    "resolvedCode": "Aven",
+    "name": "浸毒武器",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "owyv",
+        "scriptLine": 661
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aven",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "25",
+      "HeroDur1": "1",
+      "DataA1": "4",
+      "DataB1": "0",
+      "DataC1": "0",
+      "targs1": "air,ground,organic"
+    }
+  },
+  {
+    "alias": "Awan",
+    "resolvedCode": "Awan",
+    "name": "游荡者 (中立的)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nalb",
+        "scriptLine": 589
+      },
+      {
+        "kind": "uabi",
+        "owner": "ncrb",
+        "scriptLine": 591
+      },
+      {
+        "kind": "uabi",
+        "owner": "nder",
+        "scriptLine": 577
+      },
+      {
+        "kind": "uabi",
+        "owner": "ndog",
+        "scriptLine": 583
+      },
+      {
+        "kind": "uabi",
+        "owner": "ndwm",
+        "scriptLine": 580
+      },
+      {
+        "kind": "uabi",
+        "owner": "nech",
+        "scriptLine": 575
+      },
+      {
+        "kind": "uabi",
+        "owner": "necr",
+        "scriptLine": 550
+      },
+      {
+        "kind": "uabi",
+        "owner": "nfbr",
+        "scriptLine": 581
+      },
+      {
+        "kind": "uabi",
+        "owner": "nfro",
+        "scriptLine": 578
+      },
+      {
+        "kind": "uabi",
+        "owner": "nhmc",
+        "scriptLine": 592
+      },
+      {
+        "kind": "uabi",
+        "owner": "npig",
+        "scriptLine": 579
+      },
+      {
+        "kind": "uabi",
+        "owner": "npng",
+        "scriptLine": 586
+      },
+      {
+        "kind": "uabi",
+        "owner": "npnw",
+        "scriptLine": 596
+      },
+      {
+        "kind": "uabi",
+        "owner": "nrac",
+        "scriptLine": 576
+      },
+      {
+        "kind": "uabi",
+        "owner": "nrat",
+        "scriptLine": 584
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsea",
+        "scriptLine": 587
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsha",
+        "scriptLine": 594
+      },
+      {
+        "kind": "uabi",
+        "owner": "nshe",
+        "scriptLine": 582
+      },
+      {
+        "kind": "uabi",
+        "owner": "nshf",
+        "scriptLine": 593
+      },
+      {
+        "kind": "uabi",
+        "owner": "nshw",
+        "scriptLine": 595
+      },
+      {
+        "kind": "uabi",
+        "owner": "nskk",
+        "scriptLine": 590
+      },
+      {
+        "kind": "uabi",
+        "owner": "nsno",
+        "scriptLine": 588
+      },
+      {
+        "kind": "uabi",
+        "owner": "nvul",
+        "scriptLine": 585
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Awan",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "-",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "_"
+    }
+  },
+  {
+    "alias": "Awar",
+    "resolvedCode": "Awar",
+    "name": "粉碎",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "otau",
+        "scriptLine": 657
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Awar",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "25",
+      "DataB1": "60",
+      "DataC1": "250",
+      "targs1": "ground,enemy,neutral"
+    }
+  },
+  {
+    "alias": "Aweb",
+    "resolvedCode": "Aweb",
+    "name": "蛛网",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ucry",
+        "scriptLine": 634
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Aweb",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "12",
+      "Rng1": "400",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "12",
+      "HeroDur1": "7",
+      "DataA1": "0.6",
+      "DataB1": "200",
+      "DataC1": "128",
+      "targs1": "air,enemy,neutral"
+    }
+  },
+  {
+    "alias": "SCc1",
+    "resolvedCode": "Acyc",
+    "name": "飓风 (赛纳留斯)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "Ecen",
+        "scriptLine": 1538
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Acyc",
+      "levels": "1",
+      "Cost1": "150",
+      "Cool1": "8",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "30",
+      "HeroDur1": "6",
+      "DataA1": "1",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "ground,enemy,neutral,organic"
+    }
+  },
+  {
+    "alias": "Sbtl",
+    "resolvedCode": "Abtl",
+    "name": "战备状态 (混乱的兽族地洞)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "ocbw",
+        "scriptLine": 489
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Abtl",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "-",
+      "Area1": "2000",
+      "Cast1": "0",
+      "Dur1": "0",
+      "HeroDur1": "0",
+      "DataA1": "",
+      "DataB1": "1",
+      "DataC1": "-",
+      "targs1": "ground,player,vuln,invu"
+    }
+  },
+  {
+    "alias": "Sch2",
+    "resolvedCode": "Amtc",
+    "name": "保持原位 (绞肉车)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "umtw",
+        "scriptLine": 633
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Amtc",
+      "levels": "1",
+      "Cost1": "0",
+      "Cool1": "0",
+      "Rng1": "160",
+      "Area1": "250",
+      "Cast1": "0",
+      "Dur1": "0.5",
+      "HeroDur1": "0.5",
+      "DataA1": "8",
+      "DataB1": "-",
+      "DataC1": "-",
+      "targs1": "dead"
+    }
+  },
+  {
+    "alias": "Scri",
+    "resolvedCode": "Acri",
+    "name": "残废 (巫师)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nchw",
+        "scriptLine": 715
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Acri",
+      "levels": "1",
+      "Cost1": "175",
+      "Cool1": "10",
+      "Rng1": "600",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "60",
+      "HeroDur1": "10",
+      "DataA1": "0.75",
+      "DataB1": "0.5",
+      "DataC1": "0.5",
+      "targs1": "air,ground,enemy,organic,neutral"
+    }
+  },
+  {
+    "alias": "Suhf",
+    "resolvedCode": "Auhf",
+    "name": "邪恶狂热 (巫师)",
+    "references": [
+      {
+        "kind": "uabi",
+        "owner": "nchw",
+        "scriptLine": 715
+      }
+    ],
+    "implementationSource": "UNAVAILABLE_IN_COMPILED_BASELINE",
+    "effectTest": "NOT_RUN",
+    "status": "MISSING_IMPLEMENTATION",
+    "level1Data": {
+      "code": "Auhf",
+      "levels": "1",
+      "Cost1": "50",
+      "Cool1": "3",
+      "Rng1": "500",
+      "Area1": "-",
+      "Cast1": "0",
+      "Dur1": "45",
+      "HeroDur1": "45",
+      "DataA1": "0.75",
+      "DataB1": "4",
+      "DataC1": "-",
+      "targs1": "air,ground,organic"
+    }
+  }
+]

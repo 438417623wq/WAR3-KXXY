@@ -1,0 +1,41 @@
+﻿{
+    "status":  "PASS",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "430eeb1419b027c9db3c24677bfe91bab3dffebf7b79e6d33f441b38a56eaa6e",
+    "summary":  [
+                    {
+                        "event":  "summary",
+                        "scenario":  "allunits-batch1a",
+                        "map":  "Maps/SkillRegression/All-Units.w3x",
+                        "tick":  1270,
+                        "seconds":  63.500000946223736,
+                        "wallMillis":  1796441857676,
+                        "status":  "PASS",
+                        "passed":  23,
+                        "failed":  0,
+                        "complete":  true,
+                        "error":  null,
+                        "flow":  "controlled",
+                        "interventions":  [
+                                              "rescue-caster",
+                                              "rescue-ally",
+                                              "fill-caster-mana",
+                                              "move-caster-to-clearing",
+                                              "move-ally-to-clearing",
+                                              "move-target-to-clearing",
+                                              "hold-target",
+                                              "take-target",
+                                              "make-target-hostile",
+                                              "set-target-life",
+                                              "set-caster-life",
+                                              "set-ally-life",
+                                              "refill-mana",
+                                              "reset-caster-life"
+                                          ]
+                    }
+                ],
+    "failures":  [
+
+                 ],
+    "evidence":  "files/diag/scenario/allunits-batch1a.json-1796441790333-61373974028409"
+}

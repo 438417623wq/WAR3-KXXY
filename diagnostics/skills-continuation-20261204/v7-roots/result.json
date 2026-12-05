@@ -1,0 +1,35 @@
+﻿{
+    "status":  "PASS",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "d34c273deab8da91957e176e8dc144df54442b62b112dec486d5912735615bff",
+    "summary":  [
+                    {
+                        "event":  "summary",
+                        "scenario":  "allunits-roots-runtime",
+                        "map":  "Maps/SkillRegression/All-Units.w3x",
+                        "tick":  1205,
+                        "seconds":  60.25000089779496,
+                        "wallMillis":  1796437384277,
+                        "status":  "PASS",
+                        "passed":  34,
+                        "failed":  0,
+                        "complete":  true,
+                        "error":  null,
+                        "flow":  "controlled",
+                        "interventions":  [
+                                              "rescue-caster",
+                                              "fill-caster-mana",
+                                              "move-caster-to-clearing",
+                                              "move-target-to-clearing",
+                                              "hold-target",
+                                              "take-target",
+                                              "make-target-hostile",
+                                              "set-target-life"
+                                          ]
+                    }
+                ],
+    "failures":  [
+
+                 ],
+    "evidence":  "files/diag/scenario/allunits-roots.json-1796437317969-56901610852198"
+}

@@ -1,0 +1,60 @@
+{
+  "source": "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\map-script-audit-20261204-01\\wormwar-02\\war3map.w3a",
+  "version": 2,
+  "objects": {
+    "A003": {
+      "id": "A003",
+      "base": "ANpi",
+      "table": "custom",
+      "fields": {
+        "anam[0,0]": {
+          "value": "TRIGSTR_270",
+          "byte_offset": 917,
+          "resolved": "不死的饥饿"
+        },
+        "Eim1[1,1]": {
+          "value": 99999.0,
+          "byte_offset": 949
+        },
+        "ahdu[1,0]": {
+          "value": 0.10000000149011612,
+          "byte_offset": 973
+        },
+        "adur[1,0]": {
+          "value": 0.10000000149011612,
+          "byte_offset": 997
+        },
+        "aub1[1,0]": {
+          "value": "TRIGSTR_562",
+          "byte_offset": 1021,
+          "resolved": "走到动物旁边然后吃掉他们!每头绵羊能给你一个节点,每头野猪则能给你两个."
+        },
+        "atp1[1,0]": {
+          "value": "TRIGSTR_403",
+          "byte_offset": 1053,
+          "resolved": "不死的饥饿"
+        },
+        "ansf[0,0]": {
+          "value": "",
+          "byte_offset": 1085
+        },
+        "aart[0,0]": {
+          "value": "ReplaceableTextures\\PassiveButtons\\PASBTNVampiricAura.blp",
+          "byte_offset": 1106
+        },
+        "aare[1,0]": {
+          "value": 100.0,
+          "byte_offset": 1184
+        },
+        "abuf[1,0]": {
+          "value": "B000",
+          "byte_offset": 1208
+        },
+        "abpx[0,0]": {
+          "value": 3,
+          "byte_offset": 1233
+        }
+      }
+    }
+  }
+}

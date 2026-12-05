@@ -1,0 +1,1 @@
+stage=5 tick=252 first=0 frames=479

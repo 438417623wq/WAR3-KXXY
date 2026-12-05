@@ -1,0 +1,1 @@
+FAIL stage=2 java.lang.AssertionError: map selected through lobby listener: Maps/FrozenThrone/Scenario/(12)WormWar.w3x

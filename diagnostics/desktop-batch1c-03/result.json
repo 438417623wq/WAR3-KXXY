@@ -1,0 +1,13 @@
+﻿{
+    "status":  "NO_SUMMARY",
+    "seconds":  22,
+    "exitCode":  0,
+    "map":  "E:\\deepseek-harness\\WAR3\\_maps\\All-Units.w3x",
+    "config":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\tests\\scenarios\\allunits-batch1c.json",
+    "sourceExitWhenDone":  true,
+    "hidden":  true,
+    "screenshotsStripped":  true,
+    "passed":  null,
+    "failed":  null,
+    "evidence":  "E:\\deepseek-harness\\WAR3\\WAR3-KXXY\\diagnostics\\desktop-batch1c-03\\diag\\scenario\\scenario.json-1796444705578-144063648008400\\results.jsonl"
+}

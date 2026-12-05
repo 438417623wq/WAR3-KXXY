@@ -1,0 +1,30 @@
+﻿{
+    "status":  "PASS",
+    "mapSha256":  "5bbcc4313bf8ddda449eaef3e133a787dc96f1edd19afa9475c19482b42fd33c",
+    "configSha256":  "f1ee8b62aa1d25570842adbb656753943592ae7ef5144d0c563c80fd3dc245d1",
+    "summary":  [
+                    {
+                        "event":  "summary",
+                        "scenario":  "allunits-frost-nova",
+                        "map":  "Maps/SkillRegression/All-Units.w3x",
+                        "tick":  1351,
+                        "seconds":  67.55000100657344,
+                        "status":  "PASS",
+                        "passed":  12,
+                        "failed":  0,
+                        "complete":  true,
+                        "error":  null,
+                        "flow":  "controlled",
+                        "interventions":  [
+                                              "rescue-caster",
+                                              "fill-caster-mana",
+                                              "set-target-life",
+                                              "make-lich-hostile"
+                                          ]
+                    }
+                ],
+    "failures":  [
+
+                 ],
+    "evidence":  "files/diag/scenario/allunits-frost-nova.json-1796406069638-25653279852400"
+}

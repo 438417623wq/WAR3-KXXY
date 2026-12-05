@@ -1,0 +1,744 @@
+{
+    "version":  1,
+    "name":  "allunits-batch1b",
+    "map":  "All-Units.w3x",
+    "exitWhenDone":  true,
+    "actions":  [
+                    {
+                        "id":  "rescue-alchemist",
+                        "type":  "call",
+                        "tick":  10,
+                        "controlled":  true,
+                        "reason":  "Take the placed Alchemist so the scenario can order it around",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nalc"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "rescue-demon",
+                        "type":  "call",
+                        "tick":  12,
+                        "controlled":  true,
+                        "reason":  "Give the target its own owner so it can be made hostile",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "make-demon-hostile",
+                        "type":  "call",
+                        "tick":  14,
+                        "controlled":  true,
+                        "reason":  "Acid Bomb only targets non-allies",
+                        "function":  "SetPlayerAllianceStateBJ",
+                        "args":  [
+                                     {
+                                         "player":  0
+                                     },
+                                     {
+                                         "player":  1
+                                     },
+                                     0
+                                 ]
+                    },
+                    {
+                        "id":  "alchemist-owner",
+                        "type":  "call",
+                        "tick":  16,
+                        "controlled":  true,
+                        "reason":  "Re-apply ownership once all rescues are done",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nalc"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "alchemist-exists",
+                        "type":  "unit",
+                        "tick":  18,
+                        "unit":  {
+                                     "type":  "Nalc"
+                                 },
+                        "expect":  {
+                                       "exists":  true,
+                                       "alive":  true,
+                                       "owner":  0
+                                   }
+                    },
+                    {
+                        "id":  "alchemist-clearing",
+                        "type":  "teleport",
+                        "tick":  20,
+                        "controlled":  true,
+                        "reason":  "Open ground 1799 units from every placed unit",
+                        "unit":  {
+                                     "type":  "Nalc"
+                                 },
+                        "x":  -4736,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "demon-clearing",
+                        "type":  "teleport",
+                        "tick":  22,
+                        "controlled":  true,
+                        "reason":  "300 units east of the Alchemist, inside the 700 Acid Bomb range",
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "x":  -4436,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "demon-holds",
+                        "type":  "call",
+                        "tick":  24,
+                        "controlled":  true,
+                        "reason":  "A hostile idle unit would walk at the caster; hold position keeps it still",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     "holdposition"
+                                 ]
+                    },
+                    {
+                        "id":  "demon-life",
+                        "type":  "call",
+                        "tick":  26,
+                        "controlled":  true,
+                        "reason":  "A known starting life makes the burn measurable",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     500
+                                 ]
+                    },
+                    {
+                        "id":  "alchemist-mana",
+                        "type":  "call",
+                        "tick":  28,
+                        "controlled":  true,
+                        "reason":  "Ensure the Alchemist can cast",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nalc"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "cast-acid-bomb",
+                        "type":  "order",
+                        "tick":  40,
+                        "unit":  {
+                                     "type":  "Nalc"
+                                 },
+                        "order":  "acidbomb",
+                        "targetUnit":  {
+                                           "type":  "Edem"
+                                       }
+                    },
+                    {
+                        "id":  "alchemist-stop",
+                        "type":  "call",
+                        "tick":  42,
+                        "controlled":  true,
+                        "reason":  "Stop the caster from chasing and adding melee damage to the burn",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nalc"
+                                                  }
+                                     },
+                                     "stop"
+                                 ]
+                    },
+                    {
+                        "id":  "acid-burn-05s",
+                        "type":  "unit",
+                        "tick":  52,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "lt":  500
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "acid-burn-15s",
+                        "type":  "unit",
+                        "tick":  120,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "lt":  492
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "acid-expired",
+                        "type":  "unit",
+                        "tick":  372,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "buffs":  {
+                                                     "eq":  [
+
+                                                            ]
+                                                 }
+                                   }
+                    },
+                    {
+                        "id":  "acid-final-life",
+                        "type":  "unit",
+                        "tick":  392,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "gt":  380
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "demon-away",
+                        "type":  "teleport",
+                        "tick":  400,
+                        "controlled":  true,
+                        "reason":  "Move the demon outside the spray radius",
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "x":  -4100,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "rescue-keeper",
+                        "type":  "call",
+                        "tick":  402,
+                        "controlled":  true,
+                        "reason":  "A second player-zero organic unit gives the spray two targets",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "keeper-spray-point",
+                        "type":  "teleport",
+                        "tick":  404,
+                        "controlled":  true,
+                        "reason":  "100 units from the Alchemist, inside the 250 spray radius",
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "x":  -4636,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "alchemist-damaged",
+                        "type":  "call",
+                        "tick":  406,
+                        "controlled":  true,
+                        "reason":  "Leave room for three healing waves",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nalc"
+                                                  }
+                                     },
+                                     500
+                                 ]
+                    },
+                    {
+                        "id":  "keeper-damaged",
+                        "type":  "call",
+                        "tick":  408,
+                        "controlled":  true,
+                        "reason":  "Same for the second target",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ekee"
+                                                  }
+                                     },
+                                     500
+                                 ]
+                    },
+                    {
+                        "id":  "alchemist-mana-2",
+                        "type":  "call",
+                        "tick":  410,
+                        "controlled":  true,
+                        "reason":  "Spray costs mana and has no cooldown in this data",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nalc"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "cast-healing-spray",
+                        "type":  "order",
+                        "tick":  420,
+                        "unit":  {
+                                     "type":  "Nalc"
+                                 },
+                        "order":  "healingspray",
+                        "x":  -4636,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "alchemist-stop-2",
+                        "type":  "call",
+                        "tick":  422,
+                        "controlled":  true,
+                        "reason":  "No auto-attack damage should pollute the heal numbers",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nalc"
+                                                  }
+                                     },
+                                     "stop"
+                                 ]
+                    },
+                    {
+                        "id":  "spray-wave1-alchemist",
+                        "type":  "unit",
+                        "tick":  430,
+                        "unit":  {
+                                     "type":  "Nalc"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "gt":  520
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "spray-wave1-keeper",
+                        "type":  "unit",
+                        "tick":  430,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "gt":  520
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "spray-wave3-alchemist",
+                        "type":  "unit",
+                        "tick":  470,
+                        "unit":  {
+                                     "type":  "Nalc"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "gt":  600
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "spray-wave3-keeper",
+                        "type":  "unit",
+                        "tick":  470,
+                        "unit":  {
+                                     "type":  "Ekee"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "gt":  600
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "rescue-pitlord",
+                        "type":  "call",
+                        "tick":  490,
+                        "controlled":  true,
+                        "reason":  "Take the placed Pit Lord as the Howl caster",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nplh"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "pitlord-clearing",
+                        "type":  "teleport",
+                        "tick":  492,
+                        "controlled":  true,
+                        "reason":  "Second open clearing, 1730 units from the others",
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "x":  -2048,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "demon-howling",
+                        "type":  "teleport",
+                        "tick":  494,
+                        "controlled":  true,
+                        "reason":  "300 units east of the Pit Lord, inside the 500 radius",
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "x":  -1748,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "demon-holds-2",
+                        "type":  "call",
+                        "tick":  496,
+                        "controlled":  true,
+                        "reason":  "Keep the demon inside the radius and still",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     "holdposition"
+                                 ]
+                    },
+                    {
+                        "id":  "demon-life-2",
+                        "type":  "call",
+                        "tick":  498,
+                        "controlled":  true,
+                        "reason":  "Howl deals no damage, so life must stay at 500",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     500
+                                 ]
+                    },
+                    {
+                        "id":  "pitlord-mana",
+                        "type":  "call",
+                        "tick":  500,
+                        "controlled":  true,
+                        "reason":  "Ensure the Pit Lord can cast",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nplh"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "demon-buffs-before-howl",
+                        "type":  "unit",
+                        "tick":  510,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "buffs":  {
+                                                     "eq":  [
+
+                                                            ]
+                                                 }
+                                   }
+                    },
+                    {
+                        "id":  "cast-howl",
+                        "type":  "order",
+                        "tick":  520,
+                        "unit":  {
+                                     "type":  "Nplh"
+                                 },
+                        "order":  "howlofterror",
+                        "x":  -2048,
+                        "y":  -5632
+                    },
+                    {
+                        "id":  "pitlord-stop",
+                        "type":  "call",
+                        "tick":  522,
+                        "controlled":  true,
+                        "reason":  "Do not let the caster melee the target",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Nplh"
+                                                  }
+                                     },
+                                     "stop"
+                                 ]
+                    },
+                    {
+                        "id":  "demon-after-howl",
+                        "type":  "unit",
+                        "tick":  532,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "approx":  500,
+                                                    "tolerance":  1
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "demon-howled",
+                        "type":  "unit",
+                        "tick":  540,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 }
+                    },
+                    {
+                        "id":  "howl-expired",
+                        "type":  "unit",
+                        "tick":  860,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "buffs":  {
+                                                     "eq":  [
+
+                                                            ]
+                                                 }
+                                   }
+                    },
+                    {
+                        "id":  "rescue-warden",
+                        "type":  "call",
+                        "tick":  880,
+                        "controlled":  true,
+                        "reason":  "Take the placed Warden as the Fan caster",
+                        "function":  "RescueUnitBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ewar"
+                                                  }
+                                     },
+                                     {
+                                         "player":  0
+                                     },
+                                     true
+                                 ]
+                    },
+                    {
+                        "id":  "warden-clearing",
+                        "type":  "teleport",
+                        "tick":  882,
+                        "controlled":  true,
+                        "reason":  "Third open clearing, 2627 units from the others",
+                        "unit":  {
+                                     "type":  "Ewar"
+                                 },
+                        "x":  -3328,
+                        "y":  -6528
+                    },
+                    {
+                        "id":  "demon-fan",
+                        "type":  "teleport",
+                        "tick":  884,
+                        "controlled":  true,
+                        "reason":  "300 units east of the Warden, inside the 400 radius",
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "x":  -3028,
+                        "y":  -6528
+                    },
+                    {
+                        "id":  "demon-holds-3",
+                        "type":  "call",
+                        "tick":  886,
+                        "controlled":  true,
+                        "reason":  "Keep the demon still for an exact damage reading",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     "holdposition"
+                                 ]
+                    },
+                    {
+                        "id":  "demon-life-3",
+                        "type":  "call",
+                        "tick":  888,
+                        "controlled":  true,
+                        "reason":  "Fan of Knives level one deals 75",
+                        "function":  "SetUnitLifeBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Edem"
+                                                  }
+                                     },
+                                     500
+                                 ]
+                    },
+                    {
+                        "id":  "warden-mana",
+                        "type":  "call",
+                        "tick":  890,
+                        "controlled":  true,
+                        "reason":  "Ensure the Warden can cast",
+                        "function":  "SetUnitManaPercentBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ewar"
+                                                  }
+                                     },
+                                     100
+                                 ]
+                    },
+                    {
+                        "id":  "cast-fan-of-knives",
+                        "type":  "order",
+                        "tick":  900,
+                        "unit":  {
+                                     "type":  "Ewar"
+                                 },
+                        "order":  "fanofknives",
+                        "x":  -3328,
+                        "y":  -6528
+                    },
+                    {
+                        "id":  "warden-stop",
+                        "type":  "call",
+                        "tick":  902,
+                        "controlled":  true,
+                        "reason":  "No follow-up melee damage",
+                        "function":  "IssueImmediateOrderBJ",
+                        "args":  [
+                                     {
+                                         "unit":  {
+                                                      "type":  "Ewar"
+                                                  }
+                                     },
+                                     "stop"
+                                 ]
+                    },
+                    {
+                        "id":  "fan-damage",
+                        "type":  "unit",
+                        "tick":  912,
+                        "unit":  {
+                                     "type":  "Edem"
+                                 },
+                        "expect":  {
+                                       "alive":  true,
+                                       "life":  {
+                                                    "approx":  425,
+                                                    "tolerance":  8
+                                                }
+                                   }
+                    },
+                    {
+                        "id":  "warden-still-alive",
+                        "type":  "unit",
+                        "tick":  914,
+                        "unit":  {
+                                     "type":  "Ewar"
+                                 },
+                        "expect":  {
+                                       "exists":  true,
+                                       "alive":  true,
+                                       "owner":  0
+                                   }
+                    }
+                ]
+}

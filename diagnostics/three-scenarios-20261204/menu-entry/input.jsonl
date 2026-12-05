@@ -1,0 +1,16 @@
+{"action": "capture", "values": ["main-menu"], "pid": 21292, "time": 1796381567.2140973}
+{"action": "capture", "values": ["main-menu-dpi"], "pid": 21292, "time": 1796381621.4959788}
+{"action": "click", "values": ["974", "170"], "pid": 21292, "time": 1796381650.456108}
+{"action": "capture", "values": ["single-player"], "pid": 21292, "time": 1796381670.9946253}
+{"action": "click", "values": ["973", "457"], "pid": 21292, "time": 1796381700.1214378}
+{"action": "capture", "values": ["custom-game"], "pid": 21292, "time": 1796381717.8732016}
+{"action": "wheel", "values": ["552", "92", "-30"], "pid": 21292, "time": 1796381786.5602145}
+{"action": "capture", "values": ["custom-scroll"], "pid": 21292, "time": 1796381805.1889637}
+{"action": "click", "values": ["714", "148"], "pid": 21292, "time": 1796381833.0769413}
+{"action": "capture", "values": ["custom-page"], "pid": 21292, "time": 1796381851.8423533}
+{"action": "click", "values": ["464", "43"], "pid": 21292, "time": 1796381886.14326}
+{"action": "capture", "values": ["custom-selected"], "pid": 21292, "time": 1796381942.847143}
+{"action": "click", "values": ["714", "162"], "pid": 21292, "time": 1796381994.4297998}
+{"action": "capture", "values": ["map-next"], "pid": 21292, "time": 1796382018.9731622}
+{"action": "click", "values": ["499", "106"], "pid": 21292, "time": 1796382059.0960362}
+{"action": "capture", "values": ["td-selected"], "pid": 21292, "time": 1796382078.2644143}
